@@ -1,7 +1,7 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-11-29T05:05+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-11-29T13:03+01:00",
   "sezioni": {
     "italia": [
       {
@@ -66,59 +66,72 @@
     "mondo": [
       {
         "id": "mo-ucraina",
-        "t": "Zelensky: Kiev pronta al cessate il fuoco sulla linea attuale, ma rifiuta l'accordo Usa",
-        "s": "Il presidente ucraino dice che l'Ucraina è disposta a fermare i combattimenti lungo le posizioni attuali per aprire colloqui di pace. Respinge però l'intesa mediata dagli Stati Uniti, che a suo dire fa pagare a Kiev la guerra della Russia.",
+        "t": "Zelensky: Kiev pronta a fermarsi sulla linea del fronte, Mosca intanto attacca",
+        "s": "In un'intervista ad Al Jazeera il presidente ucraino si dice disponibile a un cessate il fuoco sull'attuale linea del fronte e a negoziati, ma non riconoscerà le annessioni russe. Nella notte attacchi russi hanno ucciso almeno tre persone, tra Odessa e Zaporizhzhia.",
+        "d": "2026-11-29",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/zelensky-pronti-a-cessate-il-fuoco-sulla-linea-del-fronte_b862a0e2-4d07-490f-bf22-496e0e21f66f.html"
+          },
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-netanyahu-processo",
+        "t": "Processo Netanyahu: Herzog invita accusa e difesa a cercare un'intesa",
+        "s": "Il presidente israeliano propone al premier uscente e alla procuratrice generale un confronto presso la Presidenza per chiudere il dibattimento. I legali di Netanyahu dicono che parteciperanno. La settimana scorsa l'accusa aveva accettato contatti su un possibile patteggiamento.",
+        "d": "2026-11-29",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-taiwan",
+        "t": "Taiwan, il partito di governo vince le amministrative; Pechino ribadisce la «riunificazione»",
+        "s": "Il Partito democratico progressista ha conquistato 10 delle 22 cariche locali, il doppio del 2022, e ha riconquistato Taichung; il Kuomintang ha tenuto Taipei. La Cina risponde che la riunificazione non si può fermare, Taipei chiede un approccio pragmatico.",
         "d": "2026-11-29",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for",
+            "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
             "l": "en"
           }
         ],
         "link": []
       },
       {
-        "id": "mo-israele",
-        "t": "Israele: Netanyahu ed Eisenkot si incontrano domenica per un governo di unità",
-        "s": "Dopo le elezioni di ottobre, senza un risultato chiaro, i due leader discutono una proposta di governo a condivisione del potere. Eisenkot aveva invitato Netanyahu a negoziare subito, se il Likud fosse pronto all'unità.",
-        "d": "2026-11-28",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
-            "l": "en"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/eisenkot-se-likud-e-pronto-allunita-invito-netanyahu-a-negoziati-stasera-stessa_ae3ac66b-d778-4dbe-9074-3945cd1e87c3.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-spagna",
-        "t": "Spagna al voto oggi: oltre 38,6 milioni di elettori",
-        "s": "Domenica 29 novembre gli spagnoli scelgono il nuovo Parlamento: il voto può confermare Pedro Sánchez o portare a un nuovo governo. La campagna si è chiusa con il giorno di silenzio.",
-        "d": "2026-11-28",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-los-angeles",
-        "t": "Terremoto di magnitudo 5.0 sulla costa vicino a Los Angeles",
-        "s": "Una scossa di magnitudo 5.0 è stata registrata sulla costa nei pressi di Los Angeles, secondo il titolo dell'ANSA di sabato 28 novembre.",
-        "d": "2026-11-28",
+        "id": "mo-starlink-iran",
+        "t": "Washington Post: l'Iran avrebbe usato Starlink in attacchi contro obiettivi americani",
+        "s": "Secondo il quotidiano americano, che cita fonti anonime, le forze iraniane avrebbero sfruttato i servizi satellitari di SpaceX dopo i raid di Stati Uniti e Israele. La notizia non è confermata ufficialmente ed è riportata da ANSA.",
+        "d": "2026-11-29",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/terremoto-di-magnitudo-5.0-sulla-costa-vicino-a-los-angeles_5ae8164e-f4ab-4a9d-aadc-b33278654024.html"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/il-washington-post-liran-ha-usato-starlink-per-attaccare-obiettivi-usa_e251a518-57ac-4768-84e0-fb94d819b8b0.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-svizzera-armi",
+        "t": "La Svizzera vota sull'export di armi verso 36 Paesi partner",
+        "s": "Gli svizzeri decidono oggi se allentare le regole sull'esportazione di materiale bellico verso Stati coinvolti in conflitti, tra cui quelli UE, Regno Unito, USA, Australia e Giappone. Il governo è favorevole; sinistra e ONG temono per la neutralità. Risultato non ancora noto.",
+        "d": "2026-11-29",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality",
+            "l": "en"
           }
         ],
         "link": []
@@ -139,6 +152,20 @@
       }
     ],
     "estero": [
+      {
+        "id": "es-palestina-elezioni",
+        "t": "Otto Paesi chiedono all'Autorità palestinese di votare entro il primo trimestre 2027",
+        "s": "Una dichiarazione congiunta di Francia, Regno Unito, Canada, Australia, Belgio, Lussemburgo, Norvegia e Polonia sollecita elezioni nel primo trimestre del 2027. Il presidente Abbas le aveva rinviate a settembre 2027. Il testo è stato diffuso dal ministero degli Esteri francese.",
+        "d": "2026-11-29",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
       {
         "id": "es-albania",
         "t": "Albania: scontri a Tirana, in migliaia chiedono le dimissioni di Rama",
@@ -228,14 +255,31 @@
     ],
     "torino": [
       {
-        "id": "to-marathon",
-        "t": "Domenica la Fiat Torino City Marathon: auto vietate in centro dalle 7",
-        "s": "Il percorso di 42 km comporta chiusure progressive delle strade, deviazioni dei mezzi GTT e un'ordinanza anti-vetro nelle piazze principali. Si corre oggi, 29 novembre.",
-        "d": "2026-11-28",
+        "id": "to-cantieri-gorizia",
+        "t": "Da lunedì asfalto in via Gorizia e semafori spenti in corso Unione Sovietica",
+        "s": "Dal 30 novembre riasfaltatura di via Gorizia tra corso Cosenza e via San Marino. Per circa due settimane spenti i semafori all'incrocio con via Passo Buole per il rifacimento dell'impianto; scavi con chiusure e divieti di sosta in corso Unione Sovietica.",
+        "d": "2026-11-29",
         "fonti": [
           {
             "n": "TorinoOggi",
-            "url": "https://www.torinoggi.it/2026/11/28/leggi-notizia/argomenti/viabilita-1/articolo/domenica-si-corre-la-fiat-torino-city-marathon-guida-completa-a-divieti-di-sosta-strade-chiuse-e-d.html"
+            "url": "https://www.torinoggi.it/2026/11/29/leggi-notizia/argomenti/viabilita-1/articolo/nuovi-cantieri-a-torino-da-lunedi-scatta-lasfalto-in-via-gorizia-chiusure-e-divieti-in-corso-uni.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "to-incidente-settimo",
+        "t": "Auto ribaltata sulla Torino-Milano a Settimo: quattro giovani feriti",
+        "s": "Poco prima delle 6, allo svincolo di Settimo Torinese in direzione Milano, un'auto si è schiantata. Tre ventenni sono stati portati al Giovanni Bosco, uno in codice rosso, e un 19enne al CTO in codice giallo. La dinamica è da chiarire.",
+        "d": "2026-11-29",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/auto-ribaltata-sullautostrada-torino-milano-feriti-quattro-giovani_c98fc358-a6df-425f-b348-d4e083768d97.html"
+          },
+          {
+            "n": "TorinoOggi",
+            "url": "https://www.torinoggi.it/2026/11/29/leggi-notizia/argomenti/cronaca-11/articolo/incidente-allalba-sulla-torino-milano-quattro-ventenni-feriti-e-portati-allospedale.html"
           }
         ],
         "link": []
@@ -433,7 +477,21 @@
         "link": []
       }
     ],
-    "cultura": [],
+    "cultura": [
+      {
+        "id": "cu-mike-love",
+        "t": "È morto a 85 anni Mike Love, cofondatore dei Beach Boys",
+        "s": "Cantante e storico membro del gruppo californiano, la sua scomparsa è stata annunciata dai media americani e confermata dal suo agente. Non sono state rese note le cause.",
+        "d": "2026-11-29",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html"
+          }
+        ],
+        "link": []
+      }
+    ],
     "eventi": [
       {
         "id": "ev-tff44",
@@ -456,20 +514,20 @@
         "costo": "prezzi sul sito"
       },
       {
-        "id": "ev-maratona",
-        "t": "FIAT Torino City Marathon",
-        "s": "Maratona cittadina con partenza da piazza Vittorio Veneto e due punti di arrivo.",
-        "d": "2026-11-26",
+        "id": "ev-natale-giostra",
+        "t": "Natale in Giostra al Parco Dora, 47ª edizione",
+        "s": "Luna park natalizio con spettacoli gratuiti nei weekend; il martedì le giostre costano 2 euro. Aperto fino al 6 gennaio.",
+        "d": "2026-11-28",
         "fonti": [
           {
-            "n": "Comune di Torino",
-            "url": "https://eventi.comune.torino.it/calendario/fiat-torino-city-marathon/"
+            "n": "TorinoOggi",
+            "url": "https://torinoggi.it/2026/11/28/leggi-notizia/argomenti/eventi-11/articolo/natale-in-giostra.html"
           }
         ],
         "link": [],
-        "quando": "dom 29 nov 2026, 8:00-14:30",
-        "dove": "piazza Vittorio Veneto, Torino",
-        "costo": "vedi sito"
+        "quando": "fino al 6 gen 2027",
+        "dove": "Parco Dora, Torino",
+        "costo": "martedì giostre 2 €"
       },
       {
         "id": "ev-luci-artista",
@@ -563,21 +621,6 @@
         "dove": "Museo Nazionale della Montagna, Torino"
       },
       {
-        "id": "ev-weekend-danza",
-        "t": "Weekend della danza al Teatro Monterosa",
-        "s": "Spettacoli di danza nel fine settimana.",
-        "d": "2026-11-27",
-        "fonti": [
-          {
-            "n": "Comune di Torino",
-            "url": "https://eventi.comune.torino.it/calendario/weekend-della-danza-5/"
-          }
-        ],
-        "link": [],
-        "quando": "sab 28 nov, 15:30 e 17:30; dom 29 nov, 17:30",
-        "dove": "Teatro Monterosa, Torino"
-      },
-      {
         "id": "ev-ofili-manet",
         "t": "Laure. Chris Ofili & Édouard Manet, mostra a Torino",
         "s": "Mostra che mette in dialogo l'artista britannico e il pittore francese.",
@@ -591,21 +634,6 @@
         "link": [],
         "quando": "fino al 4 apr 2027",
         "dove": "Torino"
-      },
-      {
-        "id": "ev-lego-lab",
-        "t": "Lego Holiday Lab in piazza Lagrange",
-        "s": "Truck di 17 metri su due piani con giochi di costruzione e iniziativa benefica Build to Give. Prenotazione su Eventbrite.",
-        "d": "2026-11-27",
-        "quando": "sab 28 e dom 29 nov, 10-19",
-        "dove": "piazza Lagrange, Torino",
-        "costo": "gratis",
-        "fonti": [
-          {
-            "n": "TorinoOggi",
-            "url": "https://www.torinoggi.it/2026/11/27/leggi-notizia/argomenti/centro/articolo/il-lego-holiday-lab-arriva-in-piazza-lagrange-il-28-e-29-novembre-due-giorni-di-gioco-e-magia-natal.html"
-          }
-        ]
       }
     ],
     "spettacoli": [
@@ -736,21 +764,6 @@
         "quando": "dal 28 nov al 5 dic 2026 (orari sul sito)",
         "dove": "Teatro Regio, Torino",
         "costo": "biglietti su Vivaticket"
-      },
-      {
-        "id": "spe-tea-incendi",
-        "t": "Incendi",
-        "s": "Spettacolo in cartellone al Teatro Stabile di Torino, in replica fino al 29 novembre; interpreti, orari e prezzi sul sito.",
-        "d": "2026-11-26",
-        "quando": "fino al 29 nov 2026 (orari sul sito)",
-        "dove": "Teatro Carignano, Torino",
-        "fonti": [
-          {
-            "n": "Teatro Stabile Torino",
-            "url": "https://www.teatrostabiletorino.it/en/categoria_portfolio/2-carignano-26-27/"
-          }
-        ],
-        "link": []
       }
     ],
     "concerti": [
@@ -1121,12 +1134,6 @@
   },
   "controlli": [
     {
-      "at": "2026-11-19T13:03+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 78,
-      "note": "Fonti lette: ANSA, Euronews (en), Al Jazeera (en), Torino Oggi, Regione Piemonte. Il Sole 24 Ore (ricerca ok, pagine non leggibili), Reuters/BBC/Guardian non cercati (rifiutati nei giri precedenti); TorinoToday e metro 2 di Torino Oggi non leggibili (titolo da risultato di ricerca). Cinema, teatro, eventi e concerti copiati dall'edizione del mattino (nessun concerto passato). Nessun riallineamento a origin/main."
-    },
-    {
       "at": "2026-11-20T05:08+01:00",
       "edizione": "mattina",
       "notizie": 77,
@@ -1239,6 +1246,12 @@
       "edizione": "mattina",
       "notizie": 74,
       "note": "Fonti: ANSA e ANSAmed (solo titoli, pagine ferme al 28/11), Al Jazeera (en), Euronews (en), TorinoOggi, ANSA Piemonte. Non raggiunti: TorinoToday (errore), Reuters/BBC/Guardian non cercate; Kuwait e Famiglia del bosco con soli titoli/sommari. Economia, scienza, tecnologia, cinema (orari del 28/11), teatro, eventi e concerti copiati dalla precedente senza voci passate (non è lunedì). Copia locale riallineata a origin/main (storia divergente)."
+    },
+    {
+      "at": "2026-11-29T13:03+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 75,
+      "note": "Fonti: ANSA, Al Jazeera (en), Euronews (en), TorinoOggi, TurismoTorino. Non cercati: Reuters/BBC/Guardian, TorinoToday, The Space Cinema; Piemonte con la sola pagina indice ANSA (nessuna novità del giorno). Economia, Piemonte, scienza, tecnologia, cinema, teatro e concerti copiati dalla mattina (non è lunedì), tolti eventi del 28-29 nov. Copia locale riallineata a origin/main (storia divergente)."
     }
   ],
   "nota": "Edizione del pomeriggio del 28 novembre 2026."
