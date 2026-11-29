@@ -53,13 +53,6 @@ svg[viewBox="0 0 760 150"]{max-width:480px;margin:0 auto}
 .hero svg,#hero svg{max-width:480px;margin:0 auto}
 /* 24/11/2026: sezioni su due colonne (I miei documenti e gli avvisi a tutta larghezza) */
 #vista.aperta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}#vista.aperta>*{margin:0!important;min-width:0}#vista.aperta>.warn,#vista.aperta>[data-s=doc]{grid-column:1/-1}@media(max-width:1000px){#vista.aperta{grid-template-columns:1fr}}
-.scans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0}@media(max-width:760px){.scans{grid-template-columns:1fr}}
-pre.forma{white-space:pre-wrap;font-size:13px;line-height:1.35;background:var(--bg,#0000);border:1px dashed var(--line);border-radius:10px;padding:10px;max-height:320px;overflow:auto}
-.spunte-box{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0}.spunte{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.sp{font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--line)}.sp.si{background:#e3f6ea;color:#14532d;border-color:#86c9a0}.sp.no{background:#fdf2e3;color:#7a3e00;border-color:#e8b46a}.sp.fac{opacity:.75}
-@media (prefers-color-scheme:dark){.sp.si{background:#15301f;color:#a7e8bf;border-color:#2f6b45}.sp.no{background:#3a2810;color:#f3c98a;border-color:#7a5520}}
-.scanbox.meglio{outline:3px solid var(--ac);outline-offset:4px;border-radius:12px}.scanhead{display:flex;gap:8px;align-items:center;justify-content:space-between}.dove{font-size:14px;margin:4px 0}
-.scanbox textarea.scan{-webkit-text-security:disc;min-height:80px}
-.scanbox{display:grid;gap:6px;font-size:15px}.scanbox textarea.scan{font-size:16px;min-height:110px;border:2px dashed var(--ac);border-radius:12px;padding:10px;background:var(--surface,transparent);color:inherit;width:100%;box-sizing:border-box}
 svg text{font-family:-apple-system,system-ui,sans-serif;fill:var(--ink)}
 .grid2{display:grid;grid-template-columns:1fr;gap:14px}
 @media (min-width:900px){.grid2{grid-template-columns:1fr 1fr}}
@@ -83,8 +76,20 @@ svg text{font-family:-apple-system,system-ui,sans-serif;fill:var(--ink)}
 .dots i{width:18px;height:18px;border-radius:50%;background:var(--ac);display:block}
 .msg{text-align:center;min-height:1.4em;font-weight:700}
 .msg.ba{color:var(--ba)}
-input[type=text],input[type=password],textarea{font:inherit;font-size:17px;width:100%;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=text],input[type=password],input[type=tel],input[type=date],input[type=month],select,textarea{font:inherit;font-size:17px;width:100%;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
 textarea{min-height:90px}
+/* 29/11/2026: inserimento a mano con la foto di verifica accanto ai campi */
+.dlg.larga{max-width:1040px}
+.dati{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.dati{grid-template-columns:1fr}}
+.verif{position:sticky;top:0;z-index:1;background:var(--sf);padding-bottom:6px}
+.verif img{display:block;width:100%;max-height:60vh;object-fit:contain;border-radius:12px;border:1px solid var(--line);background:var(--sf2);cursor:zoom-in}
+@media(max-width:900px){.verif img{max-height:30vh}}
+.campo{margin:0 0 12px}.campo>label:not(.chk){display:block;font-weight:700;margin-bottom:4px}
+.campo input[type=text],.campo input[type=tel],.campo input[type=date],.campo input[type=month],.campo select{min-height:46px}
+.campo .err{color:var(--ba);font-weight:700;font-size:14px;margin-top:4px}.campo .err:empty{display:none}
+.campo [aria-invalid=true]{border-color:var(--ba)}
+.prev figure img{max-width:200px;max-height:140px}
 label.chk{display:flex;gap:10px;align-items:flex-start}
 label.chk input{width:24px;height:24px;flex:none;margin-top:2px}
 .rk{font:700 1.5rem/1.6 ui-monospace,Menlo,monospace;text-align:center;letter-spacing:2px;background:var(--sf2);border-radius:14px;padding:10px;overflow-wrap:anywhere}
@@ -108,7 +113,6 @@ label.chk input{width:24px;height:24px;flex:none;margin-top:2px}
 #areaStampa{display:none}
 .lista{margin:0;padding-left:22px}.lista li{margin:3px 0}
 .lettera{white-space:pre-wrap;background:var(--sf2);border-radius:12px;padding:14px;overflow-wrap:anywhere}
-.ico{font-size:1.3em}
 .warn{background:var(--was);color:var(--wa);border-radius:12px;padding:10px 12px;font-weight:600}
 .okb{background:var(--oks);color:var(--ok);border-radius:12px;padding:10px 12px;font-weight:600}
 .bab{background:var(--bas);color:var(--ba);border-radius:12px;padding:10px 12px;font-weight:600}
@@ -137,8 +141,7 @@ table.t{border-collapse:collapse;width:100%}table.t td,table.t th{border-bottom:
    La segretezza sta SOLO nella cifratura dei dati sull'iPad (il codice è pubblico).
 
    INTEGRAZIONE (per il resto dell'app, stessa origine)
-   - window.CF_OCR = {disponibile:false, leggi:async(blob)=>testo}: quando un motore OCR sarà disponibile,
-     metterlo qui (disponibile:true): la cassaforte lo userà da sola al posto del «testo dal vivo».
+   - Inserimento: i dati si scrivono a mano guardando la «foto di verifica» (nessuna lettura automatica del testo); ogni campo ha il suo controllo (VAL).
    - localStorage "cf-avvisi-v1" = {n, prossima:"AAAA-MM", agg:"AAAA-MM-GG"}: UNICO riassunto non sensibile fuori dalla cassaforte
      (n = elementi in finestra di avviso o scaduti; nessun tipo, nessun numero).
    - Chiavi delle app: la cassaforte tiene una COPIA cifrata (K2) di: "prog-gh-v1" (.token, .exp), "pn-copia-cloud" (.gist, .key),
@@ -151,7 +154,6 @@ table.t{border-collapse:collapse;width:100%}table.t td,table.t th{border-bottom:
    ===================================================================== */
 'use strict';
 if (top !== self) { document.documentElement.replaceChildren(); throw 0; } // mai dentro un altro sito
-window.CF_OCR = window.CF_OCR || {disponibile:false, leggi:async function(blob){ throw new Error('OCR non disponibile'); }};
 const $ = (s, r) => (r || document).querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function E(t, a) {
@@ -165,7 +167,6 @@ function E(t, a) {
   for (let i = 2; i < arguments.length; i++) [].concat(arguments[i]).forEach(c => { if (c != null && c !== false) e.append(c.nodeType ? c : document.createTextNode(c)); });
   return e;
 }
-const sleep = ms => new Promise(r => setTimeout(r, ms));
 const oggi = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 const dIt = iso => iso ? iso.slice(8, 10) + '/' + iso.slice(5, 7) + '/' + iso.slice(0, 4) : '';
 const ymd8 = () => oggi().replace(/-/g, '');
@@ -199,7 +200,6 @@ async function hkey(bits, info, salt) {
   const m = await SC.importKey('raw', bits, 'HKDF', false, ['deriveKey']);
   return SC.deriveKey({name: 'HKDF', hash: 'SHA-256', salt: salt || new Uint8Array(32), info: te.encode(info)}, m, {name: 'AES-GCM', length: 256}, false, ['wrapKey', 'unwrapKey', 'encrypt', 'decrypt']);
 }
-const sha256hex = async s => Array.from(new Uint8Array(await SC.digest('SHA-256', te.encode(s)))).map(x => x.toString(16).padStart(2, '0')).join('');
 const ALF = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // 32 caratteri, senza I O 0 1
 function nuovaRec() { const b = rnd(24); let s = ''; for (let i = 0; i < 24; i++) s += ALF[b[i] & 31]; return s; }
 const recFmt = s => s.match(/.{4}/g).join('-');
@@ -224,12 +224,8 @@ const kvSet = (k, v) => tx('kv', 'readwrite', s => s.put(v, k));
 const itAll = () => tx('items', 'readonly', s => s.getAll());
 const itPut = r => tx('items', 'readwrite', s => s.put(r));
 const itDel = id => tx('items', 'readwrite', s => s.delete(id));
-/* ---------- riconoscimento dal testo (parser) ---------- */
-const CFP = (() => {
-  const W = [7, 3, 1];
-  const mv = c => c === '<' ? 0 : /\d/.test(c) ? +c : c.charCodeAt(0) - 55;
-  const mchk = s => { let t = 0; for (let i = 0; i < s.length; i++) t += mv(s[i]) * W[i % 3]; return t % 10; };
-  const mok = (f, c) => /^\d$/.test(c || '') && mchk(f) === +c;
+/* ---------- controlli dei dati scritti a mano (cifre di controllo, date) ---------- */
+const VAL = (() => {
   const luhn = s => { if (!/^\d{12,19}$/.test(s)) return false; let t = 0, d = false; for (let i = s.length - 1; i >= 0; i--) { let n = +s[i]; if (d) { n *= 2; if (n > 9) n -= 9; } t += n; d = !d; } return t % 10 === 0; };
   const DISP = [1, 0, 5, 7, 9, 13, 15, 17, 19, 21, 2, 4, 18, 20, 11, 3, 6, 8, 12, 14, 16, 10, 22, 25, 24, 23];
   function cfOk(cf) {
@@ -238,173 +234,23 @@ const CFP = (() => {
     for (let i = 0; i < 15; i++) { const c = cf[i]; const v = /\d/.test(c) ? +c : c.charCodeAt(0) - 65; t += (i % 2 === 0) ? DISP[v] : v; }
     return String.fromCharCode(65 + t % 26) === cf[15];
   }
-  const dvalid = (y, m, d) => { if (y < 1900 || y > 2100 || m < 1 || m > 12 || d < 1) return false; return d <= new Date(y, m, 0).getDate(); };
-  const iso = (y, m, d) => y + '-' + String(m).padStart(2, '0') + '-' + String(d).padStart(2, '0');
-  const ultimoGiorno = (y, m) => iso(y, m, new Date(y, m, 0).getDate());
-  const MESI = {GEN: 1, FEB: 2, MAR: 3, APR: 4, MAG: 5, GIU: 6, LUG: 7, AGO: 8, SET: 9, OTT: 10, NOV: 11, DIC: 12, JAN: 1, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, OCT: 10, DEC: 12};
-  function mrzData(s) { // AAMMGG di scadenza -> 20AA
-    if (!/^\d{6}$/.test(s)) return null; const y = 2000 + +s.slice(0, 2), m = +s.slice(2, 4), d = +s.slice(4, 6);
-    return dvalid(y, m, d) ? iso(y, m, d) : null;
+  const p2 = n => String(n).padStart(2, '0');
+  const isoOk = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); if (!m) return false; const y = +m[1], mo = +m[2], d = +m[3]; return y >= 1900 && y <= 2100 && mo >= 1 && mo <= 12 && d >= 1 && d <= new Date(y, mo, 0).getDate(); };
+  // accetta AAAA-MM-GG (selettore) o gg/mm/aaaa (scritta a mano): dà AAAA-MM-GG, '' se vuota, null se non valida
+  function data(s) {
+    s = String(s || '').trim(); if (!s) return '';
+    const m = /^(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{4})$/.exec(s), iso = m ? m[3] + '-' + p2(m[2]) + '-' + p2(m[1]) : s;
+    return isoOk(iso) ? iso : null;
   }
-  function righeMRZ(t) {
-    return t.split(/\r?\n/).map(l => l.replace(/\s+/g, '').toUpperCase().replace(/[«‹]/g, '<')).filter(l => l.length >= 28 && l.length <= 46 && /^[A-Z0-9<]+$/.test(l) && l.includes('<'))
-      .map(l => l.length <= 32 ? l.padEnd(30, '<').slice(0, 30) : l.padEnd(44, '<').slice(0, 44));
+  // accetta AAAA-MM (selettore del mese) o mm/aaaa: dà l'ultimo giorno di quel mese, '' se vuota, null se non valida
+  function meseFine(s) {
+    s = String(s || '').trim(); if (!s) return '';
+    let y, mo; const a = /^(\d{4})-(\d{1,2})$/.exec(s), b = /^(\d{1,2})[\/.\-](\d{4})$/.exec(s);
+    if (a) { y = +a[1]; mo = +a[2]; } else if (b) { y = +b[2]; mo = +b[1]; } else return null;
+    if (mo < 1 || mo > 12 || y < 1990 || y > 2100) return null;
+    return y + '-' + p2(mo) + '-' + p2(new Date(y, mo, 0).getDate());
   }
-  const cifre = x => x.replace(/O/g, '0').replace(/[IL]/g, '1').replace(/S/g, '5').replace(/B/g, '8').replace(/Z/g, '2');
-  function mrz(t) {
-    const R = righeMRZ(t);
-    for (let i = 0; i + 1 < R.length; i++) { // TD3 (passaporto)
-      const a = R[i], b = R[i + 1];
-      if (a.length === 44 && b.length === 44 && a[0] === 'P') {
-        const num = b.slice(0, 9), cn = cifre(b[9]), ex = cifre(b.slice(21, 27)), ce = cifre(b[27]);
-        const compOk = mok(b.slice(0, 10) + b.slice(13, 20) + b.slice(21, 43), b[43]);
-        const nOk = mok(num, cn), eOk = mok(ex, ce);
-        if (nOk || eOk) return {tipo: 'TD3', numero: nOk ? num.replace(/</g, '') : null, scadenza: eOk ? mrzData(ex) : null, tuttoOk: nOk && eOk && compOk};
-      }
-    }
-    for (let i = 0; i + 2 < R.length; i++) { // TD1 (carta d'identità)
-      const a = R[i], b = R[i + 1];
-      if (a.length === 30 && b.length === 30 && R[i + 2].length === 30) {
-        const num = a.slice(5, 14), cn = cifre(a[14]), ex = cifre(b.slice(8, 14)), ce = cifre(b[14]);
-        const compOk = mok(a.slice(5, 30) + b.slice(0, 7) + b.slice(8, 15) + b.slice(18, 29), b[29]);
-        const nOk = mok(num, cn), eOk = mok(ex, ce);
-        if (nOk || eOk) return {tipo: 'TD1', numero: nOk ? num.replace(/</g, '') : null, scadenza: eOk ? mrzData(ex) : null, tuttoOk: nOk && eOk && compOk};
-      }
-    }
-    return null;
-  }
-  function pulisci(t) { // niente CVV/CVC/CID né PIN della carta
-    const k = '(?:cvv2?|cvc2?|cid|csc|cod(?:ice)?\\.?\\s*(?:di\\s*)?sicurezza|security\\s*code|pin)';
-    return t.replace(new RegExp(k + '\\b[^\\d\\n]{0,14}\\d{3,8}\\b', 'gi'), ' ')
-            .replace(new RegExp('\\b\\d{3,4}\\b[^\\d\\n]{0,6}' + k + '\\b', 'gi'), ' ');
-  }
-  const EXP = /scadenz\w*|expir\w*|expiry|valid\s*(?:until|thru|to)|good\s*thru|valida?\s*(?:fino|al)|validit[àa]\s*fino|data\s*di\s*scad|\b4b\b/gi;
-  const ISS = /rilasci\w*|emission\w*|emess\w*|date\s*of\s*issue|issu\w*|data\s*di\s*emiss|\b4a\b/gi;
-  const NAS = /nascit\w*|\bnato\b|\bnata\b|birth|\bborn\b/gi;
-  function trovaDate(t) {
-    const out = [];
-    let m, re = /(?<!\d)(\d{1,2})\s*[\/.\-\s]\s*(\d{1,2})\s*[\/.\-\s]\s*((?:19|20)\d{2})(?!\d)/g;
-    while ((m = re.exec(t))) { if (dvalid(+m[3], +m[2], +m[1])) out.push({i: m.index, e: m.index + m[0].length, iso: iso(+m[3], +m[2], +m[1])}); }
-    re = /(?<!\d)(\d{1,2})\s*([A-Za-z]{3})[A-Za-z]*(?:\s*\/\s*[A-Za-z]{3,})?\s+((?:19|20)\d{2})(?!\d)/g;
-    while ((m = re.exec(t))) { const mo = MESI[m[2].toUpperCase()]; if (mo && dvalid(+m[3], mo, +m[1])) out.push({i: m.index, e: m.index + m[0].length, iso: iso(+m[3], mo, +m[1])}); }
-    return out.sort((a, b) => a.i - b.i);
-  }
-  function classifica(t, tipo) {
-    const kws = [];
-    [[EXP, 's'], [ISS, 'r'], [NAS, 'n']].forEach(([re, k]) => { re.lastIndex = 0; let m; while ((m = re.exec(t))) kws.push({i: m.index, e: m.index + m[0].length, k}); });
-    const D = trovaDate(t).map(d => Object.assign({k: null}, d));
-    // scadenza carta MM/AA vicino alla parola chiave, oppure da sola per le carte
-    let m, rc = /(?<![\d\/])(0[1-9]|1[0-2])\s*\/\s*((?:20)?\d{2})(?![\d\/])/g;
-    while ((m = rc.exec(t))) {
-      const y = m[2].length === 2 ? 2000 + +m[2] : +m[2];
-      const prima = t.slice(Math.max(0, m.index - 24), m.index);
-      if (tipo === 'carta' || /(scad|valid|exp|thru|until|fino)/i.test(prima)) D.push({i: m.index, e: m.index + m[0].length, iso: ultimoGiorno(y, +m[1]), k: 's', mm: true});
-    }
-    D.sort((a, b) => a.i - b.i);
-    const ev = kws.map(x => Object.assign({t: 'k'}, x)).concat(D.map(x => ({t: 'd', d: x, i: x.i}))).sort((a, b) => a.i - b.i);
-    let coda = [];
-    ev.forEach(x => {
-      if (x.t === 'k') { if (coda.length && coda[coda.length - 1].dopoDate) coda = []; coda.push({k: x.k, e: x.e, dopoDate: false}); }
-      else {
-        const d = x.d;
-        if (d.k) { coda.forEach(c => c.dopoDate = true); return; }
-        const q = coda.find(c => !c.usato && x.i - c.e <= 80);
-        if (q) { q.usato = true; d.k = q.k; }
-        coda.forEach(c => c.dopoDate = true);
-      }
-    });
-    return D;
-  }
-  function pan(t) {
-    const re = /(?<![\d])(?:\d[ \-]?){12,18}\d(?!\d)/g; let m;
-    while ((m = re.exec(t))) { const s = m[0].replace(/[ \-]/g, ''); if (s.length >= 13 && s.length <= 19 && luhn(s)) return s; }
-    return null;
-  }
-  function panRaw(t) { const re = /(?<![\d])(?:\d[ \-]?){12,18}\d(?!\d)/g; let m; while ((m = re.exec(t))) { const s = m[0].replace(/[ \-]/g, ''); if (s.length >= 13 && s.length <= 19 && luhn(s)) return m[0]; } return null; }
-  const circuito = p => !p ? null : /^4/.test(p) ? 'Visa' : (/^5[1-5]/.test(p) || /^(222[1-9]|22[3-9]\d|2[3-6]\d\d|27[01]\d|2720)/.test(p)) ? 'Mastercard' : /^3[47]/.test(p) ? 'American Express' : null;
-  function ente(t) {
-    let m;
-    if ((m = t.match(/Comune\s+di\s+([A-ZÀ-Ý][\wÀ-ÿ']+(?:[ -][A-ZÀ-Ý][\wÀ-ÿ']+){0,2})/))) return 'Comune di ' + m[1];
-    if ((m = t.match(/COMUNE\s+DI\s*(?:\/\s*MUNICIPALITY)?\s*[\n ]\s*([A-ZÀ-Ý']{2,}(?:[ -][A-ZÀ-Ý']{2,}){0,2})/i)) && !/^(MUNICIPALITY|CARTA|REPUBBLICA|COGNOME)$/i.test(m[1])) return 'Comune di ' + m[1].toLowerCase().replace(/(^|[ -])([a-zà-ý])/g, (x, a, b) => a + b.toUpperCase());
-    if ((m = t.match(/Ministero\s+(?:dell['’]\s?|della\s+|delle\s+|dei\s+|del\s+)?[A-Za-zÀ-ÿ' ]{3,40}/i))) return m[0].replace(/\s+/g, ' ').trim().split(/\s{2,}|\n/)[0];
-    if ((m = t.match(/Motorizzazione(?:\s+Civile)?(?:\s+di\s+[A-ZÀ-Ý][\wÀ-ÿ']+)?/i))) return m[0];
-    if ((m = t.match(/Questura\s+di\s+[A-ZÀ-Ý][\wÀ-ÿ']+/i))) return m[0];
-    if ((m = t.match(/Prefettura\s+di\s+[A-ZÀ-Ý][\wÀ-ÿ']+/i))) return m[0];
-    if (/Agenzia\s+delle\s+Entrate/i.test(t)) return 'Agenzia delle Entrate';
-    if ((m = t.match(/\b(Banca|Bank|BancoPosta|Poste\s+Italiane|UniCredit|Intesa\s+Sanpaolo|Fineco|N26|Revolut|Mediolanum|BPER|BNL|Widiba|Hype|Satispay)\b[^\n]{0,24}/i))) return m[0].replace(/\s+/g, ' ').trim();
-    if ((m = t.match(/\b(Assicurazion\w+|Generali|Allianz|Unipol|Zurich|Axa|Reale\s+Mutua|Cattolica)\b[^\n]{0,20}/i))) return m[0].replace(/\s+/g, ' ').trim();
-    return null;
-  }
-  function telBlocco(t) {
-    const righe = t.split(/\n/);
-    for (let i = 0; i < righe.length; i++) {
-      if (!/(blocc|smarriment|furto|emergenz|lost|stolen|assistenza|numero\s+verde|help)/i.test(righe[i])) continue;
-      for (const r of [righe[i], righe[i + 1] || '']) {
-        const m = r.match(/(\+?\d[\d .\-\/]{6,16}\d)/);
-        if (m) { const dg = m[1].replace(/\D/g, ''); if (dg.length >= 8 && dg.length <= 13 && !luhn(dg)) return m[1].trim(); }
-      }
-    }
-    return null;
-  }
-  function parse(testo, tipo) {
-    const R = {numero: {v: null, da: null}, scadenza: {v: null, da: null}, rilascio: {v: null, da: null}, ente: {v: null, da: null}, ultime4: {v: null, da: null}, circuito: {v: null, da: null}, cf: {v: null, da: null}, tel: {v: null, da: null}, _pan: null};
-    let t = pulisci(String(testo || '').replace(/\r/g, ''));
-    const T = t.toUpperCase();
-    const set = (k, v, da) => { if (v && !R[k].v) R[k] = {v, da}; };
-    // MRZ preferita
-    const M = (tipo === 'cie' || tipo === 'pass' || !tipo) ? mrz(t) : null;
-    if (M) { set('numero', M.numero, 'MRZ'); set('scadenza', M.scadenza, 'MRZ'); }
-    // date
-    const D = classifica(t, tipo);
-    const s = D.filter(d => d.k === 's').sort((a, b) => b.iso.localeCompare(a.iso))[0];
-    const r = D.filter(d => d.k === 'r')[0];
-    set('scadenza', s && s.iso, 'testo');
-    set('rilascio', r && r.iso, 'testo');
-    if (['cie', 'pass', 'pat', 'serv'].includes(tipo)) {
-      const oggi = new Date().toISOString().slice(0, 10), anni = n => { const d = new Date(); d.setFullYear(d.getFullYear() - n); return d.toISOString().slice(0, 10); };
-      const ds = [...new Set(D.filter(d => d.k !== 'n').map(d => d.iso))].sort();
-      const pass_ = ds.filter(x => x <= oggi && x >= anni(12)), fut = ds.filter(x => x > oggi);
-      if (!R.rilascio.v && pass_.length) set('rilascio', pass_[pass_.length - 1], 'dedotta');
-      if (!R.scadenza.v && fut.length) set('scadenza', fut[fut.length - 1], 'dedotta');
-    }
-    if (!R.scadenza.v && tipo !== 'cf' && tipo !== 'el') {
-      const lib = D.filter(d => !d.k && (!R.rilascio.v || d.iso > R.rilascio.v) && +d.iso.slice(0, 4) >= new Date().getFullYear() - 1).sort((a, b) => b.iso.localeCompare(a.iso))[0];
-      set('scadenza', lib && lib.iso, 'dedotta');
-    }
-    // codice fiscale
-    const cfs = (T.match(/\b[A-Z]{6}[0-9LMNP-V]{2}[A-EHLMPR-T][0-9LMNP-V]{2}[A-Z][0-9LMNP-V]{3}[A-Z]\b/g) || []).filter(cfOk);
-    if (cfs.length && (tipo === 'ts' || tipo === 'cf' || tipo === 'cie' || tipo === 'el')) set('cf', cfs[0], 'testo');
-    // numero per tipo
-    const num = () => {
-      let m;
-      if (tipo === 'cie') { for (const q of T.matchAll(/\b([A-Z]{2})\s?([0-9OIS]{5})\s?([A-Z]{2})\b/g)) if (/\d{3}/.test(q[2])) return q[1] + cifre(q[2]) + q[3]; }
-      if (tipo === 'pass' && (m = T.match(/\b[A-Z]{2}\s?\d{7}\b/))) return m[0].replace(/\s/g, '');
-      if (tipo === 'pat' && (m = T.match(/\b[A-Z]{1,2}\s?\d{7,8}\s?[A-Z]\b/))) return m[0].replace(/\s/g, '');
-      if (tipo === 'ts') { const r2 = /(?<!\d)\d(?:[ ]?\d){19}(?!\d)/g; let q; while ((q = r2.exec(T))) { const d = q[0].replace(/ /g, ''); if (d.length === 20) return d; } }
-      if (tipo === 'cf') return cfs[0] || null;
-      if (tipo !== 'carta' && (m = T.match(/(?:NUMERO|N\.|N°|NR\.?|NO\.|MATRICOLA|POLIZZA|CONTRATTO|TESSERA|CARD\s*NO|DOC(?:UMENT)?\s*NO)[^A-Z0-9\n]{0,4}\s*([A-Z0-9][A-Z0-9\/\-]{4,19})/))) { if ((m[1].match(/\d/g) || []).length >= 3) return m[1]; }
-      return null;
-    };
-    if (tipo !== 'carta') {
-      const n0 = num();
-      if (!(tipo === 'ts' && n0)) { const q = panRaw(t); if (q) { R._avvisoCarta = true; t = t.split(q).join(' '); } }
-      const n1 = R._avvisoCarta ? num() : n0;
-      set('numero', n1 && !(/^\d{13,19}$/.test(n1) && luhn(n1)) ? n1 : null, 'testo');
-    }
-    if (R.numero.v) set('ultime4', R.numero.v.slice(-4), R.numero.da);
-    // carte
-    if (tipo === 'carta' || !tipo) {
-      const p = pan(t);
-      if (p) { R._pan = p; set('ultime4', p.slice(-4), 'testo'); set('circuito', circuito(p), 'testo'); }
-      set('tel', telBlocco(t), 'testo');
-    }
-    set('ente', ente(t), 'testo');
-    return R;
-  }
-  /* 24/11/2026: «forma» del testo senza dati personali, per capire perché un campo non si trova (lettere → A, cifre → 9; restano solo parole di etichetta note e i segni) */
-  const NOTE = /^(REPUBBLICA|ITALIANA|CARTA|DI|IDENTIT[AÀ]|IDENTITY|CARD|COMUNE|MUNICIPALITY|COGNOME|SURNAME|NOME|NAME|LUOGO|DATA|NASCITA|PLACE|AND|DATE|OF|BIRTH|SESSO|SEX|STATURA|HEIGHT|CITTADINANZA|NATIONALITY|EMISSIONE|ISSUING|SCADENZA|EXPIRY|FIRMA|SIGNATURE|DEL|TITOLARE|HOLDER'?S|CODICE|FISCALE|FISCAL|CODE|INDIRIZZO|RESIDENZA|RESIDENCE|ESTREMI|ATTO|PASSAPORTO|PASSPORT|PATENTE|GUIDA|TESSERA|SANITARIA|EUROPEA|VALIDA|FINO|AL|RILASCIO|RILASCIATA|MINISTERO|INTERNO|DELL'INTERNO|ITA|N|N°|NUMERO|4A|4B|4C|5|ITALIA)$/;
-  function forma(t) { return String(t || '').split('\n').map(r => r.split(/(\s+)/).map(w => NOTE.test(w.toUpperCase().replace(/[.:,]/g, '')) ? w : w.replace(/[A-Za-zÀ-ÿ]/g, 'A').replace(/\d/g, '9')).join('')).join('\n'); }
-  return {parse, luhn, cfOk, mrz, mchk, trovaDate, pulisci, forma};
+  return {luhn, cfOk, data, meseFine};
 })();
 /* ---------- tipi, testi, disegni ---------- */
 const TIPI = [
@@ -424,7 +270,7 @@ const TIPI = [
     perdo: ["Avvisa subito il tuo comando o ufficio.", "Fai la denuncia se richiesto dalle regole del tuo ufficio.", "Chiedi il duplicato seguendo la procedura interna."],
     rin: ["Chiedi al tuo ufficio che cosa serve.", "La tessera scaduta o in scadenza.", "Una fototessera, se richiesta."]},
   {k: 'carta', i: '💳', n: 'Carte di pagamento', c: '#6a40c0', ant: 2, sc: 1,
-    perdo: ["BLOCCA SUBITO la carta chiamando il numero della tua banca (qui sotto trovi quello letto dalla foto, se c'era).", "Poi fai la denuncia presso le forze dell'ordine.", "Poi chiedi alla banca la carta nuova.", "Controlla i movimenti e segnala quelli che non riconosci."],
+    perdo: ["BLOCCA SUBITO la carta chiamando il numero della tua banca (qui sotto trovi quello che hai scritto, se l'hai indicato).", "Poi fai la denuncia presso le forze dell'ordine.", "Poi chiedi alla banca la carta nuova.", "Controlla i movimenti e segnala quelli che non riconosci."],
     rin: ["Di solito la banca invia la carta nuova prima della scadenza.", "Se non arriva, chiama la tua banca.", "Attiva la nuova carta e distruggi la vecchia."]},
   {k: 'pol', i: '📄', n: 'Polizze', c: '#c0692f', ant: 1, sc: 1,
     perdo: ["Chiedi una copia al tuo agente o alla compagnia.", "Controlla che i pagamenti siano in regola."],
@@ -495,7 +341,7 @@ function flowSvg(passi, titolo, colore) {
   });
   return s + '</svg>';
 }
-const SVG_CATTURA = () => flowSvg([{i: '📷', t: 'Foto|del fronte'}, {i: '🔄', t: 'Foto|del retro'}, {i: '📋', t: 'Scansiona|il testo'}, {i: '✅', t: 'Conferma|i dati'}, {i: '🔒', t: 'Chiuso|a chiave'}], 'Come si aggiunge un documento: fronte, retro, testo, conferma, lucchetto');
+const SVG_CATTURA = () => flowSvg([{i: '📷', t: 'Foto|del fronte'}, {i: '🔄', t: 'Foto|del retro'}, {i: '✍️', t: 'Scrivi|guardando|la foto'}, {i: '✅', t: 'Conferma|i dati'}, {i: '🔒', t: 'Chiuso|a chiave'}], 'Come si aggiunge un documento: foto del fronte, foto del retro, scrivi i dati guardando la foto, conferma, chiuso a chiave');
 const SVG_PERSO = () => flowSvg([{i: '📞', t: '1. Blocca|subito'}, {i: '👮', t: '2. Denuncia'}, {i: '📨', t: '3. Richiedi|il nuovo'}], 'Portafoglio perso: blocca, denuncia, richiedi', 'var(--ba)');
 const SVG_BUSTA = () => flowSvg([{i: '🗂️', t: 'Scegli|i dati'}, {i: '✉️', t: 'File cifrato|(busta)'}, {i: '🔤', t: 'Frase di|7 parole'}, {i: '👪', t: 'La famiglia|la apre'}], 'Busta per la famiglia: scegli i dati, file cifrato, frase di sei parole, la famiglia la apre');
 const SVG_PROVA = () => flowSvg([{i: '🗓️', t: 'Ogni|6 mesi'}, {i: '🔑', t: 'Scrivi la chiave|di recupero'}, {i: '✅', t: 'Si apre?|Bene'}, {i: '💾', t: 'Fai una copia|cifrata nuova'}], 'Prova di recupero ogni sei mesi: scrivi la chiave, controlla che apra, fai una copia nuova', 'var(--ok)');
@@ -657,7 +503,7 @@ async function blocca(motivo) {
   const k = S.K1;
   if (k) logga('Chiusura a chiave', motivo || '', k);
   const cb = S.onL2; S.onL2 = []; cb.forEach(f => { try { f(); } catch (e) {} });
-  S.K1 = null; S.K2 = null; S.prf = null; S.gate = false; S.items = []; S.archivio = []; S.lettere = []; S.l2c = {}; S.cache = null;
+  S.K1 = null; S.K2 = null; S.prf = null; S.gate = false; S.items = []; S.archivio = []; S.lettere = []; S.l2c = {};
   clearTimeout(S.k2t); S.k2fine = 0; S.limite = 60000; S.pausa = 0;
   clearInterval(S.solTm);
   document.querySelectorAll('img').forEach(i => i.removeAttribute('src'));
@@ -870,7 +716,6 @@ function campoSens(etichetta, leggi) {
   }}, '👁 Mostra (PIN, 10 s)');
   return [E('b', null, etichetta), E('div', {class: 'row'}, v, b)];
 }
-const halfMask = v => { v = String(v); const n = v.length; if (n <= 6) return '•'.repeat(n); const q = Math.ceil(n / 4); return v.slice(0, q) + '•'.repeat(n - 2 * q) + v.slice(-q); };
 
 /* ---------- procedura di cattura ---------- */
 async function ridimensiona(file) {
@@ -883,14 +728,14 @@ async function ridimensiona(file) {
   if (bmp.close) bmp.close();
   return new Promise(ok => c.toBlob(b => { c.width = c.height = 0; ok(b); }, 'image/jpeg', 0.8));
 }
-const passi = n => E('div', {class: 'steps'}, ['Tipo', 'Fronte', 'Retro', 'Lettura', 'Conferma'].map((x, i) => E('span', {class: i === n ? 'on' : ''}, (i + 1) + '. ' + x)));
+const passi = n => E('div', {class: 'steps'}, ['Tipo', 'Fronte', 'Retro', 'Dati', 'Conferma'].map((x, i) => E('span', {class: i === n ? 'on' : ''}, (i + 1) + '. ' + x)));
 function scattaFoto(d, W, lato, n) {
   const nome = lato === 'f' ? 'FRONTE' : 'RETRO';
   return new Promise(res => {
     const inp = E('input', {type: 'file', accept: 'image/*', capture: 'environment', style: 'position:absolute;opacity:0;width:1px;height:1px', 'aria-label': 'Scatta la foto del ' + nome.toLowerCase()});
     const lab = E('label', {class: 'btn pri big', onclick: () => { S.pausa = Date.now() + 90000; }}, '📷 Scatta il ' + nome.toLowerCase(), inp);
     const prev = E('div', {class: 'prev'}), bt = E('div', {class: 'bt'});
-    d.set(passi(n), E('div', {html: SVG_CATTURA()}), E('p', {style: 'text-align:center'}, 'Appoggia il documento su un tavolo con buona luce. Fotografa il ' + nome + ' tutto intero, senza riflessi. La foto resta solo su questo iPad.'), E('div', {class: 'row c'}, lab), prev, bt);
+    d.set(passi(n), E('div', {html: SVG_CATTURA()}), E('p', {style: 'text-align:center'}, 'Appoggia il documento su un tavolo con buona luce. Fotografa il ' + nome + ' tutto intero, senza riflessi e con i numeri ben leggibili: la foto ti servirà per scrivere i dati e resta come foto di verifica. Resta solo su questo iPad.'), E('div', {class: 'row c'}, lab), prev, bt);
     const avanti = E('button', {class: 'btn pri', type: 'button', onclick: () => res('ok')}, 'Avanti ▶');
     inp.onchange = async () => {
       S.pausa = 0; const f = inp.files && inp.files[0]; if (!f) return;
@@ -902,120 +747,224 @@ function scattaFoto(d, W, lato, n) {
     if (lato === 'r') bt.append(E('button', {class: 'btn', type: 'button', onclick: () => { W.r = null; res('ok'); }}, 'Non c\'è il retro'));
   });
 }
-/* 24/11/2026 («migliorare Scansiona testo»): per ogni tipo dice DOVE inquadrare, accanto alla foto del lato giusto;
-   a ogni scansione riconosce subito e spunta i dati trovati; si può scansionare più volte nella stessa casella (il testo si somma);
-   le caselle mostrano solo puntini (il testo non resta visibile sullo schermo); quando c'è tutto lo dice e si va avanti. */
-const DOVE = {
-  cie: {f: 'Il nome del Comune e le date (rilascio e scadenza).', r: 'Le 3 righe in basso con i segni <<< : ci sono numero e scadenza, si leggono meglio di tutto.', meglio: 'r'},
-  pass: {f: 'Sulla pagina con la foto: le 2 righe in basso con i segni <<< (numero e scadenza).', r: '', meglio: 'f'},
-  pat: {f: 'Le righe 4a e 4b (rilascio e scadenza) e la riga 5 (numero).', r: '', meglio: 'f'},
-  ts: {f: 'Il codice fiscale e la data di scadenza.', r: '', meglio: 'f'},
-  carta: {f: 'Le cifre lunghe e la scadenza MM/AA (delle cifre tengo solo le ultime 4).', r: 'Il numero di telefono per il blocco, se c\'è. Mai il codice di 3 cifre (CVV): lo scarto.', meglio: 'f'},
-};
-function passoTesto(d, W) {
-  return new Promise(res => {
-    const T = TK[W.tipo], G = DOVE[W.tipo] || {f: 'Le scritte principali: numero e date.', r: 'Le scritte del retro, se ci sono date o numeri.', meglio: 'f'};
-    const campi = campiTipo(T), obbl = campi.filter(c => c[2]);
-    const stato_ = E('p', {class: 'okb', hidden: true}), ta = E('textarea', {placeholder: 'Incolla qui il testo copiato', 'aria-label': 'Testo copiato'});
-    const spunte = E('div', {class: 'spunte', 'aria-live': 'polite'}), fatto = E('p', {class: 'okb', hidden: true}, '✅ Ho tutto quello che serve: premi «Avanti».');
-    const go = E('button', {class: 'btn pri big', type: 'button', disabled: true, onclick: () => res('ok')}, 'Avanti ▶');
-    function riconosci() {
-      const testo = (W.tf || '') + '\n' + (W.tr || ''); if (testo.trim().length < 4) { spunte.replaceChildren(); go.disabled = true; return; }
-      let R; try { R = CFP.parse(testo, W.tipo); } catch (e) { return; }
-      spunte.replaceChildren(...campi.map(([k, nome, ob]) => { const v = R[k] && R[k].v; return E('span', {class: 'sp ' + (v ? 'si' : ob ? 'no' : 'fac')}, (v ? '✅ ' : ob ? '⬜ ' : '◽ ') + nome + (v && R[k].da === 'MRZ' ? ' (righe <<<)' : '')); }));
-      const ok = obbl.every(([k]) => R[k] && R[k].v); fatto.hidden = !ok; go.disabled = false;
-      go.textContent = ok ? 'Avanti ▶' : 'Avanti lo stesso ▶';
-    }
-    const agg = () => { stato_.hidden = true; riconosci(); };
-    async function usa(l, t, daCasella) { t = String(t || ''); if (t.trim().length < 4) { stato_.hidden = false; stato_.className = 'warn'; stato_.textContent = 'Non c\'è testo.'; return; } stato_.className = 'okb'; if (l === 'f') W.tf = t; else W.tr = t; if (daCasella) ta.value = ''; try { await navigator.clipboard.writeText(' '); } catch (e) {} agg(); }
-    const incolla = l => async () => { try { await usa(l, await navigator.clipboard.readText()); } catch (e) { dettagli.open = true; stato_.hidden = false; stato_.className = 'warn'; stato_.textContent = 'L\'iPad non mi lascia leggere gli appunti: incolla il testo nella casella qui sotto.'; } };
-    const dettagli = E('details', null, E('summary', null, 'Il pulsante non incolla? Usa questa casella'), ta, E('div', {class: 'row c', style: 'margin-top:8px'}, E('button', {class: 'btn', type: 'button', onclick: () => usa('f', ta.value, true)}, 'Questo è il testo del FRONTE'), W.r ? E('button', {class: 'btn', type: 'button', onclick: () => usa('r', ta.value, true)}, 'Questo è il testo del RETRO') : null));
-    const OCR = window.CF_OCR && window.CF_OCR.disponibile;
-    const anteprima = (b, nome) => b ? E('figure', {style: 'margin:0;text-align:center'}, E('img', {src: urlW(b), alt: 'Anteprima del ' + nome, style: 'max-width:100%;max-height:200px;border-radius:10px;border:1px solid var(--line)'}), E('figcaption', {class: 'pic'}, nome)) : null;
-    const scan = (l, nome) => {
-      const t = E('textarea', {class: 'scan', rows: 3, autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', placeholder: 'Tocca qui → «Scansiona testo»', 'aria-label': 'Testo letto dal ' + nome});
-      t.addEventListener('focus', () => { S.pausa = Date.now() + 90000; }); t.addEventListener('blur', () => { S.pausa = 0; });
-      let tm = 0; t.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(() => { if (l === 'f') W.tf = t.value; else W.tr = t.value; riconosci(); conta.textContent = t.value.trim() ? '✓ testo ricevuto (' + t.value.trim().split(/\s+/).length + ' parole) · puoi scansionare ancora per aggiungere' : ''; }, 500); });
-      const conta = E('div', {class: 'pic'});
-      const svuota = E('button', {class: 'btn sm', type: 'button', onclick: () => { t.value = ''; if (l === 'f') W.tf = ''; else W.tr = ''; conta.textContent = ''; riconosci(); t.focus(); }}, '↺ Ricomincia');
-      const dove = l === 'f' ? G.f : G.r, meglio = G.meglio === l;
-      return E('div', {class: 'scanbox' + (meglio ? ' meglio' : '')},
-        E('div', {class: 'scanhead'}, E('b', null, (l === 'f' ? '🪪 FRONTE' : '🔄 RETRO')), meglio ? E('span', {class: 'pill'}, '⭐ comincia da qui') : null),
-        anteprima(l === 'f' ? W.f : W.r, nome),
-        dove ? E('p', {class: 'dove'}, '🎯 Inquadra: ' + dove) : null, t, E('div', {class: 'row'}, svuota, conta));
-    };
-    const viaCopia = E('details', null, E('summary', null, 'Altro modo: copiare il testo dalla foto'),
-      E('div', {html: flowSvg([{i: '👆', t: 'Tieni premuto|sulla foto'}, {i: '🔤', t: 'Seleziona|tutto'}, {i: '📄', t: 'Copia'}, {i: '📋', t: 'Premi|incolla'}], 'Come copiare il testo dalla foto')}),
-      E('div', {class: 'row c'}, E('button', {class: 'btn', type: 'button', onclick: incolla('f')}, '📋 Incolla il testo del FRONTE'), W.r ? E('button', {class: 'btn', type: 'button', onclick: incolla('r')}, '📋 Incolla il testo del RETRO') : null),
-      dettagli);
-    d.set(passi(3), E('div', {html: flowSvg([{i: '👆', t: 'Tocca|la casella'}, {i: '📷', t: '«Scansiona|testo»'}, {i: '🎯', t: 'Inquadra|la parte indicata'}, {i: '✅', t: '«Inserisci»|e guarda le spunte'}], 'Tocca la casella, scegli Scansiona testo, inquadra la parte indicata, premi Inserisci e guarda le spunte')}),
-      E('p', null, 'Tocca una casella e scegli «Scansiona testo» (l\'icona con la fotocamera e le righe; se non compare, tocca ancora la casella). Inquadra solo la parte indicata sotto la foto, così la lettura è più precisa, e premi «Inserisci». Le spunte ti dicono subito che cosa ho trovato: puoi scansionare di nuovo nella stessa casella per aggiungere quello che manca. Le caselle mostrano solo puntini: i numeri non restano visibili sullo schermo.'),
-      E('div', {class: 'spunte-box'}, E('b', null, 'Che cosa ho trovato:'), spunte, fatto),
-      E('div', {class: 'scans'}, scan('f', 'fronte'), W.r ? scan('r', 'retro') : null),
-      stato_, viaCopia, E('p', {class: 'pic'}, 'Se una foto finisse nell\'app Foto o in iCloud, cancellala anche da «Eliminati di recente».'), E('div', {class: 'bt'}, E('button', {class: 'btn', type: 'button', onclick: () => res('annulla')}, 'Annulla'), go));
-    riconosci();
-    if (OCR) (async () => { try { if (W.f) W.tf = await window.CF_OCR.leggi(W.f); if (W.r) W.tr = await window.CF_OCR.leggi(W.r); riconosci(); } catch (e) {} })();
-  });
-}
+/* 29/11/2026: i dati si scrivono a mano guardando la foto di verifica (nessuna lettura automatica del testo).
+   Ogni campo ha il suo controllo; sotto il campo compare il messaggio se il valore non va. */
 function campiTipo(t) {
-  const c = [];
-  if (t.k !== 'carta') c.push(['numero', 'Numero del documento', true]);
-  if (t.k === 'carta') c.push(['ultime4', 'Ultime 4 cifre', true]);
-  if (t.sc) c.push(['scadenza', 'Scadenza', true]);
-  c.push(['rilascio', 'Rilascio', false], ['ente', 'Ente', false]);
-  if (t.k === 'carta') c.push(['circuito', 'Circuito', false], ['tel', 'Numero per il blocco', false]);
-  if (['ts', 'cf', 'cie', 'el'].includes(t.k)) c.push(['cf', 'Codice fiscale', false]);
+  const c = [], carta = t.k === 'carta';
+  if (t.k === 'cf') c.push(['cf', 'Codice fiscale', true]);
+  else if (carta) c.push(['ultime4', 'Ultime 4 cifre', true]);
+  else c.push(['numero', 'Numero del documento', true]);
+  if (t.sc) c.push(['scadenza', carta ? 'Scadenza (mese e anno)' : 'Scadenza', true]);
+  if (!carta) c.push(['rilascio', 'Rilascio', false]);
+  c.push(['ente', 'Ente', false]);
+  if (carta) c.push(['circuito', 'Circuito', false], ['tel', 'Numero per il blocco', false]);
+  if (['ts', 'cie', 'el'].includes(t.k)) c.push(['cf', 'Codice fiscale', false]);
   return c;
 }
-const DA = {MRZ: 'MRZ', testo: 'testo', dedotta: 'testo (la data più lontana: controlla)'};
+const CIRCUITI = ['Visa', 'Mastercard', 'American Express', 'Maestro', 'V Pay', 'PagoBancomat', 'Altro'];
+const LATO_CAMPO = {cie: {cf: 'r'}, carta: {tel: 'r'}}; // di default un dato sta sul fronte
+const MSG_CVV = 'Sembra il codice di sicurezza (CVV) o il PIN: non va mai scritto qui.';
+// pulizia mentre si scrive: maiuscole e niente spazi dove serve
+function pulisciCampo(T, k, v) {
+  v = String(v);
+  if (k === 'cf' || (k === 'numero' && ['cie', 'pass', 'pat', 'ts'].includes(T.k))) return v.toUpperCase().replace(/\s+/g, '');
+  if (k === 'numero') return v.toUpperCase();
+  if (k === 'ultime4') return v.replace(/\s+/g, '');
+  return v;
+}
+// vuoto = va bene; altrimenti il messaggio da mostrare sotto il campo
+function controllaCampo(T, V, k) {
+  const v = String(V[k] == null ? '' : V[k]).trim(), obbl = (campiTipo(T).find(c => c[0] === k) || [])[2], carta = T.k === 'carta';
+  const cifre = v.replace(/[ \-]/g, '');
+  switch (k) {
+    case 'numero':
+      if (!v) return obbl ? 'Scrivi il numero del documento.' : '';
+      if (T.k === 'cie') return /^[A-Z]{2}\d{5}[A-Z]{2}$/.test(v) ? '' : "Il numero della carta d'identità ha 2 lettere, 5 cifre e 2 lettere (per esempio AA00000AA).";
+      if (T.k === 'pass') return /^[A-Z]{2}\d{7}$/.test(v) ? '' : 'Il numero del passaporto ha 2 lettere e 7 cifre (per esempio AA0000000).';
+      if (T.k === 'ts') return /^\d{20}$/.test(v) ? '' : 'Il numero della tessera sanitaria ha 20 cifre.';
+      if (/^\d{13,19}$/.test(cifre) && VAL.luhn(cifre)) return 'Questo sembra il numero di una carta di pagamento: per le carte scegli «Carte di pagamento».';
+      return /^[A-Z0-9][A-Z0-9 \/.\-]{2,29}$/.test(v) ? '' : 'Scrivi da 3 a 30 caratteri: lettere, cifre, spazi e i segni / . -';
+    case 'ultime4':
+      if (!v) return 'Scrivi le ultime 4 cifre della carta.';
+      if (/^\d{3}$/.test(v)) return MSG_CVV + ' Qui servono le ultime 4 cifre del numero.';
+      return /^\d{4}$/.test(v) ? '' : 'Servono solo le ultime 4 cifre del numero della carta: quattro cifre, niente altro.';
+    case 'scadenza': {
+      if (!v) return obbl ? 'Scrivi la scadenza.' : '';
+      const iso = carta ? VAL.meseFine(v) : VAL.data(v);
+      if (!iso) return carta ? 'Il mese non è valido. Usa il selettore o scrivi mm/aaaa (per esempio 05/2030).' : 'La data non è valida. Usa il selettore o scrivi gg/mm/aaaa.';
+      const r = VAL.data(V.rilascio); if (r && iso <= r) return 'La scadenza deve essere dopo il rilascio.';
+      return iso > addMesi(oggi(), 12 * 40) ? 'La scadenza è troppo lontana: controlla l\'anno.' : '';
+    }
+    case 'rilascio': {
+      if (!v) return '';
+      const iso = VAL.data(v);
+      if (!iso) return 'La data non è valida. Usa il selettore o scrivi gg/mm/aaaa.';
+      if (iso > oggi()) return 'Il rilascio non può essere nel futuro.';
+      if (iso < '1950-01-01') return 'La data è troppo vecchia: controlla l\'anno.';
+      const s = carta ? VAL.meseFine(V.scadenza) : VAL.data(V.scadenza); return s && iso >= s ? 'Il rilascio deve essere prima della scadenza.' : '';
+    }
+    case 'ente': return v.length > 60 ? 'Massimo 60 caratteri.' : '';
+    case 'tel': {
+      if (!v) return '';
+      if (!/^[0-9 +.\-]+$/.test(v)) return 'Usa solo cifre, spazi e i segni + . -';
+      const dg = v.replace(/\D/g, '');
+      if (dg.length < 8 || dg.length > 15) return 'Il numero deve avere da 8 a 15 cifre.';
+      return dg.length >= 13 && VAL.luhn(dg) ? 'Questo sembra il numero di una carta, non un telefono.' : '';
+    }
+    case 'cf':
+      if (!v) return obbl ? 'Scrivi il codice fiscale.' : '';
+      return VAL.cfOk(v) ? '' : 'Il codice fiscale non è valido: sono 16 caratteri e l\'ultimo è di controllo. Rileggilo sulla foto.';
+    case 'pan': {
+      if (!V.usaPan) return '';
+      if (!cifre) return 'Scrivi il numero intero oppure togli la spunta.';
+      if (!/^\d+$/.test(cifre)) return 'Solo cifre (spazi e trattini sono tolti da soli).';
+      if (cifre.length <= 4) return MSG_CVV;
+      if (cifre.length < 13 || cifre.length > 19) return 'Il numero della carta ha da 13 a 19 cifre.';
+      if (!VAL.luhn(cifre)) return 'Il numero non è valido (controllo Luhn). Rileggilo sulla foto.';
+      return /^\d{4}$/.test(String(V.ultime4 || '').trim()) && cifre.slice(-4) !== String(V.ultime4).trim() ? 'Le ultime 4 cifre non coincidono con quelle scritte sopra.' : '';
+    }
+  }
+  return '';
+}
+// valori pronti per il salvataggio (le date diventano AAAA-MM-GG)
+function datiPuliti(T, V) {
+  const s = k => String(V[k] == null ? '' : V[k]).trim(), carta = T.k === 'carta';
+  const cf = s('cf'), num = T.k === 'cf' ? cf : s('numero');
+  return {numero: carta ? '' : num, cf, pan: carta && V.usaPan ? s('pan').replace(/[ \-]/g, '') : '',
+    ultime4: carta ? s('ultime4') : num.replace(/[^A-Z0-9]/g, '').slice(-4),
+    scad: (carta ? VAL.meseFine(s('scadenza')) : VAL.data(s('scadenza'))) || '', rilascio: VAL.data(s('rilascio')) || '',
+    ente: s('ente'), circ: carta ? s('circuito') : '', tel: s('tel')};
+}
+function ingrandisci(src) {
+  const ov = E('div', {class: 'sol', role: 'dialog', 'aria-label': 'Foto ingrandita'}, E('img', {src, alt: 'Foto ingrandita', onclick: () => ov.remove()}), E('button', {class: 'btn', type: 'button', onclick: () => ov.remove()}, '✕ Chiudi la foto'));
+  document.body.append(ov);
+}
+function passoDati(d, W) {
+  return new Promise(res => {
+    const T = TK[W.tipo], campi = campiTipo(T), V = W.v, carta = T.k === 'carta', lati = LATO_CAMPO[T.k] || {};
+    d.el.classList.add('larga');
+    // foto di verifica accanto ai campi
+    const urls = {f: urlW(W.f), r: W.r ? urlW(W.r) : null};
+    const img = E('img', {alt: 'Foto di verifica', onclick: () => ingrandisci(img.src)});
+    const bF = E('button', {class: 'btn', type: 'button', onclick: () => mostra('f')}, '🪪 Fronte'), bR = W.r ? E('button', {class: 'btn', type: 'button', onclick: () => mostra('r')}, '🔄 Retro') : null;
+    function mostra(l) { if (l === 'r' && !urls.r) l = 'f'; img.src = urls[l]; img.alt = 'Foto di verifica: ' + (l === 'f' ? 'fronte' : 'retro'); [[bF, 'f'], [bR, 'r']].forEach(([b, x]) => { if (b) { b.classList.toggle('pri', x === l); b.setAttribute('aria-pressed', x === l); } }); }
+    const verif = E('div', {class: 'verif'}, E('div', {class: 'row c', style: 'margin-bottom:8px'}, bF, bR, E('button', {class: 'btn', type: 'button', onclick: () => ingrandisci(img.src)}, '🔍 Ingrandisci')), img,
+      E('p', {class: 'pic', style: 'text-align:center;margin-top:6px'}, 'Questa è la tua foto di verifica: copia i dati guardandola. Tocca la foto per ingrandirla.'));
+    mostra('f');
+    // campi
+    const ctl = {};
+    function campo(k, nome, obbl) {
+      const id = 'cf-' + k, err = E('div', {class: 'err', id: id + '-e', role: 'alert'}), note = E('div', {class: 'pic'});
+      const base = {id, 'aria-describedby': id + '-e', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', 'aria-required': obbl ? 'true' : null};
+      let inp;
+      if (k === 'scadenza' || k === 'rilascio') {
+        const mese = carta && k === 'scadenza'; inp = E('input', Object.assign(base, {type: mese ? 'month' : 'date', max: k === 'rilascio' ? oggi() : null}));
+        if (inp.type === 'text') inp.placeholder = mese ? 'mm/aaaa' : 'gg/mm/aaaa'; // se il selettore non c'è, si scrive a mano
+        if (k === 'scadenza') note.textContent = mese ? 'Come sul fronte della carta (MM/AA).' : '';
+      } else if (k === 'circuito') inp = E('select', base, E('option', {value: ''}, '(non so)'), CIRCUITI.map(c => E('option', {value: c}, c)));
+      else {
+        const num = k === 'ultime4';
+        inp = E('input', Object.assign(base, {type: k === 'tel' ? 'tel' : 'text', maxlength: k === 'ente' ? 60 : k === 'tel' ? 20 : k === 'cf' ? 16 : k === 'ultime4' ? 12 : 30,
+          inputmode: num ? 'numeric' : k === 'tel' ? 'tel' : null, autocapitalize: ['numero', 'cf'].includes(k) ? 'characters' : 'off'}));
+        if (k === 'ultime4') note.textContent = 'Solo le ultime 4 cifre del numero sul fronte. Mai il codice di sicurezza (CVV) né il PIN.';
+        if (k === 'tel') note.textContent = 'Controlla che sia quello sul retro della carta o sul sito della banca.';
+        if (k === 'numero' && T.k === 'pat') note.textContent = 'È il numero della riga 5.';
+        if (k === 'numero' && T.k === 'ts') note.textContent = 'Sono 20 cifre.';
+      }
+      if (V[k]) inp.value = V[k];
+      const lato = lati[k] || 'f', c = {inp, err, tocca: false, mostra() { const m = (inp.validity && inp.validity.badInput && !inp.value) ? 'La data non è completa o non esiste.' : controllaCampo(T, V, k); err.textContent = c.tocca ? m : ''; inp.setAttribute('aria-invalid', c.tocca && m ? 'true' : 'false'); return m; }};
+      inp.addEventListener('focus', () => { if (lato === 'r' && urls.r) mostra('r'); else if (lato === 'f') mostra('f'); });
+      inp.addEventListener('input', () => { if (k !== 'circuito') { const p = pulisciCampo(T, k, inp.value); if (p !== inp.value && inp.type === 'text') inp.value = p; V[k] = inp.type === 'text' ? p : inp.value; } else V[k] = inp.value; ripassa(k); });
+      inp.addEventListener('change', () => { V[k] = inp.value; ripassa(k); });
+      inp.addEventListener('blur', () => { c.tocca = true; c.mostra(); });
+      ctl[k] = c;
+      return E('div', {class: 'campo'}, E('label', {for: id}, nome, obbl ? E('span', {class: 'pic'}, ' · obbligatorio') : null, lati[k] === 'r' && urls.r ? E('span', {class: 'pic'}, ' · sta sul retro') : null), inp, note, err);
+    }
+    function ripassa(k) { // un campo cambia: ricontrolla lui e quelli che dipendono da lui
+      if (ctl[k]) ctl[k].mostra();
+      const dip = {scadenza: ['rilascio'], rilascio: ['scadenza'], ultime4: ['pan'], pan: []}[k] || [];
+      dip.forEach(x => { if (ctl[x] && ctl[x].tocca) ctl[x].mostra(); });
+    }
+    const form = E('div', null, campi.map(([k, nome, obbl]) => campo(k, nome, obbl)));
+    if (carta) {
+      const chk = E('input', {type: 'checkbox', id: 'cf-usaPan'}), zona = E('div', {hidden: true});
+      const err = E('div', {class: 'err', id: 'cf-pan-e', role: 'alert'});
+      const inp = E('input', {type: 'text', id: 'cf-pan', inputmode: 'numeric', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', maxlength: 30, 'aria-label': 'Numero intero della carta', 'aria-describedby': 'cf-pan-e'});
+      const c = {inp, err, tocca: false, mostra() { const m = controllaCampo(T, V, 'pan'); err.textContent = c.tocca ? m : ''; inp.setAttribute('aria-invalid', c.tocca && m ? 'true' : 'false'); return m; }};
+      ctl.pan = c; zona.append(inp, E('div', {class: 'pic'}, 'Il numero intero resta cifrato con il PIN. Il codice di sicurezza (CVV) e il PIN della carta non si salvano mai.'), err);
+      chk.checked = !!V.usaPan; zona.hidden = !V.usaPan; if (V.pan) inp.value = V.pan;
+      chk.addEventListener('change', () => { V.usaPan = chk.checked; zona.hidden = !chk.checked; if (!chk.checked) { V.pan = ''; inp.value = ''; c.tocca = false; err.textContent = ''; } else inp.focus(); });
+      inp.addEventListener('input', () => { V.pan = inp.value; const dg = inp.value.replace(/[ \-]/g, ''); if (/^\d{13,19}$/.test(dg) && VAL.luhn(dg) && !String(V.ultime4 || '').trim() && ctl.ultime4) { V.ultime4 = dg.slice(-4); ctl.ultime4.inp.value = V.ultime4; } ripassa('pan'); });
+      inp.addEventListener('blur', () => { c.tocca = true; c.mostra(); });
+      form.append(E('div', {class: 'campo', style: 'margin-top:14px'}, E('label', {class: 'chk', for: 'cf-usaPan'}, chk, E('span', null, 'Salva anche il numero intero (sconsigliato: bastano le ultime 4 cifre)')), zona));
+    }
+    const go = () => {
+      let primo = null;
+      Object.keys(ctl).forEach(k => { ctl[k].tocca = true; if (ctl[k].mostra() && !primo) primo = ctl[k]; });
+      if (primo) { primo.inp.focus(); if (primo.inp.scrollIntoView) primo.inp.scrollIntoView({block: 'center'}); return; }
+      res('ok');
+    };
+    d.set(passi(3), E('p', {style: 'text-align:center'}, 'Scrivi i dati guardando la foto. Ogni dato viene controllato prima di andare avanti.'),
+      E('div', {class: 'dati'}, verif, form),
+      E('div', {class: 'bt'}, E('button', {class: 'btn', type: 'button', onclick: () => res('annulla')}, 'Annulla'), E('button', {class: 'btn', type: 'button', onclick: () => res('foto')}, '← Rifai le foto'), E('button', {class: 'btn pri big', type: 'button', id: 'cf-avanti', onclick: go}, 'Avanti ▶')));
+  });
+}
+function passoConferma(d, W) {
+  return new Promise(res => {
+    const T = TK[W.tipo], P = datiPuliti(T, W.v), carta = T.k === 'carta', rows = E('div', {class: 'kv'});
+    const mostra = (nome, v) => rows.append(E('b', null, nome), v ? E('div', null, E('span', {class: 'vel'}, v)) : E('div', {class: 'pic'}, 'non indicato'));
+    campiTipo(T).forEach(([k, nome]) => {
+      let v = '';
+      if (k === 'numero') v = P.numero ? '••••• ' + P.numero.slice(-4) : '';
+      else if (k === 'cf') v = P.cf ? '•••••••••••• ' + P.cf.slice(-4) : '';
+      else if (k === 'ultime4') v = '···· ' + P.ultime4;
+      else if (k === 'scadenza') v = P.scad ? (carta ? P.scad.slice(5, 7) + '/' + P.scad.slice(0, 4) : dIt(P.scad)) : '';
+      else if (k === 'rilascio') v = dIt(P.rilascio);
+      else if (k === 'ente') v = P.ente; else if (k === 'circuito') v = P.circ; else if (k === 'tel') v = P.tel;
+      mostra(nome, v);
+    });
+    if (carta && P.pan) mostra('Numero intero', '•••• •••• •••• ' + P.pan.slice(-4));
+    const ph = (b, nome) => b ? E('figure', {style: 'margin:0;text-align:center'}, E('img', {src: urlW(b), alt: 'Foto del ' + nome}), E('figcaption', {class: 'pic'}, nome)) : null;
+    d.set(passi(4), E('p', null, 'Controlla i dati con le foto. Dopo la conferma sono in sola lettura: per cambiarli si usa «Sostituisci» (nuova versione, la vecchia va in archivio).'), rows,
+      carta && P.pan ? E('p', {class: 'warn'}, 'Hai scelto di salvare il numero intero della carta: resta cifrato con il PIN.') : null,
+      carta ? E('p', {class: 'pic'}, 'Il codice di sicurezza (CVV) e il PIN della carta non si salvano mai.') : null,
+      E('div', {class: 'prev'}, ph(W.f, 'Fronte'), ph(W.r, 'Retro')),
+      E('div', {class: 'bt'}, E('button', {class: 'btn', type: 'button', onclick: () => res('correggi')}, '← Correggi'), E('button', {class: 'btn pri', type: 'button', onclick: () => res('ok')}, '✓ Conferma e chiudi a chiave')));
+  });
+}
 async function aggiungi(sost) {
-  const W = {tipo: sost ? sost.l1.tipo : null, f: null, r: null, tf: '', tr: '', sost};
-  const d = dlg(sost ? '↻ Rifai la scansione' : '➕ Nuovo documento');
-  d.onclose = () => { S.urlsW.forEach(u => URL.revokeObjectURL(u)); S.urlsW = []; W.f = W.r = null; W.tf = W.tr = ''; };
+  const W = {tipo: sost ? sost.l1.tipo : null, f: null, r: null, v: {}, sost};
+  const d = dlg(sost ? '↻ Sostituisci' : '➕ Nuovo documento');
+  d.onclose = () => { S.urlsW.forEach(u => URL.revokeObjectURL(u)); S.urlsW = []; W.f = W.r = null; W.v = {}; };
   try {
     if (!W.tipo) {
       const sc = await new Promise(res => d.set(passi(0), E('p', {style: 'text-align:center'}, 'Che documento vuoi mettere in cassaforte?'),
         E('div', {class: 'tipi'}, TIPI.map(t => E('button', {type: 'button', onclick: () => res(t.k)}, E('div', {html: tesseraSvg(t.k)}), E('b', null, t.i + ' ' + t.n)))), E('div', {class: 'bt'}, E('button', {class: 'btn', type: 'button', onclick: () => res(null)}, 'Annulla'))));
       if (!sc) return; if (sc === 'chiavi') { d.close(); S.aperte.add('chiavi'); render(); return; }
       W.tipo = sc;
+    } else { // sostituzione: si ripropongono solo i dati non riservati già visibili
+      const l = sost.l1; W.v = {ente: l.ente || '', circuito: l.circ || '', tel: l.tel || '', ultime4: W.tipo === 'carta' ? l.ultime4 || '' : ''};
     }
     const T = TK[W.tipo];
     for (;;) {
-      W.f = W.r = null; W.tf = W.tr = '';
+      W.f = W.r = null;
       if (await scattaFoto(d, W, 'f', 1) !== 'ok') return;
       if (await scattaFoto(d, W, 'r', 2) !== 'ok') return;
-      if (await passoTesto(d, W) !== 'ok') return;
-      const R = CFP.parse((W.tf || '') + '\n' + (W.tr || ''), W.tipo), FORMA = 'FRONTE\n' + CFP.forma(W.tf) + '\n\nRETRO\n' + CFP.forma(W.tr);
-      W.tf = W.tr = '';
-      const campi = campiTipo(T); let salvaPan = false;
-      if (R._avvisoCarta) { /* mostrato nella conferma */ }
-      const rows = E('div', {class: 'kv'});
-      campi.forEach(([k, nome, obbl]) => {
-        let v = R[k].v, da = R[k].da;
-        if (k === 'numero' && v) v = '••••• ' + v.slice(-4);
-        if (k === 'cf' && v) v = '•••••••••••• ' + v.slice(-4);
-        if (k === 'scadenza' || k === 'rilascio') v = v ? dIt(v) : v;
-        rows.append(E('b', null, nome), v ? E('div', null, E('span', {class: 'vel'}, v), E('div', {class: 'pic'}, 'letto da: ' + DA[da])) : E('div', {class: obbl ? 'warn' : 'pic'}, 'non trovato' + (obbl ? ' — da rifare con una foto migliore' : '')));
-      });
-      const sw = R._pan ? E('input', {type: 'checkbox', id: 'panchk'}) : null;
-      d.set(passi(4), R._avvisoCarta ? E('p', {class: 'bab'}, 'Nel testo c\'era il numero di una carta di pagamento: è stato scartato. Se questo è una carta, scegli «Carte di pagamento».') : null, E('p', null, 'Ecco i dati letti dal testo. Nulla si scrive a mano. Se manca qualcosa di importante, rifai le foto.'), rows,
-        sw ? E('label', {class: 'chk'}, sw, E('span', null, 'Salva anche il numero intero della carta (sconsigliato: bastano le ultime 4 cifre)')) : null,
-        E('p', {class: 'pic'}, 'Il codice di sicurezza (CVV) e il PIN della carta non si salvano mai.'),
-        campi.some(([k, , ob]) => ob && !R[k].v) ? E('details', null, E('summary', null, '🔎 Non trova qualcosa? Mostra la forma del testo letto (senza i tuoi dati)'), E('p', {class: 'pic'}, 'Lettere sostituite da A e cifre da 9: restano solo le etichette stampate e i segni. Puoi fotografare questa schermata e mandarla: aiuta a migliorare la lettura senza mostrare nessun dato.'), E('pre', {class: 'forma'}, FORMA)) : null,
-        E('div', {class: 'bt'}, E('button', {class: 'btn', type: 'button', onclick: () => d.$r('rifai')}, '↻ Rifai le foto'), E('button', {class: 'btn pri', type: 'button', onclick: () => d.$r('ok')}, '✓ Conferma e chiudi a chiave')));
-      const sc2 = await new Promise(r => d.$r = r);
-      if (sc2 === 'rifai') continue;
-      salvaPan = !!(sw && sw.checked);
-      if (!await chiediPin('Scrivi il PIN per mettere il documento in cassaforte.', true)) { R._pan = null; continue; }
-      const id = idNuovo(), val = k => R[k].v || '';
-      const l1 = {tipo: W.tipo, ente: val('ente'), ultime4: val('ultime4') || (R.numero.v ? R.numero.v.slice(-4) : ''), scad: val('scadenza'), rilascio: val('rilascio'), circ: val('circuito'), tel: val('tel'), creato: new Date().toISOString(),
-        da: {numero: R.numero.da, scadenza: R.scadenza.da, ente: R.ente.da, ultime4: R.ultime4.da}, sost: sost ? sost.id : null, ver: sost ? (sost.l1.ver || 1) + 1 : 1, retro: !!W.r};
-      const l2 = {numero: val('numero'), cf: val('cf'), pan: salvaPan ? R._pan : ''};
-      R._pan = null;
+      let esito = '';
+      for (;;) {
+        const r = await passoDati(d, W); d.el.classList.remove('larga');
+        if (r === 'foto') break; if (r !== 'ok') return;
+        let c; do { c = await passoConferma(d, W); if (c === 'ok' && !await chiediPin('Scrivi il PIN per mettere il documento in cassaforte.', true)) c = 'pin'; } while (c === 'pin');
+        if (c === 'ok') { esito = 'salva'; break; } if (c !== 'correggi') return;
+      }
+      if (esito !== 'salva') continue;
+      const P = datiPuliti(T, W.v), id = idNuovo();
+      const l1 = {tipo: W.tipo, ente: P.ente, ultime4: P.ultime4, scad: P.scad, rilascio: P.rilascio, circ: P.circ, tel: P.tel, creato: new Date().toISOString(), sost: sost ? sost.id : null, ver: sost ? (sost.l1.ver || 1) + 1 : 1, retro: !!W.r};
+      const l2 = {numero: P.numero, cf: P.cf, pan: P.pan};
       const rec = {id, l1: await cJ(S.K1, l1, aadI(id, 'l1')), l2: await cJ(S.K2, l2, aadI(id, 'l2')), f: await cifra(S.K2, new Uint8Array(await W.f.arrayBuffer()), aadI(id, 'f')), r: W.r ? await cifra(S.K2, new Uint8Array(await W.r.arrayBuffer()), aadI(id, 'r')) : null};
       await itPut(rec);
       logga('Aggiunta', T.n + (sost ? ' (nuova versione; la vecchia è in archivio)' : ''));
-      W.f = W.r = null;
+      W.f = W.r = null; W.v = {}; P.pan = '';
       chiudiL2();
       await caricaTutto();
       d.set(E('div', {class: 'okb', style: 'text-align:center;font-size:1.2rem'}, '🔒 Salvato e chiuso a chiave'), E('div', {class: 'bt'}, E('button', {class: 'btn pri', type: 'button', onclick: () => d.$r('x')}, 'Va bene')));
@@ -1028,7 +977,7 @@ async function aggiungi(sost) {
 function guidaTipo(k, tel) {
   const t = TK[k];
   return [E('p', null, E('b', null, 'Se lo perdo: ' + t.i + ' ' + t.n)), E('ol', {class: 'lista'}, t.perdo.map(x => E('li', null, x))),
-    tel ? E('p', {class: 'bab'}, '📞 Numero per il blocco (letto dalla foto del retro): ' + tel + '. Controlla che sia quello sul retro della carta o sul sito della banca.') : null,
+    tel ? E('p', {class: 'bab'}, '📞 Numero per il blocco (scritto da te): ' + tel + '. Controlla che sia quello sul retro della carta o sul sito della banca.') : null,
     E('p', null, E('b', null, 'Che cosa portare al rinnovo')), E('ul', {class: 'lista'}, t.rin.map(x => E('li', null, x))), E('p', {class: 'warn'}, RINNOVO_AVV)];
 }
 async function guidaDialog(it) { const d = dlg('🧭 ' + TK[it.l1.tipo].n); d.set(guidaTipo(it.l1.tipo, it.l1.tel), portaliBlocco(it.l1.tipo)); await d.btns([{k: 1, t: 'Chiudi', cls: 'pri'}]); d.close(); }
@@ -1043,7 +992,7 @@ async function portafoglioPerso() {
   const sp = (id) => { const c = E('input', {type: 'checkbox'}); c.checked = !!S.spunte[id]; c.onchange = () => { S.spunte[id] = c.checked; }; return c; };
   const riga = (id, testo) => E('label', {class: 'chk', style: 'margin:6px 0'}, sp(id), E('span', null, testo));
   d.set(E('div', {html: SVG_PERSO()}), E('p', {class: 'bab'}, 'Respira. Fai i passi nell\'ordine. Spunta quello che hai fatto (le spunte non restano salvate).'),
-    E('h3', null, '1. 📞 Blocca subito le carte'), carte.length ? carte.map(x => riga('c' + x.id, (x.l1.ente || 'Banca non letta') + ' — carta che finisce per ' + (x.l1.ultime4 || '????') + '. ' + (x.l1.tel ? 'Numero per il blocco: ' + x.l1.tel + ' (controlla che sia quello sul retro della carta o sul sito della banca)' : 'Numero per il blocco non letto: chiama il numero della tua banca.'))) : E('p', null, 'Nessuna carta in cassaforte. Chiama la tua banca e chiedi di bloccarle tutte.'),
+    E('h3', null, '1. 📞 Blocca subito le carte'), carte.length ? carte.map(x => riga('c' + x.id, (x.l1.ente || 'Banca non indicata') + ' — carta che finisce per ' + (x.l1.ultime4 || '????') + '. ' + (x.l1.tel ? 'Numero per il blocco: ' + x.l1.tel + ' (controlla che sia quello sul retro della carta o sul sito della banca)' : 'Numero per il blocco non indicato: chiama il numero della tua banca.'))) : E('p', null, 'Nessuna carta in cassaforte. Chiama la tua banca e chiedi di bloccarle tutte.'),
     E('h3', {style: 'margin-top:14px'}, '2. 👮 Fai la denuncia di questi documenti'), doc.length ? doc.map(x => riga('d' + x.id, TK[x.l1.tipo].i + ' ' + TK[x.l1.tipo].n + (x.l1.ente ? ' (' + x.l1.ente + ')' : ''))) : E('p', null, 'Nessun documento in cassaforte.'),
     E('p', {class: 'pic'}, 'La denuncia si fa presso le forze dell\'ordine. Porta, se puoi, un altro documento.'),
     E('h3', {style: 'margin-top:14px'}, '3. 📨 Richiedi il nuovo'), doc.length ? doc.map(x => riga('n' + x.id, COSA_RICHIEDERE[x.l1.tipo] || 'duplicato')) : null, carte.length ? riga('ncarte', 'carte nuove dalla banca') : null,
@@ -1102,8 +1051,7 @@ async function dettaglio(it) {
   const r = (n, v) => { if (v) kv.append(E('b', null, n), E('div', null, v)); };
   r('Stato', pillSem(l1)); r('Ente', l1.ente); r('Ultime 4 cifre', l1.ultime4 ? '···· ' + l1.ultime4 : ''); r('Scadenza', dIt(l1.scad)); r('Rilascio', dIt(l1.rilascio)); r('Circuito', l1.circ); r('Numero per il blocco', l1.tel);
   r('Aggiunto il', dIt((l1.creato || '').slice(0, 10)) + (l1.ver > 1 ? ' (versione ' + l1.ver + ')' : ''));
-  r('Letto da', Object.entries(l1.da || {}).filter(([k, v]) => v).map(([k, v]) => k + ': ' + (DA[v] || v)).join(' · ') || 'non letto');
-  const sens = E('div', {class: 'kv'});
+    const sens = E('div', {class: 'kv'});
   const camp = (et, k) => sens.append(...campoSens(et, async () => (await leggiL2(it))[k]));
   if (T.k !== 'carta') camp('Numero completo', 'numero'); camp('Codice fiscale', 'cf'); if (T.k === 'carta') camp('Numero intero della carta', 'pan');
   const fotoBox = E('div', {class: 'prev', style: 'margin-top:8px'});
@@ -1113,10 +1061,10 @@ async function dettaglio(it) {
     const arr = S.urlsW.slice(-2); S.onL2.push(() => { fotoBox.replaceChildren(E('small', null, 'Foto richiuse.')); arr.forEach(u => URL.revokeObjectURL(u)); });
   }}, '🖼️ Mostra le foto fronte e retro (PIN)');
   d.set(E('div', {class: 'row c'}, E('div', {style: 'width:220px', html: tesseraSvg(T.k)})), kv, E('h3', null, '🔒 Dati riservati (PIN)'), sens, E('div', {class: 'row'}, bFoto), fotoBox,
-    E('p', {class: 'pic'}, 'Un elemento non si modifica. Per cambiarlo: «Rifai la scansione» (la versione vecchia va in archivio) oppure «Elimina».'),
+    E('p', {class: 'pic'}, 'Un elemento non si modifica. Per cambiarlo: «Sostituisci» (nuova versione con foto e dati; la vecchia va in archivio) oppure «Elimina».'),
     E('div', {class: 'row c', style: 'margin-top:10px'},
       E('button', {class: 'btn', type: 'button', onclick: () => guidaDialog(it)}, '🧭 Se lo perdo · Cosa portare'), E('button', {class: 'btn', type: 'button', onclick: () => soloQuesto(it)}, '🪟 Mostra solo questo'),
-      E('button', {class: 'btn', type: 'button', onclick: () => copiaSportello(it)}, '🖨️ Copia per uno sportello'), E('button', {class: 'btn', type: 'button', onclick: async () => { d.close(); await aggiungi(it); }}, '↻ Rifai la scansione'),
+      E('button', {class: 'btn', type: 'button', onclick: () => copiaSportello(it)}, '🖨️ Copia per uno sportello'), E('button', {class: 'btn', type: 'button', onclick: async () => { d.close(); await aggiungi(it); }}, '↻ Sostituisci'),
       E('button', {class: 'btn bad', type: 'button', onclick: () => elimina(it)}, '🗑️ Elimina')));
   await d.btns([{k: 1, t: 'Chiudi', cls: 'pri'}]); d.close();
 }
@@ -1349,36 +1297,36 @@ function sez(id, titolo, fn) {
   fn(inn, d); return d;
 }
 function svgTimeline(items) {
-  const W = 900, H = 330, X0 = 70, X1 = W - 70, arr = items.filter(x => x.l1.scad).sort((a, b) => a.l1.scad.localeCompare(b.l1.scad));
+  const W = 640, H = 330, X0 = 70, X1 = W - 70, arr = items.filter(x => x.l1.scad).sort((a, b) => a.l1.scad.localeCompare(b.l1.scad));
   if (!arr.length) return null;
   const t0 = oggi(), maxS = arr[arr.length - 1].l1.scad, tEnd = maxS > addMesi(t0, 24) ? (maxS > addMesi(t0, 72) ? addMesi(t0, 72) : maxS) : addMesi(t0, 24), tot = giorniTra(t0, tEnd);
   const px = iso => X0 + (X1 - X0) * Math.min(1, Math.max(0, giorniTra(t0, iso) / tot));
   let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Linea del tempo delle scadenze con semaforo" focusable="false">`;
   s += `<rect x="${X0 - 20}" y="150" width="${X1 - X0 + 40}" height="12" rx="6" fill="var(--sf2)" stroke="var(--line)"/>`;
   const y0 = +t0.slice(0, 4), y1 = +tEnd.slice(0, 4);
-  for (let y = y0 + 1; y <= y1; y++) { const x = px(y + '-01-01'); s += `<path d="M${x} 144V168" stroke="var(--mut)" stroke-width="2"/><text x="${x}" y="190" font-size="16" text-anchor="middle" style="fill:var(--mut)">${y}</text>`; }
-  s += `<path d="M${X0} 138V174" stroke="var(--ac)" stroke-width="4"/><text x="${X0}" y="122" font-size="16" font-weight="800" text-anchor="middle" style="fill:var(--ac)">oggi</text>`;
+  for (let y = y0 + 1; y <= y1; y++) { const x = px(y + '-01-01'); s += `<path d="M${x} 144V168" stroke="var(--mut)" stroke-width="2"/><text x="${x}" y="190" font-size="20" text-anchor="middle" style="fill:var(--mut)">${y}</text>`; }
+  s += `<path d="M${X0} 138V174" stroke="var(--ac)" stroke-width="4"/><text x="${X0}" y="122" font-size="20" font-weight="800" text-anchor="middle" style="fill:var(--ac)">oggi</text>`;
   const col = {ok: 'var(--ok)', wa: '#d89a00', ba: 'var(--ba)', gr: 'var(--gr)'}, lanes = [96, 250, 56, 290];
   arr.forEach((x, i) => {
     const sm = sem(x.l1), cx = px(x.l1.scad), ly = lanes[i % 4], sopra = ly < 150, my = 156, lx = Math.min(W - 60, Math.max(60, cx));
     s += `<path d="M${cx} ${my}V${sopra ? ly + 6 : ly - 18}" stroke="${col[sm.k]}" stroke-width="2"/>`;
     s += sm.k === 'wa' ? `<path d="M${cx} ${my - 11}l11 20h-22z" fill="${col[sm.k]}" stroke="var(--sf)" stroke-width="2"/>` : sm.k === 'ba' ? `<rect x="${cx - 9}" y="${my - 9}" width="18" height="18" fill="${col[sm.k]}" stroke="var(--sf)" stroke-width="2"/>` : `<circle cx="${cx}" cy="${my}" r="10" fill="${col[sm.k]}" stroke="var(--sf)" stroke-width="2"/>`;
-    s += `<text x="${lx}" y="${ly}" font-size="16" font-weight="700" text-anchor="middle">${esc(TK[x.l1.tipo].i)} ${esc(x.l1.scad.slice(5, 7))}/${esc(x.l1.scad.slice(0, 4))}</text>`;
+    s += `<text x="${lx}" y="${ly}" font-size="20" font-weight="700" text-anchor="middle">${esc(TK[x.l1.tipo].i)} ${esc(x.l1.scad.slice(5, 7))}/${esc(x.l1.scad.slice(0, 4))}</text>`;
   });
-  s += `<g transform="translate(70 ${H - 6})"><circle cx="8" cy="-6" r="8" fill="var(--ok)"/><text x="24" y="0" font-size="16">in regola</text><path d="M178 -16l9 16h-18z" fill="#d89a00"/><text x="196" y="0" font-size="16">da rinnovare</text><rect x="340" y="-14" width="16" height="16" fill="var(--ba)"/><text x="362" y="0" font-size="16">scaduto</text></g></svg>`;
+  s += `<g transform="translate(40 ${H - 6})"><circle cx="8" cy="-7" r="8" fill="var(--ok)"/><text x="24" y="0" font-size="20">in regola</text><path d="M140 -18l10 18h-20z" fill="#d89a00"/><text x="158" y="0" font-size="20">da rinnovare</text><rect x="300" y="-16" width="16" height="16" fill="var(--ba)"/><text x="322" y="0" font-size="20">scaduto</text></g></svg>`;
   return s;
 }
 function listaDoc(box) {
   const docs = S.items.filter(x => x.l1.tipo !== 'chiavi').sort((a, b) => (sem(b.l1).s - sem(a.l1).s) || String(a.l1.scad || '9').localeCompare(String(b.l1.scad || '9')));
   box.append(E('div', {class: 'row c', style: 'margin-bottom:12px'}, E('button', {class: 'btn pri big', type: 'button', onclick: () => aggiungi()}, '➕ Aggiungi un documento'), E('button', {class: 'btn bad big', type: 'button', onclick: portafoglioPerso}, '🚨 Portafoglio perso')));
-  if (!docs.length) { box.append(E('div', {html: SVG_CATTURA()})); box.append(E('p', {style: 'text-align:center;margin-top:10px'}, 'La cassaforte è vuota. Premi «Aggiungi un documento»: fotografi fronte e retro e i dati si leggono da soli.')); }
+  if (!docs.length) { box.append(E('div', {html: SVG_CATTURA()})); box.append(E('p', {style: 'text-align:center;margin-top:10px'}, 'La cassaforte è vuota. Premi «Aggiungi un documento»: fotografi fronte e retro, poi scrivi tu i dati guardando la foto.')); }
   else box.append(E('div', {class: 'grid2', style: 'margin-top:12px'}, docs.map(it => E('div', {class: 'tess'}, E('div', {html: tesseraSvg(it.l1.tipo)}), E('div', null, E('h3', null, TK[it.l1.tipo].i + ' ' + TK[it.l1.tipo].n), it.l1.ente ? E('div', {class: 'pic'}, it.l1.ente) : null, it.l1.ultime4 ? E('div', {class: 'mask'}, '···· ' + it.l1.ultime4) : null, E('div', {style: 'margin:6px 0'}, pillSem(it.l1)), E('button', {class: 'btn', type: 'button', onclick: () => dettaglio(it)}, '🔍 Apri'))))));
   if (S.archivio.length) box.append(E('details', {style: 'margin-top:12px'}, E('summary', null, '🗄️ Archivio delle versioni vecchie (' + S.archivio.length + ')'), E('div', {class: 'stack'}, S.archivio.map(it => E('div', {class: 'row', style: 'margin:6px 0'}, E('span', null, TK[it.l1.tipo].i + ' ' + TK[it.l1.tipo].n + ' · ' + dIt((it.l1.creato || '').slice(0, 10))), E('button', {class: 'btn', type: 'button', onclick: () => dettaglio(it)}, 'Apri'))))));
 }
 function controllo(box) {
   const v = [], ok = t => v.push(E('p', {class: 'okb'}, '✓ ' + t)), no = t => v.push(E('p', {class: 'warn'}, '⚠ ' + t));
   const senza = S.items.filter(x => TK[x.l1.tipo].sc && !x.l1.scad && x.l1.tipo !== 'chiavi');
-  senza.length ? no((senza.length === 1 ? '1 elemento senza scadenza letta' : senza.length + ' elementi senza scadenza letta') + ': «Rifai la scansione» con una foto migliore.') : ok('Tutti gli elementi con scadenza l\'hanno letta.');
+  senza.length ? no((senza.length === 1 ? '1 elemento senza scadenza' : senza.length + ' elementi senza scadenza') + ': apri l\'elemento e usa «Sostituisci» per scrivere la scadenza.') : ok('Tutti gli elementi che scadono hanno la scadenza.');
   const sc = S.items.filter(x => sem(x.l1).s >= 2).length; sc ? no((sc === 1 ? '1 elemento da rinnovare o scaduto' : sc + ' elementi da rinnovare o scaduti') + ' (guarda «Scadenze»).') : ok('Nessuna scadenza vicina.');
   const uc = localStorage.getItem('cf-ultima-copia'); (!uc || giorniTra(uc, oggi()) > 30) ? no(uc ? 'L\'ultima copia cifrata è del ' + dIt(uc) + ': è più vecchia di 30 giorni.' : 'Non hai ancora fatto una copia cifrata.') : ok('Copia cifrata recente (' + dIt(uc) + ').');
   const up = localStorage.getItem('cf-ultima-prova'); provaDovuta() ? no('La prova di recupero è scaduta' + (up ? ' (ultima: ' + dIt(up) + ')' : '') + ': falla ora.') : ok('Prova di recupero fatta il ' + dIt(up) + '.');
@@ -1443,7 +1391,6 @@ async function entra() {
 addEventListener('hashchange', () => { if (S.K1 && location.hash === '#lettera') { S.aperte.add('lettera'); render(); } });
 addEventListener('focus', () => { if (S.pausa) setTimeout(() => { S.pausa = 0; }, 1500); });
 setInterval(() => { if (S.bustaAperta && Date.now() - S.ult > 60000) { chiudiDialoghi(); S.bustaAperta = false; } }, 1000);
-window.CF_PARSER = {parse: CFP.parse};
 (async () => {
   $('#hero').innerHTML = svgHero();
   try { S.cfg = (await kvGet('cfg')) || null; } catch (e) { S.cfg = null; }
