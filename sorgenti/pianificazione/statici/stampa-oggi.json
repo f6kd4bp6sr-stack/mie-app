@@ -1,36 +1,44 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-11-29T13:03+01:00",
+  "edizione": "mattina",
+  "updated": "2026-11-30T05:10+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-kuwait",
-        "t": "Iran e Italia sull'attacco in Kuwait in cui sono morti due italiani",
-        "s": "Italia e Kuwait sostengono che nell'attacco sia coinvolto un drone iraniano. Teheran risponde che Stati Uniti e Israele potrebbero voler far salire la tensione e indica un ruolo dell'Europa nella guerra. Il ministro Tajani dice che non si pensa a evacuazioni dal Medio Oriente, ma serve la massima prudenza.",
-        "d": "2026-11-28",
+        "id": "it-meloni-spagna",
+        "t": "Spagna al voto: Meloni si congratula con Feijóo e Abascal, Salvini ricorda la sconfitta di Sánchez",
+        "s": "Dopo la vittoria della destra in Spagna, Giorgia Meloni scrive di essere pronta a lavorare con Alberto Núñez Feijóo e Santiago Abascal. Congratulazioni anche da Tajani, Salvini e Lupi; Ursula von der Leyen si congratula con Feijóo.",
+        "d": "2026-11-29",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/tajani-non-pensiamo-a-evacuazioni-dal-medio-oriente-ma-massima-prudenza_a70127fe-0d77-4312-a9a2-17b40cdc6aef.html"
-          },
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
-            "l": "en"
+            "url": "https://ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html"
           }
         ],
         "link": []
       },
       {
-        "id": "it-cacciatori",
-        "t": "Cacciatori uccisi nel Messinese: un arresto per omicidio volontario",
-        "s": "I carabinieri, su ordine della Procura di Patti, hanno arrestato Agostino Segreto, amico dell'82enne Antonio Gatani, la più anziana delle vittime. L'accusa è omicidio volontario.",
+        "id": "it-kuwait",
+        "t": "Iran e Italia sull'attacco in Kuwait in cui sono morti due italiani",
+        "s": "Roma e Kuwait attribuiscono a un drone di origine iraniana l'attacco del 26 novembre in cui sono morti due tecnici italiani di un'azienda della difesa. Teheran nega e parla di messinscena. Il ministro Tajani esclude evacuazioni dal Medio Oriente e chiede massima prudenza.",
         "d": "2026-11-28",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/svolta-nel-giallo-dei-cacciatori-uccisi-nel-messinese-un-arresto-_3c7f37fd-7c54-41a9-94ee-23f1d3463981.html"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/tajani-non-pensiamo-a-evacuazioni-dal-medio-oriente-ma-massima-prudenza_a70127fe-0d77-4312-a9a2-17b40cdc6aef.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "it-sciopero-4-dic",
+        "t": "Sindacati di base proclamano uno sciopero generale per il 4 dicembre",
+        "s": "I sindacati di base hanno annunciato lo sciopero generale di venerdì 4 dicembre. Le categorie coinvolte e gli orari dei servizi pubblici vanno verificati nelle comunicazioni ufficiali.",
+        "d": "2026-11-28",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_50c79259-b7c8-4e3f-a828-e138f8c72af4.html"
           }
         ],
         "link": []
@@ -50,14 +58,14 @@
         "link": []
       },
       {
-        "id": "it-famiglia-bosco",
-        "t": "Famiglia del bosco: sospesa l'assistente sociale, «solo rilievi marginali»",
-        "s": "Dopo la sospensione dell'assistente sociale che seguiva il caso, la notizia riporta la valutazione secondo cui i rilievi mossi sarebbero soltanto marginali.",
+        "id": "it-cacciatori",
+        "t": "Cacciatori uccisi nel Messinese: un arresto per omicidio volontario",
+        "s": "I carabinieri, su ordine della Procura di Patti, hanno arrestato Agostino Segreto, amico dell'82enne Antonio Gatani, la più anziana delle vittime. L'accusa è omicidio volontario.",
         "d": "2026-11-28",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/famiglia-del-bosco-sospesa-assistente-sociale-solo-rilievi-marginali_058bcc71-d6d5-4a28-8a9f-28b5f2046463.html"
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/svolta-nel-giallo-dei-cacciatori-uccisi-nel-messinese-un-arresto-_3c7f37fd-7c54-41a9-94ee-23f1d3463981.html"
           }
         ],
         "link": []
@@ -65,87 +73,81 @@
     ],
     "mondo": [
       {
-        "id": "mo-ucraina",
-        "t": "Zelensky: Kiev pronta a fermarsi sulla linea del fronte, Mosca intanto attacca",
-        "s": "In un'intervista ad Al Jazeera il presidente ucraino si dice disponibile a un cessate il fuoco sull'attuale linea del fronte e a negoziati, ma non riconoscerà le annessioni russe. Nella notte attacchi russi hanno ucciso almeno tre persone, tra Odessa e Zaporizhzhia.",
+        "id": "mo-spagna-voto",
+        "t": "Spagna, vince il Partito popolare: con Vox ha la maggioranza assoluta",
+        "s": "Il Pp di Feijóo ottiene il 32,5% e 132 seggi; con i 52 di Vox e i 2 di Upn la destra arriva a 176. Il Psoe di Sánchez si ferma a 116. Affluenza oltre il 78%, la più alta da quarant'anni.",
         "d": "2026-11-29",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/zelensky-pronti-a-cessate-il-fuoco-sulla-linea-del-fronte_b862a0e2-4d07-490f-bf22-496e0e21f66f.html"
-          },
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
-            "l": "en"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html"
           }
         ],
         "link": []
       },
       {
-        "id": "mo-netanyahu-processo",
-        "t": "Processo Netanyahu: Herzog invita accusa e difesa a cercare un'intesa",
-        "s": "Il presidente israeliano propone al premier uscente e alla procuratrice generale un confronto presso la Presidenza per chiudere il dibattimento. I legali di Netanyahu dicono che parteciperanno. La settimana scorsa l'accusa aveva accettato contatti su un possibile patteggiamento.",
-        "d": "2026-11-29",
+        "id": "mo-hormuz",
+        "t": "Usa: distrutta un'imbarcazione iraniana senza equipaggio che stava posando mine a Hormuz",
+        "s": "Il Comando Centrale americano riferisce che i Pasdaran avevano lanciato un drone navale per minare lo stretto e che un aereo Usa l'ha colpito con un ordigno di precisione. Centcom ha diffuso il video dell'operazione.",
+        "d": "2026-11-30",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/usa-distrutta-nave-iraniana-che-stava-posando-mine-nello-stretto_e443544c-c99b-416e-b203-6c4b93835581.html"
           }
         ],
         "link": []
       },
       {
-        "id": "mo-taiwan",
-        "t": "Taiwan, il partito di governo vince le amministrative; Pechino ribadisce la «riunificazione»",
-        "s": "Il Partito democratico progressista ha conquistato 10 delle 22 cariche locali, il doppio del 2022, e ha riconquistato Taichung; il Kuomintang ha tenuto Taipei. La Cina risponde che la riunificazione non si può fermare, Taipei chiede un approccio pragmatico.",
-        "d": "2026-11-29",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-starlink-iran",
-        "t": "Washington Post: l'Iran avrebbe usato Starlink in attacchi contro obiettivi americani",
-        "s": "Secondo il quotidiano americano, che cita fonti anonime, le forze iraniane avrebbero sfruttato i servizi satellitari di SpaceX dopo i raid di Stati Uniti e Israele. La notizia non è confermata ufficialmente ed è riportata da ANSA.",
-        "d": "2026-11-29",
+        "id": "mo-kim-cina",
+        "t": "Kim Jong-un in visita di Stato in Cina su invito di Xi Jinping",
+        "s": "L'annuncio arriva dal Partito comunista cinese tramite l'agenzia Xinhua. Le date della visita non sono state comunicate.",
+        "d": "2026-11-30",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/il-washington-post-liran-ha-usato-starlink-per-attaccare-obiettivi-usa_e251a518-57ac-4768-84e0-fb94d819b8b0.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/pechino-kim-jong-un-in-visita-di-stato-in-cina-su-invito-di-xi_5acc0104-adc6-4a57-8f1e-76d491889f32.html"
           }
         ],
         "link": []
       },
       {
-        "id": "mo-svizzera-armi",
-        "t": "La Svizzera vota sull'export di armi verso 36 Paesi partner",
-        "s": "Gli svizzeri decidono oggi se allentare le regole sull'esportazione di materiale bellico verso Stati coinvolti in conflitti, tra cui quelli UE, Regno Unito, USA, Australia e Giappone. Il governo è favorevole; sinistra e ONG temono per la neutralità. Risultato non ancora noto.",
+        "id": "mo-russia-droni",
+        "t": "La Russia dice di aver abbattuto 1.000 droni ucraini nella notte",
+        "s": "Secondo quanto dichiarato da Mosca, circa mille droni ucraini sono stati intercettati durante la notte. Il dato è fornito dalla parte russa.",
         "d": "2026-11-29",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-el-nino",
-        "t": "El Niño, inondazioni in Perù ed Ecuador",
-        "s": "Piogge torrenziali legate a un forte El Niño hanno fatto straripare i fiumi: centinaia di persone hanno lasciato le case e le strade sono danneggiate. Sono previste altre piogge intense.",
-        "d": "2026-11-28",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+            "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
             "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-georgia",
+        "t": "Georgia: decine di migliaia in piazza per chiedere il ritorno sulla via dell'Unione europea",
+        "s": "Una grande manifestazione ha chiesto al governo di riprendere il percorso di avvicinamento all'Ue.",
+        "d": "2026-11-29",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-usa-voli",
+        "t": "Stati Uniti, domenica di rientri dopo il Ringraziamento: oltre 5.400 voli in ritardo",
+        "s": "Secondo FlightAware i ritardi sono stati oltre 5.400 e 124 i voli cancellati; la Tsa ha contato circa 3 milioni di passeggeri.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/la-giornata-piu-intensa-di-viaggi-negli-stati-uniti-oltre-5.400-voli_9980594a-e6d5-4737-b85d-af54a3eccb47.html"
           }
         ],
         "link": []
@@ -153,14 +155,42 @@
     ],
     "estero": [
       {
-        "id": "es-palestina-elezioni",
-        "t": "Otto Paesi chiedono all'Autorità palestinese di votare entro il primo trimestre 2027",
-        "s": "Una dichiarazione congiunta di Francia, Regno Unito, Canada, Australia, Belgio, Lussemburgo, Norvegia e Polonia sollecita elezioni nel primo trimestre del 2027. Il presidente Abbas le aveva rinviate a settembre 2027. Il testo è stato diffuso dal ministero degli Esteri francese.",
+        "id": "es-spagna-euronews",
+        "t": "Euronews: un governo Pp-Vox sarebbe il più a destra della storia spagnola",
+        "s": "Nell'analisi della vigilia, il direttore Europa osserva che il Pp punta a un'impostazione europeista e che Vox ha poca esperienza di governo. Incognite: i ministeri a Vox e il suo risultato. È un commento dell'autrice.",
         "d": "2026-11-29",
         "fonti": [
           {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/11/29/spanish-election-a-sharp-shift-to-the-right-it-depends-writes-our-europe-editor",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "es-iran-europa",
+        "t": "Al Jazeera: Teheran chiama in causa l'Europa dopo la morte di due italiani",
+        "s": "Il pezzo riporta le smentite iraniane e il parere degli analisti, che non prevedono una risposta militare europea. Ricorda i voli Usa dalle basi europee, citati dal segretario generale Nato Rutte.",
+        "d": "2026-11-28",
+        "fonti": [
+          {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections",
+            "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "es-bilancio-ue",
+        "t": "Euronews: vertice Ue senza accordo sul bilancio pluriennale, nodo i fondi all'Ucraina",
+        "s": "I 27 leader riuniti a Bruxelles il 26 novembre non hanno chiuso il negoziato e dubitano di riuscirci entro dicembre. Scelto il successore di Lagarde alla Bce.",
+        "d": "2026-11-27",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/11/27/europe-today-eu-leaders-unable-to-find-an-agreement-on-eus-budget",
             "l": "en"
           }
         ],
@@ -268,6 +298,32 @@
         "link": []
       },
       {
+        "id": "to-sciopero-iren",
+        "t": "Sciopero del Gruppo Iren: possibili disagi e riduzioni dei servizi anche a Torino",
+        "s": "Il gruppo ha avvisato che lo sciopero può causare disagi e riduzioni in alcuni servizi anche in città; i dettagli sono nella pagina della fonte.",
+        "d": "2026-11-27",
+        "fonti": [
+          {
+            "n": "TorinOggi",
+            "url": "https://www.torinoggi.it/2026/11/27/leggi-notizia/argomenti/attualita-31/articolo/sciopero-del-gruppo-iren-possibili-disagi-e-riduzioni-nei-servizi-anche-a-torino.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "to-controlli-vanchiglia",
+        "t": "Controlli ad alto impatto da Vanchiglia al centro: oltre 150 persone identificate",
+        "s": "Nei controlli straordinari nelle zone rosse ci sono state denunce e sanzioni per oltre 2mila euro.",
+        "d": "2026-11-29",
+        "fonti": [
+          {
+            "n": "TorinoToday",
+            "url": "https://www.torinotoday.it/cronaca/vanchiglia-centro-zone-rosse-controlli-straordinari-identificati-denunce-sanzioni-novembre-2026.html"
+          }
+        ],
+        "link": []
+      },
+      {
         "id": "to-incidente-settimo",
         "t": "Auto ribaltata sulla Torino-Milano a Settimo: quattro giovani feriti",
         "s": "Poco prima delle 6, allo svincolo di Settimo Torinese in direzione Milano, un'auto si è schiantata. Tre ventenni sono stati portati al Giovanni Bosco, uno in codice rosso, e un 19enne al CTO in codice giallo. La dinamica è da chiarire.",
@@ -298,19 +354,6 @@
         "link": []
       },
       {
-        "id": "to-michelotti",
-        "t": "Occupata l'ex bocciofila del Parco Michelotti dopo un corteo pro Palestina",
-        "s": "Decine di attivisti hanno occupato un edificio abbandonato lungo il Po, a quasi un anno dallo sgombero di Askatasuna, come ricorda l'ANSA.",
-        "d": "2026-11-28",
-        "fonti": [
-          {
-            "n": "TorinoOggi",
-            "url": "https://www.torinoggi.it/2026/11/28/leggi-notizia/argomenti/cronaca-11/articolo/nuova-realta-antagonista-a-torino-al-parco-michelotti-occupazione-alla-ex-bocciofila.html"
-          }
-        ],
-        "link": []
-      },
-      {
         "id": "to-daspo",
         "t": "Rissa in piazza Emanuele Filiberto: sette Daspo fino a 10 anni",
         "s": "Il questore ha assegnato sette Daspo a ultras del Toro e giovani coinvolti nella rissa, che risale allo scorso agosto.",
@@ -322,44 +365,44 @@
           }
         ],
         "link": []
-      },
-      {
-        "id": "to-tram10",
-        "t": "Aggredisce l'autista del tram 10 per scendere a un'altra fermata: arrestato",
-        "s": "Un uomo di 33 anni, in stato di alterazione per alcol e droga, è stato arrestato dopo aver aggredito il conducente.",
-        "d": "2026-11-28",
-        "fonti": [
-          {
-            "n": "TorinoOggi",
-            "url": "https://www.torinoggi.it/2026/11/28/leggi-notizia/argomenti/cronaca-11/articolo/aggredisce-autista-del-tram-10-pretendendo-di-scendere-a-una-fermata-diversa-da-quella-prevista-arr.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "to-zumaglia",
-        "t": "Scuola Calvino, scontro sulla strada scolastica di via Zumaglia",
-        "s": "Si chiedono transenne mobili, un marciapiede più largo o lo stop alle auto negli orari di ingresso e uscita. Il Comune risponde che il divieto è già attivo, con vigili a rotazione.",
-        "d": "2026-11-28",
-        "fonti": [
-          {
-            "n": "TorinoOggi",
-            "url": "https://www.torinoggi.it/2026/11/28/leggi-notizia/argomenti/san-donato/articolo/scuola-calvino-in-via-zumaglia-scontro-sulla-strada-scolastica-serve-un-intervento-fisso-non-sol.html"
-          }
-        ],
-        "link": []
       }
     ],
     "piemonte": [
       {
-        "id": "pi-affitto",
-        "t": "Contributo affitto ai genitori separati: in Piemonte 628 beneficiari",
-        "s": "Secondo una nota del Ministero, il totale dei fondi assegnati ammonta a 1,48 milioni di euro.",
-        "d": "2026-11-28",
+        "id": "pi-ossola-soccorso",
+        "t": "Val d'Ossola: due escursionisti recuperati in elicottero a 2.000 metri",
+        "s": "Bloccati da buio e neve all'alpe Saler, nel comune di Antrona Schieranco, sono stati recuperati con il verricello la sera del 28 novembre. Erano in ipotermia.",
+        "d": "2026-11-29",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/11/28/contributo-affitto-per-genitori-separati-in-piemonte-sono-628_4c8347e5-b59a-4033-a12f-a0ba2f9888ba.html"
+            "url": "https://www.ansa.it/piemonte/notizie/2026/11/29/bloccati-dalla-neve-e-dal-buio-a-2000-metri-salvati-due-escursionisti_356d223e-15df-4d81-96ca-33c4b4b89c4b.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "pi-silicon-box",
+        "t": "Silicon Box, 9 milioni dalla Regione per le infrastrutture dello stabilimento di Novara",
+        "s": "Il finanziamento è ripartito in tre anni (3,6 milioni nel 2026, 4,5 nel 2027, 0,9 nel 2028) e copre acqua, fibra, strada di cantiere e trasporto pubblico. Lavori da inizio 2027.",
+        "d": "2026-11-24",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/11/24/silicon-box-dalla-regione-piemonte-9-milioni-per-lo-stabilimento-di-novara_cb8c238a-742c-4a9b-92c1-9b472a09f859.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "pi-polizia-locale",
+        "t": "Piemonte, 900mila euro per rafforzare la polizia locale nel Patto per la sicurezza",
+        "s": "La Giunta ha approvato lo schema del patto biennale con le otto Prefetture: 150mila euro alla Città metropolitana di Torino e 750mila ripartiti sul tasso di delittuosità, per più pattuglie la sera e nel fine settimana.",
+        "d": "2026-11-23",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/11/23/regione-piemonte-900mila-euro-per-rafforzare-presenza-polizia-locale_ef7bf717-7ab0-42ae-a488-2465e003814b.html"
           }
         ],
         "link": []
@@ -634,6 +677,22 @@
         "link": [],
         "quando": "fino al 4 apr 2027",
         "dove": "Torino"
+      },
+      {
+        "id": "ev-palavela",
+        "t": "Palavela On Ice: pista di ghiaccio aperta al pubblico, sabato 5 dicembre serata DJ",
+        "s": "La pista del Palavela resta aperta fino al 31 marzo 2027; il 5 dicembre è in programma una serata con DJ set.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/it/visita/eventi/palavela-on-ice-2026-27"
+          }
+        ],
+        "link": [],
+        "quando": "fino al 31 mar 2027; serata DJ sab 5 dic",
+        "dove": "Palavela, via Ventimiglia 145, Torino",
+        "costo": "biglietti su TicketOne e alla biglietteria"
       }
     ],
     "spettacoli": [
@@ -641,7 +700,7 @@
         "id": "spe-cin-hunger-games",
         "t": "Hunger Games: L'alba sulla mietitura, il nuovo capitolo della saga",
         "s": "Il giovane Haymitch, del Distretto 12, partecipa alla 50ª edizione dei Giochi. Regia di Francis Lawrence.",
-        "d": "2026-11-27",
+        "d": "2026-11-30",
         "fonti": [
           {
             "n": "ComingSoon - Cinema Ideal",
@@ -649,7 +708,7 @@
           }
         ],
         "link": [],
-        "quando": "orari indicativi letti il 28 nov: 18:15, 21:15 (altri giorni sul sito della sala)",
+        "quando": "orari indicativi letti il 30 nov: 15:15, 18:15, 21:15 (altri giorni sul sito della sala)",
         "dove": "Cinema Ideal",
         "costo": "Ideal 9 €"
       },
@@ -657,7 +716,7 @@
         "id": "spe-cin-rumore-cose-nuove",
         "t": "Il rumore delle cose nuove, commedia corale di Paolo Genovese",
         "s": "Tre famiglie milanesi che si sfiorano da anni senza conoscersi vengono sconvolte da un incontro imprevisto. Regia di Paolo Genovese.",
-        "d": "2026-11-27",
+        "d": "2026-11-30",
         "fonti": [
           {
             "n": "ComingSoon - Cinema Ideal",
@@ -665,7 +724,7 @@
           }
         ],
         "link": [],
-        "quando": "orari indicativi letti il 28 nov: 17:35, 21:30 (altri giorni sul sito della sala)",
+        "quando": "orari indicativi letti il 30 nov: 17:35, 21:30 (altri giorni sul sito della sala)",
         "dove": "Cinema Ideal",
         "costo": "Ideal 9 €"
       },
@@ -673,7 +732,7 @@
         "id": "spe-cin-se-domani-non-torno",
         "t": "Se domani non torno, il film di Paola Randi sulla storia di Gino Cecchettin",
         "s": "Il padre di Giulia Cecchettin affronta la perdita della figlia e un percorso di consapevolezza sul femminicidio. Regia di Paola Randi.",
-        "d": "2026-11-27",
+        "d": "2026-11-30",
         "fonti": [
           {
             "n": "ComingSoon - Cinema Ideal",
@@ -681,7 +740,7 @@
           }
         ],
         "link": [],
-        "quando": "orari indicativi letti il 28 nov: 15:30, 19:25 (altri giorni sul sito della sala)",
+        "quando": "orari indicativi letti il 30 nov: 15:30, 19:25 (altri giorni sul sito della sala)",
         "dove": "Cinema Ideal",
         "costo": "Ideal 9 €"
       },
@@ -689,7 +748,7 @@
         "id": "spe-cin-scrooge",
         "t": "Scrooge e gli Spiriti del Natale, nuova versione del racconto di Dickens",
         "s": "Rilettura del classico natalizio: l'avaro Ebenezer ottiene una seconda possibilità in una notte di magia e terrore. Regia di Ti West.",
-        "d": "2026-11-27",
+        "d": "2026-11-30",
         "fonti": [
           {
             "n": "ComingSoon - Cinema Ideal",
@@ -697,7 +756,7 @@
           }
         ],
         "link": [],
-        "quando": "orari indicativi letti il 28 nov: 17:10, 21:35 (altri giorni sul sito della sala)",
+        "quando": "orari indicativi letti il 30 nov: 17:10, 21:35 (altri giorni sul sito della sala)",
         "dove": "Cinema Ideal",
         "costo": "Ideal 9 €"
       },
@@ -705,7 +764,7 @@
         "id": "spe-cin-gatto-cappello",
         "t": "Il Gatto col Cappello, animazione tratta da Dr. Seuss (per tutti)",
         "s": "Un gatto con il cappello intrattiene due fratelli in due giornate di pioggia, con risultati caotici. Per tutti, anche per i più piccoli.",
-        "d": "2026-11-27",
+        "d": "2026-11-30",
         "fonti": [
           {
             "n": "ComingSoon - Cinema Ideal",
@@ -713,7 +772,7 @@
           }
         ],
         "link": [],
-        "quando": "orari indicativi letti il 28 nov: 15:00 (altri giorni sul sito della sala)",
+        "quando": "orari indicativi letti il 30 nov: 15:00 (altri giorni sul sito della sala)",
         "dove": "Cinema Ideal",
         "costo": "Ideal 9 €"
       },
@@ -721,7 +780,7 @@
         "id": "spe-cin-wild-horse-nine",
         "t": "Wild Horse Nine, la commedia di spie di Martin McDonagh",
         "s": "Nel 1973, alla vigilia del golpe contro Allende, due agenti della CIA si trovano sull'Isola di Pasqua. Regia di Martin McDonagh.",
-        "d": "2026-11-27",
+        "d": "2026-11-30",
         "fonti": [
           {
             "n": "ComingSoon - Cinema Ideal",
@@ -729,7 +788,7 @@
           }
         ],
         "link": [],
-        "quando": "orari indicativi letti il 28 nov: 21:30 (altri giorni sul sito della sala)",
+        "quando": "orari indicativi letti il 30 nov: 21:30 (altri giorni sul sito della sala)",
         "dove": "Cinema Ideal",
         "costo": "Ideal 9 €"
       },
@@ -764,9 +823,85 @@
         "quando": "dal 28 nov al 5 dic 2026 (orari sul sito)",
         "dove": "Teatro Regio, Torino",
         "costo": "biglietti su Vivaticket"
+      },
+      {
+        "id": "spe-cin-hexe",
+        "t": "Hexe - Il regno delle streghe, nuova animazione fantasy",
+        "s": "Una sedicenne scopre di avere poteri magici e attraversa un portale verso il regno delle streghe. Regia di Jason Hand e Fawn Veerasunthorn. Per tutti.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "ComingSoon - Cinema Ideal",
+            "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/"
+          }
+        ],
+        "link": [],
+        "quando": "orari indicativi letti il 30 nov: 15:00, 17:10, 19:20 (altri giorni sul sito della sala)",
+        "dove": "Cinema Ideal"
+      },
+      {
+        "id": "spe-cin-e-andata-cosi",
+        "t": "È andata così, commedia di Gianni Zanasi",
+        "s": "Una madre single convive in un casolare con il primo marito e il padre della figlia per affrontare una crisi familiare. Nel cast Michele Riondino, Valerio Mastandrea e Valentina Lodovini.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "MYmovies - Cinema Ideal",
+            "url": "https://www.mymovies.it/cinema/torino/5071/"
+          }
+        ],
+        "link": [],
+        "quando": "orari indicativi letti il 30 nov: 17:10, 21:30 (altri giorni sul sito della sala)",
+        "dove": "Cinema Ideal"
+      },
+      {
+        "id": "spe-tea-per-sempre",
+        "t": "Per sempre, con Alessandro Bandini, dalle lettere di Giovanni Testori",
+        "s": "Spettacolo di un'ora e dieci senza intervallo, tratto dalle lettere inedite di Testori ad Alain Toubas (1959-1962). Drammaturgia di Bandini e Ugo Fiore.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "Teatro Stabile Torino",
+            "url": "https://www.teatrostabiletorino.it/en/cartellone/per-sempre-1-6-dic-2026/"
+          }
+        ],
+        "link": [],
+        "quando": "1-6 dic 2026: mar 19:30, mer 20:45, gio 19:30, ven 20:45, sab 19:30, dom 16:00",
+        "dove": "Teatro Gobetti, Torino",
+        "costo": "biglietti su Vivaticket"
+      },
+      {
+        "id": "spe-tea-madre-courage",
+        "t": "Madre Courage e i suoi figli, in scena al Teatro Stabile",
+        "s": "Spettacolo della stagione 2026/27 del Teatro Stabile Torino, in cartellone dal 1 al 13 dicembre; orari e dettagli nella scheda ufficiale.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "Teatro Stabile Torino",
+            "url": "https://www.teatrostabiletorino.it/en/stagione-2026-2027/"
+          }
+        ],
+        "link": [],
+        "quando": "1-13 dic 2026 (orari sul sito)",
+        "dove": "Teatro Stabile Torino"
       }
     ],
     "concerti": [
+      {
+        "id": "co-anna",
+        "t": "ANNA, «Million Dollar Babe Tour 2026»",
+        "s": "Tappa torinese del tour della cantante e rapper.",
+        "d": "2026-11-09",
+        "quando": "mar 15 dic 2026, 21:00",
+        "dove": "Inalpi Arena, Torino",
+        "costo": "prezzi e disponibilità sul sito del venditore",
+        "fonti": [
+          {
+            "n": "TicketOne",
+            "url": "https://www.ticketone.it/event/anna-million-dollar-babe-tour-2026-inalpi-arena-21871443/"
+          }
+        ]
+      },
       {
         "id": "co-danish",
         "t": "Danish String Quartet",
@@ -782,6 +917,22 @@
         "quando": "mer 2 dic 2026 (orario sul sito)",
         "dove": "Torino (luogo sul sito)",
         "costo": "prezzi sul sito"
+      },
+      {
+        "id": "co-gazze",
+        "t": "Max Gazzè in concerto",
+        "s": "Concerto del cantautore romano al Teatro Colosseo; porte alle 20:30.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "Songkick (biglietti TicketOne)",
+            "url": "https://songkick.com/concerts/43151610-max-gazze-at-teatro-colosseo"
+          }
+        ],
+        "link": [],
+        "quando": "mer 2 dic 2026, porte 20:30",
+        "dove": "Teatro Colosseo, Torino",
+        "costo": "da 30 €"
       },
       {
         "id": "co-cmon-tigre",
@@ -844,21 +995,6 @@
         ]
       },
       {
-        "id": "co-anna",
-        "t": "ANNA, «Million Dollar Babe Tour 2026»",
-        "s": "Tappa torinese del tour della cantante e rapper.",
-        "d": "2026-11-09",
-        "quando": "mar 15 dic 2026, 21:00",
-        "dove": "Inalpi Arena, Torino",
-        "costo": "prezzi e disponibilità sul sito del venditore",
-        "fonti": [
-          {
-            "n": "TicketOne",
-            "url": "https://www.ticketone.it/event/anna-million-dollar-babe-tour-2026-inalpi-arena-21871443/"
-          }
-        ]
-      },
-      {
         "id": "co-irama",
         "t": "Irama con «A chi ci sarà sempre»",
         "s": "Concerto nei palasport del cantautore pop.",
@@ -904,6 +1040,22 @@
         ]
       },
       {
+        "id": "co-concato",
+        "t": "Fabio Concato in concerto",
+        "s": "Concerto del cantautore milanese al Teatro Colosseo; porte alle 20:30.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "Songkick (biglietti TicketOne)",
+            "url": "https://songkick.com/pt/concerts/43137787-fabio-concato-at-teatro-colosseo"
+          }
+        ],
+        "link": [],
+        "quando": "ven 8 gen 2027, porte 20:30",
+        "dove": "Teatro Colosseo, Torino",
+        "costo": "da 35 €"
+      },
+      {
         "id": "co-trifonov",
         "t": "Daniil Trifonov in recital: da Händel a Schubert, Stravinskij e Villa-Lobos",
         "s": "Recital del pianista russo con un programma che include anche brani di sua composizione.",
@@ -930,21 +1082,6 @@
           {
             "n": "Teatro Regio",
             "url": "https://www.teatroregio.torino.it/en/concerti-2026-2027/fusions"
-          }
-        ]
-      },
-      {
-        "id": "co-tedua",
-        "t": "Tedua al Palasport 2027",
-        "s": "Concerto del rapper genovese.",
-        "d": "2026-11-09",
-        "quando": "mar 26 gen 2027, 21:00",
-        "dove": "Inalpi Arena, Torino",
-        "costo": "prezzi e disponibilità sul sito del venditore",
-        "fonti": [
-          {
-            "n": "TicketOne",
-            "url": "https://www.ticketone.it/event/tedua-palasport-2027-inalpi-arena-21719066/"
           }
         ]
       },
@@ -1039,17 +1176,36 @@
         ]
       },
       {
-        "id": "co-pezzali",
-        "t": "Max Pezzali con «Max Forever» in due serate",
-        "s": "Due date torinesi del tour con i brani della storia di Max Pezzali.",
+        "id": "co-gazzelle",
+        "t": "Gazzelle in concerto",
+        "s": "Concerto del cantautore romano di pop-rock.",
         "d": "2026-11-09",
-        "quando": "lun 8 e mar 9 mar 2027, 21:00",
+        "quando": "mar 6 apr 2027, 21:00",
         "dove": "Inalpi Arena, Torino",
-        "costo": "prezzi e disponibilità sul sito del venditore",
+        "costo": "da 59 €",
+        "fonti": [
+          {
+            "n": "TicketOne",
+            "url": "https://www.ticketone.it/event/gazzelle-inalpi-arena-22251667/"
+          }
+        ]
+      },
+      {
+        "id": "co-pezzali",
+        "t": "Max Pezzali con «Max Forever» in tre serate",
+        "s": "Tre date torinesi del tour con i brani della storia di Max Pezzali.",
+        "d": "2026-11-09",
+        "quando": "lun 8, mar 9 e dom 14 mar 2027, 21:00",
+        "dove": "Inalpi Arena, Torino",
+        "costo": "14 mar esaurito; per le altre date sul sito del venditore",
         "fonti": [
           {
             "n": "TicketOne",
             "url": "https://www.ticketone.it/event/max-forever-stessa-storia-stesso-posto-stesso-bar-inalpi-arena-22293427/"
+          },
+          {
+            "n": "TicketOne (14 marzo)",
+            "url": "https://www.ticketone.it/event/max-pezzali-max-forever-stessa-storia-stesso-posto-stesso-bar-inalpi-arena-21857463/"
           }
         ]
       },
@@ -1101,19 +1257,35 @@
         ]
       },
       {
-        "id": "co-gazzelle",
-        "t": "Gazzelle in concerto",
-        "s": "Concerto del cantautore romano di pop-rock.",
+        "id": "co-tedua",
+        "t": "Tedua al Palasport 2027",
+        "s": "Concerto del rapper genovese.",
         "d": "2026-11-09",
-        "quando": "mar 6 apr 2027, 21:00",
+        "quando": "mar 26 gen 2027, 21:00",
         "dove": "Inalpi Arena, Torino",
-        "costo": "prezzi sul sito TicketOne",
+        "costo": "prezzi e disponibilità sul sito del venditore",
         "fonti": [
           {
             "n": "TicketOne",
-            "url": "https://www.ticketone.it/event/gazzelle-inalpi-arena-22251667/"
+            "url": "https://www.ticketone.it/event/tedua-palasport-2027-inalpi-arena-21719066/"
           }
         ]
+      },
+      {
+        "id": "co-venditti",
+        "t": "Antonello Venditti, Tour 2027",
+        "s": "Tappa torinese del tour del cantautore romano; prevendita su TicketOne dal 9 settembre 2026.",
+        "d": "2026-11-30",
+        "fonti": [
+          {
+            "n": "Inalpi Arena",
+            "url": "https://www.inalpiarena.it/eventi/antonello-venditti-tickets-ae1518386"
+          }
+        ],
+        "link": [],
+        "quando": "ven 9 apr 2027 (orario sul sito)",
+        "dove": "Inalpi Arena, Torino",
+        "costo": "prezzi sul sito"
       },
       {
         "id": "co-nannini",
@@ -1133,12 +1305,6 @@
     ]
   },
   "controlli": [
-    {
-      "at": "2026-11-20T05:08+01:00",
-      "edizione": "mattina",
-      "notizie": 77,
-      "note": "Fonti lette: ANSA, Euronews (en), Al Jazeera (en), Torino Oggi (tramite agente di lettura). ANSA Piemonte, Borsa e The Space solo da risultati di ricerca; Reuters rifiutato dalla ricerca; Regione Piemonte non utile. Italia, economia, eventi, cinema, teatro dall'edizione precedente, concerti copiati (tolti i passati). Nessun riallineamento a origin/main."
-    },
     {
       "at": "2026-11-20T13:02+01:00",
       "edizione": "pomeriggio",
@@ -1252,6 +1418,12 @@
       "edizione": "pomeriggio",
       "notizie": 75,
       "note": "Fonti: ANSA, Al Jazeera (en), Euronews (en), TorinoOggi, TurismoTorino. Non cercati: Reuters/BBC/Guardian, TorinoToday, The Space Cinema; Piemonte con la sola pagina indice ANSA (nessuna novità del giorno). Economia, Piemonte, scienza, tecnologia, cinema, teatro e concerti copiati dalla mattina (non è lunedì), tolti eventi del 28-29 nov. Copia locale riallineata a origin/main (storia divergente)."
+    },
+    {
+      "at": "2026-11-30T05:10+01:00",
+      "edizione": "mattina",
+      "notizie": 87,
+      "note": "Fonti: ANSA, Euronews (en), Al Jazeera (en), Regione Piemonte, TorinOggi, TorinoToday (solo titoli), Turismo Torino, Teatro Stabile, ComingSoon, MYmovies, TicketOne, Inalpi Arena. Non raggiungibili: reuters.com (ricerca rifiutata), thespacecinema.it (lettura bloccata: cinema solo Ideal), torinotoday.it (articoli), calendario Teatro Regio. Concerti: lunedì, lista precedente verificata e integrata (Pezzali 14 mar esaurito, Gazzè, Concato, Venditti), non riletta per intero. Economia, scienza, tecnologia copiate dall'edizione precedente. Copia locale riallineata a origin/main (storia riscritta)."
     }
   ],
   "nota": "Edizione del pomeriggio del 28 novembre 2026."
