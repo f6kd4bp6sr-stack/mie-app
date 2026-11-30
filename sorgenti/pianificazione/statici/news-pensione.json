@@ -1,7 +1,7 @@
 {
  "app": "pianificazione-novita",
  "v": 1,
- "updated": "2026-11-29T01:02:00+01:00",
+ "updated": "2026-11-30T13:14:00+01:00",
  "voci": [
   {
    "id": "n20261118-bozza4anni",
@@ -432,7 +432,7 @@
    "n": "Gazzetta Ufficiale",
    "url": "https://www.gazzettaufficiale.it/",
    "tipo": "ufficiale",
-   "ultimo": "2026-11-29T01:02:00+01:00",
+   "ultimo": "2026-11-30T13:14:00+01:00",
    "esito": "ok"
   },
   {
@@ -488,8 +488,8 @@
    "n": "ISTAT",
    "url": "https://www.istat.it/",
    "tipo": "ufficiale",
-   "ultimo": "2026-11-21T01:03:00+01:00",
-   "esito": "ok"
+   "ultimo": "2026-11-30T13:14:00+01:00",
+   "esito": "ok (pagina del comunicato provvisorio di novembre non leggibile)"
   },
   {
    "n": "Guardia di Finanza",
@@ -502,7 +502,7 @@
    "n": "Difesa – Previmil",
    "url": "https://www.difesa.it/",
    "tipo": "ufficiale",
-   "ultimo": "2026-11-21T01:03:00+01:00",
+   "ultimo": "2026-11-30T13:14:00+01:00",
    "esito": "non raggiungibile"
   },
   {
@@ -809,11 +809,6 @@
  ],
  "controlli": [
   {
-   "at": "2026-11-24T01:02:00+01:00",
-   "notizie": 0,
-   "note": "giro di martedì 24/11: nessuna notizia nuova verificata (ricerche su previdenza dedicata, DPR di recepimento e sindacati GdF: solo articoli già presenti; SINAFI 19/11 e Infodifesa 3/11 riletti, nessun fatto nuovo rispetto alle voci esistenti). DPR di recepimento: nessun riscontro in Gazzetta. Mercati: BTP 10 anni 4,40% la mattina del 23/11 (QuiFinanza, con SoldiOnline/ANSA 4,38% in apertura); altri valori invariati. Tasso 2026 e coefficienti già usciti; F.A.F. 2027 attesa nel 2028. Prodotti invariati. Volontariato: non è lunedì (fatto il 23/11). Cultura digitale: già fatta il 1/11. Scheda: invariata. Non ricontrollate le altre fonti"
-  },
-  {
    "at": "2026-11-25T01:01:00+01:00",
    "notizie": 0,
    "note": "giro di mercoledì 25/11: nessuna notizia nuova verificata (ricerche su previdenza dedicata, DPR di recepimento e sindacati GdF: solo articoli già presenti; Affaritaliani 19/11 e SoldiOnline/ANSA 18/11 riletti, stessa bozza già in n20261118-bozza4anni, GdF non citata). DPR di recepimento: nessun riscontro in Gazzetta. Mercati: BTP 10 anni 4,34% in apertura del 24/11 (QuiFinanza) senza seconda fonte dello stesso giorno: invariato il 4,40% del 23/11; altri valori invariati. Tasso 2026 e coefficienti già usciti; F.A.F. 2027 attesa nel 2028. Prodotti invariati. Volontariato: non è lunedì (fatto il 23/11). Cultura digitale: già fatta il 1/11. Scheda: invariata. Non ricontrollate le altre fonti"
@@ -837,6 +832,11 @@
    "at": "2026-11-29T01:02:00+01:00",
    "notizie": 0,
    "note": "giro di domenica 29/11: nessuna notizia nuova verificata (ricerche su previdenza dedicata, DPR di recepimento, sindacati GdF e BTP: solo articoli già presenti, nessuna data successiva al 28/11). DPR di recepimento: nessun riscontro in Gazzetta. Mercati: nessun nuovo dato verificabile con doppia fonte, valori invariati (BTP 10 anni 4,33% del 26/11; prossimo ISTAT 30/11). Tasso 2026 e coefficienti già usciti; F.A.F. 2027 attesa nel 2028. Prodotti invariati. Volontariato: non è lunedì. Cultura digitale: già fatta il 1/11. Scheda: invariata. Non ricontrollate le altre fonti"
+  },
+  {
+   "at": "2026-11-30T13:14:00+01:00",
+   "notizie": 0,
+   "note": "giro di lunedì 30/11: nessuna notizia nuova verificata (ricerche su DPR di recepimento, previdenza dedicata, sindacati GdF: solo articoli già presenti, ultimo l'emendamento in bozza del 18/11). DPR di recepimento: nessun riscontro in Gazzetta. Mercati: comunicato ISTAT provvisorio di novembre non leggibile, BTP 10 anni del 27/11 solo «sotto il 4,35%» (spread 105,46 Teleborsa) senza valore preciso: valori invariati. Tasso 2026 e coefficienti già usciti; F.A.F. 2027 attesa nel 2028. Prodotti invariati. Volontariato: fatto. Cultura digitale: già fatta il 1/11. Scheda: invariata. Non ricontrollate le altre fonti"
   }
  ],
  "mercati": [
