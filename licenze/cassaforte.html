@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://api.github.com https://gist.githubusercontent.com; worker-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" id="csp-cas" content="default-src 'none'; script-src 'sha256-0FX4Xvmh7KvLlZ66d2kFqxknRlCJZOt8EtbqvXTsO7k=' 'sha256-EQMT3blIEbWBbGJd9wOr+iB8wiszbCkwQ4imsR9vHXM=' 'sha256-WrgACO/3TY4j/+SF1ZiDt1fTnnZKZipqiJbvu1re6dg=' 'sha256-otIW5QS7Asmi0P8EMYTGwkhNp0IaJSV1leyy1F16iuU=' 'sha256-zuDQ4hJRmoM9Iwd6jV6G9GNjWhVAi0auXB4RVvFKXPU='; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" id="csp-cas" content="default-src 'none'; script-src 'sha256-AaeL7EDiQxiv5w+B6O2Ee/rSQehMCkJeUCJb0XMVAGw=' 'sha256-EQMT3blIEbWBbGJd9wOr+iB8wiszbCkwQ4imsR9vHXM=' 'sha256-WrgACO/3TY4j/+SF1ZiDt1fTnnZKZipqiJbvu1re6dg=' 'sha256-otIW5QS7Asmi0P8EMYTGwkhNp0IaJSV1leyy1F16iuU='; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -126,7 +126,7 @@ table.t{border-collapse:collapse;width:100%}table.t td,table.t th{border-bottom:
 </style>
 </head>
 <body>
-<script>/* chiavi neutre dal 24/10/2026: spostamento una volta sola */try{[["v1","v1"],["hist-v1","hist-v1"],["in","in"]].forEach(function(x){var o=atob("cHJvZy12YWxlLQ==")+x[0],n="prog-mm-"+x[1],v=localStorage.getItem(o);if(v!=null){if(localStorage.getItem(n)==null)localStorage.setItem(n,v);if(localStorage.getItem(n)!=null)localStorage.removeItem(o);}});}catch(e){}</script><style id="lockCss">
+<style id="lockCss">
 html.locked body>*:not(#lockScr){visibility:hidden!important}
 #lockScr{position:fixed;inset:0;z-index:2147483000;display:none;place-items:center;background:#f3f4f7;font:16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:#15181d;padding:24px}
 html.locked #lockScr{display:grid}
@@ -153,8 +153,6 @@ html.locked #lockScr{display:grid}
    - nessun server: la chiave pubblica resta su questo dispositivo e la firma si verifica qui;
    - codice di riserva (4–8 cifre) se la passkey non fosse disponibile;
    - si riblocca dopo 5 minuti fuori dall'app. I dati restano dove sono: il blocco protegge l'apertura, non cifra i dati. */
-/* chiavi di Pianificazione con il prefisso dell'app (prima erano «mie-app-…», nome condiviso con il sito): spostate una volta sola */
-(function(){try{[["mie-app-lastSnap","pn-lastSnap"],["mie-app-lastBackup","pn-lastBackup"],["mie-app-copia-cloud","pn-copia-cloud"]].forEach(function(p){var v=localStorage.getItem(p[0]);if(v!=null){if(localStorage.getItem(p[1])==null)localStorage.setItem(p[1],v);localStorage.removeItem(p[0]);}});}catch(e){}})();
 (function(){
   "use strict";
   var KEY="pn-lock", SES="pn-unlocked", IDLE=5*60*1000;
@@ -225,16 +223,16 @@ html.locked #lockScr{display:grid}
 })();
 </script>
 <script>try{var _l=JSON.parse(localStorage.getItem("licenze-marco-v1")||"null"),_d=new Date(),_t=_d.getFullYear()+"-"+String(_d.getMonth()+1).padStart(2,"0")+"-"+String(_d.getDate()).padStart(2,"0");if(_l&&_l.end&&_l.end<_t)document.documentElement.classList.add("lic-arch");}catch(e){}</script><style>.lic-arch .appsw a[data-a=lic]:not(.on){display:none}</style><style id="tema">/* ===== Tema comune di Pianificazione (inserito dal build in ogni pagina, dopo lo stile della pagina) =====
-   Ogni app ha il suo colore: 🏠 Pianificazione blu · 📅 Licenze terracotta · 🧘 Tai Chi verde acqua · 🤝 Metodo ambra · 📊 Progressi rosa.
+   Ogni app ha il suo colore: 🏠 Pianificazione blu · 📅 Licenze terracotta · 🧘 Tai Chi verde acqua · 📊 Progressi rosa.
    Le sezioni dentro Pianificazione hanno i loro colori (pagine/index.html). */
-:root{--app-cas:#5b3fc4;--app-pian:#2563eb;--app-lic:#c0532b;--app-corsi:#4338ca;--app-tc:#0d9488;--app-met:#b86e00;--app-prog:#d63384}
-@media (prefers-color-scheme:dark){:root{--app-cas:#a692ff;--app-pian:#5b8cff;--app-lic:#f08a5d;--app-corsi:#a5b4fc;--app-tc:#2cc5b6;--app-met:#f0a43a;--app-prog:#ff6fae}}
+:root{--app-cas:#5b3fc4;--app-pian:#2563eb;--app-lic:#c0532b;--app-tc:#0d9488;--app-prog:#d63384}
+@media (prefers-color-scheme:dark){:root{--app-cas:#a692ff;--app-pian:#5b8cff;--app-lic:#f08a5d;--app-tc:#2cc5b6;--app-prog:#ff6fae}}
 .appsw{display:flex;justify-content:flex-start;gap:6px;margin:12px auto 4px;padding:0 16px;background:none;border-radius:0;width:auto;max-width:1180px;overflow-x:auto;scrollbar-width:none;box-shadow:none}
 .appsw::-webkit-scrollbar{display:none}
 .appsw a:first-child{margin-left:auto}.appsw a:last-child{margin-right:auto}
 .appsw a{--c:var(--app-pian);display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;font-weight:700;font-size:14.5px;color:var(--c);text-decoration:none;white-space:nowrap;background:transparent;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 35%,transparent)}
 .appsw a.on{background:var(--c);color:#fff;box-shadow:0 2px 8px color-mix(in srgb,var(--c) 35%,transparent)}
-.appsw a[data-a=lic]{--c:var(--app-lic)}.appsw a[data-a=corsi]{--c:var(--app-corsi)}.appsw a[data-a=tc]{--c:var(--app-tc)}.appsw a[data-a=met]{--c:var(--app-met)}.appsw a[data-a=prog]{--c:var(--app-prog)}.appsw a[data-a=cas]{--c:var(--app-cas)}
+.appsw a[data-a=lic]{--c:var(--app-lic)}.appsw a[data-a=tc]{--c:var(--app-tc)}.appsw a[data-a=prog]{--c:var(--app-prog)}.appsw a[data-a=cas]{--c:var(--app-cas)}
 /* Licenze e Progressi: riquadri morbidi con la riga del colore dell'app */
 body[data-app=lic],body[data-app=prog]{background:#f4f5f9}
 body[data-app=lic] .card,body[data-app=prog] .card{border:0;border-radius:18px;box-shadow:inset 0 4px 0 var(--app),0 1px 2px rgba(20,24,32,.05),0 4px 16px rgba(20,24,32,.05)}
@@ -249,7 +247,7 @@ body[data-app=lic]{--app:var(--app-lic)}body[data-app=prog]{--app:var(--app-prog
 @media (prefers-color-scheme:dark){
 a:not([class]),.row>a,.grow>a,p.lbl>a,small>a,li>a{color:#8ab4ff}
 .pill.ok{color:#7ee2a8!important}a.st-tr{color:#6fd3a0!important}button.u-line>b{color:#fb923c!important}
-.btn.pri,label.btn.pri,.primary,.st-c,.tagrec,.sect button.on,.seg button.on,.ymg button.today,.appsw a.on,.chip.free,.chip.fest,.chips .chip.on,.pstats .hi,.pstats .hi span,.ksum .hi,.ksum .hi span{color:#0f1115!important}
+.btn.pri,label.btn.pri,.primary,.st-c,.sect button.on,.seg button.on,.ymg button.today,.appsw a.on,.chips .chip.on,.ksum .hi,.ksum .hi span{color:#0f1115!important}
 }
 .appsw{flex-wrap:wrap}
 </style><script>document.body.setAttribute("data-app","cas")</script><nav class="appsw" aria-label="App"><a data-a="pian" href="./">🏠 Pianificazione</a><a data-a="st" href="index.html#st">🗞️ Stampa di oggi</a><a data-a="lic" href="licenze.html">📅 Licenze</a><a data-a="tc" href="taichi.html">🧘 Tai Chi e Ikigai</a><a data-a="prog" href="progressi.html">📊 Progressi</a><a data-a="cas" class="on" href="cassaforte.html" aria-current="page">🔐 Cassaforte</a></nav><nav class="secsw" aria-label="Sezioni di Pianificazione"><a href="./#oggi">☀️ <span>Oggi</span></a><a href="./#piano">🧭 <span>Piano</span></a><a href="./#cal">📆 <span>Calendario</span></a><a href="./#soldi">💶 <span>Soldi</span></a><a href="./#bene">🧘 <span>Benessere</span></a><a href="./#imp">📚 <span>Imparare</span></a><a href="./#altro">🧰 <span>Altro</span></a></nav>

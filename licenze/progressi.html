@@ -32,9 +32,6 @@ h1{font-size:28px;margin:12px 2px 2px;letter-spacing:-.02em}
 h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:22px 4px 8px;font-weight:700}
 h3{margin:0;font-size:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:12px}
-.appsw{display:flex;justify-content:center;gap:4px;margin:10px auto 0;padding:4px;background:var(--seg);border-radius:999px;width:max-content;max-width:calc(100% - 32px)}
-.appsw a{display:flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;font-weight:700;font-size:15px;color:var(--muted);text-decoration:none;white-space:nowrap}
-.appsw a.on{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
 button,.btn{font:inherit;border:0;border-radius:10px;padding:10px 14px;background:var(--seg);color:var(--ink);cursor:pointer;font-weight:600;display:inline-flex;align-items:center;gap:6px}
 .btn.primary,button.primary{background:var(--accent);color:#fff}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
@@ -116,7 +113,7 @@ details.more>summary{cursor:pointer;font-weight:700;color:var(--accent);margin:1
 </style>
 </head>
 <body>
-<script>/* chiavi neutre dal 24/10/2026: spostamento una volta sola */try{[["v1","v1"],["hist-v1","hist-v1"],["in","in"]].forEach(function(x){var o=atob("cHJvZy12YWxlLQ==")+x[0],n="prog-mm-"+x[1],v=localStorage.getItem(o);if(v!=null){if(localStorage.getItem(n)==null)localStorage.setItem(n,v);if(localStorage.getItem(n)!=null)localStorage.removeItem(o);}});}catch(e){}</script><style id="lockCss">
+<style id="lockCss">
 html.locked body>*:not(#lockScr){visibility:hidden!important}
 #lockScr{position:fixed;inset:0;z-index:2147483000;display:none;place-items:center;background:#f3f4f7;font:16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:#15181d;padding:24px}
 html.locked #lockScr{display:grid}
@@ -143,8 +140,6 @@ html.locked #lockScr{display:grid}
    - nessun server: la chiave pubblica resta su questo dispositivo e la firma si verifica qui;
    - codice di riserva (4–8 cifre) se la passkey non fosse disponibile;
    - si riblocca dopo 5 minuti fuori dall'app. I dati restano dove sono: il blocco protegge l'apertura, non cifra i dati. */
-/* chiavi di Pianificazione con il prefisso dell'app (prima erano «mie-app-…», nome condiviso con il sito): spostate una volta sola */
-(function(){try{[["mie-app-lastSnap","pn-lastSnap"],["mie-app-lastBackup","pn-lastBackup"],["mie-app-copia-cloud","pn-copia-cloud"]].forEach(function(p){var v=localStorage.getItem(p[0]);if(v!=null){if(localStorage.getItem(p[1])==null)localStorage.setItem(p[1],v);localStorage.removeItem(p[0]);}});}catch(e){}})();
 (function(){
   "use strict";
   var KEY="pn-lock", SES="pn-unlocked", IDLE=5*60*1000;
@@ -215,16 +210,16 @@ html.locked #lockScr{display:grid}
 })();
 </script>
 <script>try{var _l=JSON.parse(localStorage.getItem("licenze-marco-v1")||"null"),_d=new Date(),_t=_d.getFullYear()+"-"+String(_d.getMonth()+1).padStart(2,"0")+"-"+String(_d.getDate()).padStart(2,"0");if(_l&&_l.end&&_l.end<_t)document.documentElement.classList.add("lic-arch");}catch(e){}</script><style>.lic-arch .appsw a[data-a=lic]:not(.on){display:none}</style><style id="tema">/* ===== Tema comune di Pianificazione (inserito dal build in ogni pagina, dopo lo stile della pagina) =====
-   Ogni app ha il suo colore: 🏠 Pianificazione blu · 📅 Licenze terracotta · 🧘 Tai Chi verde acqua · 🤝 Metodo ambra · 📊 Progressi rosa.
+   Ogni app ha il suo colore: 🏠 Pianificazione blu · 📅 Licenze terracotta · 🧘 Tai Chi verde acqua · 📊 Progressi rosa.
    Le sezioni dentro Pianificazione hanno i loro colori (pagine/index.html). */
-:root{--app-cas:#5b3fc4;--app-pian:#2563eb;--app-lic:#c0532b;--app-corsi:#4338ca;--app-tc:#0d9488;--app-met:#b86e00;--app-prog:#d63384}
-@media (prefers-color-scheme:dark){:root{--app-cas:#a692ff;--app-pian:#5b8cff;--app-lic:#f08a5d;--app-corsi:#a5b4fc;--app-tc:#2cc5b6;--app-met:#f0a43a;--app-prog:#ff6fae}}
+:root{--app-cas:#5b3fc4;--app-pian:#2563eb;--app-lic:#c0532b;--app-tc:#0d9488;--app-prog:#d63384}
+@media (prefers-color-scheme:dark){:root{--app-cas:#a692ff;--app-pian:#5b8cff;--app-lic:#f08a5d;--app-tc:#2cc5b6;--app-prog:#ff6fae}}
 .appsw{display:flex;justify-content:flex-start;gap:6px;margin:12px auto 4px;padding:0 16px;background:none;border-radius:0;width:auto;max-width:1180px;overflow-x:auto;scrollbar-width:none;box-shadow:none}
 .appsw::-webkit-scrollbar{display:none}
 .appsw a:first-child{margin-left:auto}.appsw a:last-child{margin-right:auto}
 .appsw a{--c:var(--app-pian);display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;font-weight:700;font-size:14.5px;color:var(--c);text-decoration:none;white-space:nowrap;background:transparent;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 35%,transparent)}
 .appsw a.on{background:var(--c);color:#fff;box-shadow:0 2px 8px color-mix(in srgb,var(--c) 35%,transparent)}
-.appsw a[data-a=lic]{--c:var(--app-lic)}.appsw a[data-a=corsi]{--c:var(--app-corsi)}.appsw a[data-a=tc]{--c:var(--app-tc)}.appsw a[data-a=met]{--c:var(--app-met)}.appsw a[data-a=prog]{--c:var(--app-prog)}.appsw a[data-a=cas]{--c:var(--app-cas)}
+.appsw a[data-a=lic]{--c:var(--app-lic)}.appsw a[data-a=tc]{--c:var(--app-tc)}.appsw a[data-a=prog]{--c:var(--app-prog)}.appsw a[data-a=cas]{--c:var(--app-cas)}
 /* Licenze e Progressi: riquadri morbidi con la riga del colore dell'app */
 body[data-app=lic],body[data-app=prog]{background:#f4f5f9}
 body[data-app=lic] .card,body[data-app=prog] .card{border:0;border-radius:18px;box-shadow:inset 0 4px 0 var(--app),0 1px 2px rgba(20,24,32,.05),0 4px 16px rgba(20,24,32,.05)}
@@ -239,7 +234,7 @@ body[data-app=lic]{--app:var(--app-lic)}body[data-app=prog]{--app:var(--app-prog
 @media (prefers-color-scheme:dark){
 a:not([class]),.row>a,.grow>a,p.lbl>a,small>a,li>a{color:#8ab4ff}
 .pill.ok{color:#7ee2a8!important}a.st-tr{color:#6fd3a0!important}button.u-line>b{color:#fb923c!important}
-.btn.pri,label.btn.pri,.primary,.st-c,.tagrec,.sect button.on,.seg button.on,.ymg button.today,.appsw a.on,.chip.free,.chip.fest,.chips .chip.on,.pstats .hi,.pstats .hi span,.ksum .hi,.ksum .hi span{color:#0f1115!important}
+.btn.pri,label.btn.pri,.primary,.st-c,.sect button.on,.seg button.on,.ymg button.today,.appsw a.on,.chips .chip.on,.ksum .hi,.ksum .hi span{color:#0f1115!important}
 }
 .appsw{flex-wrap:wrap}
 </style><script>document.body.setAttribute("data-app","prog")</script><nav class="appsw" aria-label="App"><a data-a="pian" href="./">🏠 Pianificazione</a><a data-a="st" href="index.html#st">🗞️ Stampa di oggi</a><a data-a="lic" href="licenze.html">📅 Licenze</a><a data-a="tc" href="taichi.html">🧘 Tai Chi e Ikigai</a><a data-a="prog" class="on" href="progressi.html" aria-current="page">📊 Progressi</a><a data-a="cas" href="cassaforte.html">🔐 Cassaforte</a></nav><nav class="secsw" aria-label="Sezioni di Pianificazione"><a href="./#oggi">☀️ <span>Oggi</span></a><a href="./#piano">🧭 <span>Piano</span></a><a href="./#cal">📆 <span>Calendario</span></a><a href="./#soldi">💶 <span>Soldi</span></a><a href="./#bene">🧘 <span>Benessere</span></a><a href="./#imp">📚 <span>Imparare</span></a><a href="./#altro">🧰 <span>Altro</span></a></nav>
@@ -1365,7 +1360,7 @@ window.__analyze=analyze; window.__normalize=normalize;
 
 })();
 </script>
-<script>window.APP_VERSION="2b849bdfe0";window.APP_BUILD="2026-11-29T23:44+02:00";</script>
+<script>window.APP_VERSION="4809396eca";window.APP_BUILD="2026-11-30T07:26+02:00";</script>
 <script>
 /* 🔠 Testo più grande (10/11/2026): tre misure, valide in tutte le pagine; scelta in ⚙️ Impostazioni, salvata in «pn-aa» */
 (function(){var Z=[1,1.1,1.2];function ap(){var v=0;try{v=+localStorage.getItem("pn-aa")||0;}catch(e){}document.documentElement.style.zoom=Z[v]||1;return v;}
@@ -1677,41 +1672,6 @@ window.__analyze=analyze; window.__normalize=normalize;
   setInterval(function(){check(false);},30*60*1000);
 })();
 
-/* ===== 📊 Progressi di «Il mio mondo» visti da ogni sezione (3/11/2026): un controllo leggero all'apertura e ogni 30 minuti.
-   Se l'iPad della bimba ha inviato qualcosa di nuovo, o non invia da più di un giorno e mezzo, compare un avviso che porta a Progressi
-   (lì i dati si aprono e si salvano). Non legge né decifra niente: guarda solo la data dell'ultimo invio. ===== */
-(function(){
-  if(/progressi\.html$/.test(location.pathname))return;
-  var KEY="prog-link-v1";
-  function link(){try{return JSON.parse(localStorage.getItem(KEY)||"null");}catch(e){return null;}}
-  function pill(txt,warn){
-    /* 21/11/2026: avviso in basso tolto (basta il «🩺 cose da controllare» in alto in Oggi) */
-    var o=document.getElementById("prog-pill");if(o)o.remove();if(!window.__progPillOn)return;
-    var b=document.getElementById("prog-pill");
-    if(!b){b=document.createElement("a");b.id="prog-pill";b.href="progressi.html";
-      b.style.cssText="position:fixed;right:16px;bottom:72px;z-index:9000;padding:12px 16px;border-radius:16px;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18);max-width:360px";
-      document.body.appendChild(b);}
-    b.style.background=warn?"#fff4e5":"#e8f7ee";b.style.color=warn?"#9a3412":"#14532d";b.style.border="2px solid "+(warn?"#f59e0b":"#22c55e");
-    b.textContent=txt;
-    var x=document.createElement("span");x.textContent=" ✕";x.setAttribute("aria-label","Nascondi per oggi");x.style.cssText="margin-left:8px;opacity:.6";
-    x.onclick=function(e){e.preventDefault();e.stopPropagation();try{localStorage.setItem("pn-prog-pill-off",new Date().toDateString());}catch(_){}b.remove();};b.appendChild(x);
-  }
-  function check(){
-    var L=link();if(!L||!L.gist||navigator.onLine===false)return;
-    try{if(localStorage.getItem("pn-prog-pill-off")===new Date().toDateString())return;}catch(e){}
-    var sent=L.sent?new Date(L.sent).getTime():0,days=sent?(Date.now()-sent)/864e5:null;
-    fetch("https://api.github.com/gists/"+L.gist,{cache:"no-store",headers:{Accept:"application/vnd.github+json"}}).then(function(r){return r.ok?r.json():null;}).then(function(g){
-      var up=g&&g.updated_at?new Date(g.updated_at).getTime():0;
-      if(up&&up>sent+60e3)pill("📊 Nuovi progressi da «Il mio mondo» · apri",false);
-      else if(days!=null&&days>1.5)pill("⚠️ «Il mio mondo» non invia da "+Math.floor(days)+(Math.floor(days)===1?" giorno":" giorni")+" · apri Progressi",true);
-      else if(!g&&days!=null&&days>1.5)pill("⚠️ Progressi: collegamento da controllare · apri",true);
-    }).catch(function(){});
-  }
-  setTimeout(check,2500);
-  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")setTimeout(check,1500);});
-  setInterval(check,30*60*1000);
-})();
-
 /* ===== 🩺 Stato dell'app (3/11/2026, proposta n. 4): un controllo unico di copie, notizie, collegamento e chiave GitHub.
    Se qualcosa non va compare un avviso in basso a sinistra (✕ lo nasconde per la giornata); il dettaglio si apre dalla riga in fondo. ===== */
 (function(){
@@ -1751,25 +1711,12 @@ window.__analyze=analyze; window.__normalize=normalize;
     ov.innerHTML='<div style="background:var(--card,#fff);color:inherit;max-width:560px;width:100%;border-radius:20px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.25);font:inherit"><h2 style="margin:0 0 10px">🩺 Stato dell’app</h2>'+
       R.map(function(r){return '<div style="display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start;padding:8px 0;border-top:1px solid rgba(127,127,127,.2)"><span style="font-size:20px">'+r.ic+'</span><div><b>'+r.t+'</b><div style="font-size:14px;opacity:.8">'+String(r.x).replace(/[<>&]/g,"")+'</div></div><span style="font-size:20px">'+(r.k==="w"?"⚠️":r.k==="i"?"ℹ️":"✅")+'</span></div>';}).join("")+
       '<div style="text-align:right;margin-top:10px"><button type="button" id="pn-h-rt" style="font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer;margin-right:8px">🔁 Prova il ripristino adesso</button><button type="button" id="pn-h-x" style="font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer">Chiudi</button></div></div>';
-    document.body.appendChild(ov);ov.onclick=function(e){if(e.target===ov||e.target.id==="pn-h-x")ov.remove();if(e.target.id==="pn-h-rt"&&window.__restoreTest){e.target.textContent="⏳ Controllo…";window.__restoreTest(true).then(function(){ov.remove();panel();pill();});}};
-  }
-  function pill(){
-    /* 21/11/2026: avviso in basso tolto, resta il pulsante «🩺 cose da controllare» in alto in Oggi */
-    var o0=document.getElementById("pn-health-pill");if(o0)o0.remove();if(!window.__healthPillOn)return;
-    var w=checks().filter(function(r){return r.k==="w";}),b=document.getElementById("pn-health-pill");
-    try{if(S("pn-health-off")===new Date().toDateString()){if(b)b.remove();return;}}catch(e){}
-    if(!w.length){if(b)b.remove();return;}
-    if(!b){b=document.createElement("button");b.type="button";b.id="pn-health-pill";
-      b.style.cssText="position:fixed;left:16px;bottom:72px;z-index:9000;padding:10px 14px;border-radius:16px;font:inherit;font-weight:800;font-size:15px;border:2px solid #f59e0b;background:#fff4e5;color:#9a3412;box-shadow:0 6px 18px rgba(0,0,0,.18);cursor:pointer";
-      document.body.appendChild(b);b.onclick=function(e){if(e.target.dataset.x){try{localStorage.setItem("pn-health-off",new Date().toDateString());}catch(_){}b.remove();return;}panel();};}
-    b.innerHTML="🩺 "+w.length+(w.length===1?" cosa da controllare":" cose da controllare")+' <span data-x="1" aria-label="Nascondi per oggi" style="margin-left:8px;opacity:.6">✕</span>';
+    document.body.appendChild(ov);ov.onclick=function(e){if(e.target===ov||e.target.id==="pn-h-x")ov.remove();if(e.target.id==="pn-h-rt"&&window.__restoreTest){e.target.textContent="⏳ Controllo…";window.__restoreTest(true).then(function(){ov.remove();panel();});}};
   }
   function addBtn(){var m=document.querySelector(".updbar .u-more");if(m&&!m.querySelector(".u-hl")){var x=document.createElement("button");x.type="button";x.className="u-hl";x.textContent="🩺 Stato dell’app";x.onclick=panel;m.insertBefore(x,m.querySelector(".u-bk"));}}
   window.pnHealth=panel;
   window.pnHealthWarn=function(){return checks().filter(function(r){return r.k==="w";}).length;};
-  setTimeout(function(){addBtn();pill();},4000);
-  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")setTimeout(pill,4000);});
-  setInterval(pill,30*60*1000);
+  setTimeout(addBtn,4000);
 })();
 </script>
 </body>

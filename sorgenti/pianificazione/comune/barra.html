@@ -309,41 +309,6 @@
   setInterval(function(){check(false);},30*60*1000);
 })();
 
-/* ===== 📊 Progressi di «Il mio mondo» visti da ogni sezione (3/11/2026): un controllo leggero all'apertura e ogni 30 minuti.
-   Se l'iPad della bimba ha inviato qualcosa di nuovo, o non invia da più di un giorno e mezzo, compare un avviso che porta a Progressi
-   (lì i dati si aprono e si salvano). Non legge né decifra niente: guarda solo la data dell'ultimo invio. ===== */
-(function(){
-  if(/progressi\.html$/.test(location.pathname))return;
-  var KEY="prog-link-v1";
-  function link(){try{return JSON.parse(localStorage.getItem(KEY)||"null");}catch(e){return null;}}
-  function pill(txt,warn){
-    /* 21/11/2026: avviso in basso tolto (basta il «🩺 cose da controllare» in alto in Oggi) */
-    var o=document.getElementById("prog-pill");if(o)o.remove();if(!window.__progPillOn)return;
-    var b=document.getElementById("prog-pill");
-    if(!b){b=document.createElement("a");b.id="prog-pill";b.href="progressi.html";
-      b.style.cssText="position:fixed;right:16px;bottom:72px;z-index:9000;padding:12px 16px;border-radius:16px;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18);max-width:360px";
-      document.body.appendChild(b);}
-    b.style.background=warn?"#fff4e5":"#e8f7ee";b.style.color=warn?"#9a3412":"#14532d";b.style.border="2px solid "+(warn?"#f59e0b":"#22c55e");
-    b.textContent=txt;
-    var x=document.createElement("span");x.textContent=" ✕";x.setAttribute("aria-label","Nascondi per oggi");x.style.cssText="margin-left:8px;opacity:.6";
-    x.onclick=function(e){e.preventDefault();e.stopPropagation();try{localStorage.setItem("pn-prog-pill-off",new Date().toDateString());}catch(_){}b.remove();};b.appendChild(x);
-  }
-  function check(){
-    var L=link();if(!L||!L.gist||navigator.onLine===false)return;
-    try{if(localStorage.getItem("pn-prog-pill-off")===new Date().toDateString())return;}catch(e){}
-    var sent=L.sent?new Date(L.sent).getTime():0,days=sent?(Date.now()-sent)/864e5:null;
-    fetch("https://api.github.com/gists/"+L.gist,{cache:"no-store",headers:{Accept:"application/vnd.github+json"}}).then(function(r){return r.ok?r.json():null;}).then(function(g){
-      var up=g&&g.updated_at?new Date(g.updated_at).getTime():0;
-      if(up&&up>sent+60e3)pill("📊 Nuovi progressi da «Il mio mondo» · apri",false);
-      else if(days!=null&&days>1.5)pill("⚠️ «Il mio mondo» non invia da "+Math.floor(days)+(Math.floor(days)===1?" giorno":" giorni")+" · apri Progressi",true);
-      else if(!g&&days!=null&&days>1.5)pill("⚠️ Progressi: collegamento da controllare · apri",true);
-    }).catch(function(){});
-  }
-  setTimeout(check,2500);
-  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")setTimeout(check,1500);});
-  setInterval(check,30*60*1000);
-})();
-
 /* ===== 🩺 Stato dell'app (3/11/2026, proposta n. 4): un controllo unico di copie, notizie, collegamento e chiave GitHub.
    Se qualcosa non va compare un avviso in basso a sinistra (✕ lo nasconde per la giornata); il dettaglio si apre dalla riga in fondo. ===== */
 (function(){
@@ -383,24 +348,11 @@
     ov.innerHTML='<div style="background:var(--card,#fff);color:inherit;max-width:560px;width:100%;border-radius:20px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.25);font:inherit"><h2 style="margin:0 0 10px">🩺 Stato dell’app</h2>'+
       R.map(function(r){return '<div style="display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start;padding:8px 0;border-top:1px solid rgba(127,127,127,.2)"><span style="font-size:20px">'+r.ic+'</span><div><b>'+r.t+'</b><div style="font-size:14px;opacity:.8">'+String(r.x).replace(/[<>&]/g,"")+'</div></div><span style="font-size:20px">'+(r.k==="w"?"⚠️":r.k==="i"?"ℹ️":"✅")+'</span></div>';}).join("")+
       '<div style="text-align:right;margin-top:10px"><button type="button" id="pn-h-rt" style="font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer;margin-right:8px">🔁 Prova il ripristino adesso</button><button type="button" id="pn-h-x" style="font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer">Chiudi</button></div></div>';
-    document.body.appendChild(ov);ov.onclick=function(e){if(e.target===ov||e.target.id==="pn-h-x")ov.remove();if(e.target.id==="pn-h-rt"&&window.__restoreTest){e.target.textContent="⏳ Controllo…";window.__restoreTest(true).then(function(){ov.remove();panel();pill();});}};
-  }
-  function pill(){
-    /* 21/11/2026: avviso in basso tolto, resta il pulsante «🩺 cose da controllare» in alto in Oggi */
-    var o0=document.getElementById("pn-health-pill");if(o0)o0.remove();if(!window.__healthPillOn)return;
-    var w=checks().filter(function(r){return r.k==="w";}),b=document.getElementById("pn-health-pill");
-    try{if(S("pn-health-off")===new Date().toDateString()){if(b)b.remove();return;}}catch(e){}
-    if(!w.length){if(b)b.remove();return;}
-    if(!b){b=document.createElement("button");b.type="button";b.id="pn-health-pill";
-      b.style.cssText="position:fixed;left:16px;bottom:72px;z-index:9000;padding:10px 14px;border-radius:16px;font:inherit;font-weight:800;font-size:15px;border:2px solid #f59e0b;background:#fff4e5;color:#9a3412;box-shadow:0 6px 18px rgba(0,0,0,.18);cursor:pointer";
-      document.body.appendChild(b);b.onclick=function(e){if(e.target.dataset.x){try{localStorage.setItem("pn-health-off",new Date().toDateString());}catch(_){}b.remove();return;}panel();};}
-    b.innerHTML="🩺 "+w.length+(w.length===1?" cosa da controllare":" cose da controllare")+' <span data-x="1" aria-label="Nascondi per oggi" style="margin-left:8px;opacity:.6">✕</span>';
+    document.body.appendChild(ov);ov.onclick=function(e){if(e.target===ov||e.target.id==="pn-h-x")ov.remove();if(e.target.id==="pn-h-rt"&&window.__restoreTest){e.target.textContent="⏳ Controllo…";window.__restoreTest(true).then(function(){ov.remove();panel();});}};
   }
   function addBtn(){var m=document.querySelector(".updbar .u-more");if(m&&!m.querySelector(".u-hl")){var x=document.createElement("button");x.type="button";x.className="u-hl";x.textContent="🩺 Stato dell’app";x.onclick=panel;m.insertBefore(x,m.querySelector(".u-bk"));}}
   window.pnHealth=panel;
   window.pnHealthWarn=function(){return checks().filter(function(r){return r.k==="w";}).length;};
-  setTimeout(function(){addBtn();pill();},4000);
-  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")setTimeout(pill,4000);});
-  setInterval(pill,30*60*1000);
+  setTimeout(addBtn,4000);
 })();
 </script>

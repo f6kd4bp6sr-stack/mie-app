@@ -5,15 +5,12 @@ L'indirizzo pubblicato resta /mie-app/licenze/ (icona sulla Home e dati salvati 
 import os, shutil, sys, hashlib, re, glob, base64, json
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 OUT = D + 'out/licenze/'
-KEEP_VERSION = '--stessa-versione' in sys.argv
 os.makedirs(OUT, exist_ok=True)
 for _f in os.listdir(OUT): os.remove(OUT + _f)
 barra = open(D + 'comune/barra.html', encoding='utf-8').read()
 blocco = open(D + 'comune/blocco.html', encoding='utf-8').read()
 tema = open(D + 'comune/tema.css', encoding='utf-8').read()
-NAV = [('index.html', '🏠 Pianificazione', 'pian'), ('index.html#st', '🗞️ Stampa di oggi', 'st'), ('licenze.html', '📅 Licenze', 'lic'), ('taichi.html', '🧘 Tai Chi e Ikigai', 'tc'), ('metodo.html', '🤝 Metodo', 'met'), ('progressi.html', '📊 Progressi', 'prog'), ('cassaforte.html', '🔐 Cassaforte', 'cas')]
-# 21/11/2026: «la sezione Metodo per il momento togliamola» → la pagina resta, ma non compare nella barra né nei rimandi
-NAV_NASCOSTE = {'met'}
+NAV = [('index.html', '🏠 Pianificazione', 'pian'), ('index.html#st', '🗞️ Stampa di oggi', 'st'), ('licenze.html', '📅 Licenze', 'lic'), ('taichi.html', '🧘 Tai Chi e Ikigai', 'tc'), ('progressi.html', '📊 Progressi', 'prog'), ('cassaforte.html', '🔐 Cassaforte', 'cas')]
 # 21/11/2026: nelle pagine Licenze, Tai Chi e Progressi compare anche la riga delle sezioni di Pianificazione (link a index.html#sezione)
 import re as _re
 _sect = _re.findall(r'\["(\w+)","([^"]+)","([^"]+)","--\w+"\]', _re.search(r'const SECT=\[(.*?)\];', open(D + 'pagine/index.html', encoding='utf-8').read()).group(1))
@@ -27,10 +24,9 @@ for p in sorted(glob.glob(D + 'pagine/*.html')):
     name = os.path.basename(p)
     app = [a for f, t, a in NAV if f == name][0]
     nav = (LIC_ARCH + '<style id="tema">' + tema + '</style><script>document.body.setAttribute("data-app","%s")</script>' % app +
-           '<nav class="appsw" aria-label="App">' + ''.join('<a data-a="%s"%s href="%s"%s>%s</a>' % (a, ' class="on"' if f == name else '', './' if f == 'index.html' else f, ' aria-current="page"' if f == name else '', t) for f, t, a in NAV if a not in NAV_NASCOSTE or f == name) + '</nav>' + ('' if name == 'index.html' else SECNAV))
+           '<nav class="appsw" aria-label="App">' + ''.join('<a data-a="%s"%s href="%s"%s>%s</a>' % (a, ' class="on"' if f == name else '', './' if f == 'index.html' else f, ' aria-current="page"' if f == name else '', t) for f, t, a in NAV) + '</nav>' + ('' if name == 'index.html' else SECNAV))
     assert s.count('<!--@NAV-->') == 1, name
-    MIG = '<script>/* chiavi neutre dal 24/10/2026: spostamento una volta sola */try{[["v1","v1"],["hist-v1","hist-v1"],["in","in"]].forEach(function(x){var o=atob("cHJvZy12YWxlLQ==")+x[0],n="prog-mm-"+x[1],v=localStorage.getItem(o);if(v!=null){if(localStorage.getItem(n)==null)localStorage.setItem(n,v);if(localStorage.getItem(n)!=null)localStorage.removeItem(o);}});}catch(e){}</script>'
-    pages[name] = s.replace('<!--@BARRA-->', barra).replace('<!--@NAV-->', MIG + blocco + nav)
+    pages[name] = s.replace('<!--@BARRA-->', barra).replace('<!--@NAV-->', blocco + nav)
     # sicurezza della pagina: niente risorse o invii verso altri siti (solo GitHub per le copie e i progressi), niente indicizzazione
     _csp = ('<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\' \'unsafe-inline\'; style-src \'self\' \'unsafe-inline\'; '
             'img-src \'self\' data: blob:; font-src \'self\' data:; media-src \'self\' data: blob:; connect-src \'self\' https://api.github.com https://gist.githubusercontent.com; '
@@ -40,7 +36,7 @@ for p in sorted(glob.glob(D + 'pagine/*.html')):
     pages[name] = pages[name].replace('<meta charset="utf-8">', '<meta charset="utf-8">' + _csp, 1)
 # dati delle Licenze (festivi, valori iniziali, rientro provvisorio): un'unica fonte, la pagina Licenze
 _lic = pages['licenze.html']
-_dati = '\n'.join(re.search(r'const %s=.*?;(?=\s*(?:const|let|function|/\*|\n))' % n, _lic, re.S).group(0) for n in ('HOL', 'DEF', 'PROV_START'))
+_dati = '\n'.join(re.search(r'const %s=.*?;(?=\s*(?:const|let|function|/\*|\n))' % n, _lic, re.S).group(0) for n in ('HOL', 'DEF'))
 _cena = re.search(r'const VCENA=\{.*?\]\]\};', pages['index.html'], re.S).group(0)
 pages['progressi.html'] = pages['progressi.html'].replace('/*@VCENA*/', _cena)
 # «Il mio mondo» in Oggi: stesso decompressore della sezione Progressi (invii v3 compressi)
@@ -81,22 +77,19 @@ for f in os.listdir(D + 'statici'):
 for f, s in LAZY_FILES.items():
     open(OUT + f, 'w', encoding='utf-8').write(s)
 # versione: impronta di tutte le pagine (stessa in tutte, letta da version.json)
-if KEEP_VERSION:
-    ver = open(D + 'statici/version.json').read().split('"')[3]
-else:
-    h = hashlib.md5()
-    for k in sorted(pages): h.update(re.sub(r'window\.APP_VERSION="[^"]*";window\.APP_BUILD="[^"]*";', '', pages[k]).encode())
-    for f in sorted(os.listdir(D + 'statici')):
-        if f not in ('version.json', 'sw.js', 'news-pensione.json', 'scheda-pensione.cifrata.json', 'occasioni-torino.json', 'cultura-novita.json', 'stampa-oggi.json'): h.update(open(D + 'statici/' + f, 'rb').read())  # le novità cambiano ogni giorno senza cambiare versione
-    for f in sorted(LAZY_FILES): h.update(LAZY_FILES[f].encode())
-    ver = h.hexdigest()[:10]
-    import datetime
-    built = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).strftime('%Y-%m-%dT%H:%M+02:00')
-    for k in pages: pages[k] = re.sub(r'window\.APP_VERSION="[^"]*";window\.APP_BUILD="[^"]*";', 'window.APP_VERSION="%s";window.APP_BUILD="%s";' % (ver, built), pages[k])
-    open(OUT + 'version.json', 'w').write('{"v": "%s"}' % ver)
-    sw = open(D + 'statici/sw.js').read()
-    sw = re.sub(r'Versione [0-9a-f]+', 'Versione ' + ver, sw); sw = re.sub(r"const CACHE = 'licenze-[0-9a-f]+'", "const CACHE = 'licenze-%s'" % ver, sw)
-    open(OUT + 'sw.js', 'w').write(sw)
+h = hashlib.md5()
+for k in sorted(pages): h.update(re.sub(r'window\.APP_VERSION="[^"]*";window\.APP_BUILD="[^"]*";', '', pages[k]).encode())
+for f in sorted(os.listdir(D + 'statici')):
+    if f not in ('version.json', 'sw.js', 'news-pensione.json', 'scheda-pensione.cifrata.json', 'occasioni-torino.json', 'cultura-novita.json', 'stampa-oggi.json'): h.update(open(D + 'statici/' + f, 'rb').read())  # le novità cambiano ogni giorno senza cambiare versione
+for f in sorted(LAZY_FILES): h.update(LAZY_FILES[f].encode())
+ver = h.hexdigest()[:10]
+import datetime
+built = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).strftime('%Y-%m-%dT%H:%M+02:00')
+for k in pages: pages[k] = re.sub(r'window\.APP_VERSION="[^"]*";window\.APP_BUILD="[^"]*";', 'window.APP_VERSION="%s";window.APP_BUILD="%s";' % (ver, built), pages[k])
+open(OUT + 'version.json', 'w').write('{"v": "%s"}' % ver)
+sw = open(D + 'statici/sw.js').read()
+sw = re.sub(r'Versione [0-9a-f]+', 'Versione ' + ver, sw); sw = re.sub(r"const CACHE = 'licenze-[0-9a-f]+'", "const CACHE = 'licenze-%s'" % ver, sw)
+open(OUT + 'sw.js', 'w').write(sw)
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'tools'))
 from guardia import guarda  # impronte con chiave segreta: tools/guardia.py

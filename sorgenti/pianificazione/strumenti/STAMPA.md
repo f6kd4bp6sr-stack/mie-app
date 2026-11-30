@@ -9,7 +9,7 @@ L'app «Pianificazione», sezione 🗞️ Stampa di oggi, mostra le notizie prin
 - **mattina**: il giro delle 6. Le notizie della notte e quelle che segneranno la giornata.
 - **pomeriggio** (dal 7/11/2026, scelta del proprietario: il giro delle 22 non serve): il giro delle 13. Le notizie della mattinata e quelle che si stanno sviluppando nella giornata.
 
-Ogni giro **sostituisce** le notizie dell'edizione precedente, e quindi del file intero. In `controlli` resta traccia degli ultimi giri.
+Ogni giro **sostituisce** le notizie dell'edizione precedente, e quindi del file intero. In `controlli` resta solo la riga dell'ultimo giro (nessuno storico).
 
 ## Dove cercare
 Usa la regola «prima cerca, poi leggi»: fai una WebSearch limitata al sito (allowed_domains) e poi un WebFetch solo sugli URL che la ricerca ha restituito. Se un sito blocca la lettura, passa al successivo e annotalo nella nota del controllo.
@@ -102,7 +102,7 @@ Lascia fuori:
  "sezioni": {"italia": […], "mondo": […], "estero": […], "economia": […], "torino": […], "piemonte": […], "eventi": […], "spettacoli": […], "concerti": […], "cultura": […], "scienza": […], "tecnologia": […]},
  "controlli": [{"at": "…", "edizione": "mattina", "notizie": 18, "note": "fonti lette, siti non raggiungibili"}]}
 ```
-In `controlli` tieni le ultime 20 righe. Gli `id` sono brevi, unici e preceduti dalla sezione (`it-…`, `mo-…`, `es-…`, `ec-…`, `to-…`, `pi-…`, `ev-…`, `spe-…`, `co-…`, `cu-…`, `sp-…`). Le proposte di «eventi», «spettacoli» e «concerti» hanno in più `quando`, `dove` e, se vuoi, `costo`; `d` è la data di pubblicazione della pagina (o di oggi)..
+In `controlli` tieni **solo l'ultima riga**, quella di questo giro: sostituisci la riga precedente, non aggiungerla in fondo. Gli `id` sono brevi, unici e preceduti dalla sezione (`it-…`, `mo-…`, `es-…`, `ec-…`, `to-…`, `pi-…`, `ev-…`, `spe-…`, `co-…`, `cu-…`, `sp-…`). Le proposte di «eventi», «spettacoli» e «concerti» hanno in più `quando`, `dove` e, se vuoi, `costo`; `d` è la data di pubblicazione della pagina (o di oggi)..
 
 ## Pubblicazione
 1. `git pull`.

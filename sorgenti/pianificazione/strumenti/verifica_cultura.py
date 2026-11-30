@@ -187,6 +187,8 @@ def controlla_novita(path):
             err.append(w + ': contiene una parola da non pubblicare')
     if not isinstance(d.get('controlli'), list) or not d['controlli']:
         err.append('«controlli» mancante')
+    elif len(d['controlli']) > 1:
+        err.append('«controlli»: tieni solo l\'ultima riga')
     return err
 
 

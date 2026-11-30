@@ -42,7 +42,7 @@ function vCd(){if(!cdPronto())return lazyAtt();const c=CD(),due=cdDue().length,t
   if(cdV==="perc")o+=cdSel?cdSchedaV(cdScheda(cdSel)):cdPercorso();else if(cdV==="let")o+=cdLetture();else if(cdV==="rip")o+=cdRipasso();else o+=cdNovita();
   return o;}
 
-/* 8/11/2026: schede, letture e novità sono riquadri che si aprono e chiudono, su due colonne (come l'Ikigai nel Metodo);
+/* 8/11/2026: schede, letture e novità sono riquadri che si aprono e chiudono, su due colonne (come l'Ikigai nel Tai Chi);
    chiusi all'inizio, lo stato resta su questo iPad (pn-fold, chiavi «cd|s:…», «cd|l:…», «cd|n:…»). Disegni in sezioni/cultura_img.js (caricato con i dati). */
 let CD_IMG={},CD_INTRO="";const cdScr={},CD_LV=["","🌱","🌿","🌳"];
 const cdW=(k,h3,body,cls,at)=>`<details class="card k-cd fold cd-w${cls?" "+cls:""}" data-k="${k}" data-fk="cd|${k}"${at||""}${foldSt["cd|"+k]===true?" open":""}><summary><h3>${h3}</h3></summary><div class="cd-wb" data-k2="${k}">${body}</div></details>`;

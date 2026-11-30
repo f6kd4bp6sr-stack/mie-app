@@ -104,10 +104,12 @@ function diaTappeV(){const t=today(),c=diaCess(),T=diaTappe(),L=DIA.lettera,apre
   const leggibile=L.sig&&apre&&t>=apre;
   o+=`<div class="card k-dia nofold"><h3>✉️ Lettera a me del giorno dopo</h3>`;
   if(!L.sig)o+=`<p class="lbl" style="margin-top:0">${esc(DIA_D.lettera)} Quando la sigilli, resta chiusa fino al giorno dopo l'ultimo giorno di servizio${apre?` (<b>${fmt(apre,{day:"numeric",month:"long",year:"numeric"})}</b>)`:""}.</p><textarea id="diaLet" rows="8">${esc(L.t||"")}</textarea><div class="dia-bar"><button class="btn" id="diaLetSave">Salva la bozza</button><button class="btn pri" id="diaLetSig"${(L.t||"").trim()?"":" disabled"}>🔒 Sigilla</button></div>`;
-  /* 24/11/2026 (M5): la lettera sigillata sta cifrata nella 🔐 Cassaforte; qui resta solo la data */
-  else if(L.inCassa)o+=`<p class="dia-sealed">🔐 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})} e custodita nella Cassaforte, cifrata. ${apre?(leggibile?"Si può aprire da oggi.":`Si apre ${diaFmtL(apre)}.`):"Si apre il giorno dopo l'ultimo giorno di servizio."}</p><a class="btn sm${leggibile?" pri":""}" href="cassaforte.html#lettera">🔐 ${leggibile?"Apri la lettera nella Cassaforte":"Vai alla Cassaforte"}</a>`;
-  else if(leggibile)o+=`<p class="lbl" style="margin-top:0">Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}.</p><div class="dia-letter">${esc(L.t).replace(/\n/g,"<br>")}</div>`;
-  else o+=`<p class="dia-sealed">🔒 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}. ${apre?`Si apre ${diaFmtL(apre)}.`:"Si apre il giorno dopo l'ultimo giorno di servizio."}</p><div class="dia-bar"><button class="btn sm pri" id="diaLetCf">🔐 Custodiscila nella Cassaforte</button><button class="btn sm" id="diaLetUn">Riaprila per cambiarla</button></div>`;
+  /* la lettera sigillata sta cifrata nella 🔐 Cassaforte; qui resta solo la data. Il testo lascia il Diario solo quando la Cassaforte conferma (diaLetSync). */
+  else{const att=!L.inCassa&&diaLetAttesa(),goCf=`<a class="btn sm pri" href="cassaforte.html#lettera">🔐 Vai alla Cassaforte</a>`,
+    avv=`<p class="dia-sealed">⏳ In attesa: apri la Cassaforte per custodirla. Finché non l'hai fatto, il testo resta qui nel Diario.</p>`;
+  if(L.inCassa)o+=`<p class="dia-sealed">🔐 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})} e custodita nella Cassaforte, cifrata. ${apre?(leggibile?"Si può aprire da oggi.":`Si apre ${diaFmtL(apre)}.`):"Si apre il giorno dopo l'ultimo giorno di servizio."}</p><a class="btn sm${leggibile?" pri":""}" href="cassaforte.html#lettera">🔐 ${leggibile?"Apri la lettera nella Cassaforte":"Vai alla Cassaforte"}</a>`;
+  else if(leggibile)o+=`<p class="lbl" style="margin-top:0">Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}.</p><div class="dia-letter">${esc(L.t).replace(/\n/g,"<br>")}</div>${att?avv+`<div class="dia-bar">${goCf}</div>`:""}`;
+  else o+=`<p class="dia-sealed">🔒 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}. ${apre?`Si apre ${diaFmtL(apre)}.`:"Si apre il giorno dopo l'ultimo giorno di servizio."}</p>${att?avv:""}<div class="dia-bar">${att?goCf:`<button class="btn sm pri" id="diaLetCf">🔐 Custodiscila nella Cassaforte</button>`}<button class="btn sm" id="diaLetUn">Riaprila per cambiarla</button></div>`;}
   return o+`</div>`;}
 
 /* 🔁 Rileggi: note dei giorni e risposte settimanali insieme, dalla più recente; il filtro «📝 Giorni» mostra solo le note, un tema solo le risposte di quel tema */
@@ -164,17 +166,25 @@ function bindDia(){const R=()=>{diaFlush();render();},q=s=>document.querySelecto
   if($("diaLet"))$("diaLet").oninput=()=>{const b=$("diaLetSig");if(b)b.disabled=!$("diaLet").value.trim();};
   if($("diaLetSig"))$("diaLetSig").onclick=()=>{const v=$("diaLet").value;if(!v.trim())return;if(!confirm("Sigillare la lettera? Resterà chiusa fino al giorno dopo l'ultimo giorno di servizio."))return;DIA.lettera.t=v;DIA.lettera.sig=new Date().toISOString();diaSave("✉️ Lettera sigillata");diaLetCassa();R();};
   if($("diaLetCf"))$("diaLetCf").onclick=()=>diaLetCassa();
-  if($("diaLetUn"))$("diaLetUn").onclick=()=>{if(!confirm("Riaprire la lettera? Vedrai di nuovo il testo per cambiarla."))return;DIA.lettera.sig=null;diaSave();R();};
+  if($("diaLetUn"))$("diaLetUn").onclick=()=>{if(!confirm("Riaprire la lettera? Vedrai di nuovo il testo per cambiarla."))return;DIA.lettera.sig=null;try{localStorage.removeItem("cf-in-lettera");}catch(e){}diaSave();R();};
   if(DIA.lettera.sig&&diaV==="tappe"&&document.querySelector(".dia-letter")&&!DIA.lettera.open){DIA.lettera.open=new Date().toISOString();diaSave();}
   /* data */
   if($("diaCessOk"))$("diaCessOk").onclick=()=>{DIA.cess=$("diaCess").value||"";diaSave(DIA.cess?"Data salvata":"Torna la data di Pensione o Licenze");R();};
 }
 /* dal riquadro di oggi: apri una parte precisa del diario (le parti tolte portano al Giorno) */
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-dgo]");if(!b)return;diaV=DIA_V.some(([k])=>k===b.dataset.dgo)?b.dataset.dgo:"giorno";diaDay=null;diaFlush();go("dia");});
-/* 24/11/2026 (M5): la lettera sigillata passa nella 🔐 Cassaforte. Il testo va per un attimo in "cf-in-lettera":
-   la Cassaforte, aperta con Face ID, lo cifra, lo rilegge e solo allora lo cancella. Nel Diario resta solo la data. */
+/* La lettera sigillata passa nella 🔐 Cassaforte. Il testo va in "cf-in-lettera" e RESTA anche nel Diario: la Cassaforte, aperta con Face ID,
+   lo cifra, lo rilegge, cancella "cf-in-lettera" e scrive "cf-lettera" = {sig,apre,inCassa:true}. Solo allora (diaLetSync) il Diario svuota il testo. */
+function diaLetAttesa(){try{const o=JSON.parse(localStorage.getItem("cf-in-lettera")||"null");return !!(o&&o.t&&o.sig&&o.sig===DIA.lettera.sig);}catch(e){return false;}}
 function diaLetCassa(){const L=DIA.lettera,c=diaCess();if(!L.sig||!(L.t||"").trim())return;
-  if(!confirm("Custodire la lettera nella 🔐 Cassaforte? Sarà cifrata e si aprirà con Face ID dal giorno dopo l'ultimo giorno di servizio. Nel Diario resterà solo la data."))return;
+  if(!c){alert("Per custodire la lettera serve la data dell'ultimo giorno di servizio: scrivila qui sopra nel Diario (o in Pensione/Licenze), poi riprova.");return;}
+  if(!confirm("Custodire la lettera nella 🔐 Cassaforte? Sarà cifrata e si aprirà con Face ID dal giorno dopo l'ultimo giorno di servizio. Il testo resta nel Diario finché la Cassaforte non l'ha custodita; poi nel Diario resterà solo la data."))return;
   try{localStorage.setItem("cf-in-lettera",JSON.stringify({t:L.t,sig:L.sig,apre:c?add(c,1):""}));}catch(e){toast("⚠️ Non riuscito");return;}
-  DIA.lettera={t:"",sig:L.sig,open:null,inCassa:true};diaSave();
   location.href="cassaforte.html#lettera";}
+/* conferma dalla Cassaforte: cf-lettera.sig uguale alla lettera del Diario e inCassa → svuota il testo e segna inCassa */
+function diaLetSync(){let c=null;try{c=JSON.parse(localStorage.getItem("cf-lettera")||"null");}catch(e){}
+  const L=DIA.lettera;if(!c||!c.inCassa||!L.sig||c.sig!==L.sig||L.inCassa)return false;
+  DIA.lettera={t:"",sig:L.sig,open:null,inCassa:true};diaSave();return true;}
+diaLetSync();
+window.addEventListener("pageshow",()=>{if(diaLetSync()&&cur==="dia")softRender();});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&diaLetSync()&&cur==="dia")softRender();});

@@ -1,6 +1,6 @@
-"""Controllo della scheda 🌸 Ikigai di Metodo (sezioni/metodo_dati.json → ikigai; illustrazioni IKI_IMG in pagine/metodo.html).
+"""Controllo della scheda 🌸 Ikigai del Tai Chi (sezioni/metodo_dati.json → ikigai; illustrazioni IKI_IMG in sezioni/ikigai_tc.js).
 Parte da solo a ogni build: con un errore il build si ferma.
-Uso a mano: python3 strumenti/verifica_ikigai.py sezioni/metodo_dati.json pagine/metodo.html"""
+Uso a mano: python3 strumenti/verifica_ikigai.py sezioni/metodo_dati.json sezioni/ikigai_tc.js"""
 import json, re, sys
 
 parole = lambda s: len(str(s).split())
@@ -51,7 +51,7 @@ def controlla(path, html=None):
 
 
 if __name__ == '__main__':
-    a = sys.argv[1:] or ['sezioni/metodo_dati.json', 'pagine/metodo.html']
+    a = sys.argv[1:] or ['sezioni/metodo_dati.json', 'sezioni/ikigai_tc.js']
     err = controlla(a[0], a[1] if len(a) > 1 else None)
     print('❌ da sistemare:\n- ' + '\n- '.join(err) if err else '✅ tutto a posto')
     sys.exit(1 if err else 0)

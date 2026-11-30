@@ -69,6 +69,6 @@ for x in o.get('fonti', []):
     if x.get('ultimo') and len(x['ultimo']) > 10 and _futura(x['ultimo']): err('fonte con ora futura: ' + x['n'])
 for c in o.get('controlli', [])[-1:]:
     if _futura(str(c.get('at', ''))): err('controlli: ora futura ' + str(c.get('at')))
-if len(o.get('controlli', [])) > 60: err('controlli: tieni solo gli ultimi 60')
+if len(o.get('controlli', [])) > 6: err('controlli: tieni solo gli ultimi 6')
 if len(sys.argv) > 2 and open(sys.argv[2], encoding='utf-8').read() != raw: err('le due copie sono diverse')
 print('✅ novità ok:', len(V), 'notizie,', len(o.get('attesa', [])), 'parametri in attesa,', len(o.get('mercati', [])), 'tassi di mercato,', len(P), 'prodotti')

@@ -46,7 +46,7 @@ Prima le fonti ufficiali (sono quelle che contano), poi i sindacati (spesso arri
 6. Aggiorna `updated` (ora italiana, ISO) anche quando non ci sono notizie nuove. **L'ora non si stima mai a mente**: prendila con il comando `TZ=Europe/Rome date +%Y-%m-%dT%H:%M:00%:z` e usa quel valore identico per `updated`, per `ultimo` delle fonti e per `at` del registro (il giro parte di notte: le ore sono 00–02, non 12–14; dall'11 al 14/11/2026 era stato scritto 13:30 per errore). Il controllo automatico rifiuta le ore nel futuro. Anche il messaggio del commit usa la stessa ora.
 7. **Fonti** (`fonti`): a ogni giro controlla almeno tutte le fonti ufficiali e i sindacati GdF, poi a rotazione gli altri; per ognuna aggiorna `ultimo` (ora del controllo) ed `esito` ("ok", oppure "non raggiungibile" / "spostata" con il nuovo indirizzo). Puoi aggiungere una fonte nuova autorevole (ufficiale, sindacato, testata di settore) con `n`, `url` https, `tipo` (ufficiale, sindacato GdF, sindacato polizia, sindacato militari, testata). Non togliere le fonti ufficiali.
 8. **Dati** (`attesa` e notizie già presenti): a ogni giro ricontrolla i parametri in attesa alla fonte ufficiale (Gazzetta per il DPR, ISTAT per il tasso 2026, decreto per i coefficienti 2027-2028, F.A.F. per la quota) e correggi le notizie già pubblicate se una fonte ha cambiato date o numeri (scrivilo nella sintesi: «aggiornato il …»).
-9. **Registro** (`controlli`): aggiungi in fondo `{"at": ora, "notizie": quante nuove, "note": "…"}`; tieni gli ultimi 60.
+9. **Registro** (`controlli`): aggiungi in fondo `{"at": ora, "notizie": quante nuove, "note": "…"}`; tieni solo gli ultimi 6.
 10. **Prima cerca, poi leggi** (il giro è senza nessuno che possa approvare): WebFetch apre senza chiedere solo gli indirizzi già usciti da una WebSearch nella stessa sessione. Quindi per ogni fonte fai prima una WebSearch limitata a quel sito (`allowed_domains`, per esempio `["gazzettaufficiale.it"]`, con parole come «comparto sicurezza difesa», «previdenza», «ottobre 2026») e poi WebFetch solo sugli URL che la ricerca ha restituito (home o pagine interne). Non scrivere a mano URL che non sono comparsi in una ricerca. Se una lettura viene rifiutata, rifai la ricerca sul sito e usa un URL trovato; se il sito risponde con errore o blocca l'accesso, segnalo come «non raggiungibile» e passa oltre.
 
 ## 📊 Tassi di mercato (`mercati`, per la sezione 🌱 Investimenti)
@@ -79,12 +79,12 @@ A ogni giro: aggiorna i tassi dei depositi in elenco e segnali scaduti con `chiu
 4. Se hai cambiato qualcosa: `python3 sorgenti/pianificazione/strumenti/scheda_cifrata.py chiudi $T/s.json licenze/scheda-pensione.cifrata.json sorgenti/pianificazione/statici/scheda-pensione.cifrata.json --nota "che cosa è cambiato, in una riga" --fonte URL`, poi `... verifica licenze/scheda-pensione.cifrata.json sorgenti/pianificazione/statici/scheda-pensione.cifrata.json` deve dire ✅. Annota nel registro (`controlli[].note`) «scheda rev. N: …» senza numeri personali.
 5. `rm -rf $T` sempre, anche in caso di errore. La scheda in chiaro non va mai nel repository.
 
-## 🤲 Volontariato a Torino (`occasioni-torino.json`, sezione 🤝 Metodo) — una volta a settimana
+## 🤲 Volontariato a Torino (`occasioni-torino.json`, sezione 🌸 Ikigai nel Tai Chi) — una volta a settimana
 Solo al **primo giro del lunedì** (quello delle 13; se salta, al primo giro utile della settimana: guarda la data dell'ultimo `controlli[].at`). Il file è **pubblico**: solo informazioni generali, mai dati personali, niente consigli.
 1. **Ricontrolla ogni voce** sulla sua pagina (`url`), con la regola 10 (prima cerca sul sito, poi leggi): `cosa`, `impegno`, `requisiti`, `primo` (telefoni, email, indirizzi, modalità). Se qualcosa è cambiato correggilo; aggiorna `ctrl` alla data del controllo. Se la pagina è sparita o il servizio è chiuso, togli la voce e scrivilo in `controlli[].note`.
 2. **Cerca opportunità nuove** con molto contatto con le persone (accoglienza, compagnia ad anziani, biblioteche, scuole e doposcuola, eventi, raccolte alimentari): fonti ufficiali come comune.torino.it, volontariatotorino.it (bacheca), bct.comune.torino.it, siti delle associazioni. Una voce stabile va in `voci` (massimo 20; campi `id`, `n`, `tipo`, `contatto` "alto" o "medio", `cosa`, `impegno`, `requisiti`, `primo`, `ab` tra aprire/viva/vivo/calore, `fonte`, `url` https esatto, `ctrl`); un'occasione con una data (una giornata di raccolta, un evento che cerca volontari) va in `annunci` (massimo 15; `id`, `n`, `cosa`, `primo`, `scade` AAAA-MM-GG, `fonte`, `url`). Togli gli annunci scaduti.
 3. **Escludi** gruppi e associazioni di militari, finanzieri, forze armate o d'arma, e le attività fuori dall'area di Torino.
-4. Aggiorna `updated` e aggiungi in fondo a `controlli` `{"at": ora, "note": "…"}` (ultimi 30).
+4. Aggiorna `updated` e aggiungi in fondo a `controlli` `{"at": ora, "note": "…"}` e tieni **solo l'ultima riga** (serve a sapere quando è stato fatto l'ultimo giro).
 5. Scrivi lo stesso file in `licenze/occasioni-torino.json` e `sorgenti/pianificazione/statici/occasioni-torino.json`; `python3 sorgenti/pianificazione/strumenti/verifica_occasioni.py licenze/occasioni-torino.json sorgenti/pianificazione/statici/occasioni-torino.json` deve dire ✅. Entrano nello stesso commit delle novità.
 
 ## 🤖 Cultura digitale (`cultura-novita.json`, sezione 🤖 Cultura digitale): una volta al mese
@@ -104,7 +104,7 @@ Il file è **pubblico**: dentro vanno solo informazioni generali verificate, sen
    - Niente doppioni.
    - Al massimo 24 voci: togli le più vecchie.
    - Correggi le voci superate scrivendo «aggiornato il …» nella sintesi.
-3. Aggiorna `updated` e aggiungi in fondo a `controlli` la riga `{"at": ora, "note": "…"}`. Tieni le ultime 24 righe.
+3. Aggiorna `updated` e aggiungi in fondo a `controlli` la riga `{"at": ora, "note": "…"}`. Tieni **solo l'ultima riga** (serve a sapere se il giro del mese è già stato fatto).
 4. Scrivi lo stesso file in `licenze/cultura-novita.json` e in `sorgenti/pianificazione/statici/cultura-novita.json`.
 5. `python3 sorgenti/pianificazione/strumenti/verifica_cultura.py --novita licenze/cultura-novita.json sorgenti/pianificazione/statici/cultura-novita.json` deve rispondere ✅.
 6. Al primo giro del mese il commit comprende anche questi due file.

@@ -25,8 +25,6 @@ html.locked #lockScr{display:grid}
    - nessun server: la chiave pubblica resta su questo dispositivo e la firma si verifica qui;
    - codice di riserva (4–8 cifre) se la passkey non fosse disponibile;
    - si riblocca dopo 5 minuti fuori dall'app. I dati restano dove sono: il blocco protegge l'apertura, non cifra i dati. */
-/* chiavi di Pianificazione con il prefisso dell'app (prima erano «mie-app-…», nome condiviso con il sito): spostate una volta sola */
-(function(){try{[["mie-app-lastSnap","pn-lastSnap"],["mie-app-lastBackup","pn-lastBackup"],["mie-app-copia-cloud","pn-copia-cloud"]].forEach(function(p){var v=localStorage.getItem(p[0]);if(v!=null){if(localStorage.getItem(p[1])==null)localStorage.setItem(p[1],v);localStorage.removeItem(p[0]);}});}catch(e){}})();
 (function(){
   "use strict";
   var KEY="pn-lock", SES="pn-unlocked", IDLE=5*60*1000;

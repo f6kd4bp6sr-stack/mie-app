@@ -7,13 +7,13 @@ pian/
 ├── build.py        costruisce out/licenze/ (barra comune, menu in alto, dati Licenze condivisi, versione)
 ├── deploy.sh       pubblica solo la cartella /licenze/ del sito
 ├── pagine/
-│   ├── index.html     🏠 Pianificazione: 📆 Calendario (pagina iniziale: Giorno/Settimana/Mese/Anno/Scadenze, con famiglia
-│   │                  e benessere), ⚙️ Impostazioni (blocco, Calendario dell'iPad, copie)
+│   ├── index.html     🏠 Pianificazione: menu ☀️ Oggi · 🧭 Piano · 📆 Calendario · 💶 Soldi · 🧘 Benessere · 📚 Imparare · 🧰 Altro
+│   │                  (Calendario: Giorno/Settimana/Mese/Anno/Scadenze, con famiglia e benessere; Impostazioni: blocco, Calendario dell'iPad, copie)
 │   ├── licenze.html   📅 Licenze (prima era index.html)
-│   ├── taichi.html    🧘 Tai Chi
-│   ├── metodo.html    🤝 Metodo: Oggi (3 carte da girare), Lo sapevi?, Frasi di scorta, Volontariato; finestre apri/chiudi (`pn-v1` → `met`)
+│   ├── taichi.html    🧘 Tai Chi, con 🌸 Ikigai (dati e codice da sezioni/ikigai_tc.js e metodo_dati.json)
+│   ├── cassaforte.html 🔐 Cassaforte (documenti cifrati; lettera sigillata del Diario)
 │   └── progressi.html 📊 Progressi di «Il mio mondo»
-├── comune/blocco.html blocco con Face ID (passkey WebAuthn) inserito in testa a ogni pagina; sposta le vecchie chiavi mie-app-… in pn-…
+├── comune/blocco.html blocco con Face ID (passkey WebAuthn) inserito in testa a ogni pagina
 ├── comune/tema.css   tema comune: colore di ogni app nel menu in alto, riquadri morbidi di Licenze e Progressi
 ├── sezioni/calendario.js 📆 Calendario: viste Giorno/Settimana/Mese/Anno; un giorno si modifica da qui e la modifica
 │                     va nella sezione di origine (Licenze `licenze-…-v1` + database `stato`, Scadenze, Conti,
@@ -21,10 +21,10 @@ pian/
 │                     attività fisse della famiglia (ogni 1 o 2 settimane, fino a, pause)
 ├── sezioni/pensione.js 🎖️ Pensione (`pn-v1` → `pens`): adempimenti (nel Calendario e nel file .ics), leve, cifre stimate/reali,
 │                     incassi, 💶 cassa da oggi a due anni dopo la decorrenza (`pens.mov` entrate e uscite una tantum o ricorrenti, anche nel Calendario e nel file .ics; `pens.cassa`: `ini` partenza, `saldi` saldo vero di fine mese, `punti` saldi veri a una data, `spunte`, `sposta`), documenti (`pf-…`); si carica dal file privato «scheda pensione»
-├── strumenti/         NOVITA.md (istruzioni dell'agente della notte (1:01), anche volontariato del lunedì), verifica_novita.py (controllo delle novità), verifica_metodo.py (contenuti del Metodo, a ogni build), verifica_occasioni.py,
+├── strumenti/         NOVITA.md (istruzioni dell'agente della notte (1:01), anche volontariato del lunedì), verifica_novita.py (controllo delle novità), verifica_ikigai.py (capitoli dell'Ikigai, a ogni build), verifica_occasioni.py,
 │                     scheda_cifrata.py (apre, chiude e verifica la scheda cifrata; chiave solo in SCHEDA_CHIAVE)
-├── statici/occasioni-torino.json  volontariato a Torino per il Metodo (pubblico; lo ricontrolla l'attività il lunedì; strumenti/verifica_occasioni.py)
-├── statici/news-pensione.json  novità pubbliche su contratto e pensione GdF (aggiornate ogni notte alle 1:01 con fonti e registro dei controlli; non cambiano la versione)
+├── statici/occasioni-torino.json  volontariato a Torino per l'Ikigai nel Tai Chi (pubblico; lo ricontrolla l'attività il lunedì; strumenti/verifica_occasioni.py)
+├── statici/news-pensione.json  novità pubbliche su contratto e pensione GdF (aggiornate ogni notte alle 1:01 con fonti e un breve registro degli ultimi 6 controlli; non cambiano la versione)
 ├── statici/scheda-pensione.cifrata.json  scheda pensione CIFRATA (AES-256-GCM, chiave casuale mai nel repository): l'iPad la scarica,
 │                     la apre con la chiave `pn-scheda-chiave` e la unisce da sola (spunte, note, importi reali restano); non cambia la versione
 ├── sezioni/diario.js 📓 Diario del passaggio (`pn-diario-v1`, fuori da `pn-v1`: dal 7/11/2026 parti 📝 Giorno, ⏳ Tappe e lettera, 🔁 Rileggi; note dei giorni in `giorni["AAAA-MM-GG"]`; restano nei dati, senza interfaccia, `sett` (risposte settimanali, si rileggono), `idee`, `prove`, `insieme`); domande in `sezioni/diario_domande.json` (autore + revisore); solo nella copia automatica cifrata, mai nella copia su file
@@ -35,13 +35,13 @@ pian/
 ├── sezioni/tempo.js 🎟️ Tempo libero (7/11/2026; `pn-v1` → `tl.voci`): liste libri, film e serie, teatro e concerti, musica e podcast, cose da fare (voglio → in corso → fatto, stelle, «che cosa mi resta»); data → Scadenze (id `tl-…`), costo → prova nella Cassa (uscita `tl-…`); «In programma a Torino» e ➕ Voglio andarci dalle sezioni spettacoli/concerti/eventi della Stampa; spunti nelle Prove del Diario; catalogo BCT https://bct.comperio.it/
 ├── sezioni/investimenti.js 🌱 Investimenti (`pn-v1` → `inv`: prof, ris, som, deb, sim, ipo): legge Cassa e scheda della Pensione,
 │                     tassi da `news-pensione.json` → `mercati` (aggiornati dall’attività) o scritti a mano
-├── sezioni/metodo_dati.json  🤝 Metodo: 4 abilità con motto, 30 schede (curiosità + scienza con fonti), oltre 100 missioni (nome in codice, bonus, livello, situazione), 12 gruppi di frasi di scorta; inserito nella pagina dal build
+├── sezioni/metodo_dati.json  contiene solo la chiave `ikigai` (capitoli della scheda 🌸 Ikigai); inserito nel Tai Chi dal build
+├── sezioni/ikigai_tc.js  🌸 Ikigai nel Tai Chi: codice, illustrazioni (IKI_IMG), volontariato a Torino
 ├── sezioni/pratiche.js solo il visore dei file usato dalla Pensione (l'interfaccia di 🗂️ Pratiche è stata tolta il 7/11/2026; i dati `pn-v1` → `prat` e i file `pf-…` restano nelle copie)
 │                     file allegati nel database `licenze-…`, chiavi `pf-…` (non vanno nella copia su iCloud)
-├── docs/             ricerca sui formati di esportazione delle banche
 ├── comune/barra.html  riga in fondo a ogni pagina (si apre al tocco): aggiornamenti, copie giornaliere, copia su File/iCloud, copia automatica
 ├── tools/sorgenti_pubbliche.py  copia queste sorgenti in /sorgenti/pianificazione/ del repository (con controllo dei dati personali)
-└── statici/           icone, manifest, service worker, jsQR, mondo-sync.js (usato da «Il mio mondo»), guida
+└── statici/           icone, manifest, service worker, jsQR, mondo-sync.js (usato da «Il mio mondo»)
 ```
 Segnaposto nelle pagine: `<!--@NAV-->` (menu), `<!--@BARRA-->` (barra comune), `/*@LICENZE_DATI*/` (festivi e valori iniziali presi dalla pagina Licenze), `/*@CONTI*/` (sezioni/calendario.js + pratiche.js + pensione.js e le altre sezioni), `/*@VCENA*/` in progressi (domande per la cena, prese da index.html).
 

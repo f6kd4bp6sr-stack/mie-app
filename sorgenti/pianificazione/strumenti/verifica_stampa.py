@@ -81,6 +81,8 @@ def controlla(o):
         E.append('estero: ogni notizia deve avere almeno una fonte estera (campo «l» diverso da «it»)')
     if not isinstance(o.get('controlli'), list) or not o['controlli']:
         E.append('«controlli» mancante')
+    elif len(o['controlli']) > 1:
+        E.append('«controlli»: tieni solo l\'ultima riga')
     if guarda(json.dumps(o, ensure_ascii=False), REGOLE, obbligatoria=False):
         E.append('contiene un dato da non pubblicare')
     return E

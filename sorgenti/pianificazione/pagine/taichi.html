@@ -51,7 +51,7 @@ p{margin:0}
 .stack-lg{display:flex;flex-direction:column;gap:28px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px}
-/* 🌸 Ikigai (21/11/2026): stile preso dal Metodo, valido solo dentro #ikiBox */
+/* 🌸 Ikigai (21/11/2026): stile dell'Ikigai, valido solo dentro #ikiBox */
 #ikiBox{--seg:var(--accent-soft);--m:var(--accent);--card:var(--surface);font-size:1rem}
 
 #ikiBox .tools{display:flex;gap:8px;justify-content:flex-end;margin:-4px 0 10px}
@@ -288,9 +288,7 @@ input[type=range]{padding:0;border:0;min-height:32px;accent-color:var(--accent);
   h1{font-size:1.65rem}
 }
 
-.appsw{display:flex;justify-content:center;gap:4px;margin:10px auto 0;padding:4px;background:var(--accent-soft);border-radius:999px;width:max-content;max-width:calc(100% - 32px);font-family:var(--f-display)}
-.appsw a{display:flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;font-weight:700;font-size:15px;color:var(--muted);text-decoration:none;white-space:nowrap}
-.appsw a.on{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.appsw{font-family:var(--f-display)}
 body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
 main{padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right))}
 @media (min-width:900px){ main{max-width:860px} nav.tabs .in{max-width:860px} }
@@ -430,7 +428,7 @@ main p{max-width:75ch}
     </div>
   </section>
 
-  <!-- 🌸 IKIGAI (21/11/2026: dalla pagina Metodo, ora qui) -->
+  <!-- 🌸 IKIGAI (21/11/2026) -->
   <section data-tab="ikigai">
     <div class="stack-lg"><div class="stack" style="gap:8px"><div class="eyebrow">Ikigai</div><h1>La ragione delle giornate</h1><p class="muted">Il Tai Chi si prende cura del corpo; l'Ikigai delle giornate: il mio schema, il Naikan della settimana, i capitoli e il volontariato a Torino.</p></div>
     <div id="ikiBox"></div></div>
@@ -546,7 +544,7 @@ main p{max-width:75ch}
 
       <div class="card stack">
         <h2>Copia di sicurezza</h2>
-        <p class="muted" style="font-size:.93rem">I progressi restano su questo dispositivo, in due copie. Una volta alla settimana salva una copia su File o iCloud Drive: contiene sia il Tai Chi sia le licenze, e si ripristina dalla sezione Licenze → Variazioni → «Ripristina copia».</p>
+        <p class="muted" style="font-size:.93rem">I progressi restano su questo dispositivo, in due copie. Una volta alla settimana salva una copia su File o iCloud Drive: contiene sia il Tai Chi sia le licenze, e si ripristina da Licenze → Situazione → 💾 Salvataggio e copie.</p>
         <div id="bkRow"><button class="btn secondary" type="button" id="bkSave">Salva copia su File / iCloud</button></div>
         <p class="muted" id="bkInfo" style="font-size:.88rem"></p>
       </div>

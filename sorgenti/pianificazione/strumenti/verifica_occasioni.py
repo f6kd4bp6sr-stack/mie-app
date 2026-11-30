@@ -1,4 +1,4 @@
-"""Controllo del file pubblico occasioni-torino.json (🤝 Metodo → 🤲 Volontariato).
+"""Controllo del file pubblico occasioni-torino.json (🌸 Ikigai nel Tai Chi → 🤲 Volontariato).
 Lo usa l'attività programmata prima di pubblicare: python3 verifica_occasioni.py FILE [FILE2]
 (con due file controlla anche che siano identici). Deve dire ✅."""
 import json, re, sys, datetime
@@ -41,6 +41,8 @@ def controlla(path):
             if not a.get(k): err.append('%s: manca %s' % (w, k))
         if not str(a.get('url', '')).startswith('https://'): err.append(w + ': url deve essere https')
     if isinstance(A, list) and len(A) > 15: err.append('troppi annunci (massimo 15)')
+    if not isinstance(o.get('controlli'), list) or not o['controlli']: err.append('«controlli» mancante')
+    elif len(o['controlli']) > 1: err.append('«controlli»: tieni solo l\'ultima riga')
     t = json.dumps(o, ensure_ascii=False)
     m = VIETATE.search(t)
     if m: err.append('gruppi esclusi dalla sezione: «%s»' % m.group(0))

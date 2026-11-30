@@ -19,7 +19,7 @@ r, l = '/home/claude/mie-app/licenze/stampa-oggi.json', '/home/claude/pian/stati
 if os.path.exists(r):
     up = lambda f: json.load(open(f, encoding='utf-8')).get('updated', '')
     if not os.path.exists(l) or up(r) > up(l): shutil.copy(r, l); print('stampa di oggi: presa la versione pubblicata')
-# il volontariato del Metodo lo ricontrolla l'attività una volta a settimana: vince l'aggiornamento più recente
+# il volontariato (Ikigai nel Tai Chi) lo ricontrolla l'attività una volta a settimana: vince l'aggiornamento più recente
 r, l = '/home/claude/mie-app/licenze/occasioni-torino.json', '/home/claude/pian/statici/occasioni-torino.json'
 if os.path.exists(r):
     up = lambda f: json.load(open(f, encoding='utf-8')).get('updated', '')

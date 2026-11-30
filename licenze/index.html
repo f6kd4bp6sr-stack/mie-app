@@ -16,7 +16,7 @@
 /* Colori per sezione: ogni sezione ha il suo (riquadri, schede, chip del calendario) */
 :root{--chp:#a8740a;--bg:#f4f5f9;--card:#ffffff;--ink:#16191f;--muted:#687180;--line:#e6e8ee;--seg:#eceef3;--shadow:0 1px 2px rgba(20,24,32,.05),0 4px 16px rgba(20,24,32,.05);
   --cal:#2563eb;--cal-bg:#e8f0fe;--scad:#d6342c;--scad-bg:#fdeceb;--prat:#e8770e;--prat-bg:#fff0e0;--fam:#7c3aed;--fam-bg:#f1eafe;--ben:#0d9488;--ben-bg:#ddf4f1;
-  --piano:#0e7490;--piano-bg:#dff3f7;--lic:#c0532b;--lic-bg:#fbe8df;--mondo:#d63384;--mondo-bg:#fde7f1;--ipad:#4b5b73;--ipad-bg:#ebeff5;--set:#64748b;--set-bg:#eef1f5;--pens:#a8740a;--pens-bg:#fbf1d9;--inv:#15803d;--inv-bg:#dcf2e3;--met:#b86e00;--met-bg:#fff1dc;--dia:#8e4f9e;--dia-bg:#f6eaf8;--cd:#0e7490;--cd-bg:#e0f2f7;--st:#334155;--st-bg:#e9edf3;--auto:#0e7490;--auto-bg:#e0f2f7;--condo:#92400e;--condo-bg:#fdf1d8;--corsi:#4338ca;--corsi-bg:#e8e9fb;--tl:#be185d;--tl-bg:#fce7f3;
+  --piano:#0e7490;--piano-bg:#dff3f7;--lic:#c0532b;--lic-bg:#fbe8df;--mondo:#d63384;--mondo-bg:#fde7f1;--ipad:#4b5b73;--ipad-bg:#ebeff5;--set:#64748b;--set-bg:#eef1f5;--pens:#a8740a;--pens-bg:#fbf1d9;--inv:#15803d;--inv-bg:#dcf2e3;--dia:#8e4f9e;--dia-bg:#f6eaf8;--cd:#0e7490;--cd-bg:#e0f2f7;--st:#334155;--st-bg:#e9edf3;--auto:#0e7490;--auto-bg:#e0f2f7;--condo:#92400e;--condo-bg:#fdf1d8;--corsi:#4338ca;--corsi-bg:#e8e9fb;--tl:#be185d;--tl-bg:#fce7f3;
   --accent:var(--cal);--ok:#2e7d5b;--ok-bg:#e1f3e9;--warn:var(--scad);--warn-bg:var(--scad-bg);--soon:#b7791f;--soon-bg:#fdf1dc;--lp:var(--lic);--lp-bg:var(--lic-bg);--euro:#1f5fae;--euro-bg:#e3edf9}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -31,7 +31,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.42 -apple-system
 .sect button.on{background:var(--c);color:#fff}
 .sect button .n{font-size:12px;font-weight:800;background:var(--scad);color:#fff;border-radius:999px;padding:1px 7px}
 .sect button.on .n{background:#fff;color:var(--scad)}
-.sect .gear{margin-left:auto;padding:10px 12px}@media (max-width:560px){.sect button:not(.on) .lb{display:none}.sect button{padding:9px 10px}}.sect .gear .ic{font-size:20px}
+@media (max-width:560px){.sect button:not(.on) .lb{display:none}.sect button{padding:9px 10px}}
 main{min-width:0;--c:var(--cal)}main[data-sec=prat]{--c:var(--prat)}main[data-sec=set]{--c:var(--set)}main[data-sec=pens]{--c:var(--pens)}main[data-sec=conti]{--c:var(--euro)}main[data-sec=dia]{--c:var(--dia)}main[data-sec=cd]{--c:var(--cd)}main[data-sec=st]{--c:var(--st)}
 h1{font-size:28px;margin:4px 0 2px;letter-spacing:-.01em}
 /* 🖼️ disegno della sezione sotto il titolo (3/11/2026) */
@@ -66,23 +66,22 @@ main[data-sec=pens]>.card .big,main[data-sec=inv]>.card .big,main[data-sec=dia]>
 .pn-top>.card{margin:0;max-height:none}
 @media (max-width:900px){.pn-top{grid-template-columns:1fr}}
 /* ☀️ Oggi: riepilogo compatto, 4 colonne su iPad orizzontale (5 su schermi più larghi), riquadri bassi che scorrono dentro */
-main[data-sec=oggi] .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:start}
-@media (min-width:1500px){main[data-sec=oggi] .grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media (max-width:900px){main[data-sec=oggi] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-main[data-sec=oggi] .grid>.card{padding:10px 12px;font-size:14px;max-height:250px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+main[data-sec=oggi] .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+@media (min-width:1500px){main[data-sec=oggi] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+main[data-sec=oggi] .grid>.card{padding:10px 12px;font-size:14px}
 main[data-sec=oggi] .grid>.card h3{font-size:15px;margin:0 0 6px;position:sticky;top:-10px;background:inherit;z-index:1;padding:2px 0}
 main[data-sec=oggi] .grid>.card .big{font-size:26px}
 main[data-sec=oggi] .grid>.card .row{padding:4px 0;gap:6px}
-main[data-sec=oggi] .grid>.card small,main[data-sec=oggi] .grid>.card .lbl{font-size:12px}
+main[data-sec=oggi] .grid>.card small,main[data-sec=oggi] .grid>.card .lbl{font-size:13px}
 .card{background:var(--card);border-radius:18px;padding:14px 16px;margin-bottom:14px;box-shadow:var(--shadow)}
 .card[class*=" k-"]{box-shadow:inset 0 4px 0 var(--c),var(--shadow);padding-top:16px}
-.k-cal{--c:var(--cal)}.k-dia{--c:var(--dia)}.k-cd{--c:var(--cd)}.k-st{--c:var(--st)}.k-tl{--c:var(--tl)}.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start;margin:0 0 12px}.cols2>.card{margin:0}.tl-cols3{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:760px){.cols2,.tl-cols3{grid-template-columns:1fr}}main[data-sec=tl] .seg button.on{background:var(--tl)}.tl-add{display:flex;gap:6px;margin:0 0 6px}.tl-add input{flex:1;min-width:0}.tl-row small.tl-resta{font-style:italic}.tl-stars{display:flex;gap:2px}.tl-stars button{border:0;background:none;font-size:24px;line-height:1;color:var(--line,#cbd5e1);cursor:pointer;padding:2px}.tl-stars button.on{color:#f59e0b}.tl-ed{border:2px solid var(--tl)}.og-pills{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 14px}.og-p{font:inherit;font-weight:600;border:1px solid var(--line,#d0d5dd);background:var(--card,#fff);color:inherit;border-radius:999px;padding:6px 14px;text-decoration:none;cursor:pointer}.og-w{border-color:#f59e0b;background:#fff4e5;color:#9a3412}.k-auto{--c:var(--auto)}.k-condo{--c:var(--condo)}.cn-anni{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.k-condo .chip,.cn-anni .chip{font:inherit;font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.k-condo .chip.on,.cn-anni .chip.on{background:var(--condo-bg);border-color:var(--condo)}.cn-tw{overflow-x:auto;margin:6px 0}.cn-t{width:100%;border-collapse:collapse;font-size:14px}.cn-t th{text-align:left;font-size:13px;opacity:.75;padding:6px 8px 6px 0;border-bottom:1.5px solid var(--line);vertical-align:bottom}.cn-t td{padding:7px 8px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}.cn-t .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.cn-t .cn-tot td{font-weight:800;border-bottom:0}.cn-dim{font-size:13px;opacity:.72;font-weight:400}.cn-h4{margin:14px 0 4px;font-size:15px}.cn-ck{font:inherit;font-size:22px;background:none;border:0;padding:4px;min-width:44px;min-height:44px;cursor:pointer}.cn-i{white-space:nowrap;font-variant-numeric:tabular-nums}.cn-late b:first-child,.cn-warn{color:#b91c1c}.cn-ok{opacity:.7}.cn-bar{height:12px;border-radius:999px;background:var(--seg);overflow:hidden;display:flex;margin:6px 0 10px}.cn-bar i{display:block;height:100%;background:var(--condo);border-radius:999px 0 0 999px}.cn-bar u{display:block;height:100%;background:#7c3aed}.cn-b2{min-width:160px;margin:0}.cn-k1,.cn-k2{display:inline-block;width:14px;height:10px;border-radius:3px;background:var(--condo);vertical-align:middle}.cn-k2{background:#7c3aed}.cn-g{margin:0 0 8px}.cn-gl{display:flex;justify-content:space-between;gap:10px;font-size:14px}.cn-kpi{grid-template-columns:repeat(3,minmax(0,1fr));margin:8px 0}.cn-in{margin:0;gap:18px}.cn-add{align-items:center}.cn-add select{font:inherit;padding:6px 8px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}@media (max-width:700px){.cn-kpi{grid-template-columns:1fr}}.k-corsi{--c:var(--corsi)}.co-fr{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}.og-p.on{background:var(--corsi);border-color:var(--corsi);color:var(--card,#fff)}.co-ck{font-size:14px;display:flex;gap:5px;align-items:center}.co-c{border-top:1px solid var(--line,#e3e6ea);padding:8px 0}
+.k-cal{--c:var(--cal)}.k-dia{--c:var(--dia)}.k-cd{--c:var(--cd)}.k-st{--c:var(--st)}.k-tl{--c:var(--tl)}.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start;margin:0 0 12px}.cols2>.card{margin:0}@media(max-width:760px){.cols2,.tl-cols3{grid-template-columns:1fr}}main[data-sec=tl] .seg button.on{background:var(--tl)}.tl-add{display:flex;gap:6px;margin:0 0 6px}.tl-add input{flex:1;min-width:0}.tl-row small.tl-resta{font-style:italic}.tl-stars{display:flex;gap:2px}.tl-stars button{border:0;background:none;font-size:24px;line-height:1;color:var(--line,#cbd5e1);cursor:pointer;padding:2px}.tl-stars button.on{color:#f59e0b}.tl-ed{border:2px solid var(--tl)}.og-pills{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 14px}.og-p{font:inherit;font-weight:600;border:1px solid var(--line,#d0d5dd);background:var(--card,#fff);color:inherit;border-radius:999px;padding:6px 14px;text-decoration:none;cursor:pointer}.og-w{border-color:#f59e0b;background:#fff4e5;color:#9a3412}.k-auto{--c:var(--auto)}.k-condo{--c:var(--condo)}.cn-anni{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.k-condo .chip,.cn-anni .chip{font:inherit;font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.k-condo .chip.on,.cn-anni .chip.on{background:var(--condo-bg);border-color:var(--condo)}.cn-tw{overflow-x:auto;margin:6px 0}.cn-t{width:100%;border-collapse:collapse;font-size:14px}.cn-t th{text-align:left;font-size:13px;opacity:.75;padding:6px 8px 6px 0;border-bottom:1.5px solid var(--line);vertical-align:bottom}.cn-t td{padding:7px 8px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}.cn-t .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.cn-t .cn-tot td{font-weight:800;border-bottom:0}.cn-dim{font-size:13px;opacity:.72;font-weight:400}.cn-h4{margin:14px 0 4px;font-size:15px}.cn-ck{font:inherit;font-size:22px;background:none;border:0;padding:4px;min-width:44px;min-height:44px;cursor:pointer}.cn-i{white-space:nowrap;font-variant-numeric:tabular-nums}.cn-late b:first-child,.cn-warn{color:#b91c1c}.cn-ok{opacity:.7}.cn-bar{height:12px;border-radius:999px;background:var(--seg);overflow:hidden;display:flex;margin:6px 0 10px}.cn-bar i{display:block;height:100%;background:var(--condo);border-radius:999px 0 0 999px}.cn-bar u{display:block;height:100%;background:#7c3aed}.cn-b2{min-width:160px;margin:0}.cn-k1,.cn-k2{display:inline-block;width:14px;height:10px;border-radius:3px;background:var(--condo);vertical-align:middle}.cn-k2{background:#7c3aed}.cn-g{margin:0 0 8px}.cn-gl{display:flex;justify-content:space-between;gap:10px;font-size:14px}.cn-kpi{grid-template-columns:repeat(3,minmax(0,1fr));margin:8px 0}.cn-in{margin:0;gap:18px}.cn-add{align-items:center}.cn-add select{font:inherit;padding:6px 8px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}@media (max-width:700px){.cn-kpi{grid-template-columns:1fr}}.k-corsi{--c:var(--corsi)}.co-fr{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}.og-p.on{background:var(--corsi);border-color:var(--corsi);color:var(--card,#fff)}.co-ck{font-size:14px;display:flex;gap:5px;align-items:center}.co-c{border-top:1px solid var(--line,#e3e6ea);padding:8px 0}
 .cols4.co-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols4.co-cols>.card{max-height:none}
 .og-q{margin:10px 0 12px}.og-q input{width:100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:14px;border:1px solid var(--line,#e3e6ea);background:var(--card);color:var(--ink)}.og-r{width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line,#e3e6ea);font:inherit;color:inherit;text-decoration:none;cursor:pointer}.og-rc .og-r:first-of-type{border-top:0}
-.co-pq{margin:6px 0;font-size:14px}.co-mie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;align-items:start}.co-mie .co-c:nth-child(-n+2){border-top:0}@media (max-width:700px){.co-mie{grid-template-columns:1fr}.co-mie .co-c:nth-child(2){border-top:1px solid var(--line)}}.co-pg{margin:6px 0;font-size:14px}.co-pg ul{margin:4px 0 0;padding-left:20px}.co-arch .co-al .row{gap:8px;align-items:center}.co-arch small{display:block;opacity:.75}.co-c:first-of-type{border-top:0}.co-c p{margin:4px 0;font-size:13.5px}.co-e{font-size:12.5px;opacity:.75}.co-t{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.co-t span{font-size:13px;background:var(--corsi-bg);border-radius:8px;padding:1px 7px}.co-b{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}.co-b .btn.on{outline:2px solid var(--corsi)}.co-da,.co-in,.co-ok{background:linear-gradient(90deg,var(--corsi-bg),transparent);border-radius:8px;padding-left:6px}
+.co-pq{margin:6px 0;font-size:14px}.co-mie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;align-items:start}.co-mie .co-c:nth-child(-n+2){border-top:0}@media (max-width:700px){.co-mie{grid-template-columns:1fr}.co-mie .co-c:nth-child(2){border-top:1px solid var(--line)}}.co-pg{margin:6px 0;font-size:14px}.co-pg ul{margin:4px 0 0;padding-left:20px}.co-arch .co-al .row{gap:8px;align-items:center}.co-arch small{display:block;opacity:.75}.co-c:first-of-type{border-top:0}.co-c p{margin:4px 0;font-size:13.5px}.co-e{opacity:.75}.co-t{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.co-t span{font-size:13px;background:var(--corsi-bg);border-radius:8px;padding:1px 7px}.co-b{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}.co-b .btn.on{outline:2px solid var(--corsi)}
 .au-big{font-size:20px;margin:4px 0 10px}.au-form{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0}.au-form label{display:grid;gap:4px;font-weight:600;font-size:14px}.au-form .au-w{grid-column:span 2}.au-form input{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--line,#d0d5dd)}
 .au-chk{list-style:none;padding:0;margin:4px 0 10px;display:grid;gap:6px}.au-chk label{display:flex;gap:8px;align-items:flex-start}.au-chk input{margin-top:4px;width:20px;height:20px}
-.au-tab{display:grid;gap:4px;margin:10px 0}.au-row{display:grid;grid-template-columns:2fr 1fr 1.2fr 1.2fr 1fr auto;gap:8px;align-items:center;padding:6px 8px;border-radius:10px;background:var(--auto-bg)}.au-h{background:none;font-weight:700;font-size:13px;opacity:.75}.k-scad{--c:var(--scad)}.k-prat{--c:var(--prat)}.k-fam{--c:var(--fam)}.k-ben{--c:var(--ben)}.k-lic{--c:var(--lic)}.k-mondo{--c:var(--mondo)}.k-ipad{--c:var(--ipad)}.k-set{--c:var(--set)}.k-pens{--c:var(--pens)}.k-inv{--c:var(--inv)}.k-conti{--c:var(--euro)}
+.au-tab{display:grid;gap:4px;margin:10px 0}.au-row{display:grid;grid-template-columns:2fr 1fr 1.2fr 1.2fr 1fr auto;gap:8px;align-items:center;padding:6px 8px;border-radius:10px;background:var(--auto-bg)}.au-h{background:none;font-weight:700;font-size:13px;opacity:.75}.k-scad{--c:var(--scad)}.k-fam{--c:var(--fam)}.k-ben{--c:var(--ben)}.k-lic{--c:var(--lic)}.k-mondo{--c:var(--mondo)}.k-ipad{--c:var(--ipad)}.k-set{--c:var(--set)}.k-pens{--c:var(--pens)}.k-inv{--c:var(--inv)}
 .grid .card{margin-bottom:0}
 .card h3{margin:0 0 8px;font-size:16px;display:flex;align-items:center;gap:8px;color:var(--c)}
 .card:not([class*=" k-"]) h3{color:var(--ink)}
@@ -94,7 +93,7 @@ main[data-sec=oggi] .grid>.card small,main[data-sec=oggi] .grid>.card .lbl{font-
 .row:first-of-type{border-top:0}
 .row .grow{flex:1;min-width:0}
 .row small{display:block;color:var(--muted)}
-.pill{display:inline-block;font-size:12.5px;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--seg);color:var(--ink);white-space:nowrap}
+.pill{display:inline-block;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--seg);color:var(--ink);white-space:nowrap}
 .pill.warn{background:var(--warn-bg);color:var(--warn)}.pill.soon{background:var(--soon-bg);color:var(--soon)}.pill.ok{background:var(--ok-bg);color:var(--ok)}
 .pill.fam{background:var(--fam-bg);color:var(--fam)}.pill.ben{background:var(--ben-bg);color:var(--ben)}.pill.lp{background:var(--lic-bg);color:var(--lic)}.pill.prat{background:var(--prat-bg);color:var(--prat)}.pill.mondo{background:var(--mondo-bg);color:var(--mondo)}.pill.pens{background:var(--pens-bg);color:var(--pens)}
 details.csm{padding:12px 14px}details.csm>summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
@@ -114,12 +113,11 @@ details.csm2{padding:10px 0 10px 4px;border-top:1px solid var(--line)}details.cs
 .pill.inv{background:var(--inv-bg);color:var(--inv)}.iq{padding:10px 0;border-top:1px solid var(--line)}.iq b{display:block;margin-bottom:6px}.iqo{display:flex;flex-wrap:wrap;gap:6px}
 .ibars{display:grid;gap:14px;margin-top:8px}.ib.no{opacity:.55}.ibh{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}.ibh span{font-variant-numeric:tabular-nums}
 .ibt{position:relative;height:12px;margin:6px 0 4px;border-radius:6px;background:var(--seg);overflow:hidden}.ibt i{position:absolute;top:0;bottom:0;border-radius:6px}.ibt .rng{background:var(--inv-bg);box-shadow:inset 0 0 0 1px var(--inv)}.ibt .mid{left:0;background:var(--inv);opacity:.85}
-.ib small{color:var(--muted);font-size:12.5px;display:block}.idt summary{cursor:pointer;color:var(--inv);font-size:13px;margin-top:4px}.idt p{margin:4px 0;font-size:14px}
+.ib small{color:var(--muted);display:block}.idt summary{cursor:pointer;color:var(--inv);font-size:13px;margin-top:4px}.idt p{margin:4px 0;font-size:14px}
 .cs-sub{display:flex;justify-content:space-between;align-items:baseline;margin:12px 0 2px;font-size:14px;color:var(--muted)}
 .chkl{display:flex!important;gap:10px;align-items:center;flex-direction:row!important;grid-column:1/-1;font-weight:500}.chkl input{width:22px!important;height:22px;flex:0 0 22px;margin:0}
 .vtl{position:relative;display:grid;gap:2px;padding-left:6px}.vtl::before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--pens-bg)}.vt{position:relative;display:flex;align-items:flex-start;gap:10px;border:0;background:none;font:inherit;color:var(--ink);text-align:left;padding:6px 0 6px 26px;cursor:pointer;width:100%}.vt i{position:absolute;left:3px;top:11px;width:11px;height:11px;border-radius:50%;background:var(--pens);box-shadow:0 0 0 3px var(--card)}.vt.past{opacity:.55}.vt.oggi i{background:var(--cal)}.vt.oggi b{color:var(--cal)}.vt.oggi small{color:var(--muted);margin-left:8px}.vt .ic{font-size:20px;line-height:1}.vt .tx small{display:block;color:var(--muted)}.vt.sel .tx b{color:var(--pens)}
 .ptab{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.ptab th{font-size:12.5px;color:var(--muted);text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}.ptab td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}.ptab td small{display:block;color:var(--muted);font-size:12px}
-.prow{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;font:inherit;color:var(--ink);padding:10px 0;cursor:pointer}.plist .prow:first-child{border-top:0}.prow .pic{font-size:24px}.prow .grow{flex:1;min-width:0}.prow small{display:block;color:var(--muted)}
 .pview{position:fixed;inset:0;z-index:60;background:rgba(10,12,16,.92);display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}.pvbar{display:flex;align-items:center;gap:8px;padding:10px 14px;color:#fff}.pvbar b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pvbody{flex:1;border:0;background:#fff;width:100%;overflow:auto;display:flex;align-items:flex-start;justify-content:center}.pvbody img{max-width:100%;height:auto}
 .pin{flex:1;min-width:200px;border:1px solid var(--line);border-radius:10px;padding:9px 10px;background:var(--card);color:var(--ink)}
 details.more>summary{cursor:pointer;font-weight:700;color:var(--accent);margin:14px 2px 8px}
@@ -155,7 +153,6 @@ button,input,select,textarea{font:inherit}
 .toast.on{opacity:1}
 .amt{font-variant-numeric:tabular-nums;font-weight:800;white-space:nowrap}
 .amt.e{color:var(--ok)}.amt.u{color:var(--warn)}
-.hidden-amt .amt{filter:blur(6px)}
 .empty{color:var(--muted);padding:6px 0;margin:0}
 .cena{border-top:1px solid var(--line);padding:7px 0}.cena summary{cursor:pointer;font-weight:700}.cena summary small{color:var(--muted);font-weight:600;margin-left:4px}.cena div{margin-top:4px;color:var(--ok);font-weight:700}
 .warnbox{margin-top:8px;padding:9px 12px;border-radius:12px;background:#fff4e8;border:1px solid #f0a35e;font-size:14px;line-height:1.4}
@@ -173,20 +170,20 @@ a.btn{text-decoration:none;display:inline-block}
 .cal-mo{display:grid;gap:14px}
 @media (min-width:1100px){.cal-mo{grid-template-columns:minmax(0,1fr) 350px;align-items:start}.cal-side{position:sticky;top:12px}}
 .mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
-.mh{font-size:12px;font-weight:800;color:var(--muted);text-transform:capitalize;text-align:center;padding:2px 0}
+.mh{font-weight:800;color:var(--muted);text-transform:capitalize;text-align:center;padding:2px 0}
 .mc{display:flex;flex-direction:column;align-items:stretch;gap:2px;min-height:98px;min-width:0;text-align:left;background:var(--card);border:0;box-shadow:var(--shadow);border-radius:12px;padding:5px;font:inherit;color:var(--ink);cursor:pointer;overflow:hidden}
 .mc.out{opacity:.4}.mc.we{background:var(--seg);box-shadow:none}.mc.lic{background:var(--lic-bg)}.mc.today .mn b{background:var(--cal);color:#fff;border-radius:999px;padding:0 7px}.mc.sel{box-shadow:0 0 0 2.5px var(--cal)}
 .mc .mn{display:flex;align-items:baseline;gap:4px;min-width:0}.mc .mn b{font-size:15px}
 .mc .code{font-style:normal;font-size:10.5px;font-weight:800;color:var(--lic)}
-.mc .holn{font-style:normal;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc .holn{font-style:normal;font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cc{display:block;font-size:11.5px;font-weight:700;line-height:1.25;border-radius:6px;padding:1px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--seg);color:var(--ink)}
 .cc.scad{background:var(--soon-bg);color:var(--soon)}.cc.scad.warn{background:var(--scad-bg);color:var(--scad)}.cc.scad.proj{opacity:.7}
 .cc.pay{background:var(--euro-bg);color:var(--euro)}.cc.pay.in{background:var(--ok-bg);color:var(--ok)}
-.cc.fam{background:var(--fam-bg);color:var(--fam)}.cc.met{background:var(--met-bg);color:var(--met)}.cc.prat{background:var(--prat-bg);color:var(--prat)}.cc.ipad{background:var(--ipad-bg);color:var(--ipad)}.cc.lic{background:var(--lic-bg);color:var(--lic)}.cc.pens{background:var(--pens-bg);color:var(--pens)}.cc.more{background:none;color:var(--muted)}
+.cc.fam{background:var(--fam-bg);color:var(--fam)}.cc.prat{background:var(--prat-bg);color:var(--prat)}.cc.ipad{background:var(--ipad-bg);color:var(--ipad)}.cc.lic{background:var(--lic-bg);color:var(--lic)}.cc.pens{background:var(--pens-bg);color:var(--pens)}.cc.more{background:none;color:var(--muted)}
 .mc .mi{margin-top:auto;font-size:13px;line-height:1;min-height:14px}.mc .vs{font-style:normal}
 .cal-leg{margin:8px 2px}.lg{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px}.lg.lic{background:var(--lic-bg);box-shadow:inset 0 0 0 1px var(--lic)}.lg.we{background:var(--seg);box-shadow:inset 0 0 0 1px var(--line)}
 .lgu{display:inline-block;width:12px;border-bottom:3px solid var(--scad)}
-.pill.cc{display:inline-block;font-size:12.5px;min-width:52px;text-align:center}
+.pill.cc{display:inline-block;min-width:52px;text-align:center}
 .dayed h3{flex-wrap:wrap}.lavbox{border-top:1px solid var(--line);padding:8px 0}
 .codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px}
 .codes button{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:7px 8px;text-align:left;font:inherit;color:var(--ink);cursor:pointer}
@@ -203,7 +200,7 @@ a.btn{text-decoration:none;display:inline-block}
 .ymt{border:0;background:none;font:inherit;font-weight:800;color:var(--ink);cursor:pointer;padding:2px 2px 6px;text-align:left;width:100%}.ymt small{color:var(--lic);font-weight:700}
 .ymg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
 .ymg i{font-style:normal;font-size:10px;color:var(--muted);text-align:center}
-.ymg button{position:relative;border:0;border-radius:6px;background:none;font:inherit;font-size:12px;padding:4px 0;color:var(--ink);cursor:pointer}
+.ymg button{position:relative;border:0;border-radius:6px;background:none;font:inherit;font-size:13px;padding:4px 0;color:var(--ink);cursor:pointer}
 .ymg button.we{color:var(--muted);background:var(--seg)}.ymg button.lic{background:var(--lic-bg);color:var(--lic);font-weight:800}.ymg button.today{background:var(--cal);color:#fff;font-weight:800}
 .ymg button.end::after{content:"⭐";position:absolute;top:-6px;right:-4px;font-size:10px}
 .ymg button u{position:absolute;left:25%;right:25%;bottom:1px;border-bottom:2px solid var(--scad)}
@@ -213,11 +210,11 @@ a.btn{text-decoration:none;display:inline-block}
 .mc .md i.scad{background:var(--scad)}.mc .md i.pay{background:var(--euro)}.mc .md i.fam{background:var(--fam)}.mc .md i.ipad{background:var(--ipad)}.mc .md i.lic{background:var(--lic)}.mc .md i.prat{background:var(--prat)}.mc .md i.pens{background:var(--pens)}
 @media (max-width:820px){.seg{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}.seg::-webkit-scrollbar{display:none}.seg button{white-space:nowrap}.cal-head h1{font-size:24px}.week{grid-template-columns:1fr}.day{min-height:auto}.sect button{padding:9px 13px;font-size:15px}}
 @media (max-width:600px){.mc{min-height:62px;padding:3px}.mc .cc{display:none}.mc .md{display:flex}.mc .mi{font-size:11px}.mc .holn{display:none}}
-.saved{font-size:12.5px;color:var(--muted);margin:6px 2px 0}
+.saved{color:var(--muted);margin:6px 2px 0}
 .setl .row{cursor:default}
 @media (prefers-color-scheme:dark){:root{--chp:#b58424;--bg:#0f1115;--card:#1a1d23;--ink:#eef0f4;--muted:#9aa3af;--line:#2b3039;--seg:#242830;--shadow:0 1px 2px rgba(0,0,0,.4);
   --cal:#5b8cff;--cal-bg:#18264a;--scad:#ff6b5f;--scad-bg:#3b1a18;--prat:#ff9a3d;--prat-bg:#3a2612;--fam:#a98bff;--fam-bg:#271f3d;--ben:#2cc5b6;--ben-bg:#12302d;
-  --piano:#5fd0e6;--piano-bg:#123139;--lic:#f08a5d;--lic-bg:#3a2218;--mondo:#ff6fae;--mondo-bg:#3a1a2a;--ipad:#9fb0c8;--ipad-bg:#232a35;--set:#9aa7b8;--set-bg:#232831;--pens:#e3b54a;--pens-bg:#3a2f12;--inv:#4ade80;--inv-bg:#143322;--met:#f0a43a;--met-bg:#3a2a12;--dia:#d39be0;--dia-bg:#33203a;--cd:#4cc3dc;--cd-bg:#11303a;--st:#cbd5e1;--st-bg:#232a35;--auto:#67e8f9;--auto-bg:#16303a;--condo:#fbbf24;--condo-bg:#3a2a10;--corsi:#a5b4fc;--corsi-bg:#23254a;--tl:#f472b6;--tl-bg:#3a1a2a;--ok-bg:#16301f;--soon-bg:#33270f;--euro-bg:#172739}
+  --piano:#5fd0e6;--piano-bg:#123139;--lic:#f08a5d;--lic-bg:#3a2218;--mondo:#ff6fae;--mondo-bg:#3a1a2a;--ipad:#9fb0c8;--ipad-bg:#232a35;--set:#9aa7b8;--set-bg:#232831;--pens:#e3b54a;--pens-bg:#3a2f12;--inv:#4ade80;--inv-bg:#143322;--dia:#d39be0;--dia-bg:#33203a;--cd:#4cc3dc;--cd-bg:#11303a;--st:#cbd5e1;--st-bg:#232a35;--auto:#67e8f9;--auto-bg:#16303a;--condo:#fbbf24;--condo-bg:#3a2a10;--corsi:#a5b4fc;--corsi-bg:#23254a;--tl:#f472b6;--tl-bg:#3a1a2a;--ok-bg:#16301f;--soon-bg:#33270f;--euro-bg:#172739}
   .warnbox{background:#3a2a1c;border-color:#b8743c}}
 /* 📓 Diario del passaggio */
 .dia-fasi{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.dia-fasi .pill{opacity:.55}.dia-fasi .pill.dia-on,.pill.dia-on{opacity:1;background:var(--dia-bg);color:var(--dia)}.dia-fasi .lbl{flex-basis:100%;margin-top:4px}
@@ -243,19 +240,19 @@ a.btn{text-decoration:none;display:inline-block}
 .dia-tq{display:grid;gap:8px;margin-top:8px}.dia-tq label{display:grid;gap:4px}.dia-tq span{font-size:14px;font-weight:600}
 .dia-letter{white-space:normal;background:var(--dia-bg);border-radius:12px;padding:14px;font-size:16px;line-height:1.55}.dia-sealed{font-weight:700;color:var(--dia)}
 .k-dia textarea{width:100%;box-sizing:border-box;font-size:16px;line-height:1.45;display:block}.dia-tappa{align-items:flex-start}.dia-tappa .grow{flex:1 1 100%}.dia-tappa .pill{margin-top:2px}
-.cd-lock{opacity:.7}.cd-ic{font-size:24px;width:32px;text-align:center}.cd-t{margin:6px 0 10px}.cd-sch p{line-height:1.55}
+.cd-lock{opacity:.7}.cd-t{margin:6px 0 10px}.cd-sch p{line-height:1.55}
 .cd-punti{background:var(--cd-bg);border-radius:12px;padding:10px 14px;margin-top:8px}.cd-punti ul{margin:6px 0 0;padding-left:20px}.cd-punti li{margin:3px 0}
 .cd-prompt{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;background:var(--seg);border-radius:12px;padding:12px;margin:0;user-select:text;-webkit-user-select:text}
 .cd-q{padding:10px 0;border-top:1px solid var(--line)}.cd-q:first-of-type{border-top:0}.cd-opts{display:grid;gap:6px;margin-top:8px}
 .cd-opt{text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:11px 12px;font:inherit;cursor:pointer;min-height:44px}
 .cd-opt.ok{border-color:var(--ok);background:var(--ok-bg);font-weight:700}.cd-opt.no{border-color:var(--warn);background:var(--warn-bg)}.cd-opt:disabled{cursor:default;color:var(--ink)}
 .cd-e{margin:8px 0 0}.cd-done{font-weight:700;color:var(--ok);margin:10px 0 0}.cd-nov{align-items:flex-start}.cd-nov p{margin:4px 0}.cd-nov small{display:block;margin-top:3px}.pill.cd-new{background:var(--cd-bg);color:var(--cd)}
-.cd-let{margin-bottom:12px}.cd-lt{display:block;font-size:17px;margin-top:2px}.cd-let small{display:block;color:var(--muted)}.cd-ris{background:var(--cd-bg);border-radius:12px;padding:10px 14px;margin-top:10px}.cd-ris p{margin:6px 0;line-height:1.55}.cd-ris ul{margin:6px 0;padding-left:20px}
+.cd-let{margin-bottom:12px}.cd-let small{display:block;color:var(--muted)}.cd-ris{background:var(--cd-bg);border-radius:12px;padding:10px 14px;margin-top:10px}.cd-ris p{margin:6px 0;line-height:1.55}.cd-ris ul{margin:6px 0;padding-left:20px}
 /* 🤖 Cultura digitale su due colonne (8/11/2026): riquadri che si aprono e chiudono, con un disegno per scheda */
 .cd-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start;margin:0 0 16px}.cd-g>.card{margin:0}@media (max-width:700px){.cd-g{grid-template-columns:1fr}}
 .cd-arch{margin:18px 0 16px}.cd-arch .cd-g{margin:0}.cd-tutte{margin:0 2px 16px}.cd-lh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:16px 2px 8px;font-size:18px;font-weight:800}.cd-lh .lbl{margin:0;font-weight:600}
-details.cd-w>summary{align-items:flex-start}details.cd-w>summary>h3{display:block;font-size:16px;line-height:1.3}.cd-wt{display:block}.cd-wm{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:5px;font-size:13px;font-weight:600;color:var(--muted)}.cd-wm .pill{font-size:12.5px}
-.cd-wb{max-height:62vh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}.cd-wb h4{margin:14px 0 4px;font-size:15px}.cd-wb>p:first-of-type{margin-top:4px}.cd-wb .cd-q:first-of-type{border-top:0}
+details.cd-w>summary{align-items:flex-start}details.cd-w>summary>h3{display:block;font-size:16px;line-height:1.3}.cd-wt{display:block}.cd-wm{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:5px;font-size:13px;font-weight:600;color:var(--muted)}
+.cd-wb h4{margin:14px 0 4px;font-size:15px}.cd-wb>p:first-of-type{margin-top:4px}.cd-wb .cd-q:first-of-type{border-top:0}
 .cd-svg{width:100%;height:auto;display:block;margin:2px 0 8px}.cd-intro .cd-svg{max-height:260px;margin:0}
 .pill.cd-todo{background:var(--cd-bg);color:var(--cd)}details.cd-fatta{box-shadow:inset 4px 0 0 var(--ok),var(--shadow)}details.cd-lock>summary{opacity:.75}
 .st-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.st-ed{background:var(--st-bg);color:var(--st);font-size:13.5px}
@@ -282,7 +279,7 @@ main>.pn-top,main>.card.pn-top,main>.pn-nov{grid-column:1/-1!important;max-heigh
 
 
 /* 9 sezioni nel menu (7/11/2026, 🎟️ Tempo libero): un po' più compatte per stare su una riga con l'iPad in orizzontale */
-@media(min-width:900px){.sect{gap:4px}.sect button{padding:8px 8px;gap:4px;font-size:14.5px}.sect .gear{padding:8px 10px}}
+@media(min-width:900px){.sect{gap:4px}.sect button{padding:8px 8px;gap:4px;font-size:14.5px}}
 /* 🧭 Piano (21/11/2026) */
 .k-piano{--c:var(--piano)}main[data-sec=piano]{--c:var(--piano)}
 .k-piano h4{margin:12px 0 4px;font-size:15px}
@@ -321,18 +318,10 @@ main[data-sec=pens],main[data-sec=inv],main[data-sec=dia],main[data-sec=cd],main
 main[data-sec=pens]>.card,main[data-sec=inv]>.card,main[data-sec=dia]>.card,main[data-sec=cd]>.card,main[data-sec=st]>.card{max-height:none;overflow:visible}
 main .card.pn-full,main .cols2>.card.pn-full{grid-column:1/-1!important}
 @media (max-width:760px){main[data-sec=pens],main[data-sec=inv],main[data-sec=dia],main[data-sec=cd],main[data-sec=st]{grid-template-columns:minmax(0,1fr)}}
-main[data-sec=oggi] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (min-width:1500px){main[data-sec=oggi] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-main[data-sec=oggi] .grid>.card{max-height:none;overflow:visible}
-main[data-sec=oggi] .grid>.card small,main[data-sec=oggi] .grid>.card .lbl{font-size:13px}
-.tl-cols3{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:1000px){.tl-cols3{grid-template-columns:minmax(0,1fr)}}
 .au-form{grid-template-columns:repeat(4,minmax(0,1fr))}.au-form>*{min-width:0}.au-form input,.au-form select{max-width:100%;min-width:0}
 @media (max-width:900px){.au-form{grid-template-columns:repeat(2,minmax(0,1fr))}}
 main input[type=checkbox]{flex:none;width:20px;height:20px}
-.cd-wb{max-height:none;overflow:visible}
-.mc .holn{font-size:13px}.ymg button{font-size:13px}
-.pill,.saved,main small,.grow>small{font-size:max(13px,1em)}
+.grow>small{font-size:max(13px,1em)}
 .pill,.saved,main small,.mgrid .mh,.ib small,button>small,.co-e{font-size:13px!important}
 main p.lbl,main div.lbl,main li>label{max-width:75ch}
 select{max-width:100%}
@@ -340,10 +329,10 @@ select{max-width:100%}
 @media (min-width:761px){.cols2.st-cols,.cols2.tl-cols3,.cd-g{display:block;columns:2;column-gap:10px}.cols2.st-cols>*,.cols2.tl-cols3>*,.cd-g>*{break-inside:avoid;margin:0 0 10px!important;width:100%;display:block}}
 
 </style>
-<script>window.APP_VERSION="2b849bdfe0";window.APP_BUILD="2026-11-29T23:44+02:00";</script>
+<script>window.APP_VERSION="4809396eca";window.APP_BUILD="2026-11-30T07:26+02:00";</script>
 </head>
 <body>
-<script>/* chiavi neutre dal 24/10/2026: spostamento una volta sola */try{[["v1","v1"],["hist-v1","hist-v1"],["in","in"]].forEach(function(x){var o=atob("cHJvZy12YWxlLQ==")+x[0],n="prog-mm-"+x[1],v=localStorage.getItem(o);if(v!=null){if(localStorage.getItem(n)==null)localStorage.setItem(n,v);if(localStorage.getItem(n)!=null)localStorage.removeItem(o);}});}catch(e){}</script><style id="lockCss">
+<style id="lockCss">
 html.locked body>*:not(#lockScr){visibility:hidden!important}
 #lockScr{position:fixed;inset:0;z-index:2147483000;display:none;place-items:center;background:#f3f4f7;font:16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:#15181d;padding:24px}
 html.locked #lockScr{display:grid}
@@ -370,8 +359,6 @@ html.locked #lockScr{display:grid}
    - nessun server: la chiave pubblica resta su questo dispositivo e la firma si verifica qui;
    - codice di riserva (4–8 cifre) se la passkey non fosse disponibile;
    - si riblocca dopo 5 minuti fuori dall'app. I dati restano dove sono: il blocco protegge l'apertura, non cifra i dati. */
-/* chiavi di Pianificazione con il prefisso dell'app (prima erano «mie-app-…», nome condiviso con il sito): spostate una volta sola */
-(function(){try{[["mie-app-lastSnap","pn-lastSnap"],["mie-app-lastBackup","pn-lastBackup"],["mie-app-copia-cloud","pn-copia-cloud"]].forEach(function(p){var v=localStorage.getItem(p[0]);if(v!=null){if(localStorage.getItem(p[1])==null)localStorage.setItem(p[1],v);localStorage.removeItem(p[0]);}});}catch(e){}})();
 (function(){
   "use strict";
   var KEY="pn-lock", SES="pn-unlocked", IDLE=5*60*1000;
@@ -442,16 +429,16 @@ html.locked #lockScr{display:grid}
 })();
 </script>
 <script>try{var _l=JSON.parse(localStorage.getItem("licenze-marco-v1")||"null"),_d=new Date(),_t=_d.getFullYear()+"-"+String(_d.getMonth()+1).padStart(2,"0")+"-"+String(_d.getDate()).padStart(2,"0");if(_l&&_l.end&&_l.end<_t)document.documentElement.classList.add("lic-arch");}catch(e){}</script><style>.lic-arch .appsw a[data-a=lic]:not(.on){display:none}</style><style id="tema">/* ===== Tema comune di Pianificazione (inserito dal build in ogni pagina, dopo lo stile della pagina) =====
-   Ogni app ha il suo colore: 🏠 Pianificazione blu · 📅 Licenze terracotta · 🧘 Tai Chi verde acqua · 🤝 Metodo ambra · 📊 Progressi rosa.
+   Ogni app ha il suo colore: 🏠 Pianificazione blu · 📅 Licenze terracotta · 🧘 Tai Chi verde acqua · 📊 Progressi rosa.
    Le sezioni dentro Pianificazione hanno i loro colori (pagine/index.html). */
-:root{--app-cas:#5b3fc4;--app-pian:#2563eb;--app-lic:#c0532b;--app-corsi:#4338ca;--app-tc:#0d9488;--app-met:#b86e00;--app-prog:#d63384}
-@media (prefers-color-scheme:dark){:root{--app-cas:#a692ff;--app-pian:#5b8cff;--app-lic:#f08a5d;--app-corsi:#a5b4fc;--app-tc:#2cc5b6;--app-met:#f0a43a;--app-prog:#ff6fae}}
+:root{--app-cas:#5b3fc4;--app-pian:#2563eb;--app-lic:#c0532b;--app-tc:#0d9488;--app-prog:#d63384}
+@media (prefers-color-scheme:dark){:root{--app-cas:#a692ff;--app-pian:#5b8cff;--app-lic:#f08a5d;--app-tc:#2cc5b6;--app-prog:#ff6fae}}
 .appsw{display:flex;justify-content:flex-start;gap:6px;margin:12px auto 4px;padding:0 16px;background:none;border-radius:0;width:auto;max-width:1180px;overflow-x:auto;scrollbar-width:none;box-shadow:none}
 .appsw::-webkit-scrollbar{display:none}
 .appsw a:first-child{margin-left:auto}.appsw a:last-child{margin-right:auto}
 .appsw a{--c:var(--app-pian);display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;font-weight:700;font-size:14.5px;color:var(--c);text-decoration:none;white-space:nowrap;background:transparent;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 35%,transparent)}
 .appsw a.on{background:var(--c);color:#fff;box-shadow:0 2px 8px color-mix(in srgb,var(--c) 35%,transparent)}
-.appsw a[data-a=lic]{--c:var(--app-lic)}.appsw a[data-a=corsi]{--c:var(--app-corsi)}.appsw a[data-a=tc]{--c:var(--app-tc)}.appsw a[data-a=met]{--c:var(--app-met)}.appsw a[data-a=prog]{--c:var(--app-prog)}.appsw a[data-a=cas]{--c:var(--app-cas)}
+.appsw a[data-a=lic]{--c:var(--app-lic)}.appsw a[data-a=tc]{--c:var(--app-tc)}.appsw a[data-a=prog]{--c:var(--app-prog)}.appsw a[data-a=cas]{--c:var(--app-cas)}
 /* Licenze e Progressi: riquadri morbidi con la riga del colore dell'app */
 body[data-app=lic],body[data-app=prog]{background:#f4f5f9}
 body[data-app=lic] .card,body[data-app=prog] .card{border:0;border-radius:18px;box-shadow:inset 0 4px 0 var(--app),0 1px 2px rgba(20,24,32,.05),0 4px 16px rgba(20,24,32,.05)}
@@ -466,7 +453,7 @@ body[data-app=lic]{--app:var(--app-lic)}body[data-app=prog]{--app:var(--app-prog
 @media (prefers-color-scheme:dark){
 a:not([class]),.row>a,.grow>a,p.lbl>a,small>a,li>a{color:#8ab4ff}
 .pill.ok{color:#7ee2a8!important}a.st-tr{color:#6fd3a0!important}button.u-line>b{color:#fb923c!important}
-.btn.pri,label.btn.pri,.primary,.st-c,.tagrec,.sect button.on,.seg button.on,.ymg button.today,.appsw a.on,.chip.free,.chip.fest,.chips .chip.on,.pstats .hi,.pstats .hi span,.ksum .hi,.ksum .hi span{color:#0f1115!important}
+.btn.pri,label.btn.pri,.primary,.st-c,.sect button.on,.seg button.on,.ymg button.today,.appsw a.on,.chips .chip.on,.ksum .hi,.ksum .hi span{color:#0f1115!important}
 }
 .appsw{flex-wrap:wrap}
 </style><script>document.body.setAttribute("data-app","pian")</script><nav class="appsw" aria-label="App"><a data-a="pian" class="on" href="./" aria-current="page">🏠 Pianificazione</a><a data-a="st" href="index.html#st">🗞️ Stampa di oggi</a><a data-a="lic" href="licenze.html">📅 Licenze</a><a data-a="tc" href="taichi.html">🧘 Tai Chi e Ikigai</a><a data-a="prog" href="progressi.html">📊 Progressi</a><a data-a="cas" href="cassaforte.html">🔐 Cassaforte</a></nav>
@@ -489,7 +476,6 @@ const HOL={"2026-11-01":"Ognissanti","2026-12-08":"Immacolata","2026-12-25":"Nat
 "2027-01-01":"Capodanno","2027-01-06":"Epifania","2027-03-28":"Pasqua","2027-03-29":"Pasquetta",
 "2027-04-25":"Liberazione","2027-05-01":"Festa del Lavoro","2027-06-02":"Festa della Repubblica"};
 const DEF={start:"",end:"",bal:{lo25:0,lo26:0,lo27:0,rl26:0,rl27:0},defIn:"08:00",defOut:"14:00",days:{},week:{}};
-const PROV_START="";
 const IKI_IDX=[{"t":"Che cos'è davvero l'ikigai","x":"non un grande scopo, ma tante ragioni quotidiane «Iki» è vivere, «gai» è il valore, ciò che ripaga: l'ikigai è ciò che fa sentire che la giornata vale. Non va trovato una volta per tutte: può essere una passeggiata, un orto, un nipote, un lavoro fatto bene, un caffè con un amico. Si può avere più di un ikigai, e cambia con le età della vita: la pensione è un buon momento per guardarlo di nuovo. Cerca nelle piccole cose prima che nelle grandi. Non serve che c'entri con il lavoro o con i soldi. Conta di più farlo che definirlo. «Iki» è vivere, «gai» è il valore. Il termine è antico, ma il primo grande libro sul tema è «Ikigai ni tsuite» («Sull'ikigai», 1966) della psichiatra giapponese Mieko Kamiya: lei distingueva l'oggetto che dà valore alla vita (una persona, un compito) dal sentimento di sentirla sensata. Il celebre schema a quattro cerchi (ciò che ami, in cui sei bravo, di cui il mondo ha bisogno, per cui ti pagano) non è giapponese: è un adattamento occidentale, nato quando nel 2014 il blogger Marc Winn mise la parola «ikigai» al centro di un diagramma dello «scopo» attribuito ad Andrés Zuzunaga. È utile come gioco di riflessione ma lontana dall'idea originale, dove l'ikigai può essere anche piccolissimo. Una ricerca giapponese (studio di Ohsaki, 2008) ha seguito per circa 7 anni 43.391 adulti: chi non dichiarava un ikigai ha avuto più decessi nel periodo. È un'associazione osservata, non la prova che l'ikigai allunghi la vita. Per la pensione: curare l'orto ogni mattina; aspettare il giovedì in cui si va a prendere il nipote a scuola."},{"t":"I 5 pilastri dell'ikigai","x":"il modo semplice di Ken Mogi 1. Cominciare in piccolo: un passo minuscolo, fatto bene. 2. Lasciar andare l'io: meno «come appaio», più «che cosa sto facendo». 3. Armonia e sostenibilità: stare bene con le persone e con l'ambiente intorno, senza strafare. 4. La gioia delle piccole cose: il primo sorso di caffè, la luce del mattino. 5. Essere qui e ora: attenzione a ciò che stai facendo, adesso. Un pilastro alla volta, non tutti insieme. Meglio cinque minuti ogni giorno che un'ora ogni tanto. Il neuroscienziato giapponese Ken Mogi, nel libro uscito nel 2017 nel Regno Unito come «The Little Book of Ikigai» (negli Stati Uniti «Awakening Your Ikigai», 2018) e in italiano da Einaudi nel 2018 come «Il piccolo libro dell'ikigai», riassume l'ikigai in cinque pilastri. Non sono regole da rispettare, ma cinque modi di guardare la stessa giornata. Per esempio, riparare un oggetto con calma è cominciare in piccolo; farlo senza pensare a chi ti guarda è lasciar andare l'io; assaporare il primo caffè è la gioia delle piccole cose. Un'idea per la pensione: scegli il pilastro «qui e ora» e fai la passeggiata di ogni giorno senza telefono, guardando soltanto ciò che trovi lungo la strada. Un altro: «cominciare in piccolo» con dieci minuti di una cosa che rimandi da tempo, come riordinare un cassetto o suonare un brano."},{"t":"Morita: vivere con le emozioni così come sono","x":"accettare (arugamama) e fare ciò che conta Shōma Morita fu uno psichiatra giapponese (1874-1938): la sua idea nasce come terapia, ma qui prendiamo solo alcuni principi di vita quotidiana. «Arugamama» vuol dire accettare le cose come sono, comprese emozioni e pensieri: non si comandano, vanno e vengono come il tempo. Non serve sentirsi pronti per agire: l'azione utile viene prima, e il buon umore spesso la segue. Si guarda a ciò che conta (lo «scopo») e si fa il passo successivo, anche se dentro c'è un po' di fastidio o di pigrizia. Accetta ciò che senti, senza combatterlo. Fai il passo piccolo che serve adesso. Se un disagio è forte o dura, parlane con il medico. Immagina una mattina in cui non hai voglia di uscire a camminare. L'abitudine è aspettare che la voglia arrivi. Il principio di Morita dice il contrario: riconosci che la voglia non c'è («oggi sono svogliato»), non discuti con te stesso, e metti le scarpe lo stesso, perché la camminata è ciò che conta per te. Le emozioni non sono nemici da vincere e non vanno nemmeno obbedite: sono come nuvole. Per chi va in pensione può essere utile quando manca la spinta data dagli orari del lavoro. Questa scheda non è una cura e non sostituisce un professionista: in italiano non abbiamo trovato libri specifici su Morita."},{"t":"Naikan: le tre domande della sera","x":"che cosa ho ricevuto, che cosa ho dato, quali difficoltà ho causato Naikan («guardarsi dentro») fu messo a punto dal giapponese Ishin Yoshimoto negli anni Quaranta del Novecento; qui usiamo solo l'esercizio breve della sera. Si ripensa a una giornata con tre domande: che cosa ho ricevuto da…? che cosa ho dato a…? quali difficoltà ho causato a…? Si cerca un fatto concreto per ogni risposta, non un giudizio su di sé. Di solito fa notare quanto aiuto, anche piccolo, c'è stato nella giornata. Fatti concreti, non colpe. Una persona alla volta. Dieci minuti bastano, in un posto tranquillo. Le tre domande sono semplici, ma portano l'attenzione dove di solito non guardiamo. Scegli una persona (la moglie, un figlio, il vicino, il panettiere) e il giorno appena passato. Che cosa ho ricevuto da lei? Magari un caffè, un passaggio in auto, un messaggio. Che cosa le ho dato? Che difficoltà le ho causato? La terza domanda non serve a punirsi: aiuta a vedere la realtà intera, senza darsi troppo merito né troppa colpa. Molti trovano che porti gratitudine. Il metodo nasce come pratica intensiva e anche come terapia; qui è solo una breve riflessione serale. Se emergono pensieri pesanti, ci si ferma e se ne parla con il medico o con una persona di fiducia."},{"t":"Il flusso: la corrente della vita","x":"immergersi in ciò che si fa, con la sfida giusta Lo psicologo Mihály Csíkszentmihályi chiama «flusso» lo stato in cui si è così immersi in un'attività che il resto sparisce. Aiutano: un obiettivo chiaro, un riscontro immediato su come sta andando, una sfida adeguata alle proprie capacità, una concentrazione piena. Spesso si perde il senso del tempo: un'ora sembra dieci minuti. Se la sfida è troppo alta viene ansia, se è troppo bassa viene noia: il flusso sta nel canale in mezzo. Scegli attività che richiedono un po' di impegno, non troppo. Togli le interruzioni (telefono lontano). Alza o abbassa leggermente la difficoltà. Il flusso non è un lusso: è una delle esperienze che più spesso fanno sentire la vita piena. Il libro di Héctor García e Francesc Miralles («Il metodo Ikigai» in italiano) lo riprende tra le chiavi dell'ikigai: trovare ciò che ci assorbe e dargli spazio. Per un pensionato gli esempi sono quotidiani: preparare l'orto con un piano per la giornata, costruire un mobile in falegnameria (il pezzo di legno ti dice subito se il taglio è giusto), imparare un brano alla chitarra, un cammino con una meta e un ritmo. Se ti annoi, aumenta un po' la difficoltà; se ti agiti, riduci il compito. Non serve che sia utile a qualcuno: basta che ti assorba."},{"t":"Allenare la mente: meditazione per cominciare","x":"respiro, seduta breve, camminata lenta Per cominciare bastano 3-10 minuti, meglio ogni giorno alla stessa ora. Respiro tranquillo: si osserva il respiro com'è, senza forzarlo né trattenerlo. Si può stare seduti comodi su una sedia, oppure camminare lentamente, sentendo i piedi. Quando la mente si distrae (succede sempre) si torna con gentilezza al respiro. Niente respirazioni forzate o prolungate. Se compaiono disagio o pensieri pesanti, ci si ferma. Se il disagio continua, se ne parla con il medico. La meditazione, qui, è semplicemente allenare l'attenzione. Siediti con la schiena comoda, i piedi a terra, gli occhi socchiusi. Senti l'aria che entra e che esce, in un punto qualsiasi (narici, petto, pancia). Quando la mente parte, noti che è partita e torni: quel «tornare» è l'esercizio. In alternativa la camminata lenta: pochi metri avanti e indietro, attenzione ai piedi. Per la salute, l'ente americano NCCIH spiega che di solito i rischi sono pochi, ma che in una parte di persone possono comparire effetti spiacevoli come ansia o umore depresso, e che non va usata al posto delle cure o per rimandare una visita. Per questo, al primo disagio, ci si ferma."},{"t":"Il mio ikigai nella pensione","x":"esercizi personali, collegati al 📓 Diario La pensione toglie orari e ruoli, ma lascia spazio per scegliere che cosa dà valore alle giornate. Alcuni ruoli restano (marito, padre, nonno, amico), altri sono nuovi (volontario, ortolano, allievo). Si parte dalle piccole ragioni di ogni giorno e si costruisce una settimana che ne contenga qualcuna. Il 📓 Diario serve a tenere traccia di ciò che funziona. Poche cose, ma regolari. Un impegno per sé, uno con gli altri, uno per il corpo. Rivedi la settimana una volta al mese. Tre esercizi. Le piccole ragioni: ogni sera scrivi nel 📓 Diario una cosa per cui valeva la pena alzarsi. I ruoli: fai due colonne, quelli che restano e quelli nuovi, e a fianco una cosa concreta per ciascuno. Una settimana tipo: disegna sette giorni e metti in ogni giorno una cosa per il corpo, una per la mente, una con altre persone. Non serve riempire tutto: lascia spazi liberi. Sul tema, lo studio giapponese di Ohsaki ha trovato più decessi tra chi non dichiarava un ikigai, ma è un'associazione e non dice che cosa fare. Per questo contano le tue scelte, non le medie."},{"t":"La sfida dei 7 giorni","x":"una pratica al giorno per una settimana Una pratica al giorno per sette giorni, tutte prese dalla scheda. Ogni giorno richiede da 2 a 15 minuti. Alla fine si rilegge il Diario e si sceglie che cosa tenere. Non è una gara: se salti un giorno, riprendi dal giorno dopo. Una pratica al giorno, non di più. Annota una riga nel 📓 Diario ogni sera. Se qualcosa dà disagio, salta e passa oltre. La sfida mette insieme le pratiche viste: ognuna è piccola e si può fare in casa. Alla fine di sette giorni avrai provato strumenti diversi e saprai quali ti si adattano. Non c'è punteggio. L'obiettivo è la scelta finale: tenere due o tre pratiche e lasciare le altre."},{"t":"Letture","x":"libri e studi con un riassunto, in italiano quando c'è Il piccolo libro dell'ikigai — Ken Mogi (Einaudi, 2018): i cinque pilastri spiegati con esempi di vita giapponese di ogni giorno. Il metodo Ikigai — Héctor García e Francesc Miralles (BUR Rizzoli, 2018): nato dalle visite degli autori a Ogimi (Okinawa) e consigli su alimentazione, comunità e flusso. Flow. Psicologia dell'esperienza ottimale — Mihály Csíkszentmihályi (ROI edizioni, 2021): spiega quando un'attività ci assorbe e rende felici. Naikan. Gratitudine, grazia e l'arte giapponese dell'autoriflessione — Gregg Krech (Mimesis, 2023): guida alla riflessione serale con le tre domande. Ikigai. Il segreto giapponese per vivere più a lungo — Yukari Mitsuhashi (Newton Compton, 2022): breve libro sulle piccole attività quotidiane che danno senso. Leggi un libro alla volta. Sottolinea due idee da provare. Non cercare risposte mediche nei libri. I riassunti sono scritti con parole nostre; per i dettagli guarda i libri. Su Morita non abbiamo trovato un libro in italiano."}];  // 🔎 Cerca: capitoli dell'Ikigai (10/11/2026)
 
 const $=id=>document.getElementById(id);
@@ -1073,8 +1059,7 @@ function dayData(s,V){
   const dn=(P.dn||{})[s];
   it.sort((a,b)=>(a.o||"99")<(b.o||"99")?-1:(a.o||"99")>(b.o||"99")?1:0);
   const V2=V||valeCal(),vd=V2.diary[s];
-  const mg=((P.met&&P.met.g)||{})[s];
-  return{S,L,it,dn,met:mg&&mg.s?mg:null,ben:benDay(s),tc:tcOn(s),vstudy:V2.days.has(s),vmood:vd&&typeof vd==="object"&&VMOOD[vd.m]?vd:null};
+  return{S,L,it,dn,ben:benDay(s),tc:tcOn(s),vstudy:V2.days.has(s),vmood:vd&&typeof vd==="object"&&VMOOD[vd.m]?vd:null};
 }
 const offDay=L=>L&&(L.k!=="LAV"||(L.c&&L.c!=="P"&&L.c!=="OUT"));
 
@@ -1105,7 +1090,7 @@ function vCal(){
 }
 function cellChips(D,max){const it=D.it.filter(x=>x.k!=="hol"),n=it.length,sh=it.slice(0,max);
   return sh.map(x=>`<span class="cc ${x.c}" title="${esc((x.o?x.o+" ":"")+x.t)}">${x.ic} ${esc(x.k==="att"||x.k==="fev"?x.t.replace(/^[^:]{1,20}:\s*/,""):x.t)}</span>`).join("")+(n>max?`<span class="cc more">+${n-max}</span>`:"")+`<span class="md">${it.slice(0,5).map(x=>`<i class="${x.c.split(" ")[0]}"></i>`).join("")}</span>`;}
-function cellIcons(D){return (D.vmood?VMOOD[D.vmood.m][0]:"")+(D.tc.length?"🧘":"")+(D.met&&D.met.ok?"🤝":"")+(D.ben.umore?UMORE[D.ben.umore-1]:"")+(D.dn?"📝":"");}
+function cellIcons(D){return (D.vmood?VMOOD[D.vmood.m][0]:"")+(D.tc.length?"🧘":"")+(D.ben.umore?UMORE[D.ben.umore-1]:"")+(D.dn?"📝":"");}
 function calMonthView(){
   const d=parse(calD),y=d.getFullYear(),m=d.getMonth(),first=iso(new Date(y,m,1)),last=iso(new Date(y,m+1,0)),t=today(),V=valeCal();
   let s=monday(first),cells="";
@@ -1115,7 +1100,7 @@ function calMonthView(){
       <span class="mn"><b>${parse(s).getDate()}</b>${lab?`<em class="code">${lab}</em>`:""}${HOL[s]?`<em class="holn">${esc(HOL[s])}</em>`:""}</span>${cellChips(D,3)}<span class="mi">${cellIcons(D)}${D.vstudy?"<i class='vs' title='Ha studiato'>📊</i>":""}</span></button>`;
     s=add(s,1);}
   return `<div class="cal-mo"><div><div class="mgrid">${GIORNI.map(g=>`<div class="mh">${g.slice(0,3)}</div>`).join("")}${cells}</div>
-    <p class="lbl cal-leg"><span class="lg lic"></span> licenza / a casa · <span class="lg we"></span> fine settimana e festivi · 📊 Il mio mondo · 🧘 Tai Chi · 🤝 missione del Metodo · 📝 nota</p></div>
+    <p class="lbl cal-leg"><span class="lg lic"></span> licenza / a casa · <span class="lg we"></span> fine settimana e festivi · 📊 Il mio mondo · 🧘 Tai Chi · 📝 nota</p></div>
     <div class="cal-side">${dayEditor(calSel,true)}</div></div>`;
 }
 function calWeekView(){const m=monday(calD),t=today(),V=valeCal();
@@ -1170,10 +1155,6 @@ function dayEditor(s,compact){
         <label>Passi<input data-bf="passi" type="number" inputmode="numeric" step="100" min="0" value="${esc(D.ben.passi||"")}"></label>
         <label>Energia (1–5)<select data-bf="energia"><option value="">—</option>${[1,2,3,4,5].map(n=>`<option${+D.ben.energia===n?" selected":""}>${n}</option>`).join("")}</select></label>
         <label class="wide">Nota su come stai<input data-bf="note" maxlength="200" value="${esc(D.ben.note||"")}" placeholder="facoltativa"></label></div></details></div></div>`;}
-  // 🤝 Metodo: la sfida del giorno (si sceglie e si segna nella pagina Metodo)
-  if(false&&s<=t){const g=D.met; /* 21/11/2026: Metodo tolto per il momento */
-    if(g)o+=`<div class="row"><span class="pill cc met">🤝</span><div class="grow"><b>${g.ok?"✓ ":""}Missione: ${esc(g.txt||"")}</b><small>${g.ok?"compiuta":"da fare"}</small></div><a class="lnk" href="metodo.html#oggi">Metodo ›</a></div>`;
-    else if(s===t)o+=`<div class="row"><span class="pill cc met">🤝</span><div class="grow"><b>Missione del giorno</b><small>Tre carte coperte ti aspettano nel Metodo</small></div><a class="lnk" href="metodo.html#oggi">Pesca ›</a></div>`;}
   // il mio mondo
   if(D.vstudy||D.vmood){const v=D.vmood;
     o+=`<div class="row"><span class="pill">📊</span><div class="grow"><b>Il mio mondo</b><small>${D.vstudy?"ha studiato":"non ha studiato"}${v?" · diario: "+VMOOD[v.m][0]+" "+VMOOD[v.m][1]+(v.f?" ("+["","pochissimo","un po’","abbastanza","tanto","tantissimo"][Math.min(5,+v.f||0)]+")":""):""}</small>${v&&v.w?`<small class="vw${VDOWN.has(v.m)?" down":""}">«${esc(v.w)}»</small>`:""}</div><a class="lnk" href="progressi.html">Progressi ›</a></div>`;}
@@ -1978,10 +1959,12 @@ function diaTappeV(){const t=today(),c=diaCess(),T=diaTappe(),L=DIA.lettera,apre
   const leggibile=L.sig&&apre&&t>=apre;
   o+=`<div class="card k-dia nofold"><h3>✉️ Lettera a me del giorno dopo</h3>`;
   if(!L.sig)o+=`<p class="lbl" style="margin-top:0">${esc(DIA_D.lettera)} Quando la sigilli, resta chiusa fino al giorno dopo l'ultimo giorno di servizio${apre?` (<b>${fmt(apre,{day:"numeric",month:"long",year:"numeric"})}</b>)`:""}.</p><textarea id="diaLet" rows="8">${esc(L.t||"")}</textarea><div class="dia-bar"><button class="btn" id="diaLetSave">Salva la bozza</button><button class="btn pri" id="diaLetSig"${(L.t||"").trim()?"":" disabled"}>🔒 Sigilla</button></div>`;
-  /* 24/11/2026 (M5): la lettera sigillata sta cifrata nella 🔐 Cassaforte; qui resta solo la data */
-  else if(L.inCassa)o+=`<p class="dia-sealed">🔐 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})} e custodita nella Cassaforte, cifrata. ${apre?(leggibile?"Si può aprire da oggi.":`Si apre ${diaFmtL(apre)}.`):"Si apre il giorno dopo l'ultimo giorno di servizio."}</p><a class="btn sm${leggibile?" pri":""}" href="cassaforte.html#lettera">🔐 ${leggibile?"Apri la lettera nella Cassaforte":"Vai alla Cassaforte"}</a>`;
-  else if(leggibile)o+=`<p class="lbl" style="margin-top:0">Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}.</p><div class="dia-letter">${esc(L.t).replace(/\n/g,"<br>")}</div>`;
-  else o+=`<p class="dia-sealed">🔒 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}. ${apre?`Si apre ${diaFmtL(apre)}.`:"Si apre il giorno dopo l'ultimo giorno di servizio."}</p><div class="dia-bar"><button class="btn sm pri" id="diaLetCf">🔐 Custodiscila nella Cassaforte</button><button class="btn sm" id="diaLetUn">Riaprila per cambiarla</button></div>`;
+  /* la lettera sigillata sta cifrata nella 🔐 Cassaforte; qui resta solo la data. Il testo lascia il Diario solo quando la Cassaforte conferma (diaLetSync). */
+  else{const att=!L.inCassa&&diaLetAttesa(),goCf=`<a class="btn sm pri" href="cassaforte.html#lettera">🔐 Vai alla Cassaforte</a>`,
+    avv=`<p class="dia-sealed">⏳ In attesa: apri la Cassaforte per custodirla. Finché non l'hai fatto, il testo resta qui nel Diario.</p>`;
+  if(L.inCassa)o+=`<p class="dia-sealed">🔐 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})} e custodita nella Cassaforte, cifrata. ${apre?(leggibile?"Si può aprire da oggi.":`Si apre ${diaFmtL(apre)}.`):"Si apre il giorno dopo l'ultimo giorno di servizio."}</p><a class="btn sm${leggibile?" pri":""}" href="cassaforte.html#lettera">🔐 ${leggibile?"Apri la lettera nella Cassaforte":"Vai alla Cassaforte"}</a>`;
+  else if(leggibile)o+=`<p class="lbl" style="margin-top:0">Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}.</p><div class="dia-letter">${esc(L.t).replace(/\n/g,"<br>")}</div>${att?avv+`<div class="dia-bar">${goCf}</div>`:""}`;
+  else o+=`<p class="dia-sealed">🔒 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}. ${apre?`Si apre ${diaFmtL(apre)}.`:"Si apre il giorno dopo l'ultimo giorno di servizio."}</p>${att?avv:""}<div class="dia-bar">${att?goCf:`<button class="btn sm pri" id="diaLetCf">🔐 Custodiscila nella Cassaforte</button>`}<button class="btn sm" id="diaLetUn">Riaprila per cambiarla</button></div>`;}
   return o+`</div>`;}
 
 /* 🔁 Rileggi: note dei giorni e risposte settimanali insieme, dalla più recente; il filtro «📝 Giorni» mostra solo le note, un tema solo le risposte di quel tema */
@@ -2038,20 +2021,28 @@ function bindDia(){const R=()=>{diaFlush();render();},q=s=>document.querySelecto
   if($("diaLet"))$("diaLet").oninput=()=>{const b=$("diaLetSig");if(b)b.disabled=!$("diaLet").value.trim();};
   if($("diaLetSig"))$("diaLetSig").onclick=()=>{const v=$("diaLet").value;if(!v.trim())return;if(!confirm("Sigillare la lettera? Resterà chiusa fino al giorno dopo l'ultimo giorno di servizio."))return;DIA.lettera.t=v;DIA.lettera.sig=new Date().toISOString();diaSave("✉️ Lettera sigillata");diaLetCassa();R();};
   if($("diaLetCf"))$("diaLetCf").onclick=()=>diaLetCassa();
-  if($("diaLetUn"))$("diaLetUn").onclick=()=>{if(!confirm("Riaprire la lettera? Vedrai di nuovo il testo per cambiarla."))return;DIA.lettera.sig=null;diaSave();R();};
+  if($("diaLetUn"))$("diaLetUn").onclick=()=>{if(!confirm("Riaprire la lettera? Vedrai di nuovo il testo per cambiarla."))return;DIA.lettera.sig=null;try{localStorage.removeItem("cf-in-lettera");}catch(e){}diaSave();R();};
   if(DIA.lettera.sig&&diaV==="tappe"&&document.querySelector(".dia-letter")&&!DIA.lettera.open){DIA.lettera.open=new Date().toISOString();diaSave();}
   /* data */
   if($("diaCessOk"))$("diaCessOk").onclick=()=>{DIA.cess=$("diaCess").value||"";diaSave(DIA.cess?"Data salvata":"Torna la data di Pensione o Licenze");R();};
 }
 /* dal riquadro di oggi: apri una parte precisa del diario (le parti tolte portano al Giorno) */
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-dgo]");if(!b)return;diaV=DIA_V.some(([k])=>k===b.dataset.dgo)?b.dataset.dgo:"giorno";diaDay=null;diaFlush();go("dia");});
-/* 24/11/2026 (M5): la lettera sigillata passa nella 🔐 Cassaforte. Il testo va per un attimo in "cf-in-lettera":
-   la Cassaforte, aperta con Face ID, lo cifra, lo rilegge e solo allora lo cancella. Nel Diario resta solo la data. */
+/* La lettera sigillata passa nella 🔐 Cassaforte. Il testo va in "cf-in-lettera" e RESTA anche nel Diario: la Cassaforte, aperta con Face ID,
+   lo cifra, lo rilegge, cancella "cf-in-lettera" e scrive "cf-lettera" = {sig,apre,inCassa:true}. Solo allora (diaLetSync) il Diario svuota il testo. */
+function diaLetAttesa(){try{const o=JSON.parse(localStorage.getItem("cf-in-lettera")||"null");return !!(o&&o.t&&o.sig&&o.sig===DIA.lettera.sig);}catch(e){return false;}}
 function diaLetCassa(){const L=DIA.lettera,c=diaCess();if(!L.sig||!(L.t||"").trim())return;
-  if(!confirm("Custodire la lettera nella 🔐 Cassaforte? Sarà cifrata e si aprirà con Face ID dal giorno dopo l'ultimo giorno di servizio. Nel Diario resterà solo la data."))return;
+  if(!c){alert("Per custodire la lettera serve la data dell'ultimo giorno di servizio: scrivila qui sopra nel Diario (o in Pensione/Licenze), poi riprova.");return;}
+  if(!confirm("Custodire la lettera nella 🔐 Cassaforte? Sarà cifrata e si aprirà con Face ID dal giorno dopo l'ultimo giorno di servizio. Il testo resta nel Diario finché la Cassaforte non l'ha custodita; poi nel Diario resterà solo la data."))return;
   try{localStorage.setItem("cf-in-lettera",JSON.stringify({t:L.t,sig:L.sig,apre:c?add(c,1):""}));}catch(e){toast("⚠️ Non riuscito");return;}
-  DIA.lettera={t:"",sig:L.sig,open:null,inCassa:true};diaSave();
   location.href="cassaforte.html#lettera";}
+/* conferma dalla Cassaforte: cf-lettera.sig uguale alla lettera del Diario e inCassa → svuota il testo e segna inCassa */
+function diaLetSync(){let c=null;try{c=JSON.parse(localStorage.getItem("cf-lettera")||"null");}catch(e){}
+  const L=DIA.lettera;if(!c||!c.inCassa||!L.sig||c.sig!==L.sig||L.inCassa)return false;
+  DIA.lettera={t:"",sig:L.sig,open:null,inCassa:true};diaSave();return true;}
+diaLetSync();
+window.addEventListener("pageshow",()=>{if(diaLetSync()&&cur==="dia")softRender();});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&diaLetSync()&&cur==="dia")softRender();});
 
 /* ---------- 🤖 CULTURA DIGITALE: che cos'è l'intelligenza artificiale e come usarla bene ----------
    Percorso a livelli (1 Base solo per 💻 Programmare app, dall'8/11/2026 · 2 Intermedio · 3 Avanzato; il Base generale è stato tolto il 27/10/2026, completato): l'Avanzato si apre con 4 schede fatte dell'Intermedio.
@@ -2097,7 +2088,7 @@ function vCd(){if(!cdPronto())return lazyAtt();const c=CD(),due=cdDue().length,t
   if(cdV==="perc")o+=cdSel?cdSchedaV(cdScheda(cdSel)):cdPercorso();else if(cdV==="let")o+=cdLetture();else if(cdV==="rip")o+=cdRipasso();else o+=cdNovita();
   return o;}
 
-/* 8/11/2026: schede, letture e novità sono riquadri che si aprono e chiudono, su due colonne (come l'Ikigai nel Metodo);
+/* 8/11/2026: schede, letture e novità sono riquadri che si aprono e chiudono, su due colonne (come l'Ikigai nel Tai Chi);
    chiusi all'inizio, lo stato resta su questo iPad (pn-fold, chiavi «cd|s:…», «cd|l:…», «cd|n:…»). Disegni in sezioni/cultura_img.js (caricato con i dati). */
 let CD_IMG={},CD_INTRO="";const cdScr={},CD_LV=["","🌱","🌿","🌳"];
 const cdW=(k,h3,body,cls,at)=>`<details class="card k-cd fold cd-w${cls?" "+cls:""}" data-k="${k}" data-fk="cd|${k}"${at||""}${foldSt["cd|"+k]===true?" open":""}><summary><h3>${h3}</h3></summary><div class="cd-wb" data-k2="${k}">${body}</div></details>`;
@@ -3001,7 +2992,7 @@ const dval=s=>s.replace(/-/g,"");
 const stamp=()=>new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d+Z$/,"Z");
 function alarm(days){if(days==null||days==="")return[];const n=+days;return["BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Promemoria",n<=0?"TRIGGER:PT9H":"TRIGGER:-P"+(n-1)+"DT15H","END:VALARM"];}
 function icsItems(opt){
-  const S=licS(),items=[],t=today(),horizon=add(t,400);
+  const S=licS(),items=[],t=today();
   if(opt.abs&&S)absBlocks(S).forEach(b=>{const c=Object.entries(b.codes).map(([k,v])=>v+" "+k).join(" · ");
     items.push({uid:"abs-"+b.from+"-"+b.to,lines:["DTSTART;VALUE=DATE:"+dval(b.from),"DTEND;VALUE=DATE:"+dval(add(b.to,1)),"SUMMARY:"+icsEsc("🏖️ A casa ("+c+")"),"TRANSP:TRANSPARENT"]});});
   if(opt.app&&S)Object.keys(S.ev||{}).filter(d=>d>=t).forEach(d=>items.push({uid:"app-"+d,lines:["DTSTART;VALUE=DATE:"+dval(d),"DTEND;VALUE=DATE:"+dval(add(d,1)),"SUMMARY:"+icsEsc("📅 "+S.ev[d]),...alarm(1)]}));
@@ -3044,7 +3035,7 @@ Object.assign(SEC_IMG,{
 /*@/IMG-NUOVE*/
 /* 21/11/2026 (proposta 11): menu più snello, 7 voci; le sezioni di prima sono linguette dentro Soldi, Benessere, Imparare e Altro (sezioni/riordino.js) */
 const SECT=[["oggi","☀️","Oggi","--cal"],["piano","🧭","Piano","--piano"],["cal","📆","Calendario","--cal"],["soldi","💶","Soldi","--pens"],["bene","🧘","Benessere","--ben"],["imp","📚","Imparare","--cd"],["altro","🧰","Altro","--set"]];
-/* 21/11/2026: 🗞️ Stampa di oggi passa nella barra in alto, accanto a Corsi online, per liberare spazio nel menu */
+/* 21/11/2026: 🗞️ Stampa di oggi passa nella barra in alto, per liberare spazio nel menu */
 const ALL_SECT=["oggi","piano","cal","pens","inv","bene","dia","cd","corsi","auto","condo","tl","arch","altro","set","st"];
 /* vecchi indirizzi: #oggi #fam #scad #ben #sic #conti (se nascosta) */
 function mapOld(k){
@@ -3244,7 +3235,7 @@ function vSet(){
     <p class="lbl">Il codice di riserva serve solo se la passkey non fosse disponibile (per esempio su un altro dispositivo): scrivilo in un posto sicuro.</p></div>`;
   o+=`<div class="card k-set setl"><h3>💾 Copie di sicurezza</h3><p class="lbl" id="setSv"></p><div class="btns"><button class="btn pri" data-sa="bk">💾 Salva copia su File / iCloud</button><button class="btn" data-sa="cb">☁️ Copia automatica</button></div></div>`;
   const aa=typeof window.pnAa==="function"?window.pnAa():0;
-  o+=`<div class="card k-set"><h3>🔠 Grandezza del testo</h3><p class="lbl">Vale in tutte le pagine: Pianificazione, Corsi, Licenze, Tai Chi, Metodo e Progressi.</p><div class="btns">${[["Normale",16],["Grande",19],["Molto grande",22]].map(([n,f],i)=>`<button class="btn${aa===i?" pri":""}" data-aa="${i}"><span style="font-size:${f}px;font-weight:800">A</span> ${n}</button>`).join("")}</div></div>`;
+  o+=`<div class="card k-set"><h3>🔠 Grandezza del testo</h3><p class="lbl">Vale in tutte le pagine: Pianificazione, Licenze, Tai Chi e Progressi.</p><div class="btns">${[["Normale",16],["Grande",19],["Molto grande",22]].map(([n,f],i)=>`<button class="btn${aa===i?" pri":""}" data-aa="${i}"><span style="font-size:${f}px;font-weight:800">A</span> ${n}</button>`).join("")}</div></div>`;
   return o+vCalImport()+vCalExport();
 }
 /* ---------- eventi ---------- */
@@ -3623,41 +3614,6 @@ render(); recover(); setTimeout(()=>valePull(false),800); setTimeout(ghDaily,150
   setInterval(function(){check(false);},30*60*1000);
 })();
 
-/* ===== 📊 Progressi di «Il mio mondo» visti da ogni sezione (3/11/2026): un controllo leggero all'apertura e ogni 30 minuti.
-   Se l'iPad della bimba ha inviato qualcosa di nuovo, o non invia da più di un giorno e mezzo, compare un avviso che porta a Progressi
-   (lì i dati si aprono e si salvano). Non legge né decifra niente: guarda solo la data dell'ultimo invio. ===== */
-(function(){
-  if(/progressi\.html$/.test(location.pathname))return;
-  var KEY="prog-link-v1";
-  function link(){try{return JSON.parse(localStorage.getItem(KEY)||"null");}catch(e){return null;}}
-  function pill(txt,warn){
-    /* 21/11/2026: avviso in basso tolto (basta il «🩺 cose da controllare» in alto in Oggi) */
-    var o=document.getElementById("prog-pill");if(o)o.remove();if(!window.__progPillOn)return;
-    var b=document.getElementById("prog-pill");
-    if(!b){b=document.createElement("a");b.id="prog-pill";b.href="progressi.html";
-      b.style.cssText="position:fixed;right:16px;bottom:72px;z-index:9000;padding:12px 16px;border-radius:16px;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18);max-width:360px";
-      document.body.appendChild(b);}
-    b.style.background=warn?"#fff4e5":"#e8f7ee";b.style.color=warn?"#9a3412":"#14532d";b.style.border="2px solid "+(warn?"#f59e0b":"#22c55e");
-    b.textContent=txt;
-    var x=document.createElement("span");x.textContent=" ✕";x.setAttribute("aria-label","Nascondi per oggi");x.style.cssText="margin-left:8px;opacity:.6";
-    x.onclick=function(e){e.preventDefault();e.stopPropagation();try{localStorage.setItem("pn-prog-pill-off",new Date().toDateString());}catch(_){}b.remove();};b.appendChild(x);
-  }
-  function check(){
-    var L=link();if(!L||!L.gist||navigator.onLine===false)return;
-    try{if(localStorage.getItem("pn-prog-pill-off")===new Date().toDateString())return;}catch(e){}
-    var sent=L.sent?new Date(L.sent).getTime():0,days=sent?(Date.now()-sent)/864e5:null;
-    fetch("https://api.github.com/gists/"+L.gist,{cache:"no-store",headers:{Accept:"application/vnd.github+json"}}).then(function(r){return r.ok?r.json():null;}).then(function(g){
-      var up=g&&g.updated_at?new Date(g.updated_at).getTime():0;
-      if(up&&up>sent+60e3)pill("📊 Nuovi progressi da «Il mio mondo» · apri",false);
-      else if(days!=null&&days>1.5)pill("⚠️ «Il mio mondo» non invia da "+Math.floor(days)+(Math.floor(days)===1?" giorno":" giorni")+" · apri Progressi",true);
-      else if(!g&&days!=null&&days>1.5)pill("⚠️ Progressi: collegamento da controllare · apri",true);
-    }).catch(function(){});
-  }
-  setTimeout(check,2500);
-  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")setTimeout(check,1500);});
-  setInterval(check,30*60*1000);
-})();
-
 /* ===== 🩺 Stato dell'app (3/11/2026, proposta n. 4): un controllo unico di copie, notizie, collegamento e chiave GitHub.
    Se qualcosa non va compare un avviso in basso a sinistra (✕ lo nasconde per la giornata); il dettaglio si apre dalla riga in fondo. ===== */
 (function(){
@@ -3697,25 +3653,12 @@ render(); recover(); setTimeout(()=>valePull(false),800); setTimeout(ghDaily,150
     ov.innerHTML='<div style="background:var(--card,#fff);color:inherit;max-width:560px;width:100%;border-radius:20px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.25);font:inherit"><h2 style="margin:0 0 10px">🩺 Stato dell’app</h2>'+
       R.map(function(r){return '<div style="display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start;padding:8px 0;border-top:1px solid rgba(127,127,127,.2)"><span style="font-size:20px">'+r.ic+'</span><div><b>'+r.t+'</b><div style="font-size:14px;opacity:.8">'+String(r.x).replace(/[<>&]/g,"")+'</div></div><span style="font-size:20px">'+(r.k==="w"?"⚠️":r.k==="i"?"ℹ️":"✅")+'</span></div>';}).join("")+
       '<div style="text-align:right;margin-top:10px"><button type="button" id="pn-h-rt" style="font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer;margin-right:8px">🔁 Prova il ripristino adesso</button><button type="button" id="pn-h-x" style="font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer">Chiudi</button></div></div>';
-    document.body.appendChild(ov);ov.onclick=function(e){if(e.target===ov||e.target.id==="pn-h-x")ov.remove();if(e.target.id==="pn-h-rt"&&window.__restoreTest){e.target.textContent="⏳ Controllo…";window.__restoreTest(true).then(function(){ov.remove();panel();pill();});}};
-  }
-  function pill(){
-    /* 21/11/2026: avviso in basso tolto, resta il pulsante «🩺 cose da controllare» in alto in Oggi */
-    var o0=document.getElementById("pn-health-pill");if(o0)o0.remove();if(!window.__healthPillOn)return;
-    var w=checks().filter(function(r){return r.k==="w";}),b=document.getElementById("pn-health-pill");
-    try{if(S("pn-health-off")===new Date().toDateString()){if(b)b.remove();return;}}catch(e){}
-    if(!w.length){if(b)b.remove();return;}
-    if(!b){b=document.createElement("button");b.type="button";b.id="pn-health-pill";
-      b.style.cssText="position:fixed;left:16px;bottom:72px;z-index:9000;padding:10px 14px;border-radius:16px;font:inherit;font-weight:800;font-size:15px;border:2px solid #f59e0b;background:#fff4e5;color:#9a3412;box-shadow:0 6px 18px rgba(0,0,0,.18);cursor:pointer";
-      document.body.appendChild(b);b.onclick=function(e){if(e.target.dataset.x){try{localStorage.setItem("pn-health-off",new Date().toDateString());}catch(_){}b.remove();return;}panel();};}
-    b.innerHTML="🩺 "+w.length+(w.length===1?" cosa da controllare":" cose da controllare")+' <span data-x="1" aria-label="Nascondi per oggi" style="margin-left:8px;opacity:.6">✕</span>';
+    document.body.appendChild(ov);ov.onclick=function(e){if(e.target===ov||e.target.id==="pn-h-x")ov.remove();if(e.target.id==="pn-h-rt"&&window.__restoreTest){e.target.textContent="⏳ Controllo…";window.__restoreTest(true).then(function(){ov.remove();panel();});}};
   }
   function addBtn(){var m=document.querySelector(".updbar .u-more");if(m&&!m.querySelector(".u-hl")){var x=document.createElement("button");x.type="button";x.className="u-hl";x.textContent="🩺 Stato dell’app";x.onclick=panel;m.insertBefore(x,m.querySelector(".u-bk"));}}
   window.pnHealth=panel;
   window.pnHealthWarn=function(){return checks().filter(function(r){return r.k==="w";}).length;};
-  setTimeout(function(){addBtn();pill();},4000);
-  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")setTimeout(pill,4000);});
-  setInterval(pill,30*60*1000);
+  setTimeout(addBtn,4000);
 })();
 </script>
 </body>

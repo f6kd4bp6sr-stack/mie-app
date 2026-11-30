@@ -3,7 +3,7 @@
    simulatore, profilo di rischio (questionario breve), tassi di mercato (dal file pubblico news-pensione.json → «mercati»,
    aggiornato alle 13 · 17 · 23). Dati in P.inv. Sono calcoli con ipotesi dichiarate: fatti e strategie, non consigli. */
 const IV=[["pan","Panoramica"],["pat","I miei investimenti"],["cer","🔎 Ricerca"],["prof","Profilo"],["ris","Riserva"],["som","Somme in arrivo"],["deb","Debiti"],["sim","Simulatore"],["tas","Tassi"]];
-let invV=(()=>{try{const v=sessionStorage.getItem("pn-invv");return IV.some(x=>x[0]===v)?v:"pan";}catch(e){return "pan";}})(),invQ=null;
+let invV=(()=>{try{const v=sessionStorage.getItem("pn-invv");return IV.some(x=>x[0]===v)?v:"pan";}catch(e){return "pan";}})();
 function INV(){if(!P.inv||typeof P.inv!=="object")P.inv={};const v=P.inv;["prof","ris","deb","sim","ipo","som"].forEach(k=>{if(!v[k]||typeof v[k]!=="object")v[k]={};});if(!Array.isArray(v.pos))v.pos=[];if(!v.posBbva){if(!v.pos.some(x=>x.tipo==="bbva"))v.pos.unshift({id:"bbva",tipo:"bbva",t:"Conto BBVA",imp:"",cond:0});v.posBbva=1;}return v;}
 /* tassi: valori pubblicati (con data e fonte) e, se scritti, i tuoi */
 const MK_BASE=[
@@ -109,7 +109,6 @@ function invPan(){const K=invCassa(),pr=profilo(),S=somme(),ris=riserva(),D=debi
   if(S.length){o+=`<div class="card k-inv"><h3>📥 Somme in arrivo</h3>${S.map(x=>{const inv=investibile(x.d);const best=invBest(x.imp,pr?pr.anni:5);
       return `<div class="row"><span class="pill inv">${fmt(x.d,{month:"short",year:"2-digit"})}</span><div class="grow"><b>${esc(x.t)}</b><small>${inv!=null?"investibile senza scendere sotto la riserva: fino a "+eurI(inv):""}${best?" · più adatta ora: "+esc(best.s.n)+" ("+eurI(best.m.gain)+" netti in "+(pr?pr.anni:5)+" anni)":""}</small></div><b>${eurI(x.imp)}</b></div>`;}).join("")}
     <div class="btns"><button class="btn sm" data-iv="som">Confronta le strategie</button></div></div>`;}
-  const DC=D.map(d=>({d,c:debCalc(d)})).filter(z=>z.c);
   o+=`<div class="card k-inv"><h3>📑 Debiti</h3>${D.length?D.map(d=>{const c=debCalc(d);return `<div class="row"><div class="grow"><b>${esc(d.x.t)}</b><small>${eurI(d.x.imp)} al mese fino a ${fmt(d.x.a,{month:"short",year:"numeric"})}${c?" · estinguendo oggi risparmi circa "+eurI(c.risp)+" di interessi":" · scrivi il TAN per il calcolo"}</small></div></div>`;}).join(""):`<p class="empty">Nessuna rata con una data di fine nella Cassa.</p>`}
     <div class="btns"><button class="btn sm" data-iv="deb">Estinguere o no</button></div></div>`;
   const m=mkList();o+=`<div class="card k-inv"><h3>📊 Tassi di oggi</h3><div class="kpi">${["infl","bce","btp5","cd12"].map(id=>{const x=m.find(y=>y.id===id);return `<div><b>${ipct(x.valore)}</b><span>${esc(x.t.replace(/ \(.*\)/,""))}</span></div>`;}).join("")}</div><div class="btns"><button class="btn sm" data-iv="tas">Tutti i tassi e le fonti</button></div></div>`;
