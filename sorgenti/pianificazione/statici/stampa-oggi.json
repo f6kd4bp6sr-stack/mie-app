@@ -1,7 +1,7 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-01T05:09+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-01T13:03+01:00",
   "sezioni": {
     "italia": [
       {
@@ -13,6 +13,19 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/monossido-in-un-locale-un-morto-e-feriti-nel-bolognese_a1917d6f-1e7b-4317-b510-b4e09931cfe4.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "it-meloni-cremlino",
+        "t": "Il Cremlino apprezza l'apertura di Meloni a sedersi al tavolo sull'Ucraina",
+        "s": "Meloni ha detto che l'Italia è pronta al negoziato con la Russia se Mosca mostrerà volontà di pace. Il portavoce Peskov risponde che Mosca vede con favore leader europei disposti al dialogo.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/il-cremlino-accoglie-con-grande-favore-le-dichiarazioni-di-meloni-sui-negoziati_434fc47e-d600-4377-bbab-c9aad9f0d496.html"
           }
         ],
         "link": []
@@ -148,20 +161,6 @@
         "link": []
       },
       {
-        "id": "mo-ucraina-attacchi",
-        "t": "Ucraina: attacchi su edifici residenziali a Zaporizhzhia e Odesa",
-        "s": "Nella notte due morti e otto feriti, tra cui una ragazza di 14 anni estratta dalle macerie.",
-        "d": "2026-11-29",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
         "id": "mo-hormuz",
         "t": "Usa: distrutta un'imbarcazione iraniana senza equipaggio che stava posando mine a Hormuz",
         "s": "Il Comando Centrale americano riferisce che i Pasdaran avevano lanciato un drone navale per minare lo stretto e che un aereo Usa l'ha colpito con un ordigno di precisione. Centcom ha diffuso il video dell'operazione.",
@@ -188,15 +187,46 @@
         "link": []
       },
       {
-        "id": "mo-duterte-cpi",
-        "t": "Filippine: da lunedì 1° dicembre il processo a Duterte alla Corte penale internazionale",
-        "s": "L'ex presidente è chiamato a rispondere delle uccisioni avvenute durante la «guerra alla droga» nel suo Paese. L'udienza si apre a L'Aia.",
-        "d": "2026-11-29",
+        "id": "mo-kyiv-attacchi",
+        "t": "Attacchi russi di giorno su Kyiv: quattro morti e almeno 20 feriti",
+        "s": "Secondo il sindaco Klitschko i morti sono quattro. L'aeronautica ucraina parla di missili da crociera lanciati da cinque bombardieri Tu-160; altri raid a Zaporizhzhia, con un morto, e a Izyum.",
+        "d": "2026-12-01",
         "fonti": [
           {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
             "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-chiese-cisgiordania",
+        "t": "Coloni israeliani attaccano due chiese in Cisgiordania, Tajani condanna",
+        "s": "Nella notte incendio parziale della chiesa di San Giorgio a Taybeh e tentato rogo ad Aboud, senza feriti. Tajani chiede di individuare i responsabili e annuncia che l'Ue valuterà più sanzioni ai coloni violenti.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://ansa.it/sito/notizie/topnews/2026/12/01/tajani-condanna-con-fermezza-attacco-a-chiese-in-cisgiordania_1ca73601-08e5-4cbc-ab5b-f1056a93b1e9.html"
+          },
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-canada-cyber",
+        "t": "Il Canada denuncia un cyberattacco condotto con strumenti di intelligenza artificiale",
+        "s": "Il governo canadese dice di aver rilevato nelle ultime settimane accessi non autorizzati alle sue reti, attribuiti a «entità malevole». Tra i sistemi colpiti c'è un sito federale per le licenze di export militare.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/01/canada-siamo-stati-vittime-di-un-cyberattacco-con-lia_c9f55a46-fd4e-477b-9eb2-28fb0bec8711.html"
           }
         ],
         "link": []
@@ -265,20 +295,6 @@
         "link": []
       },
       {
-        "id": "es-yemen",
-        "t": "Al Jazeera: lo Yemen promette di proseguire l'offensiva contro gli Houthi",
-        "s": "Nel discorso per l'anniversario dell'indipendenza il presidente al-Alimi ha detto che le operazioni vanno avanti fino alla sconfitta degli Houthi. I dati militari governativi non sono verificati.",
-        "d": "2026-11-30",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
         "id": "es-albania",
         "t": "Albania: scontri a Tirana, in migliaia chiedono le dimissioni di Rama",
         "s": "Sabato manifestanti e polizia si sono scontrati durante le proteste contro il governo; la piazza chiede che il premier Edi Rama lasci l'incarico.",
@@ -291,18 +307,59 @@
           }
         ],
         "link": []
+      },
+      {
+        "id": "es-cina-visti",
+        "t": "Euronews: la Cina proroga fino al 2028 l'ingresso senza visto per 35 Paesi europei",
+        "s": "L'esenzione, valida fino al 31 dicembre 2028 per soggiorni fino a 30 giorni, riguarda 49 Paesi tra cui l'Italia. Tra gli Stati Ue restano esclusi solo Repubblica Ceca e Lituania.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/01/china-extends-visa-free-entry-for-europeans-until-the-end-of-2028",
+            "l": "en"
+          }
+        ],
+        "link": []
       }
     ],
     "economia": [
       {
-        "id": "ec-spread-1007",
-        "t": "Lo spread Btp-Bund chiude a 100,7 punti",
-        "s": "Il differenziale decennale è a 100,7 punti: il Btp rende il 4,26%, il Bund il 3,25%.",
-        "d": "2026-11-30",
+        "id": "ec-spread-sotto-100",
+        "t": "Lo spread Btp-Bund scende sotto i 100 punti per la prima volta da fine settembre",
+        "s": "In avvio di seduta il differenziale è a 99,5 punti base e il rendimento del decennale italiano resta al 4,25%. La Bce decide sui tassi il 17 dicembre.",
+        "d": "2026-12-01",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/lo-spread-btp-bund-a-1007-punti_d575b1a0-f0b5-401b-afa5-bb7bf67daf4f.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/01/lo-spread-btp-bund-sotto-i-100-punti-in-avvio-di-sessione_a8704bea-7b27-459d-a257-872c3d045a8f.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "ec-borsa-milano-1",
+        "t": "Piazza Affari sale di circa l'1%, bene Saipem, Tim e banche",
+        "s": "A un'ora dall'apertura Saipem guadagna il 3,3%, Tim il 2,8%, Tenaris il 2,5% e Banco Bpm il 2,3%; Stellantis perde lo 0,8%. Oggi l'Antitrust si riunisce sulle misure per Intesa nell'operazione su Mps.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/borsa-milano-sale-dell1-con-saipem-tim-e-le-banche_fdee9b77-39c5-4b96-879d-e92da18c82a5.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "ec-inflazione-euro",
+        "t": "Eurozona: a novembre l'inflazione scende al 3,7%, in Italia resta al 5,6%",
+        "s": "Stima flash di Eurostat: dal 4,0% di ottobre, meglio delle attese (3,9%), primo calo da giugno. L'inflazione di fondo è al 2,4%; il tasso Bce sui depositi è al 2,50%.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most",
+            "l": "en"
           }
         ],
         "link": []
@@ -316,36 +373,6 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/ansa2030/notizie/energia_energie/2026/11/30/da-domani-procedura-accelerata-in-6-giorni-per-cambio-fornitore-luce_2d23fc9e-1b46-4286-ae02-2bc601472186.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "ec-borsa-milano",
-        "t": "Borsa: Milano apre in rialzo dello 0,78% a 49.661 punti",
-        "s": "Le Borse europee partono in positivo, sostenute dalla fiducia sull'intelligenza artificiale e dall'esito del voto in Spagna.",
-        "d": "2026-11-30",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/borsa-milano-apre-in-rialzo-dello-078_92e67732-3866-43f4-a190-3fd18a072cbd.html"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/borsa-leuropa-apre-in-positivo-tra-fiducia-per-lia-e-il-voto-in-spagna_5c4ea8a3-3840-4e80-a004-bd012428c824.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "ec-spread",
-        "t": "Spread Btp-Bund stabile a 104 punti, rendimento decennale al 4,33%",
-        "s": "Il differenziale apre invariato rispetto alla vigilia; il rendimento del titolo decennale sale dal 4,31% al 4,33%.",
-        "d": "2026-11-30",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/lo-spread-tra-btp-e-bund-apre-stabile-a-104-punti_4a1dd80b-013d-4752-9e31-c41ecb269696.html"
           }
         ],
         "link": []
@@ -383,27 +410,40 @@
     ],
     "torino": [
       {
-        "id": "to-prescrizione-sociale",
-        "t": "Alle Molinette il convegno sulla prescrizione sociale in Piemonte",
-        "s": "Oggi dalle 8.30 alle 14 nell'Aula Magna Dogliotti (corso Bramante 88/90). Alle 13.20 saranno presentate la proposta di protocollo d'intesa e le linee guida regionali.",
-        "d": "2026-11-27",
+        "id": "to-tff-sorvino",
+        "t": "Torino Film Festival: oggi Mira Sorvino, in serata Fabio Volo e Pamela Anderson",
+        "s": "Sorvino riceve la Stella della Mole (conferenza alle 12:30, film alle 18:00 al Cinema Romano 2). Alle 20:30 Volo e Liskova presentano «Il mio nemico immaginario», alle 22:30 Anderson «The Last Showgirl».",
+        "d": "2026-12-01",
         "fonti": [
           {
             "n": "TorinOggi",
-            "url": "https://www.torinoggi.it/2026/11/27/leggi-notizia/argomenti/eventi-11/articolo/prescrizione-sociale-focus-sul-piemonte-il-1-dicembre-allospedale-molinette-di-torino-i.html"
+            "url": "https://www.torinoggi.it/2026/12/01/leggi-notizia/argomenti/eventi-11/articolo/tff-oggi-la-scena-e-tutta-per-mira-sorvino-e-stasera-arriva-pamela-anderson.html"
           }
         ],
         "link": []
       },
       {
-        "id": "to-cantieri-gorizia",
-        "t": "Da lunedì asfalto in via Gorizia e semafori spenti in corso Unione Sovietica",
-        "s": "Dal 30 novembre riasfaltatura di via Gorizia tra corso Cosenza e via San Marino. Per circa due settimane spenti i semafori all'incrocio con via Passo Buole per il rifacimento dell'impianto; scavi con chiusure e divieti di sosta in corso Unione Sovietica.",
-        "d": "2026-11-29",
+        "id": "to-blitz-barriera",
+        "t": "Barriera di Milano, controlli ad alto impatto: 7 arresti e 44 denunce in una settimana",
+        "s": "Operazione coordinata da Questura e Prefettura tra Parco Sempione, corso Novara e altre zone: 719 persone identificate, 60 ordini di allontanamento, 212 veicoli controllati, 278 grammi di droga sequestrati.",
+        "d": "2026-12-01",
         "fonti": [
           {
-            "n": "TorinoOggi",
-            "url": "https://www.torinoggi.it/2026/11/29/leggi-notizia/argomenti/viabilita-1/articolo/nuovi-cantieri-a-torino-da-lunedi-scatta-lasfalto-in-via-gorizia-chiusure-e-divieti-in-corso-uni.html"
+            "n": "TorinOggi",
+            "url": "https://www.torinoggi.it/2026/12/01/leggi-notizia/argomenti/cronaca-11/articolo/maxi-blitz-in-barriera-da-parco-sempione-a-corso-novara-7-arresti-44-denunce-e-oltre-700-persone.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "to-smat-immacolata",
+        "t": "Ponte dell'Immacolata: chiusi lunedì 7 e martedì 8 dicembre gli sportelli Smat di Torino e Giaveno",
+        "s": "Restano attivi lo sportello online, il numero verde 800 010 010 e il pronto intervento guasti 800 060 060, in servizio 24 ore su 24.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "TorinOggi",
+            "url": "https://www.torinoggi.it/2026/12/01/leggi-notizia/argomenti/attualita-31/articolo/ponte-dellimmacolata-chiusi-gli-sportelli-smat-a-torino-e-giaveno.html"
           }
         ],
         "link": []
@@ -430,19 +470,6 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/piemonte/notizie/2026/11/30/a-torino-nuove-regole-per-pubblicita-e-occupazione-suolo-pubblico_eb49ec8b-6faf-477c-b164-92ef821ecd48.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "to-tff-safdie",
-        "t": "Torino Film Festival: Josh Safdie tra gli ospiti, omaggio a Marilyn",
-        "s": "Il regista americano è protagonista della 44ª edizione del festival; secondo TorinOggi riceverà la Stella della Mole. Il programma è dedicato a Marilyn Monroe nel centenario della nascita.",
-        "d": "2026-11-30",
-        "fonti": [
-          {
-            "n": "TorinoOggi",
-            "url": "https://www.torinoggi.it/2026/11/30/leggi-notizia/argomenti/eventi-11/articolo/tff-josh-safdie-protagonista-tra-il-cinema-indipendente-e-lomaggio-a-marilyn.html"
           }
         ],
         "link": []
@@ -515,19 +542,6 @@
         "link": []
       },
       {
-        "id": "pi-ossola-soccorso",
-        "t": "Val d'Ossola: due escursionisti recuperati in elicottero a 2.000 metri",
-        "s": "Bloccati da buio e neve all'alpe Saler, nel comune di Antrona Schieranco, sono stati recuperati con il verricello la sera del 28 novembre. Erano in ipotermia.",
-        "d": "2026-11-29",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/11/29/bloccati-dalla-neve-e-dal-buio-a-2000-metri-salvati-due-escursionisti_356d223e-15df-4d81-96ca-33c4b4b89c4b.html"
-          }
-        ],
-        "link": []
-      },
-      {
         "id": "pi-silicon-box",
         "t": "Silicon Box, 9 milioni dalla Regione per le infrastrutture dello stabilimento di Novara",
         "s": "Il finanziamento è ripartito in tre anni (3,6 milioni nel 2026, 4,5 nel 2027, 0,9 nel 2028) e copre acqua, fibra, strada di cantiere e trasporto pubblico. Lavori da inizio 2027.",
@@ -536,6 +550,19 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/piemonte/notizie/2026/11/24/silicon-box-dalla-regione-piemonte-9-milioni-per-lo-stabilimento-di-novara_cb8c238a-742c-4a9b-92c1-9b472a09f859.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "pi-rubiana-sp197",
+        "t": "Rubiana, riaperta a doppio senso la provinciale del Colle del Lys dopo la frana",
+        "s": "Il tratto tra i km 6+700 e 6+900 è di nuovo percorribile dalle 18:20 di lunedì, senza semaforo. I lavori seguono la frana dell'aprile 2025 e sono costati 750mila euro, comunica la Città metropolitana.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "TorinOggi",
+            "url": "https://www.torinoggi.it/2026/12/01/leggi-notizia/argomenti/viabilita-1/articolo/rubiana-riapre-a-doppio-senso-la-provinciale-197-del-colle-del-lys-dopo-la-frana-del-2025.html"
           }
         ],
         "link": []
@@ -828,6 +855,22 @@
         "quando": "fino al 31 mar 2027; serata DJ sab 5 dic",
         "dove": "Palavela, via Ventimiglia 145, Torino",
         "costo": "biglietti su TicketOne e alla biglietteria"
+      },
+      {
+        "id": "ev-natale-luce",
+        "t": "«Natale di luce»: dodici opere luminose nei quartieri, accensione di «Universo» in piazza Galimberti",
+        "s": "Iniziativa del Comune con Iren. Venerdì 4 dicembre alle 19:30 si accende «Universo» con la marching band Maxentia.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "TorinOggi",
+            "url": "https://www.torinoggi.it/2026/12/01/leggi-notizia/argomenti/eventi-11/articolo/piazza-galimberti-si-illumina-con-universo-venerdi-scatta-natale-di-luce-in-circoscrizione-8.html"
+          }
+        ],
+        "link": [],
+        "quando": "da ven 4 a dom 6 dic 2026; accensione ven 4 dic, 19:30",
+        "dove": "Piazza Galimberti e altri quartieri, Torino",
+        "costo": "gratis"
       }
     ],
     "spettacoli": [
@@ -1443,11 +1486,11 @@
   },
   "controlli": [
     {
-      "at": "2026-12-01T05:09+01:00",
-      "edizione": "mattina",
-      "notizie": 96,
-      "note": "Fonti: ANSA, Euronews (en), Al Jazeera (en), TorinOggi, ComingSoon, MYmovies, Teatro Stabile Torino. Non raggiungibili: thespacecinema.it (lettura rifiutata, film di The Space non aggiornati), torinotoday.it (lettura rifiutata); reuters, bbc, theguardian non provati. Piemonte, concerti, scienza, tecnologia e cultura invariati dall'edizione precedente (martedì: concerti non rinnovati). Copia locale riallineata a origin/main (HEAD staccato)."
+      "at": "2026-12-01T13:03+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 99,
+      "note": "Fonti: ANSA, Euronews (en), Al Jazeera (en), TorinOggi. Non provati: reuters, bbc, theguardian, thespacecinema.it, torinotoday.it. Cinema, teatro, concerti, scienza, tecnologia e cultura invariati dall'edizione del mattino (martedì: concerti non rinnovati, nessuno già passato). Copia locale riallineata a origin/main (HEAD staccato)."
     }
   ],
-  "nota": "Edizione del pomeriggio del 30 novembre 2026."
+  "nota": "Edizione del pomeriggio dell'1 dicembre 2026."
 }
