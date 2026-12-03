@@ -1,36 +1,37 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-03T05:12+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-03T13:06+01:00",
   "nota": "Edizione del mattino del 3 dicembre 2026.",
   "sezioni": {
     "italia": [
       {
-        "id": "it-condono",
-        "t": "Manovra, maggioranza vicina all'intesa sul condono edilizio con silenzio-assenso",
-        "s": "Nel centrodestra si lavora a un emendamento sulle domande dei condoni del 1985, 1994 e 2003: i Comuni dovrebbero chiuderle entro il 2028, poi varrebbe il silenzio-assenso. Esclusi i vincoli di inedificabilità assoluta.",
+        "id": "it-vdl-meloni",
+        "t": "Von der Leyen oggi a Roma da Meloni: sul tavolo il bilancio Ue",
+        "s": "La presidente della Commissione europea incontra Meloni nel pomeriggio per preparare il vertice del 17 dicembre. L'Italia chiede di difendere agricoltura e coesione e dice sì solo a condizioni ritenute adeguate agli interessi nazionali.",
         "d": "2026-12-02",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/manovra-verso-lintesa-in-maggioranza-sul-condono_b87587e7-c57b-4fb2-bb83-a61dee427ef9.html"
+            "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/von-der-leyen-vola-da-meloni-prove-di-dialogo-sul-bilancio-ue_f99749cf-a18f-42e7-b9ae-ad24b9a8623a.html"
           },
           {
-            "n": "Avvenire",
-            "url": "https://www.avvenire.it/politica/la-deadline-per-i-comuni-nel-2028-il-silenzio-assenso-e-il-nodo-dei-vincoli-cosa-prevede-laccordo-parziale-sul-condono_116650"
+            "n": "Swissinfo / EFE",
+            "url": "https://www.swissinfo.ch/spa/von-der-leyen-visitar%C3%A1-a-merz-y-meloni-en-ronda-de-contactos-sobre-el-presupuesto-de-la-ue/92474961",
+            "l": "es"
           }
         ],
         "link": []
       },
       {
         "id": "it-sciopero-4-dic",
-        "t": "Domani sciopero generale: treni fermi da stasera alle 21, disagi in scuole e voli",
-        "s": "I sindacati di base scioperano venerdì 4 dicembre per salari, sicurezza e contro le spese militari. Treni a rischio dalle 21 di oggi alle 21 di domani, con fasce garantite per i regionali; voli garantiti 7-10 e 18-21.",
+        "t": "Sciopero generale: treni a rischio dalle 21 di stasera a domani sera",
+        "s": "I sindacati di base fermano per 24 ore il lavoro pubblico e privato. Disagi possibili sui treni dalle 21 di oggi alle 21 di venerdì, nel trasporto locale, in scuole e sanità; autostrade interessate domani dalle 9 alle 13.",
         "d": "2026-12-03",
         "fonti": [
           {
-            "n": "Il Fatto Quotidiano",
-            "url": "https://www.ilfattoquotidiano.it/2026/11/30/sciopero-generale-4-dicembre-trasporti-notizie/8588119/"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/sciopero-di-24-ore-dei-sindacati-di-base-da-stasera-al-via-per-i-treni_cc6ac7cd-0a1c-4be8-9364-762060279206.html"
           },
           {
             "n": "Adnkronos",
@@ -40,74 +41,91 @@
         "link": []
       },
       {
-        "id": "it-dl-sicurezza",
-        "t": "Decreto sicurezza: la maggioranza ritira quasi tutti i suoi emendamenti",
-        "s": "In commissione Giustizia alla Camera cadono tra l'altro le norme sui marcatori per identificare i violenti nei cortei e sulla sospensione delle borse di studio. Restano gli emendamenti dei relatori e uno sull'accesso dei minori ai social.",
-        "d": "2026-12-02",
+        "id": "it-farmaco-pancreas",
+        "t": "Tumore del pancreas, l'Aifa autorizza daraxonrasib a carico del Servizio sanitario",
+        "s": "L'agenzia del farmaco ha inserito daraxonrasib per l'adenocarcinoma metastatico nell'elenco della legge 648: accesso per tutti i pazienti idonei in ogni Regione. Proseguono la valutazione e la trattativa sul rimborso.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/aifa-via-libera-a-farmaco-daraxonrasib-per-tumore-pancreas-a-carico-sistema_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html"
+          },
+          {
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/salute/tumore-pancreas-farmaco-daraxonrasib-gratis_78jVTRYnLzdo3knoaJqe78"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "it-condono",
+        "t": "Condono edilizio, intesa di massima nella maggioranza: più tempo ai Comuni",
+        "s": "L'accordo mantiene il silenzio-assenso e fissa al 31 dicembre 2028 il termine per esaminare le vecchie domande, esclusi gli immobili con vincoli assoluti. Alcuni punti restano aperti; le opposizioni criticano la misura.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/la-maggioranza-lima-lintesa-sul-condono-piu-tempo-ai-comuni-_b87587e7-c57b-4fb2-bb83-a61dee427ef9.html"
+          },
+          {
+            "n": "Il Giornale",
+            "url": "https://www.ilgiornale.it/news/politica-economica/la-maggioranza-lima-lintesa-sul-condono-piu-tempo-ai-comuni/"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "it-manovra-emendamenti",
+        "t": "Manovra, il Governo deposita i primi 20 emendamenti: difesa, scuola, cybersicurezza",
+        "s": "Tra le proposte un fondo contro le minacce ibride con 226 milioni nel 2027 e 299 nel 2028 e più risorse all'Agenzia per la cybersicurezza. In commissione si torna a votare dal 9 dicembre; Aula prevista il 18.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/primo-pacchetto-di-20-emendamenti-del-governo-da-scuola-a-minacce-ibride_ec5bda4c-3095-4037-8759-0096e597a1c0.html"
+          },
+          {
+            "n": "Il Giornale",
+            "url": "https://www.ilgiornale.it/news/cittadini/manovra-525-milioni-contro-la-minaccia-ibrida-e-semplificazioni-zes-in-tutta-italia/"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "it-ricollocamenti",
+        "t": "Asilo, intesa Ue su 30mila ricollocamenti nel 2027: Italia esentata",
+        "s": "I ministri dell'Interno fissano il riferimento a 30mila ricollocamenti e 600 milioni di euro. L'Italia, con Grecia, Spagna e Cipro, figura tra i Paesi sotto pressione migratoria: potrà ricevere aiuti e non è obbligata a contribuire.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/il-consiglio-ue-fissa-a-30mila-la-quota-dei-ricollocamenti-per-il-2027_19674c92-31e7-4d88-b71b-69a4f20271e9.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "it-disabilita",
+        "t": "Giornata della disabilità, Mattarella: l'inclusione piena è un obiettivo irrinunciabile",
+        "s": "Il presidente della Repubblica richiama il dovere di rimuovere gli ostacoli alla piena cittadinanza e chiede più sostegno alle famiglie che assistono, anche per l'invecchiamento della popolazione.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/03/mattarella-inclusione-piena-ogni-cittadino-obiettivo-irrinunciabile_b76a53e0-717d-4aee-ba2d-a49277b101c7.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "it-primo-soccorso",
+        "t": "Primo soccorso a scuola, il Senato respinge l'emendamento per mancanza di coperture",
+        "s": "Bocciata la proposta delle opposizioni di introdurre la formazione nelle superiori, con un costo stimato di 5 milioni l'anno. La legge sul primo soccorso è attesa in Aula il 14 gennaio, con il nodo dei fondi ancora aperto.",
+        "d": "2026-12-03",
         "fonti": [
           {
             "n": "Il Fatto Quotidiano",
-            "url": "https://www.ilfattoquotidiano.it/2026/12/02/decreto-sicurezza-emendamenti-maggioranza-ritirati-notizie/8590617/"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/dl-sicurezza-dai-marcatori-allo-stop-slle-borse-di-studio-la-maggioranza-ritira_2557a6b2-329e-4d1e-ac83-b3ff60323393.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "it-camera-natale",
-        "t": "Camera, troppi decreti in scadenza: a rischio parte della pausa natalizia",
-        "s": "Il ministro Ciriani segnala sei decreti da convertire. Con il decreto bollette dopo la manovra, i deputati potrebbero votare tra Natale e Capodanno; si ipotizza anche di lavorare nel fine settimana del 18-20 dicembre.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Adnkronos",
-            "url": "https://www.adnkronos.com/politica/vacanze-natale-rischio-camera-ciriani_7nnyoQgj7jM4gSO4aHiGvE"
-          },
-          {
-            "n": "Tgcom24",
-            "url": "https://www.tgcom24.mediaset.it/politica/camera-vacanze-natale-rischio-parlamentari_119683783-202602k.shtml"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "it-poverta-sanitaria",
-        "t": "Povertà sanitaria: oltre mezzo milione di persone in difficoltà a curarsi",
-        "s": "Il rapporto del Banco Farmaceutico conta 514.655 persone nel 2026, il 2,5% in più dell'anno prima; il 22,9% sono minori. Nel 2025 le famiglie hanno pagato di tasca propria circa 10,74 miliardi di spesa farmaceutica.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/02/mezzo-milione-italiani-in-poverta-sanitaria-rinuncia-a-farmaci-e-cure_0306c2a5-fe7e-48d3-b7fd-6e25399b2c02.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "it-cassazione-violenza",
-        "t": "Violenza domestica, la Cassazione annulla un'assoluzione basata su stereotipi",
-        "s": "La Corte ha cancellato la sentenza d'appello di Salerno che aveva assolto un uomo accusato di maltrattamenti verso l'ex moglie, ritenendo la motivazione illogica e penalizzante per la donna. Il nuovo processo d'appello è previsto a marzo 2027.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/02/sentenza-sessista-violenza-domestica-cassazione/"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "it-garlasco-giudice",
-        "t": "Garlasco, azione disciplinare per il giudice che nel 2009 assolse Stasi",
-        "s": "La Procura generale della Cassazione contesta a Stefano Vitelli, oggi in servizio a Torino, i ripetuti interventi sui media sul caso. Il Consiglio giudiziario torinese aveva già espresso un parere negativo.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/avviata-unazione-disciplinare-per-il-giudice-che-assolse-alberto-stasi_d99506bc-849f-462d-9304-51b541f94460.html"
+            "url": "https://www.ilfattoquotidiano.it/2026/12/03/legge-bove-primo-soccorso-salvavita-scuole-salvagente-notizie/8589963/"
           }
         ],
         "link": []
@@ -115,111 +133,153 @@
     ],
     "mondo": [
       {
-        "id": "mo-iran-petrolio",
-        "t": "Iran minaccia l'export di petrolio del Golfo, Trump: non cerco più accordi",
-        "s": "Teheran avverte che bloccherà le esportazioni dei Paesi del Golfo se continuerà il blocco navale americano. Trump dice di non cercare più un'intesa per chiudere la guerra, giunta al nono mese. Il Qatar parla di contatti ancora aperti.",
-        "d": "2026-12-02",
+        "id": "mo-ucraina",
+        "t": "Ucraina, dopo i 24 morti di ieri nuovo raid su Kiev",
+        "s": "Le autorità ucraine contano quattro vittime in un centro commerciale della capitale colpito oggi, dopo almeno 24 morti mercoledì in tutto il Paese. Berlino convoca l'ambasciatore russo per i danni all'ambasciata tedesca.",
+        "d": "2026-12-03",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/kiev-raid-russo-su-centro-commerciale-della-capitale-4-morti_bf5952b3-aada-4317-88b0-9ca35ffd7e0c.html"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-",
             "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-polonia-cremlino",
+        "t": "Mosca avverte: risposta simmetrica se la Polonia abbatte droni russi sull'Ucraina",
+        "s": "Peskov, portavoce del Cremlino, definisce molto provocatoria l'ipotesi chiesta da Varsavia di intercettare missili e droni russi nei cieli ucraini. Ieri il segretario di Stato Usa Rubio aveva detto che un Paese attaccato può difendersi, probabilmente coordinandosi con Kiev.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/cremlino-rappresaglia-contro-la-polonia-se-droni-verranno-abbattuti-sullucraina_ef14a48d-702f-43c4-ac08-9262080ac0ba.html"
           },
           {
             "n": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+            "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/",
             "l": "en"
           }
         ],
         "link": []
       },
       {
-        "id": "mo-nato-polonia",
-        "t": "Nato divisa sulla richiesta polacca di abbattere missili russi sopra l'Ucraina",
-        "s": "A Bruxelles il segretario di Stato Rubio ha riconosciuto il diritto di ogni Paese a difendersi, ma per Rutte manca ancora il consenso e la Germania ha dubbi. Il Cremlino accusa l'Alleanza di usare l'Ucraina contro Mosca.",
-        "d": "2026-12-02",
+        "id": "mo-houthi-riad",
+        "t": "Missile Houthi intercettato su Riad: i detriti feriscono quattro persone",
+        "s": "La coalizione a guida saudita dice di aver distrutto il missile; i frammenti hanno colpito un edificio di uffici. Feriti in modo lieve o moderato due sauditi e due egiziani.",
+        "d": "2026-12-03",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/02/ansa-rubio-alla-nato-varsavia-puo-intercettare-i-missili-russi-sullucraina_34a9ce09-1e46-4229-b093-ffb5e778b431.html"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/edificio-colpito-dai-detriti-di-un-missile-houthi-su-riad-quattro-feriti_3d591256-b478-4df8-8a01-509778363df2.html"
           },
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/02/rutte-talks-tough-on-russia-amid-allies-struggle-for-shared-stance",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-israele-eisenkot",
-        "t": "Israele, il governo di Eisenkot si complica sul sostegno dei partiti arabi",
-        "s": "Parte del partito Yashar contesta un esecutivo di minoranza appoggiato dalla Lista araba unita. Eisenkot ha 48 seggi su 120 e tratta anche con gli ultraortodossi; ha respinto la nuova proposta di rotazione di Netanyahu.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/il-partito-di-eisenkot-si-ribella-no-a-un-governo-col-sostegno-degli-arabi_9e8bf91e-b2c4-41ad-8c61-3405a8342adc.html"
-          },
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/02/eisenkot-formazione-governo-israele"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-libano-onu",
-        "t": "Libano, rapporto Onu: fondati motivi per ritenere crimini di guerra israeliani",
-        "s": "L'indagine sul periodo marzo-giugno parla di almeno 3.798 morti e un milione di sfollati e chiede inchieste penali. Segnala crimini di guerra anche di Hezbollah. Israele respinge il rapporto come fazioso.",
-        "d": "2026-12-01",
-        "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
             "l": "en"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/indagine-onu-israele-ha-commesso-crimini-di-guerra-in-libano_e357e0d4-0f31-450e-8482-2da794aaa239.html"
           }
         ],
         "link": []
       },
       {
-        "id": "mo-estonia",
-        "t": "L'Estonia chiude i valichi con la Russia e chiede all'Europa di seguirla",
-        "s": "La chiusura dei passaggi terrestri durerà almeno sei mesi: Tallinn accusa l'intelligence militare russa di sabotaggi contro aziende della difesa. Mosca nega e protesta. Il ministro degli Esteri invita altri Paesi Ue a fare lo stesso.",
-        "d": "2026-12-02",
+        "id": "mo-israele-bennett",
+        "t": "Israele, i sei deputati di Bennett lo lasciano e trattano con Eisenkot",
+        "s": "La rottura segue il no di Bennett a un governo di minoranza appoggiato dai partiti arabi. I sei negozieranno da soli con Eisenkot, incaricato di formare l'esecutivo, che ha come prima scadenza il 6 dicembre.",
+        "d": "2026-12-03",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
-            "l": "en"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/deputati-partito-bennett-lo-abbandonano-per-negoziare-direttamente-con-eisenkot_62c33959-6a93-41ab-ab69-c17205f2f1fb.html"
           },
           {
-            "n": "Euronews",
-            "url": "https://de.euronews.com/2026/12/02/estlands-aussenminister-fordert-weitere-schliessungen-offene-grenze-zu-russland-ladt-zu-ag",
-            "l": "de"
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot",
+            "l": "en"
           }
         ],
         "link": []
       },
       {
         "id": "mo-venezuela-gonzalez",
-        "t": "Venezuela, Edmundo González torna oggi dopo oltre due anni di esilio",
-        "s": "L'ex candidato presidenziale lascia la Spagna, dove viveva dal settembre 2024 dopo un mandato di arresto. Parteciperà al pellegrinaggio della Vergine di Coromoto e rivedrà María Corina Machado, rientrata in ottobre.",
+        "t": "Venezuela, atteso oggi il ritorno di Edmundo González dall'esilio",
+        "s": "L'ex candidato presidenziale dell'opposizione torna dalla Spagna dopo oltre due anni. Il ministro dell'Interno Cabello, che nel 2024 minacciava di arrestarlo, ha detto che può venire. Sabato è atteso a un pellegrinaggio a Guanare.",
         "d": "2026-12-03",
         "fonti": [
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/venezuela-edmundo-gonzalez-rientra-dopo-oltre-due-anni-di-esilio_d1d58cad-813f-45e5-b1d9-0806e3602fe8.html"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "mo-osce",
+        "t": "Osce riunita a Lugano senza Lavrov e Rubio: aperto il nodo della presidenza",
+        "s": "Al consiglio ministeriale Russia e Stati Uniti mandano rappresentanti di livello inferiore. L'organizzazione non ha ancora deciso chi la guiderà da gennaio, dopo la presidenza di turno svizzera.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/foreign-affairs/osce-in-lugano-sergey-lavrov-and-marco-rubio-absent-from-the-ministerial-meeting/92480266",
+            "l": "en"
           }
         ],
         "link": []
       }
     ],
     "estero": [
+      {
+        "id": "es-visti-russi",
+        "t": "Euronews: l'Ue discute una forte stretta sui visti ai cittadini russi",
+        "s": "I ministri dell'Interno valutano otto misure non vincolanti proposte dalla presidenza irlandese, dopo l'aumento di attacchi ibridi. Nel mirino soprattutto turisti, atleti e reduci della guerra in Ucraina.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/europe-mulls-rolling-out-the-unwelcome-mat-for-russian-visitors",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "es-vox",
+        "t": "Euronews Spagna: che cos'è la «remigrazione» che Vox porta nelle trattative",
+        "s": "Dopo le elezioni Vox, con 52 seggi, vuole entrare in un governo con i Popolari. Nel programma c'è il rimpatrio di stranieri senza lavoro o dipendenti da aiuti pubblici; la legge attuale non lo consente.",
+        "d": "2026-12-02",
+        "fonti": [
+          {
+            "n": "Euronews España",
+            "url": "https://es.euronews.com/2026/12/02/enoch-powell-vox-remigracion-plan-expulsiones-masivas-que-marca-pacto-pp-elecciones-29n",
+            "l": "es"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "es-corte-armi",
+        "t": "Al Jazeera: la Corte suprema Usa divisa sul divieto dei fucili semiautomatici",
+        "s": "I giudici hanno discusso i divieti sugli AR-15 in Connecticut e nella contea di Cook, in Illinois. Decisivi appaiono Roberts e Barrett; la sentenza è attesa entro l'inizio dell'estate 2027.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
       {
         "id": "es-lepen-atreju",
         "t": "Euronews: Le Pen sarà domenica a Roma alla festa di Meloni",
@@ -247,65 +307,35 @@
           }
         ],
         "link": []
-      },
-      {
-        "id": "es-reti-cipro",
-        "t": "Euronews: intesa Ue sulle reti elettriche, Cipro pronta per Schengen",
-        "s": "Parlamento e Consiglio hanno raggiunto un accordo provvisorio per accelerare le reti energetiche transfrontaliere. La Commissione giudica Cipro pronta a entrare nell'area Schengen: mancano ancora passaggi tecnici e politici.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/02/europe-tonight-nato-tensions-flare-over-ukraine-as-eu-seals-power-deal-backs-cyprus",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "es-corte-ue-co2",
-        "t": "Euronews: la Corte Ue limita i poteri di Bruxelles sulle quote CO2",
-        "s": "Secondo i giudici la Commissione non poteva individuare da sola gli impianti tedeschi di Ineos e Dow da penalizzare nell'assegnazione di quote gratuite: serviva una base esplicita nel diritto europeo.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/02/eu-court-limits-brussels-authority-over-industrial-carbon-allowances",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "es-carlo-chiese",
-        "t": "Al Jazeera: re Carlo condanna gli attacchi dei coloni alle chiese",
-        "s": "Il sovrano britannico, incontrando cristiani arabi a Londra, ha criticato le aggressioni a chiese in Cisgiordania e gli incendi di due moschee in Texas. Netanyahu ha definito spregevole l'attacco alle chiese.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "es-thailandia-thaksin",
-        "t": "Al Jazeera: Thailandia, confermata in appello l'assoluzione di Thaksin",
-        "s": "I giudici hanno ritenuto che le frasi dell'ex premier in un'intervista del 2015 non riguardassero direttamente il re. Il reato di lesa maestà prevede fino a 15 anni di carcere.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge",
-            "l": "en"
-          }
-        ],
-        "link": []
       }
     ],
     "economia": [
+      {
+        "id": "ec-borsa",
+        "t": "Borse caute in mattinata: Milano a -0,8% con le banche",
+        "s": "Alle 11 Piazza Affari è la peggiore in Europa, con Stellantis a -5% dopo un giudizio negativo di Ubs. Spread a 100 punti, rendimento del Btp al 4,27%, gas ad Amsterdam in calo del 4% a 84,1 euro.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-europa-cauta-in-attesa-di-fed-e-huang-le-banche-pesano-su-milano-08_4073d3c5-eab4-48b5-b862-3c76dadc8d6d.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "ec-lagarde",
+        "t": "Lagarde: all'Europa serve un'unione di bilancio accanto a quella monetaria",
+        "s": "A Berlino la presidente della Bce indica difesa, clima e digitale come possibili spese comuni e prevede che per la difesa si andrà oltre i 400 miliardi già destinati. Critica anche i dazi unilaterali.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/lagarde-serve-unione-di-bilancio-ue-nella-difesa-andare-oltre-i-400-miliardi_0dde953f-60cf-4ea8-b35c-f15c105cc8d4.html"
+          }
+        ],
+        "link": []
+      },
       {
         "id": "ec-occupazione",
         "t": "Istat: a ottobre 14mila occupati in più, disoccupazione al 6,5%",
@@ -315,32 +345,6 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/i-dati-istat-a-ottobre-14mila-occupati-sul-mese-152mila-sullanno_f0ca35ff-b1df-467f-a216-b77079aaca36.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "ec-borsa",
-        "t": "Borsa, Milano chiude in rialzo dello 0,98% a 50.428 punti",
-        "s": "Bene Campari, Unicredit e Unipol; deboli StM, Stellantis e Technoprobe, con il settore tecnologico frenato dai dubbi sull'intelligenza artificiale.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/borsa-milano-chiude-in-rialzo-dello-098-con-campari-e-unicredit-in-luce_35f9dd5e-04a5-491b-9a10-fddf9dc8534e.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "ec-gas",
-        "t": "Gas di nuovo in rialzo, ad Amsterdam intorno a 85 euro al megawattora",
-        "s": "Il prezzo di riferimento europeo è salito dell'1,5%. Sul mercato pesano le previsioni meteo mutevoli e scorte insolitamente basse per la stagione.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/il-prezzo-del-gas-cambia-passo-e-allunga-a-85-euro-al-megawattora_73a0254a-1815-4178-afe2-bcf2d199c540.html"
           }
         ],
         "link": []
@@ -378,6 +382,92 @@
         "link": []
       },
       {
+        "id": "to-antismog",
+        "t": "Antismog, semaforo rosso a Torino: fermi i diesel Euro 5 oggi e domani",
+        "s": "Dalle 8 alle 19 non circolano i diesel Euro 5 per persone e i diesel merci Euro 3, 4 e 5; nel fine settimana lo stop riguarda anche Euro 3 e 4 per persone. Prossimo controllo venerdì 4.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Comune di Torino",
+            "url": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-giovedi-3-dicembre-scatta-livello-2-rosso"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/02/a-torino-torna-blocco-dei-diesel-euro-5-da-domani-semaforo-rosso_402a7ac7-65b6-416f-9697-3f824f51fe66.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "to-sfm1",
+        "t": "Linea Sfm1, guasto a un passaggio a livello: treni cancellati e ritardi",
+        "s": "Dalle 6 di stamattina un problema tra Bosconero e Feletto rallenta la Chieri-Rivarolo: almeno cinque corse soppresse e ritardi fino a 55 minuti. Al momento della notizia i tecnici erano ancora al lavoro.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/cronaca-11/articolo/guasto-a-un-passaggio-a-livello-caos-sulla-sfm1-chieri-rivarolo.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "to-star-natale",
+        "t": "Navette Star gratis nei weekend di Natale; strisce blu a pagamento in centro",
+        "s": "Dal 5 dicembre al 6 gennaio le linee Star di Gtt sono gratuite nei fine settimana e festivi. In centro la sosta si paga anche l'8 dicembre e le domeniche 13 e 20, dalle 8 alle 19.30.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/viabilita-1/articolo/bus-star-gratis-nei-weekend-di-natale-ma-nel-centro-di-torino-le-strisce-blu-si-pagano-anche-domeni.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "to-eduscopio",
+        "t": "Eduscopio: a Torino il Gioberti primo tra i classici, Galileo Ferraris tra gli scientifici",
+        "s": "La classifica della Fondazione Agnelli vede il Gioberti superare di poco il Cavour e il Ferraris tornare in testa. Lo studio serve a confrontare scuole dello stesso tipo e territorio, non è una graduatoria assoluta.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/03/eduscopio-2026-a-torino-il-gioberti-supera-il-cavour-tra-i-licei-classici_c92817d3-07d9-45ea-b949-7b6beb16fda8.html"
+          },
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/scuola-e-lavoro/articolo/a-torino-il-gioberti-supera-il-cavour-tra-classici-il-galileo-ferraris-torna-in-vetta-tra-gli-scien.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "to-data-center",
+        "t": "Extinction Rebellion occupa l'atrio di Confindustria contro i grandi data center",
+        "s": "Una trentina di attivisti ha protestato in via Fanti contro la proposta di legge regionale sui data center, attesa in Consiglio a inizio 2027: chiedono trasparenza e segnalano i rischi per consumi ed emissioni.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/cronaca-11/articolo/blitz-di-extinction-rebellion-occupata-la-hall-di-confindustria-stop-ai-maxi-data-center.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "to-museo-cinema",
+        "t": "Museo del Cinema, Enzo Ghigo confermato presidente per altri tre anni",
+        "s": "Il collegio dei fondatori ha votato all'unanimità. Ghigo guida il museo dal 2019; confermato anche l'intero comitato di gestione, con Alessandro Bollo vicepresidente.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/museo-nazionale-del-cinema-di-torino-enzo-ghigo-confermato-presidente.html"
+          }
+        ],
+        "link": []
+      },
+      {
         "id": "to-piano-inverno",
         "t": "Piano inverno: circa 750 posti letto in 27 strutture per i senza dimora",
         "s": "La Città mantiene i servizi tutto l'anno, con oltre 1.100 percorsi di accoglienza. A dicembre entra a pieno regime un housing sociale in via Foligno; l'ambulatorio di via Sacchi apre ogni giorno dalle 15 alle 18.",
@@ -389,69 +479,26 @@
           }
         ],
         "link": []
-      },
-      {
-        "id": "to-ponti",
-        "t": "Tre infrastrutture da sistemare: 1,65 milioni per ponti e passerelle",
-        "s": "Approvati i progetti per il ponte mobile Carpanini, il viadotto di corso Marche e la passerella Mellano sulla Dora, vicino al Campus Einaudi. Le date dei lavori non sono ancora indicate.",
-        "d": "2026-12-01",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/01/leggi-notizia/argomenti/vanchiglia/articolo/manutenzione-straordinaria-su-tre-infrastrutture-a-torino-165-milioni-per-ponti-e-passerelle.html"
-          },
-          {
-            "n": "Città di Torino",
-            "url": "https://www.comune.torino.it/novita/comunicati/manutenzione-straordinaria-per-tre-ponti-cittadini-interventi-per-oltre-16"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "to-tff-premi",
-        "t": "Torino Film Festival: vince «L'espèce explosive» di Sarah Arnold",
-        "s": "Il film della regista francese ottiene il premio principale da 20.000 euro, assegnato dalla giuria presieduta da Francesca Archibugi. Tra i documentari prevale «Dream of Another Summer» di Irene Bartolomé.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/02/tff-a-lespece-explosive-di-sarah-arnold-il-premio-per-il-miglior-film_df32f36e-2ee1-4f68-99fc-755044f7e428.html"
-          },
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/02/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/torino-film-festival-il-film-vincitore-e-lespece-explosive-di-sarah-arnold.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "to-campetti-rubino",
-        "t": "Mirafiori Nord, riaprono rinnovati i campi sportivi di via Rubino",
-        "s": "Calcio a cinque e basket rifatti dopo circa cinque mesi di lavori, con un'opera grafica, un piccolo parco giochi e nuove panchine. Il costo di 155mila euro è coperto da Consulta di Torino e Reale Foundation.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/02/leggi-notizia/argomenti/attualita-31/articolo/mirafiori-tornano-a-vivere-i-campetti-di-via-rubino-sport-grafica-e-nuovi-spazi-per-il-quartiere.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "to-gelo",
-        "t": "Prime gelate in provincia di Torino: minime sotto zero",
-        "s": "Mercoledì si sono registrati -3,1 gradi a Venaria, -4 ad Avigliana e -0,7 ai Giardini Reali. In montagna valori fino a circa -7 gradi.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/02/leggi-notizia/argomenti/attualita-31/articolo/torino-e-provincia-si-svegliano-sottozero-proprio-nel-giorno-di-santa-bibiana.html"
-          }
-        ],
-        "link": []
       }
     ],
     "piemonte": [
+      {
+        "id": "pi-peste-suina",
+        "t": "Peste suina, il Piemonte chiede più abbattimenti di cinghiali in inverno",
+        "s": "Il virus è arrivato nel Cuneese dal corridoio con la Liguria e si avvicina agli allevamenti dell'Alta Langa. L'assessore Bongioanni chiede deroghe al commissario nazionale, che vedrà a Roma l'11 dicembre.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/attualita-31/articolo/emergenza-peste-suina-bongioanni-scrive-al-commissario-filippini-subito-piu-depopolamenti-in-inv.html"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/01/peste-suina-bongioanni-preoccupato-chiedero-a-roma-deroghe_03460988-2246-48d3-b42a-95abf4a45972.html"
+          }
+        ],
+        "link": []
+      },
       {
         "id": "pi-edilizia-scolastica",
         "t": "Scuole, la Regione aggiunge un milione per la manutenzione straordinaria",
@@ -466,170 +513,32 @@
         "link": []
       },
       {
-        "id": "pi-famiglia-casa",
-        "t": "Casa per under 35: parte l'esame del programma da 36 milioni",
-        "s": "Il disegno di legge punta a ristrutturare circa mille alloggi pubblici per giovani coppie e famiglie, con canone di 100 euro al mese per dieci anni, prorogabile. L'assegnazione avverrà con bandi delle Atc.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/02/leggi-notizia/argomenti/politica-11/articolo/edilizia-sociale-al-via-liter-del-programma-una-famiglia-una-casa.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "pi-ex-ilva-anticipo",
-        "t": "Ex Ilva, la Regione approva l'anticipo bancario della cassa integrazione",
-        "s": "La misura, con uno schema di protocollo per le banche, riguarda i lavoratori piemontesi coinvolti dalla crisi, in particolare tra Novi Ligure e Racconigi, per evitare ritardi nei pagamenti.",
-        "d": "2026-12-01",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/01/ex-ilva-regione-piemonte-approva-la-misura-per-anticipare-la-cig_c5aa2b33-5fc1-40ff-a121-f77421a66f54.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "pi-ospedale-campo",
-        "t": "Il Piemonte presenta a Bruxelles il suo ospedale da campo europeo",
-        "s": "La struttura, parte del meccanismo europeo di protezione civile, è stata illustrata alla presidente del Parlamento Ue Metsola. Dispone di sale operatorie, quattro posti di terapia intensiva e una Tac mobile.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/02/il-piemonte-presenta-a-metsola-lattivita-dellospedale-da-campo-europeo_91980a38-b1d5-4f8a-87b5-be0fa3686983.html"
-          }
-        ],
-        "link": []
-      }
-    ],
-    "cultura": [
-      {
-        "id": "cu-zancan",
-        "t": "Niccolò Zancan vince il premio «Valori d'impresa» con «L'ultimo operaio»",
-        "s": "Il libro premiato a Treviso da Confindustria Veneto Est racconta la fine di un'epoca industriale attraverso la storia di un operaio di Mirafiori. In gara 61 opere.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/02/niccolo-zancan-vince-il-premio-valori-dimpresa-2026_740bb92f-3e99-40fe-85aa-a324fc87e5a5.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "cu-inedito",
-        "t": "Premio InediTO-Colline di Torino: aperto il bando fino al 31 gennaio",
-        "s": "La 26ª edizione raccoglie opere inedite in italiano, dalla poesia alla musica, con 9.000 euro di montepremi. I vincitori saranno annunciati a maggio al Salone del Libro.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/02/aperto-il-bando-del-premio-inedito-colline-di-torino_704fe247-36a6-4658-8e9c-7e194b8b239e.html"
-          }
-        ],
-        "link": []
-      }
-    ],
-    "scienza": [
-      {
-        "id": "sc-gaia",
-        "t": "Il satellite Gaia consegna la mappa più grande della Via Lattea",
-        "s": "Il nuovo catalogo dell'Agenzia spaziale europea comprende circa due miliardi di stelle, migliaia di possibili esopianeti e porta a 26 i buchi neri «dormienti» identificati dalla missione.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/02/nella-piu-vasta-mappa-della-via-lattea-2-miliardi-di-stelle_bc568861-4815-4a97-9d2d-3f9b64fe3ba1.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "sc-mammografie",
-        "t": "Studio su Lancet: l'IA individua chi può beneficiare di una risonanza",
-        "s": "In una ricerca del Karolinska, tra donne con mammografia negativa ritenute a rischio, la risonanza aggiuntiva ha ridotto le diagnosi tardive da 26 a 5 ogni mille. Lo strumento non è ancora approvato per l'uso clinico.",
-        "d": "2026-12-01",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/01/tumore-del-seno-ia-scopre-le-donne-ad-alto-rischio-in-mammografie_b1b90373-2520-4348-b1a2-588e78a9593a.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "sc-ultraprocessati",
-        "t": "Cibi ultralavorati: due studi li associano a muscoli più deboli e tumori del sangue",
-        "s": "Le ricerche, su 3.214 e oltre 200mila persone, trovano un legame con minore qualità muscolare e con un rischio del 12-15% più alto di neoplasie mieloidi. Si tratta di associazioni, non di prove di causa.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/02/da-snack-a-bibite-cibo-industriale-influisce-su-volume-e-forza-dei-muscoli_0d8d61d0-5e1f-4fe0-aef2-d0eb1387efc2.html"
-          }
-        ],
-        "link": []
-      }
-    ],
-    "tecnologia": [
-      {
-        "id": "te-nudifier",
-        "t": "Ue, scatta il divieto delle app che «spogliano» le persone con l'IA",
-        "s": "Con le norme dell'AI Act non si possono più offrire sistemi che creano immagini intime senza consenso. La Commissione chiede informazioni a Google, Apple e Meta su come limitano questi strumenti.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/scure-sui-deepfake-sessuali-lue-chiede-informazioni-alle-big-tech-_7731c28b-a505-466b-818d-18f058d5d723.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "te-openai-test",
-        "t": "Regno Unito: modelli di OpenAI superano in cinque ore un test di intrusione",
-        "s": "L'istituto britannico per la sicurezza dell'IA riferisce che una rete aziendale simulata, priva delle consuete difese, è stata violata senza aiuto umano. Il premier Burnham vuole portare il tema al G20.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/02/openai-viola-in-cinque-ore-la-rete-nel-test-di-intrusione-piu-arduo_e6674160-2b78-4c4a-8a1e-d1a235c05530.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "te-sondaggio-dati",
-        "t": "Dati personali e IA: la maggioranza degli europei non si fida",
-        "s": "Un sondaggio YouGov in sei Paesi Ue, commissionato da People vs Big Tech, rileva diffidenza verso le grandi aziende tecnologiche mentre Bruxelles valuta regole più flessibili sull'uso dei dati per addestrare l'IA.",
-        "d": "2026-12-02",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/02/most-europeans-dont-trust-big-tech-with-their-data-as-eu-weighs-looser-ai-rules",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "te-huang-camera",
-        "t": "Usa, i democratici vogliono ascoltare Huang di Nvidia in pubblico",
-        "s": "Hakeem Jeffries annuncia che dopo l'insediamento della nuova maggioranza, in gennaio, l'amministratore delegato dovrà aspettarsi un'audizione pubblica alla Camera, dopo quella a porte chiuse.",
+        "id": "pi-chiese",
+        "t": "Chiese devozionali, la Regione aggiunge 80mila euro",
+        "s": "Il nuovo stanziamento completa gli interventi di valorizzazione: nel 2024-2026 l'investimento regionale nel patrimonio culturale ecclesiastico arriva a 2,28 milioni, su un programma complessivo di 3,4 milioni.",
         "d": "2026-12-03",
         "fonti": [
           {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/attualita-31/articolo/patrimonio-ecclesiastico-in-piemonte-la-regione-stanzia-altri-80-mila-euro-per-le-chiese-devozional.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "pi-arona",
+        "t": "Art Bonus 2026, Arona seconda in Italia con un progetto di lettura",
+        "s": "Il progetto per bambini da 0 a 6 anni e famiglie, che coinvolge 18 Comuni e le biblioteche del territorio, ha raccolto 3.090 voti nel concorso dedicato al benessere culturale.",
+        "d": "2026-12-02",
+        "fonti": [
+          {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/leader-dem-alla-camera-convocheremo-huang-per-unudienza-pubblica_e88b2c54-39d4-4bcf-ad96-07bdde52cbc3.html"
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/02/art-bonus-2026-arona-conquista-il-secondo-posto-nazionale_f4e2baf7-e8c4-4279-b002-e5d8c7b6a589.html"
           }
         ],
         "link": []
       }
     ],
-    "sport": [],
     "eventi": [
       {
         "id": "ev-giaveno-luci",
@@ -677,6 +586,21 @@
         "quando": "da ven 4 a dom 6 dic 2026; accensione ven 4 dic, 19:30",
         "dove": "Piazza Galimberti e altri quartieri, Torino",
         "costo": "gratis"
+      },
+      {
+        "id": "ev-trolley",
+        "t": "Torino Trolley Festival: tram storici in mostra e corse per il pubblico",
+        "s": "Quindici tram storici e di servizio sfilano al mattino; nel pomeriggio corse speciali per il pubblico, un bus storico a due piani e l'arrivo di Babbo Natale in tram.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/eventi-11/articolo/domenica-i-tram-storici-si-mettono-in-mostra-con-il-torino-trolley-festival.html"
+          }
+        ],
+        "link": [],
+        "quando": "dom 6 dic 2026, 10-18",
+        "dove": "Piazza Castello, Torino"
       },
       {
         "id": "ev-collegno-natale",
@@ -784,21 +708,6 @@
         "link": [],
         "quando": "fino al 6 giu 2027, apertura settimanale",
         "dove": "Museo Nazionale della Montagna, Torino"
-      },
-      {
-        "id": "ev-ofili-manet",
-        "t": "Laure. Chris Ofili & Édouard Manet, mostra a Torino",
-        "s": "Mostra che mette in dialogo l'artista britannico e il pittore francese.",
-        "d": "2026-11-27",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/en/visit/events/laure-chris-ofili-and-edouard-manet"
-          }
-        ],
-        "link": [],
-        "quando": "fino al 4 apr 2027",
-        "dove": "Torino"
       },
       {
         "id": "ev-banksy",
@@ -1169,21 +1078,6 @@
         ]
       },
       {
-        "id": "co-tedua",
-        "t": "Tedua al Palasport 2027",
-        "s": "Concerto del rapper genovese.",
-        "d": "2026-11-09",
-        "quando": "mar 26 gen 2027, 21:00",
-        "dove": "Inalpi Arena, Torino",
-        "costo": "prezzi e disponibilità sul sito del venditore",
-        "fonti": [
-          {
-            "n": "TicketOne",
-            "url": "https://www.ticketone.it/event/tedua-palasport-2027-inalpi-arena-21719066/"
-          }
-        ]
-      },
-      {
         "id": "co-boosta-fusions",
         "t": "«Fusions»: Boosta e la Filarmonica TRT tra sintetizzatori e orchestra",
         "s": "Il compositore Davide «Boosta» Dileo con la Filarmonica TRT diretta da Valentino Corvino.",
@@ -1199,17 +1093,17 @@
         ]
       },
       {
-        "id": "co-sfera",
-        "t": "Sfera Ebbasta al Palasport 2027",
-        "s": "Concerto del rapper nel tour dei palasport.",
+        "id": "co-tedua",
+        "t": "Tedua al Palasport 2027",
+        "s": "Concerto del rapper genovese.",
         "d": "2026-11-09",
-        "quando": "sab 30 gen 2027, 21:00",
+        "quando": "mar 26 gen 2027, 21:00",
         "dove": "Inalpi Arena, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
         "fonti": [
           {
             "n": "TicketOne",
-            "url": "https://www.ticketone.it/event/sfera-ebbasta-palasport-2027-inalpi-arena-21931775/"
+            "url": "https://www.ticketone.it/event/tedua-palasport-2027-inalpi-arena-21719066/"
           }
         ]
       },
@@ -1225,6 +1119,21 @@
           {
             "n": "Lingotto Musica",
             "url": "https://lingottomusica.it/en/evento/die-deutsche-kammerphilharmonie-bremen-3/"
+          }
+        ]
+      },
+      {
+        "id": "co-sfera",
+        "t": "Sfera Ebbasta al Palasport 2027",
+        "s": "Concerto del rapper nel tour dei palasport.",
+        "d": "2026-11-09",
+        "quando": "sab 30 gen 2027, 21:00",
+        "dove": "Inalpi Arena, Torino",
+        "costo": "prezzi e disponibilità sul sito del venditore",
+        "fonti": [
+          {
+            "n": "TicketOne",
+            "url": "https://www.ticketone.it/event/sfera-ebbasta-palasport-2027-inalpi-arena-21931775/"
           }
         ]
       },
@@ -1400,14 +1309,149 @@
           }
         ]
       }
-    ]
+    ],
+    "cultura": [
+      {
+        "id": "cu-rivoli",
+        "t": "Il Castello di Rivoli vince il concorso Art Bonus 2026",
+        "s": "Premiato con il voto del pubblico il progetto «Arte Insieme» del Dipartimento Educazione del museo, sostenuto da Intesa Sanpaolo. L'edizione era dedicata al benessere culturale.",
+        "d": "2026-12-02",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/02/il-castello-di-rivoli-vincitore-del-concorso-art-bonus-2026_33df397f-622b-4249-9a97-0af75d438a1b.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "cu-zancan",
+        "t": "Niccolò Zancan vince il premio «Valori d'impresa» con «L'ultimo operaio»",
+        "s": "Il libro premiato a Treviso da Confindustria Veneto Est racconta la fine di un'epoca industriale attraverso la storia di un operaio di Mirafiori. In gara 61 opere.",
+        "d": "2026-12-02",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/02/niccolo-zancan-vince-il-premio-valori-dimpresa-2026_740bb92f-3e99-40fe-85aa-a324fc87e5a5.html"
+          }
+        ],
+        "link": []
+      }
+    ],
+    "scienza": [
+      {
+        "id": "sc-el-nino",
+        "t": "Onu e meteorologi: El Niño da record durerà ben oltre l'inizio del 2027",
+        "s": "L'Organizzazione meteorologica mondiale stima quasi certa la persistenza fino a marzo e molto probabile fino a maggio. Il picco è atteso tra dicembre e gennaio, con effetti su temperature, piogge e sicurezza alimentare.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/internazionale/esteri/el-nino-allarme-clima-2027_6mCwO8CAmWbIsPgPn5TeX3"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/el-nino-to-last-longer-than-first-predicted-as-world-turns-into-a-planetary-pressure-cooke",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "sc-gaia",
+        "t": "Il satellite Gaia consegna la mappa più grande della Via Lattea",
+        "s": "Il nuovo catalogo dell'Agenzia spaziale europea comprende circa due miliardi di stelle, migliaia di possibili esopianeti e porta a 26 i buchi neri «dormienti» identificati dalla missione.",
+        "d": "2026-12-02",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/02/nella-piu-vasta-mappa-della-via-lattea-2-miliardi-di-stelle_bc568861-4815-4a97-9d2d-3f9b64fe3ba1.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "sc-mammografie",
+        "t": "Studio su Lancet: l'IA individua chi può beneficiare di una risonanza",
+        "s": "In una ricerca del Karolinska, tra donne con mammografia negativa ritenute a rischio, la risonanza aggiuntiva ha ridotto le diagnosi tardive da 26 a 5 ogni mille. Lo strumento non è ancora approvato per l'uso clinico.",
+        "d": "2026-12-01",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/01/tumore-del-seno-ia-scopre-le-donne-ad-alto-rischio-in-mammografie_b1b90373-2520-4348-b1a2-588e78a9593a.html"
+          }
+        ],
+        "link": []
+      }
+    ],
+    "tecnologia": [
+      {
+        "id": "te-meta-dsa",
+        "t": "Ue a Meta: protezione insufficiente dalle truffe su Facebook e Instagram",
+        "s": "In via preliminare Bruxelles contesta violazioni del Digital Services Act sulle inserzioni fraudolente: multa fino al 6% del fatturato se confermate. Meta si impegna intanto a semplificare le segnalazioni di contenuti illegali.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/ue-meta-non-protegge-gli-utenti-da-truffe-su-facebook-e-instagram_3bed08c1-1d30-49fd-8b72-0f32d21beab4.html"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/meta-must-make-it-easier-to-report-illegal-content-on-facebook-and-instagram-under-eu-rule",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "te-crittografia",
+        "t": "Big tech americane: adottare presto sistemi di crittografia più avanzati",
+        "s": "Dopo un avviso dell'agenzia Usa per la sicurezza nazionale su recenti risultati delle aziende di IA, otto gruppi tecnologici sostengono la transizione. Le autorità precisano che non c'è una minaccia immediata e diffusa.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/big-tech-usa-adottare-prima-possibile-sistemi-crittografia-avanzata_919446f2-7e6d-4933-b100-10390e0bf838.html"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "te-macron-ia",
+        "t": "Macron a Parigi: l'Europa acceleri sugli investimenti in intelligenza artificiale",
+        "s": "Il presidente francese chiede più fondi pubblici ed energia per i centri dati, per non dipendere da Stati Uniti e Cina, e invita le imprese a non sostituire i neoassunti con l'IA.",
+        "d": "2026-12-03",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/macron-urges-europe-to-accelerate-ai-investment-to-keep-up-with-us-and-china",
+            "l": "en"
+          }
+        ],
+        "link": []
+      },
+      {
+        "id": "te-nudifier",
+        "t": "Ue, scatta il divieto delle app che «spogliano» le persone con l'IA",
+        "s": "Con le norme dell'AI Act non si possono più offrire sistemi che creano immagini intime senza consenso. La Commissione chiede informazioni a Google, Apple e Meta su come limitano questi strumenti.",
+        "d": "2026-12-02",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/scure-sui-deepfake-sessuali-lue-chiede-informazioni-alle-big-tech-_7731c28b-a505-466b-818d-18f058d5d723.html"
+          }
+        ],
+        "link": []
+      }
+    ],
+    "sport": []
   },
   "controlli": [
     {
-      "at": "2026-12-03T05:12+01:00",
-      "edizione": "mattina",
-      "notizie": 91,
-      "note": "Fonti: ANSA, Adnkronos, Tgcom24, Il Post, Avvenire, Il Fatto Quotidiano, Torino Oggi; estere Euronews, Al Jazeera, CBS News. Reuters, AP, BBC e Guardian non disponibili alla ricerca. Non letti: TorinoToday, thespacecinema.it, AGI. Orari The Space da ComingSoon e MYmovies; concerti copiati dall'edizione precedente senza quelli passati."
+      "at": "2026-12-03T13:06+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 93,
+      "note": "Fonti: ANSA, Adnkronos, Il Giornale, Il Fatto Quotidiano, Torino Oggi, Comune di Torino; estere Euronews, Al Jazeera, CBS News, Swissinfo. La ricerca su Reuters, AP, BBC e Guardian ha dato errore. Pagine Sky TG24 non leggibili. Cinema e teatro dall'edizione del mattino; concerti copiati e ordinati per data."
     }
   ]
 }
