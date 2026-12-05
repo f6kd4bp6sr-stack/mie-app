@@ -1,38 +1,76 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-05T05:12+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-05T13:06+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-sanita-piazza",
-        "t": "Sanità pubblica, oggi a Roma medici, infermieri e studenti in piazza",
-        "s": "Un corteo di 62 sigle tra sindacati, associazioni e ordini chiede più risorse al Fondo sanitario nella legge di Bilancio. Il Governo rivendica i passi avanti, tra cui il via libera al contratto del comparto 2025-2027.",
-        "d": "2026-12-04",
+        "id": "it-sanita-corteo",
+        "t": "Roma, medici, infermieri e studenti in corteo per la sanità pubblica",
+        "s": "Oggi sfilano oltre sessanta sigle di professionisti, pazienti e studenti. Chiedono più fondi in manovra, lo stop al tetto sul personale e un piano pluriennale; ritengono insufficienti i 2,4 miliardi aggiuntivi previsti per il 2027.",
+        "d": "2026-12-05",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/torna-in-piazza-il-mondo-della-sanita-chiediamo-piu-risorse_4926cff4-734a-4198-befc-c8a9cf557628.html"
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/cronaca/medici-infermieri-protesta-corteo-oggi-roma_10NiTMbBFPEi9kC5aS9zzk"
           },
           {
-            "n": "Adnkronos",
-            "url": "https://www.adnkronos.com/cronaca/difendere-la-sanita-pubblica-il-5-dicembre-professionisti-operatori-e-studenti-in-piazza-a-roma_1wOfiUseZ3r2eVbO1Qccl8"
+            "n": "Targatocn",
+            "url": "https://www.targatocn.it/2026/12/05/leggi-notizia/argomenti/salute-e-benessere/articolo/gli-opi-del-piemonte-in-piazza-a-roma-per-difendere-il-servizio-sanitario-nazionale-e-il-diritto-all.html"
           }
-        ],
-        "link": []
+        ]
       },
       {
         "id": "it-atreju",
-        "t": "Atreju al Circo Massimo, oggi l'intervento di Giorgia Meloni",
-        "s": "La festa di Fratelli d'Italia, aperta venerdì, dura fino al 13 dicembre; per oggi è atteso il discorso principale della premier. La segretaria Pd Schlein, assente, la invita a incontrare medici e infermieri che protestano.",
+        "t": "Atreju, nel pomeriggio l'intervento di Giorgia Meloni al Circo Massimo",
+        "s": "La presidente del Consiglio è attesa sul palco della festa di Fratelli d'Italia intorno alle 18. Non parlerà alla chiusura, per la prima volta, perché sarà in viaggio per il G20 di Miami.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/politica/atreju-2026-oggi-meloni_5J2ufeGKlkMOKJXcFTssbE"
+          }
+        ]
+      },
+      {
+        "id": "it-campolargo",
+        "t": "Centrosinistra, resta aperta la trattativa sulle armi all'Ucraina",
+        "s": "Pd e centristi chiedono un'intesa sul sostegno anche militare; Avs resta contraria alle armi ma disponibile a mediare. Il M5S non vuole rinnegare la sua posizione e propone, senza accordo, di far decidere i cittadini. Nuove riunioni domenica e lunedì.",
         "d": "2026-12-04",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/04/taglio-del-nastro-ad-atreju-al-via-con-arianna-meloni-donzelli-e-la-russa_11eeb4fe-e646-4f18-a825-c1a4942aca81.html"
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/politica/centrosinistra-intesa-kiev-schlein-conte_7j8hw72X4tlGbkNhaEdeuu"
           }
-        ],
-        "link": []
+        ]
+      },
+      {
+        "id": "it-censis",
+        "t": "Censis: un italiano su cinque ha già ridotto al minimo la spesa alimentare",
+        "s": "Nel rapporto annuale il 19,6% dice di aver tagliato le spese essenziali per il cibo senza altri margini, il 21,1% l'uso dei mezzi privati. L'81,8% si aspetta una crisi economica e sociale molto grave.",
+        "d": "2026-12-04",
+        "fonti": [
+          {
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/cronaca/rapporto-censis-fotografia-italiani_mowf4oEvIYYbR0BVCZs8W"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/04/censis-i-giovani-una-generazione-perduta-soli-in-ansia-e-sempre-meno.-crescono_ffa05209-c0d7-4097-adec-3526c457d3e8.html"
+          }
+        ]
+      },
+      {
+        "id": "it-zuncheddu",
+        "t": "Zuncheddu chiede allo Stato circa 16,5 milioni per l'ingiusta detenzione",
+        "s": "Il pastore sardo, in carcere per 32 anni e assolto nel 2024 per non aver commesso il fatto, ha presentato la richiesta di risarcimento. Il 10 dicembre i giudici dovrebbero prenderne atto e poi, secondo il Corriere della Sera, nominare dei periti.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/zuncheddu-chiede-i-danni-allo-stato-16-milioni-per-32-anni-di-carcere_8cdd41f0-e77c-427f-b500-00a293aa5e56.html"
+          }
+        ]
       },
       {
         "id": "it-garlasco",
@@ -46,350 +84,249 @@
           }
         ],
         "link": []
-      },
-      {
-        "id": "it-sciopero-bilancio",
-        "t": "Sciopero dei sindacati di base: voli cancellati, treni in ritardo e cortei",
-        "s": "Venerdì stop di 24 ore in trasporti, scuola e sanità. Cancellazioni negli aeroporti di Bologna, Firenze e Pisa, metro a Roma ridotta o chiusa, presidi in molte città. A Genova circa 5mila persone ai cortei della sanità.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "it-ponte",
-        "t": "Ponte dell'Immacolata: traffico intenso, sole fino a martedì e notti gelide",
-        "s": "Viabilità Italia prevede flussi elevati fino a mercoledì 9, con criticità sabato mattina e il pomeriggio dell'8. L'alta pressione porta tempo stabile, gelate e nebbie in pianura al Centro-Nord.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA (traffico)",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/ponte-dellimmacolata-traffico-intenso-verso-le-vacanze_38d05f80-0e43-47fe-ba27-b2d76d158cfe.html"
-          },
-          {
-            "n": "ANSA (meteo)",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/alta-pressione-fino-all8-dicembre-freddo-notturno-e-sole-prevalente_644fad19-524e-419b-8838-3bc04ed6fd21.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "it-consulta-detenuti",
-        "t": "Consulta: illegittimo pagare di un terzo in meno il lavoro dei detenuti",
-        "s": "Per la Corte costituzionale la riduzione fissa, a parità di qualità del lavoro con un lavoratore libero, viola il diritto a una retribuzione proporzionata e contrasta con la funzione rieducativa della pena.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/la-consulta-non-si-puo-pagare-meno-il-detenuto-che-lavora_5ad17acf-cbf1-4e39-aa1c-5d57892b9bf7.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "it-eni",
-        "t": "Presunto falso complotto in Eni: Amara e Armanna assolti dall'associazione a delinquere",
-        "s": "Il tribunale li ha assolti perché il fatto non sussiste; calunnia e altre accuse sono prescritte. La procura aveva chiesto oltre sei anni. Motivazioni entro 30 giorni.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/04/processo-finto-complotto-eni-assoluzioni-amara-armanna/"
-          }
-        ],
-        "link": []
       }
     ],
     "mondo": [
       {
-        "id": "mo-hormuz",
-        "t": "Hormuz, caccia F-16 americano precipita; pilota recuperato. Teheran ribadisce le condizioni",
-        "s": "Secondo il Wall Street Journal, il pilota è stato salvato da un'imbarcazione senza equipaggio; cause da accertare. L'Iran dice che lo Stretto resta chiuso finché non saranno accolte le sue sette richieste.",
-        "d": "2026-12-04",
+        "id": "mo-kiev",
+        "t": "Missili russi su Kiev nella notte: almeno due morti e 17 feriti",
+        "s": "La capitale ucraina è stata colpita con missili balistici in più distretti, con danni a case, uffici e infrastrutture. Il bilancio è della polizia di Kiev, riportato dall'agenzia Ukrinform.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/caccia-f-16-usa-precipita-vicino-a-hormuz-pilota-salvato-da-nave-drone-americana_21a1c084-f5c6-4c56-9316-bce8c6b4528c.html"
-          },
-          {
-            "n": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-            "l": "en"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/kiev-almeno-2-morti-e-17-feriti-nei-raid-notturni-russi-sulla-capitale_fc0aff2c-948e-4131-857f-6842d0158ea7.html"
           }
-        ],
-        "link": []
+        ]
       },
       {
-        "id": "mo-colloqui-ucraina",
-        "t": "Ucraina, Ue, Regno Unito e Nato a Mosca: fissate i colloqui senza indugio",
-        "s": "Dopo un incontro virtuale con la partecipazione degli inviati di Trump, europei e Alleanza chiedono alla Russia di negoziare in modo concreto e di concordare una data d'avvio.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/ue-gb-e-nato-esortano-mosca-ad-avviare-colloqui-sullucraina-senza-indugio_5b77a9ab-b4b4-4688-b92c-e05f6237cc43.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-israele",
-        "t": "Israele, Eisenkot annuncia il nuovo governo la prossima settimana",
-        "s": "Il leader di Yashar ha respinto l'ultima offerta di unità di Netanyahu. Cerca una coalizione ampia, anche con un partito ultraortodosso; in alternativa valuta un esecutivo di emergenza o di minoranza.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
-            "l": "en"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-pronto-a-far-votare-esecutivo-di-minoranza-se-manca-accordo-con-gli_a8092dd4-25ab-49b5-aa59-ea36855fe059.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-papua",
-        "t": "Indonesia, rivolte in Papua: la polizia conta almeno 62 morti",
-        "s": "In due giorni anche 69 feriti e oltre 11mila sfollati; inviati circa 1.900 agenti e militari. Le proteste sono degenerate dopo l'incendio doloso di un dormitorio di studenti papuani a Sulawesi.",
-        "d": "2026-12-04",
+        "id": "mo-f16",
+        "t": "F-16 americano caduto vicino a Hormuz, versioni diverse sulle cause",
+        "s": "Il pilota è stato recuperato. Trump dice che non è ancora chiaro se si sia trattato di fuoco nemico o di un guasto; il comando militare iraniano sostiene che ad abbatterlo sia stato un altro F-16 statunitense.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
-            "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-sarov",
-        "t": "Russia, incendio al centro di ricerca nucleare di Sarov: cinque morti",
-        "s": "L'incendio ha colpito un impianto non nucleare del principale centro di ricerca sulle armi atomiche. Le autorità escludono rischi radioattivi. Nella notte la regione ha subito attacchi di droni, ma i due fatti non vengono collegati.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "CBS News",
-            "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
             "l": "en"
           },
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+            "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
             "l": "en"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/le-autorita-russe-incidente-al-centro-nucleare-di-sarov-nessun-rischio_82847e36-d60e-4565-af03-2e7f164ea46c.html"
           }
-        ],
-        "link": []
+        ]
       },
       {
-        "id": "mo-venezuela-gonzalez",
-        "t": "Venezuela, Edmundo González torna a Caracas dopo oltre due anni di esilio",
-        "s": "L'ex candidato dell'opposizione, partito da Madrid, è stato accolto dai sostenitori e da María Corina Machado. L'opposizione chiede riforme e una data per nuove elezioni, undici mesi dopo la cattura di Maduro.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/edmundo-gonzalez-e-atterrato-a-caracas-resta-ancora-molto-da-fare_655ba396-783a-4502-a602-5abf512f3ac0.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "mo-filippine",
-        "t": "Filippine, la vicepresidente Sara Duterte depone al processo di impeachment",
-        "s": "Per la prima volta ha testimoniato davanti al Senato, parlando di persecuzione politica e negando i patrimoni non dichiarati che le sono contestati. Resta favorita per le presidenziali del 2028.",
-        "d": "2026-12-04",
+        "id": "mo-doha",
+        "t": "Doha Forum, il Qatar apre chiedendo dialogo; Guterres su Iran e Palestina",
+        "s": "Il premier qatarino ha indicato la diplomazia come via per salvare vite. Il segretario generale dell'Onu ha chiesto di risolvere la guerra con l'Iran secondo il diritto internazionale, tutelando la libertà di navigazione a Hormuz, e ha richiamato la centralità della questione palestinese.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial",
+            "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
             "l": "en"
           }
-        ],
-        "link": []
+        ]
+      },
+      {
+        "id": "mo-gaza",
+        "t": "Gaza, allagati nella notte dodici campi di sfollati",
+        "s": "Colpite oltre 4mila persone; circa 1,4 milioni vivono in tende o ripari di fortuna. Le autorità locali chiedono più aiuti. L'Organizzazione mondiale della sanità segnala 570 casi di meningite da metà ottobre.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-cina-tunnel",
+        "t": "Cina, incendio in una galleria autostradale: almeno 26 morti",
+        "s": "Il rogo, partito da un camion nel Fujian poco prima della mezzanotte di venerdì, ha bloccato diversi veicoli. Gran parte delle vittime viaggiava su un autobus. I due conducenti sono stati fermati e il governo centrale segue l'inchiesta.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
+            "l": "en"
+          },
+          {
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-pakistan",
+        "t": "Pakistan, assalto a una miniera in Belucistan: almeno cinque morti",
+        "s": "Uomini armati hanno attaccato di notte un grande sito di oro e rame. Secondo le autorità locali circa 950 persone sono state messe in salvo e una ventina restano in ostaggio, tra cui, riferisce l'Australia, due suoi cittadini.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+            "l": "en"
+          }
+        ]
       }
     ],
     "estero": [
       {
-        "id": "es-germania-kiev",
-        "t": "Euronews: il piano tedesco per finanziare Kiev nel bilancio Ue divide",
-        "s": "Berlino vuole garantire aiuti oltre il 2027 e decidere gli esborsi a maggioranza qualificata. Servono tutti i 27: Italia, Slovacchia, Ungheria, Cechia e Bulgaria hanno sollevato obiezioni. Vertice il 17-18 dicembre.",
-        "d": "2026-12-04",
+        "id": "es-lepen",
+        "t": "Euronews: Le Pen domani ad Atreju nonostante le differenze con Meloni",
+        "s": "La leader francese interviene domenica a Roma e vedrà Meloni e Salvini. La testata ricorda le distanze su Ucraina e bilancio europeo e che i due partiti siedono in gruppi diversi al Parlamento europeo.",
+        "d": "2026-12-02",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/04/germany-has-a-bold-plan-to-lock-in-eu-support-for-ukraine-but-will-it-work",
+            "url": "https://www.euronews.com/2026/12/02/le-pen-to-share-rome-stage-with-meloni-despite-ruling-out-foreign-campaign-trips",
             "l": "en"
           }
-        ],
-        "link": []
+        ]
       },
       {
-        "id": "es-polonia-missili",
-        "t": "Trump: spetta alla Polonia decidere se abbattere i missili russi sull'Ucraina",
-        "s": "In un'intervista il presidente americano non ha preso posizione. Nella Nato non c'è consenso, Varsavia dice di aver chiesto solo un'analisi ai militari e il Cremlino minaccia risposte simmetriche.",
-        "d": "2026-12-04",
+        "id": "es-socialisti",
+        "t": "Dopo la sconfitta di Sánchez, la crisi dei socialisti europei",
+        "s": "Un'analisi di Euronews osserva che i socialisti guidano ormai solo due governi nel Consiglio dell'Ue, Danimarca e Malta, e racconta le divisioni sull'immigrazione in vista delle elezioni del 2027 in diversi Paesi.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
+            "url": "https://www.euronews.com/2026/12/05/off-the-record-the-death-of-the-european-socialist",
             "l": "en"
           }
-        ],
-        "link": []
+        ]
       },
       {
-        "id": "es-usa-camera",
-        "t": "Usa, i democratici arrivano a 260 seggi alla Camera",
-        "s": "Assegnato dopo il riconteggio l'ultimo seggio in Minnesota, per 320 voti. È la maggioranza democratica più ampia dal 1990; restano due ballottaggi in Louisiana. Trump si dice aperto a collaborare, con limiti.",
+        "id": "es-libano",
+        "t": "Libano, i sostenitori di Hezbollah bloccano le strade di Beirut",
+        "s": "Le proteste, anche sulla via dell'aeroporto, seguono la decisione del governo di affidare a un tribunale speciale il caso di un carico di esplosivi sequestrato. Al Jazeera descrive esercito e movimento sciita come restii allo scontro.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-waltz",
+        "t": "Usa, Mike Waltz sarà il nuovo portavoce della Casa Bianca",
+        "s": "Trump ha scelto l'ambasciatore all'Onu, che dovrebbe entrare in carica il 1° gennaio. Waltz era stato rimosso nel 2025 da consigliere per la sicurezza nazionale dopo il caso della chat su Signal.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-bolton",
+        "t": "Usa, sei mesi di carcere a John Bolton per documenti riservati",
+        "s": "L'ex consigliere di Trump si era dichiarato colpevole di aver conservato informazioni sulla difesa. Dovrà pagare 2,25 milioni di dollari. L'accusa aveva chiesto cinque anni; l'indagine era iniziata durante la presidenza Biden.",
         "d": "2026-12-04",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years",
+            "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
             "l": "en"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "es-cina-armi",
-        "t": "Cbs: per uno studio la Cina supera il Pentagono negli acquisti militari",
-        "s": "Secondo una società di consulenza di Washington, nel 2024 Pechino ha speso circa 158 miliardi di dollari in armamenti, 6 più degli Usa. Alcuni studiosi contestano il metodo di stima.",
-        "d": "2026-12-04",
-        "fonti": [
+          },
           {
             "n": "CBS News",
-            "url": "https://www.cbsnews.com/news/china-military-spending-report/",
+            "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
             "l": "en"
           }
-        ],
-        "link": []
+        ]
       },
       {
-        "id": "es-spagna",
-        "t": "Spagna, la procura indaga su presunte offerte del Pp contro Sánchez",
-        "s": "Si verifica se il Partito popolare abbia offerto denaro a Koldo García, ex consigliere dell'ex ministro Ábalos, in cambio di informazioni compromettenti sul premier. Il leader Feijóo respinge le accuse.",
+        "id": "es-berna",
+        "t": "Svizzera, a Berna corteo giovanile non autorizzato",
+        "s": "Tra 200 e 300 persone hanno manifestato venerdì sera contro la retorica di guerra e il sistema scolastico. La polizia segnala danni da vernice e disagi al traffico; gli organizzatori annunciano nuove proteste.",
         "d": "2026-12-04",
         "fonti": [
           {
-            "n": "Euronews España",
-            "url": "https://es.euronews.com/2026/12/04/euronews-hoy-noticias-4-diciembre-incendio-nuclear-rusia-regreso-edmundo",
-            "l": "es"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "es-gaza",
-        "t": "Gaza, tempeste sulle tende: l'Onu chiede di rimuovere gli ostacoli agli aiuti",
-        "s": "Piogge e allagamenti hanno distrutto ripari e causato vittime anche tra i bambini. Guterres indica nelle restrizioni israeliane un grave intralcio e sollecita entrambe le parti; il Consiglio di pace guidato da Trump accusa Hamas.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+            "n": "SWI swissinfo",
+            "url": "https://www.swissinfo.ch/eng/swiss-democracy/several-hundred-people-take-part-in-an-unauthorised-youth-strike-demonstration-in-bern/92490219",
             "l": "en"
           }
-        ],
-        "link": []
+        ]
       }
     ],
     "economia": [
       {
-        "id": "ec-usa-lavoro",
-        "t": "Stati Uniti, a novembre persi 6mila posti di lavoro",
-        "s": "Il dato delude gli analisti, che si aspettavano circa 90mila posti in più. Il tasso di disoccupazione è sceso al 4%.",
-        "d": "2026-12-04",
+        "id": "ec-tredicesime",
+        "t": "Confcommercio: dalle tredicesime 48,6 miliardi per i consumi",
+        "s": "La cifra supera di 1,7 miliardi quella del 2025, ed è un record in valore nominale. La spesa per i regali è invece stimata in calo, da 8,9 a 8,4 miliardi, in media 209 euro a persona.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/leconomia-usa-ha-perso-6.000-posti-a-novembre-disoccupazione-al-4_8c922c6d-4447-40fe-adbb-4396d0016116.html"
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/confcom-dalle-tredicesime-486-miliardi-per-i-consumi-livello-record_59cce099-f392-41cd-b099-769e6ad406c1.html"
+          }
+        ]
+      },
+      {
+        "id": "ec-dolci",
+        "t": "Codacons: pandori e panettoni più cari del 48% in cinque anni",
+        "s": "L'associazione dei consumatori calcola rincari dal 2021 anche per i torroni, circa 56%, e per i prodotti al cacao. Le cause indicate sono soprattutto i costi dell'energia e delle materie prime.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/codacons-in-5-anni-prezzo-pandori-e-panettoni-salito-in-media-del-48-torroni-56_e4ac9cc7-c4f7-481d-80dc-ab34f692e4b6.html"
+          }
+        ]
+      },
+      {
+        "id": "ec-lagarde",
+        "t": "Christine Lagarde eletta presidente del Forum economico mondiale",
+        "s": "Il consiglio del Forum l'ha scelta all'unanimità. La presidente della Bce dovrebbe assumere l'incarico nella seconda metà di marzo 2027, dopo il parere del comitato etico della banca centrale.",
+        "d": "2026-12-04",
+        "fonti": [
+          {
+            "n": "SWI swissinfo",
+            "url": "https://www.swissinfo.ch/eng/foreign-affairs/christine-lagarde-unanimously-elected-as-the-new-wef-president/92490218",
+            "l": "en"
           },
           {
-            "n": "Teleborsa-ANSA",
-            "url": "https://teleborsa.ansa.it/notiziario/economia/usa-deludono-i-dati-sul-lavoro-a-novembre-persi-a-sopresa-6-mila-posti/"
+            "n": "Euronews",
+            "url": "https://it.euronews.com/2026/12/04/christine-lagarde-nominata-alla-presidenza-del-forum-economico-mondiale"
           }
-        ],
-        "link": []
+        ]
       },
       {
-        "id": "ec-borsa",
-        "t": "Borsa, Milano chiude a -0,4% con i tecnologici in calo",
-        "s": "Il Ftse Mib termina a 49.893 punti. Giù Technoprobe, Prysmian e Stm, vicine al -4%; bene Fincantieri (+4,2%), Lottomatica e Ferrari.",
-        "d": "2026-12-04",
+        "id": "ec-mercatini",
+        "t": "Mercatini di Natale, quasi 900 in tutta Italia",
+        "s": "Un'indagine Jfc ne conta 898 e stima circa 12,6 milioni di italiani in visita. La Lombardia ne ha il numero maggiore; Trentino e Alto Adige raccolgono un quarto del ritorno economico.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-milano-chiude-debole-04-pesano-technoprobe-e-prysmian_4dde2718-a528-4c56-8465-1ac99d7238dc.html"
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/mercatini-di-natale-quasi-900-in-italia-con-un-giro-daffari-di-780-milioni_1c828955-a4b3-4fa9-b61a-ef2f5c7fb3a0.html"
           }
-        ],
-        "link": []
-      },
-      {
-        "id": "ec-ocse-italia",
-        "t": "Ocse: Pil italiano a +0,8% nel 2026, in calo a +0,6% nel 2027",
-        "s": "Pesano energia e materie prime care. Il deficit dovrebbe scendere sotto il 3% quest'anno e risalire nel 2027; il debito supererà il 138% del Pil. L'inflazione è prevista al 4,9% l'anno prossimo.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/locse-il-pil-italiano-allo-08-nel-2026-rallenta-allo-06-nel-2027_a2a58b55-607c-465f-b1d6-6043835216c8.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "ec-stellantis",
-        "t": "Stellantis, i grandi soci confermano la fiducia a Filosa e al piano",
-        "s": "Exor, famiglia Peugeot e Bpifrance appoggiano l'amministratore delegato e la strategia al 2030. Nei giorni scorsi Thierry Peugeot, che non siede in consiglio, aveva chiesto un cambio urgente.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/04/stellantis-exor-famiglia-peugeot-e-bpifrance-confermano-la-fiducia-in-filosa_887c9298-ab1e-4399-bb7f-ba8091f01bc3.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "ec-tsmc",
-        "t": "Chip, Tsmc apre il cantiere di un nuovo polo in Arizona con Trump",
-        "s": "L'investimento complessivo del gruppo taiwanese nello Stato è indicato in 365 miliardi di dollari, con 18mila posti diretti promessi. In Borsa il titolo ha perso oltre il 4% nella giornata.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
-            "l": "en"
-          }
-        ],
-        "link": []
+        ]
       }
     ],
     "torino": [
       {
         "id": "to-deviazioni",
         "t": "Oggi e domani bus e tram deviati per lavori ed eventi",
-        "s": "Dalle 7 alle 19 lavori in corso Siccardi: cambiano percorso le linee 5, 52 e 67. Domenica deviazioni per il Trolley Festival (7 storica) e per un evento commerciale (10N, 67, 69), oltre che in cintura.",
+        "s": "Oggi dalle 7 alle 19 cambiano percorso le linee 5, 52 e 67 per lavori in corso Siccardi, anche domani. Domenica deviazioni anche per la 7 storica, durante il Trolley Festival, e per altre linee.",
         "d": "2026-12-04",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
             "url": "https://www.quotidianopiemontese.it/2026/12/04/deviazioni-gtt-torino-5-6-dicembre-2026/"
           }
-        ],
-        "link": []
+        ]
       },
       {
         "id": "to-meteo",
@@ -403,6 +340,46 @@
           }
         ],
         "link": []
+      },
+      {
+        "id": "to-prali",
+        "t": "Prali riapre il campo scuola per il ponte dell'Immacolata",
+        "s": "Da oggi a martedì 8 dicembre funziona il Baby Ghigo, dalle 9 alle 16, per famiglie e principianti. Le altre piste apriranno quando neve e temperature lo permetteranno.",
+        "d": "2026-12-04",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/04/leggi-notizia/argomenti/pinerolese/articolo/prali-ski-area-riapre-dal-5-dicembre-si-torna-sulla-neve-1.html"
+          },
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/04/si-torna-sulla-neve-piemonte-prali-ski-area-riapre-dicembre/"
+          }
+        ]
+      },
+      {
+        "id": "to-moschea",
+        "t": "Nuova moschea, Forza Italia propone un referendum consultivo",
+        "s": "Il partito chiede di consultare i cittadini sul complesso previsto nell'area ex Nebiolo, citando viabilità, servizi e trasparenza sui fondi esteri; dice di non mettere in discussione la libertà religiosa. Il progetto è passato in Giunta.",
+        "d": "2026-12-04",
+        "fonti": [
+          {
+            "n": "ANSA Piemonte",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/04/forza-italia-lancia-a-torino-un-referendum-sulla-nuova-moschea_c50004a7-578e-4a73-829c-225009642d2d.html"
+          }
+        ]
+      },
+      {
+        "id": "to-bar",
+        "t": "Via Matteo Pescatore, revocata la licenza al bar dopo la sparatoria",
+        "s": "Il locale era già stato sospeso per 30 giorni dopo gli spari del 24 ottobre, con due feriti. La revoca definitiva è stata chiesta dal prefetto al sindaco per motivi di ordine e sicurezza.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/05/leggi-notizia/argomenti/cronaca-11/articolo/revocata-la-licenza-al-bar-di-via-matteo-pescatore-dopo-la-sparatoria-di-ottobre.html"
+          }
+        ]
       },
       {
         "id": "to-gru",
@@ -429,103 +406,56 @@
           }
         ],
         "link": []
-      },
-      {
-        "id": "to-torino-lione",
-        "t": "Torino-Lione, dall'Ue segnali sui fondi; fine lavori confermata nel 2033",
-        "s": "Il coordinatore europeo Grosch ritiene che il cofinanziamento al 50% possa proseguire, ma pesa il negoziato sul bilancio 2028-2034. Critiche sui costi da Unione montana e M5S; scavato circa il 31% delle gallerie.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/04/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/torino-lione-europa-ottimista-sulle-coperture-opera-prioritaria-conclusa-nel-2033.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "to-mazzoleni",
-        "t": "Urbanistica a Milano, a processo anche l'assessore torinese Mazzoleni",
-        "s": "Il giudice ha rinviato a giudizio otto imputati e ne ha prosciolti 18. Mazzoleni, assessore all'Urbanistica di Torino, è coinvolto come progettista di un intervento milanese vicino a piazza Aspromonte.",
-        "d": "2026-12-03",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/cronaca-11/articolo/inchiesta-sullurbanistica-a-milano-tra-gli-8-rinviati-a-giudizio-lassessore-torinese-paolo-mazzol.html"
-          },
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/03/milano-inchieste-urbanistica-hidden-garden-rinvio-a-giudizio/"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "to-cardiologo",
-        "t": "Molinette, finanziata la ricerca di un giovane cardiologo sullo shock cardiogeno",
-        "s": "Il Ministero della Salute premia Guglielmo Gallone: 430mila euro per uno studio di tre anni su 250 pazienti, con ecocardiografia e intelligenza artificiale per stimare le pressioni del cuore.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/04/ministero-della-salute-premia-cardiologo-e-ricercatore-di-torino_2296935e-7126-42a3-9635-de9f902a77e0.html"
-          }
-        ],
-        "link": []
       }
     ],
     "piemonte": [
       {
-        "id": "pi-lupo",
-        "t": "Lupo, la Regione prepara un piano di gestione con possibili abbattimenti",
-        "s": "L'assessore Bongioanni spiega che il piano, atteso entro gennaio 2027, permetterà il controllo di 23 capi indicati da Ispra. Quest'anno stanziati 739mila euro per la prevenzione e 744mila di risarcimenti.",
-        "d": "2026-12-04",
+        "id": "pi-tenda",
+        "t": "Tunnel di Tenda, completati i nuovi tornanti sul versante francese",
+        "s": "I lavori sul collegamento tra Cuneo e la Francia sono stati presentati oggi. Il prossimo passo è la seconda canna della galleria storica: Anas conta di assegnare l'appalto entro il 2026 e di avviare il cantiere in primavera 2027.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/liguria/notizie/2026/12/05/completati-i-nuovi-tornanti-del-tunnel-di-tenda-tra-italia-e-francia_b533afd5-69c9-44e3-88f1-aaf113d35c57.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-vigili",
+        "t": "Vigili del fuoco, circa 75mila interventi in un anno in Piemonte",
+        "s": "Il dato è stato diffuso per la festa di Santa Barbara; metà delle operazioni è avvenuta nell'area metropolitana di Torino. Tra gli impegni principali, la campagna estiva contro gli incendi boschivi.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/05/leggi-notizia/argomenti/cronaca-11/articolo/santa-barbara-i-vigili-del-fuoco-celebrano-la-patrona-a-torino-75mila-interventi-in-piemonte-fo.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-suolo",
+        "t": "Suolo, in provincia di Cuneo consumati 244 ettari nel 2025",
+        "s": "Per la Giornata mondiale del suolo Legambiente diffonde i dati Ispra: a livello nazionale la perdita è stata di 102 chilometri quadrati. L'associazione richiama anche il problema del degrado dei terreni agricoli.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "Targatocn",
-            "url": "https://www.targatocn.it/2026/12/04/leggi-notizia/argomenti/politica/articolo/lupo-bongioanni-piano-di-gestione-che-ci-consentira-di-arrivare-al-controllo-di-23-capi.html"
+            "url": "https://www.targatocn.it/2026/12/05/leggi-notizia/argomenti/attualita/articolo/il-5-dicembre-e-la-giornata-mondiale-del-suolo-legambiente-a-cuneo-persi-244-ettari-nel-2025.html"
           }
-        ],
-        "link": []
+        ]
       },
       {
-        "id": "pi-tac",
-        "t": "Alessandria, in ospedale una nuova Tac con intelligenza artificiale",
-        "s": "L'apparecchio, installato al Santi Antonio e Biagio con un investimento di circa 1,7 milioni, promette esami più rapidi, immagini più dettagliate e meno radiazioni.",
-        "d": "2026-12-04",
+        "id": "pi-alba",
+        "t": "Alba, dai parcheggi blu fondi per bici e bus a chiamata",
+        "s": "Il Comune destinerà le maggiori entrate a un premio per chi usa la bicicletta, a più agevolazioni sul trasporto pubblico e a una sperimentazione di servizio a chiamata nel 2027.",
+        "d": "2026-12-05",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/04/nuova-tac-allospedale-di-alessandria-investimento-da-17-milioni_1c911a5c-828b-489e-a1fe-d7331d3b59ba.html"
+            "n": "Targatocn",
+            "url": "https://www.targatocn.it/2026/12/05/leggi-notizia/argomenti/politica/articolo/dai-parcheggi-blu-gli-incentivi-per-chi-usa-la-bici-ad-alba-anche-la-sperimentazione-del-trasporto-1.html"
           }
-        ],
-        "link": []
-      },
-      {
-        "id": "pi-breil",
-        "t": "Ferrovia Ventimiglia-Breil chiusa fino a fine maggio 2027",
-        "s": "Dopo i danni del maltempo di novembre va messo in sicurezza il versante vicino ad Airole; ci saranno bus sostitutivi. Sul lato piemontese i treni collegano Breil a Limone e dal 6 dicembre arrivano a Cuneo.",
-        "d": "2026-12-03",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/03/sulla-breil-ventimiglia-treni-fermi-fino-a-maggio-per-la-messa-in-sicurezza-del-versante/"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "pi-confagricoltura",
-        "t": "Confagricoltura Cuneo, Graziano Giacosa è il nuovo presidente",
-        "s": "Frutticoltore di Savigliano, succede a Enrico Allasia, alla guida per dodici anni. L'organizzazione provinciale compie quest'anno 80 anni.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/04/graziano-giacosa-nuovo-presidente-di-confagricoltura-cuneo_d4096ea9-f09a-4256-855e-815d317c8ce0.html"
-          }
-        ],
-        "link": []
+        ]
       }
     ],
     "eventi": [
@@ -1278,45 +1208,42 @@
     ],
     "cultura": [
       {
-        "id": "cu-strega-ragazzi",
-        "t": "Premio Strega Ragazze e Ragazzi: vincono Imai Messina, Frölander-Ulf e Carmona",
-        "s": "A «Più libri più liberi», a Roma, premiati «L'ospedale dei giocattoli», «Lotte Pelomatto» e «Non si dice sayonara», nelle tre fasce d'età dai 6 ai 13 anni.",
+        "id": "cu-feltrinelli",
+        "t": "Premio Inge Feltrinelli, annunciati i finalisti della quinta edizione",
+        "s": "Presentate a «Più libri più liberi» le cinquine per libri, ragazzi, inchieste e podcast scolastici, su 146 candidature. Si potranno votare le menzioni speciali da gennaio; premiazione il 18 marzo 2027 a Milano.",
         "d": "2026-12-04",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cultura/libri/ragazzi/2026/12/04/premio-strega-ragazze-e-ragazzi-a-imai-messina-froelander-ulf-e-carmona_10e88cfc-acff-4d41-822c-0ba617c57841.html"
+            "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/04/premio-inge-feltrinelli-annunciate-le-cinquine-finaliste-nelle-diverse-categorie_55ffcec8-e29f-47f2-8aa7-8ff48175ec5f.html"
           }
-        ],
-        "link": []
+        ]
       },
       {
-        "id": "cu-scala-kiev",
-        "t": "La Scala dedica l'anteprima di «Otello» all'Opera di Kiev bombardata",
-        "s": "I lavoratori del teatro milanese esprimono solidarietà ai colleghi colpiti dal raid russo, ricordando le distruzioni subite dalla Scala nel 1943.",
-        "d": "2026-12-04",
+        "id": "cu-biblioteche",
+        "t": "Le biblioteche di Roma entrano nella rete contro la violenza sulle donne",
+        "s": "Diventano «rifugi» in contatto con i centri antiviolenza: il personale è stato formato tra settembre e ottobre per dare informazioni in uno spazio sicuro e riservato.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/04/scala-dedica-lanteprima-giovani-allopera-di-kyev-bombardata_d2a77c83-4f2b-4eef-a433-22abdbdadb76.html"
+            "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/05/le-biblioteche-di-roma-diventano-rifugi-antiviolenza_51ef09bc-3a44-4c3c-ac9a-9a91cb6f656e.html"
           }
-        ],
-        "link": []
+        ]
       }
     ],
     "scienza": [
       {
-        "id": "sc-dna-glaciazione",
-        "t": "Dna di 19mila anni fa rivela legami tra Francia glaciale e penisola italiana",
-        "s": "Uno studio internazionale su Nature analizza sei individui vissuti tra 23mila e 13mila anni fa nell'Europa occidentale. Tra gli autori il torinese Francesco d'Errico.",
-        "d": "2026-12-04",
+        "id": "sc-sla",
+        "t": "Sla, in laboratorio ripristinata la comunicazione tra neuroni",
+        "s": "Uno studio su «Nature», coordinato da Pietro Fratta dell'University College London, ha corretto con un farmaco un errore genetico in neuroni umani coltivati. Sono risultati di laboratorio: non ci sono ancora dati di efficacia sui pazienti.",
+        "d": "2026-12-05",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/04/dallultima-glaciazione-i-primi-aghi-dosso-con-cruna-in-europa-occidentale_f3bae588-27c3-4896-bfe1-c251617ef449.html"
+            "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/05/sla-ripristinate-in-laboratorio-le-connessioni-fra-neuroni-_440ae092-14db-4f6c-ba76-13f00893d02e.html"
           }
-        ],
-        "link": []
+        ]
       },
       {
         "id": "sc-stelle",
@@ -1347,53 +1274,50 @@
     ],
     "tecnologia": [
       {
-        "id": "te-nobel-ia",
-        "t": "I Nobel per la pace a Roma: vietare le armi autonome e regolare l'IA",
-        "s": "La dichiarazione finale del vertice chiede di congelare le tecnologie non verificabili, un trattato Onu vincolante e il bando dell'intelligenza artificiale nel comando delle armi nucleari.",
+        "id": "te-acn",
+        "t": "Agenzia per la cybersicurezza: rafforzare i sistemi protetti da crittografia",
+        "s": "L'Acn invita enti pubblici e imprese a prepararsi: i progressi dell'intelligenza artificiale nella matematica e i computer quantistici sollevano dubbi sulla tenuta futura degli algoritmi oggi in uso.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/05/il-richiamo-dellagenzia-nazionale-rafforzare-i-sistemi-digitali-protetti-da-crittografia_10c0c52a-9a8a-4d5f-8934-d6c6e021ad2b.html"
+          }
+        ]
+      },
+      {
+        "id": "te-mi6",
+        "t": "Il capo dell'MI6: rischi gravi dall'IA, Cina e Occidente collaborino",
+        "s": "Al Doha Forum la guida dei servizi segreti britannici ha citato possibili usi in armi e attacchi informatici e chiesto di mantenere il controllo umano, almeno con canali di emergenza e segnalazione degli incidenti.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/capo-mi6-da-ia-rischi-potenzialmente-catastrofici-cina-e-occidente-collaborino_75032235-3d6e-4809-9f0f-481f1ec29a82.html"
+          }
+        ]
+      },
+      {
+        "id": "te-gates",
+        "t": "Bill Gates: nei prossimi anni grandi attacchi informatici molto frequenti",
+        "s": "A un incontro di Axios sull'intelligenza artificiale ha previsto incidenti rilevanti anche ogni settimana, e un ricorso crescente all'IA per sorvegliare le minacce e proteggere le infrastrutture.",
         "d": "2026-12-04",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/04/la-dichiarazione-dei-nobel-per-la-pace-stop-allia-senza-regole_5b46812e-7857-4a10-985e-a15ec3930b3f.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/gates-avverte-nei-prossimi-anni-cyberattacchi-tutte-le-settimane_54d00fcb-44a7-459e-b07a-d48bc73aef60.html"
           }
-        ],
-        "link": []
-      },
-      {
-        "id": "te-meta-dsa",
-        "t": "Ue a Meta: protezione insufficiente dalle truffe su Facebook e Instagram",
-        "s": "Per le conclusioni preliminari della Commissione, il gruppo viola il regolamento sui servizi digitali. Meta respinge le accuse. Se confermate, rischia una multa fino al 6% del fatturato mondiale annuo.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/04/ue-meta-non-protegge-gli-utenti-da-truffe-su-facebook-e-instagram_1d116a85-c9fe-44ff-8c0a-b27cdf0e6d8a.html"
-          }
-        ],
-        "link": []
-      },
-      {
-        "id": "te-tzrat",
-        "t": "Android, scoperto un virus che trasmette lo schermo del telefono in diretta",
-        "s": "Si chiama TzRat, secondo i ricercatori di Eset: non è su Google Play, si presenta come un falso aggiornamento e chiede i permessi di accessibilità. Rilevato finora in Romania ed Emirati.",
-        "d": "2026-12-03",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/individuato-nuovo-virus-su-android-che-puo-spiare-lo-schermo-del-telefono_0180a921-5094-47b7-aa86-7dcf77454e6f.html"
-          }
-        ],
-        "link": []
+        ]
       }
     ],
     "sport": []
   },
   "controlli": [
     {
-      "at": "2026-12-05T05:12+01:00",
-      "edizione": "mattina",
-      "notizie": 92,
-      "note": "Fonti: ANSA, Teleborsa-ANSA, Adnkronos, Il Post, Torino Oggi, Quotidiano Piemontese, Targatocn; estere Euronews, Al Jazeera, CBS News. Ricerca in errore con Reuters, AP, BBC e Guardian; non leggibili TorinoToday, Bloomberg, Il Sole 24 Ore, Teatro Alfieri. Concerti ripresi dal giro precedente."
+      "at": "2026-12-05T13:06+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 89,
+      "note": "Fonti: ANSA, Adnkronos, Torino Oggi, Quotidiano Piemontese, Targatocn; estere Al Jazeera, Euronews, CBS News, SWI swissinfo. Non cercate in questo giro Reuters, AP, BBC e le altre grandi testate; non lette la pagina delle prime pagine del Post e un articolo di Torino Oggi; una ricerca su testate estere ha dato errore. Eventi, cinema, teatro e concerti ripresi dal mattino."
     }
   ]
 }
