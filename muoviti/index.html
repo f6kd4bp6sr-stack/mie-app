@@ -304,7 +304,7 @@ html.fm-aperta #fmTab{background:rgba(255,255,255,.95);border-top-color:#e3e3e8}
  </div></details>
 
 </div>
-<p class="vers">Versione 02e5729033</p>
+<p class="vers">Versione 389bc114a8</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <section>
@@ -783,7 +783,7 @@ function autoPop(){const d=new Date(),k=d.toDateString(),m=d.getHours()*60+d.get
 const carica=()=>{try{autoPop()}catch(e){}return Promise.allSettled([loadAvv(),loadMeteo(),caricaRT([...new Set([K10("A"),K10("R"),...chiavi()])])]).then(()=>{try{render()}catch(e){}try{if(!$("pop").hidden)popup()}catch(e){}})};
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="02e5729033";window.FM_VER=VER;
+const VER="389bc114a8";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 const libero=()=>$("pop").hidden&&$("go").hidden&&!(window.FM_SCRIVE&&window.FM_SCRIVE());
@@ -805,7 +805,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=02e5729033"></script>
+<script src="family-motore.js?v=389bc114a8"></script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
    🏠 Oggi = prossimo tram + riquadri (vista di Marco: solo ciò che lo riguarda) · 🚋 Muoviti intatto · 💬 Messaggi · 🧭 Regia vede tutto.
@@ -838,7 +838,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
     <div style="display:flex;gap:8px;margin-top:10px"><label class="btn mini file">🖼️ ${sf?"Cambia la foto di sfondo":"Foto di sfondo"}<input type="file" accept="image/*" id="impSf"></label>${sf?`<button class="mini alt" data-a="sfvia">Togli</button>`:""}</div></div>
    <div class="card"><h3>Apertura con Face ID</h3><p>${lk&&lk.on?"Attiva: Muoviti si apre con Face ID e si riblocca dopo 5 minuti fuori dall'app.":"Protegge l'apertura dell'app, Family compresa. Serve anche un codice di riserva."}</p>${lk&&lk.on?`<button class="w alt" data-a="lkoff">Disattiva</button>`:`<input id="impPin" type="password" inputmode="numeric" maxlength="8" placeholder="Codice di riserva (4–8 cifre)"><button class="w" data-a="lkon">Attiva Face ID</button>`}<p class="mut" id="impErr"></p></div>
    ${FM.puoPallino()?`<div class="card"><h3>🔴 Pallino sull'icona</h3><p>${FM.badgeOk()?"Attivo: sull'icona di Muoviti compare il numero delle novità di Family (messaggi da leggere e richieste nuove).":"Mostra sull'icona di Muoviti il numero delle novità di Family. L'iPhone chiede il permesso per le notifiche."}</p>${FM.badgeOk()?"":`<button class="w" data-a="pallino">Attiva il pallino</button>`}</div>`:""}
-   <div class="card"><h3>Collegamento</h3><p>${c?"Spazio di famiglia attivo.":"Spazio di famiglia non ancora creato."} Versione ${E(String(window.FM_VER||"").slice(0,6))}.</p><button class="w alt" data-a="collega">Apri Collegamenti</button></div>`;
+   <p class="mut" style="text-align:center;font-size:13px;margin:14px 0">Versione ${E(String(window.FM_VER||"").slice(0,6))}</p>`;
   el.onchange=async e=>{if(e.target.id==="impFoto"&&e.target.files[0]){try{FM.profilo({foto:await FM.quadrata(e.target.files[0])})}catch(x){}impostazioni(el)}
    if(e.target.id==="impSf"&&e.target.files[0]){try{localStorage.setItem("fm-r-sfondo",await sfondoDa(e.target.files[0]))}catch(x){alert("Foto troppo grande o non leggibile")}aspetto();impostazioni(el)}};
   el.onclick=async e=>{const b=e.target.closest("[data-col]");if(b){localStorage.setItem("fm-r-colore",b.dataset.col);aspetto();impostazioni(el);return}

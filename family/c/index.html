@@ -96,7 +96,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "5b46db5f68"; window.FM_VER = VER;
+const VER = "566e974fd1"; window.FM_VER = VER;
 const P = {"code": "c", "linee": [], "posti": [{"n": "San Donato → Sacchi", "da": "Via San Donato, Torino", "ind": "Via Sacchi, Torino"}], "colore": "#1e9e5a", "ruolo": "membro", "titolo": "Family"};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -135,7 +135,7 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=5b46db5f68"></script>
+<script src="motore.js?v=566e974fd1"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -389,7 +389,8 @@ function uiImpostazioni(el) {
     <div class="card"><h3>Apertura con Face ID</h3><p>${lk && lk.on ? "Attiva." : "Protegge l'apertura dell'app. Serve anche un codice di riserva."}</p>${lk && lk.on ? `<button class="w alt" data-a="off">Disattiva</button>` : `<input id="pin" type="password" inputmode="numeric" maxlength="8" placeholder="Codice di riserva (4–8 cifre)"><button class="w" data-a="on">Attiva Face ID</button>`}<p id="err" class="mut"></p></div>
     ${FM.puoPallino() ? `<div class="card"><h3>🔴 Pallino sull'icona</h3><p>${FM.badgeOk() ? "Attivo: sull'icona compare il numero delle novità (messaggi da leggere, cene a cui rispondere). Si aggiorna ogni volta che apri o chiudi Family." : "Mostra sull'icona di Family il numero delle novità. L'iPhone chiede il permesso per le notifiche."}</p>${FM.badgeOk() ? "" : `<button class="w" data-a="pallino">Attiva il pallino</button>`}</div>` : ""}
     <div class="card"><h3>Le mie idee</h3><button class="w alt" data-a="idee">Apri</button></div>
-    <div class="card"><h3>Collegamento</h3><p>${c ? "Collegato all'ingresso " + P.code.toUpperCase() + "." : "Non collegato."} Versione ${VER.slice(0, 6)}.</p><button class="w alt" data-a="ricollega">Ricollega con un nuovo codice</button><button class="w alt" data-a="profilo">Rifai foto, interessi e linee</button></div>`;
+    ${!c || ["errore", "scollegato"].includes(FM.stato.fase) ? `<div class="card"><h3>Collegamento non riuscito</h3><p>Family non riesce a sincronizzarsi. Se ${P.semplice ? "papà" : "Marco"} ti ha mandato un codice nuovo, usalo qui.</p><button class="w alt" data-a="ricollega">Ricollega con un nuovo codice</button></div>` : ""}
+    <p class="mut" style="text-align:center;font-size:13px;margin:14px 0">Versione ${VER.slice(0, 6)}</p>`;
   el.onclick = async e => { const a = e.target.closest("[data-a]"); if (!a) return;
     if (a.dataset.a === "on") { try { await Lock.on(el.querySelector("#pin").value.trim()); uiImpostazioni(el); } catch (x) { el.querySelector("#err").textContent = x.message || "Face ID non disponibile"; } }
     if (a.dataset.a === "off") { Lock.off(); uiImpostazioni(el); }
