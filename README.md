@@ -8,10 +8,10 @@ Cinque app separate pubblicate con GitHub Pages dallo stesso repository. Ognuna 
 | 🏠 **Pianificazione** | [/mie-app/licenze/](https://f6kd4bp6sr-stack.github.io/mie-app/licenze/) | `licenze/` | [`sorgenti/pianificazione/`](sorgenti/pianificazione/README.md) | `pn-…`, `licenze-…`, `tc_…`, `prog-…`; IndexedDB `licenze-…` | `licenze-…` |
 | 🩺 **Semestre filtro** | [/mie-app/semestre/](https://f6kd4bp6sr-stack.github.io/mie-app/semestre/) | `semestre/` (più i rimandi `licenze/fisica.html`, `licenze/semestre.html`) | [`sorgenti/semestre/`](sorgenti/semestre/README.md) | `semestre-…`, `sf-…`; IndexedDB `semestre-filtro` | `semestre-…` |
 | 🚋 **Muoviti** (iPhone) | [/mie-app/muoviti/](https://f6kd4bp6sr-stack.github.io/mie-app/muoviti/) | `muoviti/` | [`sorgenti/muoviti/`](sorgenti/muoviti/README.md) | chiavi `mv-…` (es. `mv-casa`, `mv-out3`, `mv-mine`, `mv-giorni`, `mv-vac`) | `muoviti-…` |
-| 👪 **Family** (iPhone) | [/mie-app/family/](https://f6kd4bp6sr-stack.github.io/mie-app/family/) (Regia) e `/family/a/` … `/e/` | `family/` | [`sorgenti/family/`](sorgenti/family/README.md) | chiavi `fm-…` | `family-…` |
+| 👪 **Family** (iPhone) | Regia dentro Muoviti ([/mie-app/muoviti/#family](https://f6kd4bp6sr-stack.github.io/mie-app/muoviti/#family)); ingressi `/family/a/` … `/e/` | `family/` (+ `muoviti/family-*.js`) | [`sorgenti/family/`](sorgenti/family/README.md) | chiavi `fm-…` | `family-…` |
 
 Gli indirizzi non cambiano: le icone sulla schermata Home e i dati salvati restano.
 
-Unico punto di contatto voluto: Pianificazione pubblica `licenze/mondo-sync.js`, che «Il mio mondo» usa per mandare ai genitori i progressi cifrati.
+Punti di contatto voluti: Pianificazione pubblica `licenze/mondo-sync.js`, che «Il mio mondo» usa per mandare ai genitori i progressi cifrati; Muoviti ospita la Regia di Family con il motore `sorgenti/family/motore.js`.
 
 Il codice non contiene dati personali: nomi, date, diario, progressi e copie restano sui dispositivi (o cifrati, con la parola scelta dal proprietario).
