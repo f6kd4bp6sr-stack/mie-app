@@ -268,7 +268,7 @@ html.locked #lockScr{display:grid}
  </div></details>
 
 </div>
-<p class="vers">Versione 64b9c14da0</p>
+<p class="vers">Versione 74d2b79ec0</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <section>
@@ -747,7 +747,7 @@ function autoPop(){const d=new Date(),k=d.toDateString(),m=d.getHours()*60+d.get
 const carica=()=>{try{autoPop()}catch(e){}return Promise.allSettled([loadAvv(),loadMeteo(),caricaRT([...new Set([K10("A"),K10("R"),...chiavi()])])]).then(()=>{try{render()}catch(e){}try{if(!$("pop").hidden)popup()}catch(e){}})};
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="64b9c14da0";window.FM_VER=VER;
+const VER="74d2b79ec0";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 const libero=()=>$("pop").hidden&&$("go").hidden&&!document.documentElement.classList.contains("fm-aperta");
