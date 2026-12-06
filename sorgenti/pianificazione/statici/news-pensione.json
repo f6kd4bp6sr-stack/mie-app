@@ -1,19 +1,41 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-05T01:10:00+01:00",
+  "updated": "2026-12-06T01:09:00+01:00",
   "voci": [
+    {
+      "id": "n20261204-emendgoverno",
+      "d": "2026-12-04",
+      "titolo": "Manovra 2027: tra i 20 emendamenti del Governo non risulta la previdenza dedicata",
+      "sintesi": "Secondo Sbircia la Notizia e Capitalist (4/12), il Governo ha depositato in Commissione Bilancio della Camera 20 emendamenti al ddl di bilancio 2027 (C. 3174-bis): tra gli argomenti elencati non c'è la previdenza dedicata del comparto sicurezza-difesa; l'unica misura sulle pensioni estende l'Ape sociale ai contributivi puri. Le votazioni riprendono il 9 dicembre; secondo Capitalist, Governo e relatori possono presentare emendamenti fino al 10 dicembre.",
+      "fonte": "Sbircia la Notizia",
+      "url": "https://www.sbircialanotizia.it/articoli/2026/12/04/manovra-20-8d5h8/",
+      "fonti2": [
+        "https://capitalist.it/manovra-2027-emendamenti-governo-difesa-zes-pmi-ape-sociale/"
+      ],
+      "temi": [
+        "previdenza",
+        "inps"
+      ],
+      "tocca": [
+        "coefficienti"
+      ],
+      "effetto": "Per ora non cambia nulla: la previdenza dedicata non risulta in questo gruppo di emendamenti del Governo; restano da vedere i testi successivi e le votazioni."
+    },
     {
       "id": "n20261204-dprpubblicato",
       "d": "2026-12-04",
       "titolo": "Contratto 2025-2027: i DPR di recepimento sono in Gazzetta Ufficiale (4 dicembre)",
-      "sintesi": "Secondo SILF, SIULP e Al.Si.P.Pe. (4/12), la Gazzetta Ufficiale ha pubblicato i DPR del 13 ottobre 2026 di recepimento del contratto 2025-2027: n. 226 per le Forze di polizia civili e militari (Guardia di Finanza compresa) e n. 225 per le Forze armate (Al.Si.P.Pe.: Serie generale n. 283). ASPMI indica per il n. 225 l'entrata in vigore il 19 dicembre. SILF: adeguamenti e arretrati dovrebbero essere pagati a gennaio, salvo imprevisti. La pagina della Gazzetta non è stata letta direttamente.",
+      "sintesi": "La G.U. n. 283 del 4/12 (S.O. n. 44) pubblica i DPR del 13/10/2026 di recepimento del contratto 2025-2027: n. 226 Forze di polizia (GdF compresa), n. 225 Forze armate. Aggiornato il 6/12/2026: secondo Infodifesa e SIAF (5/12) entrano in vigore il 19 dicembre; per il Finanziere SIAF indica +47,36 euro lordi al mese di stipendio dal 2025, 86,83 dal 2026, 105,34 dal 2027. SIULP (4/12) indica lo stipendio aggiornato a gennaio 2027 e chiede un'emissione speciale entro gennaio per gli arretrati (possibile slittamento a febbraio). Pagina della Gazzetta non letta direttamente.",
       "fonte": "SILF",
       "url": "https://www.silfnazionale.it/2026/12/04/contratto-25-27-in-gazzetta-ufficiale-ci-sono-i-tempi-per-adeguamento-e-arretrati-a-gennaio/",
       "fonti2": [
         "https://siulp.it/articolo/gazzetta-ufficiale-i-dpr-recettivi-del-contratto-di-lavoro-2025-2027/",
         "https://www.alsippe.it/2026/12/04/dpr-13-ottobre-2026-n-226-recepimento-degli-accordi-sindacali-relativi-al-triennio-2025-2027-per-il-personale-delle-forze-di-polizia-ad-ordinamento-civile-e-militare/",
-        "https://www.aspmilitari.it/contratto-forze-armate-pubblicato-il-rinnovo-in-gazzetta-ufficiale-i-fatti-confermano-le-nostre-parole"
+        "https://www.aspmilitari.it/contratto-forze-armate-pubblicato-il-rinnovo-in-gazzetta-ufficiale-i-fatti-confermano-le-nostre-parole",
+        "https://infodifesa.it/contratto-sicurezza-difesa-gazzetta-ufficiale-aumenti-arretrati-congedi/",
+        "https://www.siafinanzieri.it/2026/12/05/contratto-2025-2027-della-guardia-di-finanza-in-gazzetta-ufficiale-cosa-cambia-per-stipendi-e-tutele/",
+        "https://siulp.it/articolo/siulp-rinnovo-contrattuale-2025-2027-stipendi-e-arretrati-il-siulp-chiede-il-pagamento-a-gennaio/"
       ],
       "temi": [
         "contratto"
@@ -23,7 +45,7 @@
         "aumenti",
         "arretrati"
       ],
-      "effetto": "Il contratto è pubblicato: gli aumenti e gli arretrati entrano in busta paga con le lavorazioni NoiPA, indicate dai sindacati per gennaio 2027 (data non ancora annunciata da NoiPA)."
+      "effetto": "Il contratto è pubblicato: aumenti e arretrati entrano in busta paga con le lavorazioni NoiPA, indicate dai sindacati tra gennaio e febbraio 2027 (data non ancora annunciata da NoiPA)."
     },
     {
       "id": "n20261203-bozzamef",
@@ -477,7 +499,7 @@
       "id": "dpr2527",
       "t": "DPR di recepimento del contratto 2025-2027 in Gazzetta Ufficiale",
       "stato": "uscito",
-      "quando": "pubblicato il 4 dicembre 2026 (DPR 13/10/2026 n. 225 e n. 226), secondo SILF, SIULP, Al.Si.P.Pe. e ASPMI; pagina della Gazzetta non letta direttamente",
+      "quando": "pubblicato il 4 dicembre 2026 (G.U. n. 283, S.O. n. 44; DPR 13/10/2026 n. 225 e n. 226), in vigore dal 19 dicembre, secondo SILF, Infodifesa e SIAF; pagina della Gazzetta non letta direttamente",
       "fonte": "SILF",
       "url": "https://www.silfnazionale.it/2026/12/04/contratto-25-27-in-gazzetta-ufficiale-ci-sono-i-tempi-per-adeguamento-e-arretrati-a-gennaio/",
       "valore": "2026-12-04"
@@ -516,140 +538,140 @@
       "n": "Gazzetta Ufficiale",
       "url": "https://www.gazzettaufficiale.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Governo – Consiglio dei ministri",
       "url": "https://www.governo.it/it/tipologie-contenuto/consiglio-dei-ministri",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Funzione Pubblica",
       "url": "https://www.funzionepubblica.gov.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "MEF",
       "url": "https://www.mef.gov.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "NoiPA",
       "url": "https://noipa.mef.gov.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "OpenBDAP – Ragioneria Generale dello Stato",
       "url": "https://openbdap.rgs.mef.gov.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "INPS",
       "url": "https://www.inps.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Ministero del Lavoro",
       "url": "https://www.lavoro.gov.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "ISTAT",
       "url": "https://www.istat.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Guardia di Finanza",
       "url": "https://www.gdf.gov.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Difesa – Previmil",
       "url": "https://www.difesa.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Polizia di Stato",
       "url": "https://www.poliziadistato.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Corte dei conti",
       "url": "https://www.corteconti.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Camera dei deputati",
       "url": "https://www.camera.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Senato",
       "url": "https://www.senato.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Agenzia delle Entrate",
       "url": "https://www.agenziaentrate.gov.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SINAFI",
       "url": "https://www.sinafi.org/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SIULP",
       "url": "https://siulp.it/",
       "tipo": "sindacato polizia",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
@@ -733,7 +755,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
@@ -887,7 +909,7 @@
       "n": "BCE",
       "url": "https://www.ecb.europa.eu/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-05T01:10:00+01:00",
+      "ultimo": "2026-12-06T01:09:00+01:00",
       "esito": "ok"
     },
     {
@@ -910,14 +932,30 @@
       "tipo": "testata",
       "ultimo": "2026-12-05T01:10:00+01:00",
       "esito": "ok"
+    },
+    {
+      "n": "SIAF",
+      "url": "https://www.siafinanzieri.it/",
+      "tipo": "sindacato GdF",
+      "ultimo": "2026-12-06T01:09:00+01:00",
+      "esito": "ok"
+    },
+    {
+      "n": "Sbircia la Notizia",
+      "url": "https://www.sbircialanotizia.it/",
+      "tipo": "testata",
+      "ultimo": "2026-12-06T01:09:00+01:00",
+      "esito": "ok"
+    },
+    {
+      "n": "Capitalist",
+      "url": "https://capitalist.it/",
+      "tipo": "testata",
+      "ultimo": "2026-12-06T01:09:00+01:00",
+      "esito": "ok"
     }
   ],
   "controlli": [
-    {
-      "at": "2026-11-30T13:14:00+01:00",
-      "notizie": 0,
-      "note": "giro di lunedì 30/11: nessuna notizia nuova verificata (ricerche su DPR di recepimento, previdenza dedicata, sindacati GdF: solo articoli già presenti, ultimo l'emendamento in bozza del 18/11). DPR di recepimento: nessun riscontro in Gazzetta. Mercati: comunicato ISTAT provvisorio di novembre non leggibile, BTP 10 anni del 27/11 solo «sotto il 4,35%» (spread 105,46 Teleborsa) senza valore preciso: valori invariati. Tasso 2026 e coefficienti già usciti; F.A.F. 2027 attesa nel 2028. Prodotti invariati. Volontariato: fatto. Cultura digitale: già fatta il 1/11. Scheda: invariata. Non ricontrollate le altre fonti"
-    },
     {
       "at": "2026-12-01T01:07:00+01:00",
       "notizie": 0,
@@ -942,6 +980,11 @@
       "at": "2026-12-05T01:10:00+01:00",
       "notizie": 1,
       "note": "giro di sabato 5/12: DPR 225 e 226 in Gazzetta il 4/12 (SILF, SIULP, Al.Si.P.Pe., ASPMI; Gazzetta non letta direttamente), parametro DPR segnato uscito; aggiornate le notizie del 2/12 e del 3/12 (SIULM). Mercati: BTP 10 anni 4,23% (4/12), conti deposito confermati; BTP 2 e 5 anni senza doppia fonte della stessa data, invariati. Tasso 2026 e coefficienti già usciti; F.A.F. 2027 attesa nel 2028. SIM GdF: nessuna pagina trovata. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata"
+    },
+    {
+      "at": "2026-12-06T01:09:00+01:00",
+      "notizie": 1,
+      "note": "giro di domenica 6/12: 1 notizia (tra i 20 emendamenti del Governo non risulta la previdenza dedicata); aggiornata la notizia sui DPR (in vigore il 19/12, importi, tempi). Gazzetta non letta direttamente. Mercati invariati (BTP 2 e 5 anni senza seconda fonte; conti deposito riletti). SIM GdF: nessuna pagina trovata. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda rev. 9: aggiornate le date attese dopo la pubblicazione del DPR"
     }
   ],
   "mercati": [
