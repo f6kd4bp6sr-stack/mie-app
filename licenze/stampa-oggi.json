@@ -1,9 +1,21 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-06T05:26+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-06T13:03+01:00",
   "sezioni": {
     "italia": [
+      {
+        "id": "it-salvini-lepen",
+        "t": "Salvini incontra Marine Le Pen a Roma: colazione di lavoro e passeggiata a piazza Navona",
+        "s": "Il vicepremier e leader della Lega ha visto a porte chiuse la leader francese del Rassemblement National, in visita a Roma. Secondo Salvini si è parlato di sicurezza ai confini, immigrazione irregolare, nucleare e regole europee. Le Pen interviene anche alla festa di Fratelli d'Italia.",
+        "d": "2026-12-06",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/salvini-e-le-pen-insieme-a-piazza-navona-passeggiata-tra-i-mercatini-di-natale_a7e78a5d-fc18-4272-a726-2cb44124d456.html"
+          }
+        ]
+      },
       {
         "id": "it-atreju",
         "t": "Atreju, Meloni attacca il campo largo e annuncia aiuti sulle bollette",
@@ -17,6 +29,10 @@
           {
             "n": "Adnkronos",
             "url": "https://www.adnkronos.com/politica/atreju-2026-meloni-discorso_1Ux4EUSagNJAAkylFs7XCR"
+          },
+          {
+            "n": "Il Fatto Quotidiano",
+            "url": "https://www.ilfattoquotidiano.it/2026/12/06/meloni-campo-largo-opposizioni-attacco-notizie/8594344/"
           }
         ]
       },
@@ -33,6 +49,18 @@
           {
             "n": "Il Fatto Quotidiano",
             "url": "https://www.ilfattoquotidiano.it/2026/12/05/manifestazione-sanita-pubblica-roma-corteo-notizie/8594026/"
+          }
+        ]
+      },
+      {
+        "id": "it-sanita-600",
+        "t": "Manovra, il Governo punta a 600 milioni in più per la sanità pubblica",
+        "s": "Secondo fonti di maggioranza, circa 500 milioni andrebbero alle indennità di esclusiva dei medici e a quelle degli infermieri, 100 milioni alla prevenzione. Le risorse si aggiungono al rinnovo del contratto del comparto e le coperture sono ancora in definizione.",
+        "d": "2026-12-06",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/il-governo-lavora-per-aumentare-la-dote-della-sanita-si-punta-a-600-milioni_bdd660f9-976f-47b7-8b01-914821835d4f.html"
           }
         ]
       },
@@ -92,19 +120,31 @@
         ]
       },
       {
-        "id": "mo-israele",
-        "t": "Israele, ultime ore per Eisenkot: oggi scade il mandato di governo",
-        "s": "Alle 23.59 locali scade il tempo per annunciare un governo. Al blocco di Eisenkot, 48 seggi, ne mancano 13 per la maggioranza: tratta con il partito ultraortodosso Utj, che chiede l’esenzione dalla leva, e con il partito arabo Ra’am.",
+        "id": "mo-sabih",
+        "t": "Gaza, Israele dice di aver ucciso il capo dell'ala militare di Hamas",
+        "s": "Un raid su un edificio di Gaza City avrebbe ucciso Nafez Sabih, a capo delle Brigate al-Qassam. Netanyahu e il ministro Katz lo definiscono il quinto responsabile dopo Sinwar. Fonti ospedaliere parlano di almeno quattro morti. Hamas non ha commentato.",
         "d": "2026-12-06",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
-            "l": "en"
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-guerra-news-oggi-6-dicembre-2026_3VNAoIXO5ttFWhVe2c3txz"
           },
           {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-israele",
+        "t": "Israele, Eisenkot atteso oggi con l'annuncio del nuovo governo",
+        "s": "Secondo la tv pubblica Kan, il leader del Change Bloc Gadi Eisenkot presenterà la squadra di governo nel pomeriggio. Il mandato affidatogli dal presidente Herzog scade a mezzanotte. La composizione dell'esecutivo non è ancora nota nei dettagli.",
+        "d": "2026-12-06",
+        "fonti": [
+          {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-attende-gli-ultraortodossi-ma-pronto-a-un-governo-di-minoranza_50041756-10eb-43ed-b66c-2f2e2e6813e6.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/media-eisenkot-annuncera-il-nuovo-governo-oggi-pomeriggio_027f3134-0f35-47b9-b997-ec727d53e426.html"
           }
         ]
       },
@@ -150,9 +190,40 @@
             "l": "en"
           }
         ]
+      },
+      {
+        "id": "mo-libano",
+        "t": "Libano, il presidente Aoun invita alla calma dopo giorni di proteste pro Hezbollah",
+        "s": "I manifestanti hanno bloccato strade di Beirut, compresa quella dell'aeroporto, contro il rinvio a un tribunale speciale di un caso di armi legato a Hezbollah. Decine gli agenti feriti. Il leader Qassem parla di «inizio della rabbia popolare».",
+        "d": "2026-12-06",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+            "l": "en"
+          }
+        ]
       }
     ],
     "estero": [
+      {
+        "id": "es-lepen",
+        "t": "Al Jazeera ed Euronews: Le Pen a Roma cerca alleati europei in vista del voto francese",
+        "s": "Le due testate raccontano la visita della leader francese, in testa nei sondaggi per il 2027. Le Pen punta a una minoranza di blocco nel Consiglio Ue con altri Paesi; restano distanze su Ucraina e gruppi parlamentari europei, con Meloni favorevole agli aiuti a Kiev.",
+        "d": "2026-12-06",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance",
+            "l": "en"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "es-roma-corteo",
         "t": "Al Jazeera: a Roma corteo pro Palestina contro la legge sull’antisemitismo",
@@ -272,6 +343,18 @@
     ],
     "torino": [
       {
+        "id": "to-thyssen",
+        "t": "Torino ricorda i sette operai morti alla ThyssenKrupp, cerimonia al Monumentale",
+        "s": "Alle 10 al Cimitero Monumentale la commemorazione per il rogo del 2007. Il sindaco Lo Russo ribadisce l'impegno sulla sicurezza sul lavoro. Il ciclo «Settimane della Sicurezza» è iniziato il 4 dicembre e si chiude il 18 in via Genova 118.",
+        "d": "2026-12-06",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/06/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/diciannove-anni-dopo-il-rogo-della-thyssenkrupp-torino-rinnova-limpegno-per-la-sicurezza-sul-lavor.html"
+          }
+        ]
+      },
+      {
         "id": "to-deviazioni",
         "t": "Oggi bus e tram deviati per Trolley Festival e manifestazioni",
         "s": "Dalle 7 alle 19 modifiche in corso Siccardi per le linee 5, 52 e 67; la 7 storica cambia percorso dalle 10.10. Deviate anche 10N, 67 e 69 nella zona nord, oltre a linee a Chieri e Borgaretto.",
@@ -332,6 +415,18 @@
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/05/leggi-notizia/argomenti/cronaca-11/articolo/revocata-la-licenza-al-bar-di-via-matteo-pescatore-dopo-la-sparatoria-di-ottobre.html"
+          }
+        ]
+      },
+      {
+        "id": "to-portanuova",
+        "t": "Porta Nuova prima in Italia tra le stazioni a misura di viaggiatore, secondo Omio",
+        "s": "Lo studio confronta 30 grandi stazioni: Porta Nuova conta circa 13,5 milioni di viaggiatori l'anno, 116 partenze giornaliere e ritardi sul 15% dei treni. Tra i punti citati 41 negozi e locali e il servizio Sala Blu.",
+        "d": "2026-12-06",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/06/leggi-notizia/argomenti/attualita-31/articolo/torino-porta-nuova-e-la-stazione-ferroviaria-piu-a-misura-di-viaggiatore-ditalia.html"
           }
         ]
       }
@@ -419,20 +514,6 @@
         "dove": "Piazza Castello, Torino"
       },
       {
-        "id": "ev-lancia",
-        "t": "Chivasso, raduno di auto storiche per i 120 anni della Lancia",
-        "s": "Ritrovo all’ex stabilimento, sfilata in città, esposizione al Foro Boario e nel pomeriggio racconti degli ex lavoratori.",
-        "d": "2026-12-05",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/05/a-chivasso-120-anni-della-lancia-domenica-raduno-auto-storiche-e-da-corsa_7d3edeba-4476-4349-93da-4ad96680b9f3.html"
-          }
-        ],
-        "quando": "dom 6 dic: ritrovo 9, sfilata 10:30, esposizione dalle 11:30, incontro 16:30",
-        "dove": "Ex area Lancia, Foro Boario e Teatrino Civico, Chivasso"
-      },
-      {
         "id": "ev-volontariato",
         "t": "«Il Dono del Volontariato», villaggio di Natale solidale in piazza Bodoni",
         "s": "Villaggio solidale in cui conoscere oltre 200 associazioni di volontariato.",
@@ -447,6 +528,21 @@
         "quando": "ultimo giorno: dom 6 dic",
         "dove": "Piazza Bodoni, Torino",
         "costo": "ingresso libero"
+      },
+      {
+        "id": "ev-polentata",
+        "t": "Polentata dell'Immacolata ai Laghetti Falchera",
+        "s": "Pranzo con polenta alla parrocchia Gesù Salvatore, poi nel pomeriggio vin brulè, cioccolata calda e giochi per tutte le età alla Casetta dei Laghetti Falchera. Serve la registrazione tramite il QR code della locandina.",
+        "d": "2026-12-06",
+        "quando": "mar 8 dic 2026, pranzo e pomeriggio",
+        "dove": "Parrocchia Gesù Salvatore e Casetta dei Laghetti Falchera, Torino",
+        "costo": "non indicato",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/06/leggi-notizia/argomenti/eventi-11/articolo/polentata-dellimmacolata-a-falchera-pranzo-e-pomeriggio-di-festa-ai-laghetti.html"
+          }
+        ]
       },
       {
         "id": "ev-giaveno-luci",
@@ -1169,6 +1265,18 @@
     ],
     "scienza": [
       {
+        "id": "sc-supernova",
+        "t": "Osservata una supernova «gentile»: la stella è sopravvissuta come nana bianca",
+        "s": "Un team guidato dal Weizmann Institute ha studiato SN 2024vjm nella galassia NGC 6744. L'esplosione ha espulso meno del 10% della massa della stella. Lo studio su Nature Astronomy suggerisce un legame tra novae e supernovae di tipo Ia.",
+        "d": "2026-12-06",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/06/osservata-una-supernova-gentile-non-ha-distrutto-la-sua-stella-_3ecbac17-30ed-4841-8277-823f6ead7127.html"
+          }
+        ]
+      },
+      {
         "id": "sc-luce",
         "t": "Osservata per la prima volta la «riflessione nel tempo» della luce",
         "s": "Ricercatori del Technion di Haifa, con uno studio su Science, hanno cambiato di colpo le proprietà di un materiale sottilissimo, invertendo l’andamento di parte dell’onda luminosa. Non significa tornare nel passato; possibili applicazioni future nell’imaging.",
@@ -1235,10 +1343,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-06T05:26+01:00",
-      "edizione": "mattina",
-      "notizie": 83,
-      "note": "Fonti: ANSA, Adnkronos, AGI, Il Fatto Quotidiano, Il Sole 24 Ore, testate locali; estere Al Jazeera, Euronews, CBS News, SWI swissinfo. Non lette: torinotoday, sito The Space, alcuni articoli di Torino Oggi. Senza risultati la ricerca su Reuters, AP, BBC e Guardian (errore). Concerti ripresi dall’edizione precedente."
+      "at": "2026-12-06T13:03+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 91,
+      "note": "Fonti: ANSA, Adnkronos, Il Fatto Quotidiano, Torino Oggi; estere Al Jazeera ed Euronews. Reuters, AP, BBC, Guardian non ricercati (bloccati nei giri precedenti). Non letti: torinotoday, sito The Space. Cinema, teatro e concerti ripresi dal mattino (nessun concerto passato); eventi aggiornati."
     }
   ]
 }
