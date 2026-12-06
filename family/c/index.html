@@ -66,7 +66,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "cc3c77fea0"; window.FM_VER = VER;
+const VER = "3602cb99fa"; window.FM_VER = VER;
 const P = {"code": "c", "linee": ["13"], "colore": "#1e9e5a", "ruolo": "membro", "titolo": "Family"};
 const $ = id => document.getElementById(id);
 const L = { get(k, d) { try { const v = localStorage.getItem("fm-" + P.code + "-" + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
