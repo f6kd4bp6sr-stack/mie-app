@@ -1,5 +1,5 @@
-// Muoviti: funziona anche senza internet. Versione 6c16528cc5
-const CACHE = 'muoviti-6c16528cc5';
+// Muoviti: funziona anche senza internet. Versione 9e62083acb
+const CACHE = 'muoviti-9e62083acb';
 const FILES = ['./', './index.html', './family-motore.js', './family-qr.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('muoviti-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
