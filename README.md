@@ -1,6 +1,6 @@
 # Le mie app
 
-Quattro app separate pubblicate con GitHub Pages dallo stesso repository. Ognuna ha la sua cartella pubblicata, le sue sorgenti, i suoi dati sul dispositivo e la sua copia senza internet; nessuna scrive nei file delle altre.
+Cinque app separate pubblicate con GitHub Pages dallo stesso repository. Ognuna ha la sua cartella pubblicata, le sue sorgenti, i suoi dati sul dispositivo e la sua copia senza internet; nessuna scrive nei file delle altre.
 
 | App | Indirizzo | Cartella pubblicata | Sorgenti e memoria | Dati sul dispositivo | Cache |
 |---|---|---|---|---|---|
@@ -8,6 +8,7 @@ Quattro app separate pubblicate con GitHub Pages dallo stesso repository. Ognuna
 | 🏠 **Pianificazione** | [/mie-app/licenze/](https://f6kd4bp6sr-stack.github.io/mie-app/licenze/) | `licenze/` | [`sorgenti/pianificazione/`](sorgenti/pianificazione/README.md) | `pn-…`, `licenze-…`, `tc_…`, `prog-…`; IndexedDB `licenze-…` | `licenze-…` |
 | 🩺 **Semestre filtro** | [/mie-app/semestre/](https://f6kd4bp6sr-stack.github.io/mie-app/semestre/) | `semestre/` (più i rimandi `licenze/fisica.html`, `licenze/semestre.html`) | [`sorgenti/semestre/`](sorgenti/semestre/README.md) | `semestre-…`, `sf-…`; IndexedDB `semestre-filtro` | `semestre-…` |
 | 🚋 **Muoviti** (iPhone) | [/mie-app/muoviti/](https://f6kd4bp6sr-stack.github.io/mie-app/muoviti/) | `muoviti/` | [`sorgenti/muoviti/`](sorgenti/muoviti/README.md) | chiavi `mv-…` (es. `mv-casa`, `mv-out3`, `mv-mine`, `mv-giorni`, `mv-vac`) | `muoviti-…` |
+| 👪 **Family** (iPhone) | [/mie-app/family/](https://f6kd4bp6sr-stack.github.io/mie-app/family/) (Regia) e `/family/a/` … `/e/` | `family/` | [`sorgenti/family/`](sorgenti/family/README.md) | chiavi `fm-…` | `family-…` |
 
 Gli indirizzi non cambiano: le icone sulla schermata Home e i dati salvati restano.
 
