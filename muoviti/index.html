@@ -269,7 +269,7 @@ html.locked #lockScr{display:grid}
  </div></details>
 
 </div>
-<p class="vers">Versione 744d7ce16d</p>
+<p class="vers">Versione f6df8b8078</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <section>
@@ -748,7 +748,7 @@ function autoPop(){const d=new Date(),k=d.toDateString(),m=d.getHours()*60+d.get
 const carica=()=>{try{autoPop()}catch(e){}return Promise.allSettled([loadAvv(),loadMeteo(),caricaRT([...new Set([K10("A"),K10("R"),...chiavi()])])]).then(()=>{try{render()}catch(e){}try{if(!$("pop").hidden)popup()}catch(e){}})};
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="744d7ce16d";window.FM_VER=VER;
+const VER="f6df8b8078";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 const libero=()=>$("pop").hidden&&$("go").hidden&&!document.documentElement.classList.contains("fm-aperta");
@@ -785,7 +785,7 @@ setInterval(checkVer,30*60000);
  const TITOLI={bacheca:"Regia",ampliamenti:"Ampliamenti",collega:"Collegamenti",casa:"Marco"};
  let vista=localStorage.getItem("fm-vista")==="marco"?"marco":"regia";FM.setVista(vista);
  let pg=localStorage.getItem("fm-pg-"+vista)||Object.keys(VISTE[vista])[0];
- const voci=()=>{const o=Object.assign({},VISTE[vista]);if(vista==="marco")Object.keys(FM.SEZIONI).forEach(s=>{if(FM.idsSezione(s).length)o[s]=[FM.SEZIONI[s].i,FM.SEZIONI[s].n,el=>FM.ui.sezione(el,s,t=>{$f("fmTit").textContent=t})]});return o};
+ const voci=()=>{const o=Object.assign({},VISTE[vista]);if(vista==="marco")Object.keys(FM.SEZIONI).forEach(s=>{if(FM.idsSezione(s).length)o[s]=[FM.SEZIONI[s].i,FM.nomeSezione(s),el=>FM.ui.sezione(el,s,t=>{$f("fmTit").textContent=t})]});return o};
  const scrive=()=>{const a=document.activeElement;return a&&R.contains(a)&&/TEXTAREA|INPUT|SELECT/.test(a.tagName)};
  function badge(){const v=FM.vista();FM.setVista("marco");const n=FM.nonLetti();FM.setVista(v);const r=FM.richieste().filter(x=>!x.ris).length,e=$f("fmN");e.hidden=!(n+r);e.textContent=n+r>99?"99+":String(n+r);
   const bm=$f("fmVm"),br=$f("fmVr");if(bm)bm.dataset.n=n||"";if(br)br.dataset.n=r||"";return n}
