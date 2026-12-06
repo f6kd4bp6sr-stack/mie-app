@@ -1,5 +1,5 @@
-// Family: funziona anche senza internet. Cache family-b-6dad217559
-const CACHE = 'family-b-6dad217559';
+// Family: funziona anche senza internet. Cache family-b-9bd1f38e65
+const CACHE = 'family-b-9bd1f38e65';
 const PREF = CACHE.replace(/-[0-9a-f]+$/, '-');
 const FILES = ['./', './index.html', './motore.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
