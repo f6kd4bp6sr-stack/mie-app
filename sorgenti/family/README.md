@@ -5,7 +5,7 @@ Web app per iPhone (GitHub Pages) che mette in comunicazione la famiglia. **Regi
 | App | Indirizzo | Note |
 |---|---|---|
 | 🧭 Regia / 🙂 Marco (dentro Muoviti) | https://f6kd4bp6sr-stack.github.io/mie-app/muoviti/#family | tre pagine affiancate da scorrere da destra verso sinistra, **🚋 Muoviti | 🙂 Marco | 🧭 Regia** (da Muoviti si entra con 👪 o scorrendo oltre il Tram 3), ciascuna con il suo colore: **Regia** (oro) vede tutto (Bacheca, Messaggi di tutti, Richieste, Moduli, Collegamenti); **Marco** (azzurro) vede solo ciò che lo riguarda (Messaggi a tutti e a lui, Foto, Cena, 💞 Noi due, check-in). Muoviti resta com'è |
-| Ingressi A–E | https://f6kd4bp6sr-stack.github.io/mie-app/family/a/ … `/e/` | icona e colore propri; `b` in versione semplificata |
+| Ingressi A–E | https://f6kd4bp6sr-stack.github.io/mie-app/family/a/ … `/e/` | icona e colore propri, tutti uguali |
 
 Installazione: Safari → Condividi → «Aggiungi alla schermata Home», poi si apre dall'icona (le app sulla Home hanno memoria separata da Safari).
 
@@ -49,7 +49,7 @@ Primo avvio: benvenuto e consenso → collegamento (QR o codice) → foto profil
 
 Sezioni (si passa dall'una all'altra anche scorrendo di lato): Family (home con le card scelte nel questionario), Messaggi, Trasporti (una pagina per linea da scorrere come in Muoviti, andata e ritorno, tasto «Chiedi a GTT» per riallineare gli orari, pagina «Posti» per indirizzi → Mappe), Foto (foto profilo e album di famiglia), Cena (proposta, risposte Ci sono/Forse/Non posso, chi porta cosa). Dalla home: Check-in e Idee. Impostazioni: questionario, Face ID, ricollegamento.
 
-Linee già pronte (in `pubblica.py`, solo per lettera): A 3 (palina 193) · B 4 · C nessuna · D 13 · E 10 (paline 951, 387) e 60 (2719, 3463). Versione semplificata: B. Nessuna fascia oraria: per ogni fermata ciascuno sceglie «Dalle …» oppure «Adesso».
+Linee già pronte (in `pubblica.py`, solo per lettera): A 3 (palina 193) · B 4 · C nessuna · D 13 · E 10 (paline 951, 387) e 60 (2719, 3463). Nessuna fascia oraria: per ogni fermata ciascuno sceglie «Dalle …» oppure «Adesso».
 
 ## Regia
 Richieste: stato (approvata, in costruzione, pubblicata, rifiutata) e risposta che il membro vede; «Copia per Claude» prepara il testo per una sessione di sviluppo. Collegamenti: nomi, codici/QR, «Rinnova lo spazio» (telefono perso: prima rigenerare la chiave su GitHub).
