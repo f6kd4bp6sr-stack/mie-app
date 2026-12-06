@@ -31,7 +31,7 @@ Primo avvio: benvenuto e consenso → collegamento (QR o codice) → foto profil
 
 Sezioni (si passa dall'una all'altra anche scorrendo di lato): Family (home con le card scelte nel questionario), Messaggi, Trasporti (una pagina per linea da scorrere come in Muoviti, andata e ritorno, tasto «Chiedi a GTT» per riallineare gli orari, pagina «Posti» per indirizzi → Mappe), Foto (foto profilo e album di famiglia), Cena (proposta, risposte Ci sono/Forse/Non posso, chi porta cosa). Dalla home: Check-in e Idee. Impostazioni: questionario, Face ID, ricollegamento.
 
-Linee già pronte (in `pubblica.py`, solo per lettera): A 3 · B nessuna · C 13 · D 10 (paline 951 andata, 387 ritorno) e 60 (2719, 3463), le stesse di Muoviti · E 4. Nessuna fascia oraria: per ogni fermata ciascuno sceglie «Dalle …» oppure «Adesso».
+Linee già pronte (in `pubblica.py`, solo per lettera): A 3 (palina 193 Industria, come Muoviti) · B nessuna · C 13 · D 10 (paline 951 andata, 387 ritorno) e 60 (2719, 3463), le stesse di Muoviti · E 4. Nessuna fascia oraria: per ogni fermata ciascuno sceglie «Dalle …» oppure «Adesso».
 
 ## Regia
 Richieste: stato (approvata, in costruzione, pubblicata, rifiutata) e risposta che il membro vede; «Copia per Claude» prepara il testo per una sessione di sviluppo. Collegamenti: nomi, codici/QR, «Rinnova lo spazio» (telefono perso: prima rigenerare la chiave su GitHub).
