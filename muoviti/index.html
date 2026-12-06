@@ -303,7 +303,7 @@ html.fm-aperta #fmTab{background:rgba(255,255,255,.95);border-top-color:#e3e3e8}
  </div></details>
 
 </div>
-<p class="vers">Versione db284df82a</p>
+<p class="vers">Versione 0e1b62a924</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <section>
@@ -782,7 +782,7 @@ function autoPop(){const d=new Date(),k=d.toDateString(),m=d.getHours()*60+d.get
 const carica=()=>{try{autoPop()}catch(e){}return Promise.allSettled([loadAvv(),loadMeteo(),caricaRT([...new Set([K10("A"),K10("R"),...chiavi()])])]).then(()=>{try{render()}catch(e){}try{if(!$("pop").hidden)popup()}catch(e){}})};
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="db284df82a";window.FM_VER=VER;
+const VER="0e1b62a924";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 const libero=()=>$("pop").hidden&&$("go").hidden&&!(window.FM_SCRIVE&&window.FM_SCRIVE());
@@ -804,7 +804,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=db284df82a"></script>
+<script src="family-motore.js?v=0e1b62a924"></script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
    🏠 Oggi = prossimo tram + riquadri (vista di Marco: solo ciò che lo riguarda) · 🚋 Muoviti intatto · 💬 Messaggi · 🧭 Regia vede tutto.
@@ -830,7 +830,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
   FM.setVista("regia");const rq=FM.richieste().filter(x=>!x.ris).length,ck=FM.ultimiCheckin(1)[0],ok=oggiK(),
    attivi=FM.CODICI.filter(k=>{if(k==="r")return false;const d=FM.tutti()[k];if(!d||!d.at)return false;const t=new Date(d.at);return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0")===ok}).length;
   FM.setVista("marco");
-  let pres=0;if(c){const r=FM.risposteCena(c.id);pres=Object.values(r).filter(x=>x&&x.s==="si").length}
+  const pres=c?FM.presenti(c):0;
   let h=tramHtml()+`<div class="oggi-griglia">`+
    tile("messaggi","💬 Messaggi",`<span class="gr">${n}</span>`,n?(n===1?"da leggere":"da leggere"):"nessuno nuovo",n?"nuovo":"")+
    tile("calendario","🗓️ Calendario",ev?`<b>${E(FM.titoloEv(ev))}</b>`:"<b>Niente in programma</b>",ev?E(FM.quandoTxt(ev.q)):"aggiungi un appuntamento")+

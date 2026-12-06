@@ -96,7 +96,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "9f624eea25"; window.FM_VER = VER;
+const VER = "3cfb6c75f2"; window.FM_VER = VER;
 const P = {"code": "d", "linee": ["13"], "colore": "#8e44ad", "ruolo": "membro", "titolo": "Family"};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -135,7 +135,7 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=9f624eea25"></script>
+<script src="motore.js?v=3cfb6c75f2"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -356,7 +356,7 @@ function uiCasa(el) {
     else if (posti()[0]) tram = `<div class="card"><h3>🚋 ${ESC(posti()[0].n)}</h3><p>Percorso con i mezzi in tempo reale, in Mappe.</p><div style="display:flex;gap:8px;margin-top:6px">${bottoniPosto(posti()[0])}</div></div>`;
     else tram = `<button type="button" class="oggi-tram" data-go="trasporti"><span class="t"><b>🚋 Muoviti</b><small>aggiungi la tua fermata per i passaggi in tempo reale</small></span></button>`;
   }
-  let pres = 0; if (cena) pres = Object.values(FM.risposteCena(cena.id)).filter(x => x && x.s === "si").length;
+  const pres = cena ? FM.presenti(cena) : 0;
   const daRispondere = cena && cena.da !== P.code && !(FM.mio().rsvp || {})[cena.id];
   const T = {
     messaggi: tile("messaggi", "💬 Messaggi", `<span class="gr">${n}</span>`, n ? "da leggere" : "nessuno nuovo", n ? "nuovo" : ""),
