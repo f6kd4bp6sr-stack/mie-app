@@ -287,7 +287,7 @@ html.con-tab main{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
  </div></details>
 
 </div>
-<p class="vers">Versione fad7dbb4be</p>
+<p class="vers">Versione 30cf408450</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <section>
@@ -766,7 +766,7 @@ function autoPop(){const d=new Date(),k=d.toDateString(),m=d.getHours()*60+d.get
 const carica=()=>{try{autoPop()}catch(e){}return Promise.allSettled([loadAvv(),loadMeteo(),caricaRT([...new Set([K10("A"),K10("R"),...chiavi()])])]).then(()=>{try{render()}catch(e){}try{if(!$("pop").hidden)popup()}catch(e){}})};
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="fad7dbb4be";window.FM_VER=VER;
+const VER="30cf408450";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 const libero=()=>$("pop").hidden&&$("go").hidden&&!document.documentElement.classList.contains("fm-aperta");
@@ -787,7 +787,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <nav id="fmTab" hidden aria-label="Sezioni dell'app"><button type="button" data-t="oggi"><span>🏠</span>Oggi</button><button type="button" data-t="muoviti"><span>🚋</span>Muoviti</button><button type="button" data-t="messaggi"><span>💬</span>Messaggi<em id="fmN" hidden></em></button><button type="button" data-t="regia" class="regia"><span>🧭</span>Regia<em id="fmNr" hidden></em></button></nav>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=fad7dbb4be"></script>
+<script src="family-motore.js?v=30cf408450"></script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
    🏠 Oggi = prossimo tram + riquadri (vista di Marco: solo ciò che lo riguarda) · 🚋 Muoviti intatto · 💬 Messaggi · 🧭 Regia vede tutto.
@@ -797,7 +797,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
  FM.setBaseModuli("../family/moduli/");
  FM.osservaPieghe($f("fmCorpo"));
  /* catalogo degli ampliamenti: dalla rete, con una copia dentro la pagina se la rete non risponde */
- const CAT0=[{"id": "lista", "nome": "Lista condivisa", "icona": "🛒", "descrizione": "Spesa, regali e cose da fare, solo tra Marco e chi ce l'ha", "stato": "in prova", "per": ["a"], "sezione": "noi"}, {"id": "regali", "nome": "Regali", "icona": "🎁", "descrizione": "Chi regala cosa ai ragazzi, budget e stato: i figli non lo vedono", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "agenda", "nome": "Agenda di coppia", "icona": "📅", "descrizione": "Appuntamenti e accompagnamenti, con chi se ne occupa", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "note", "nome": "Note e promemoria", "icona": "📝", "descrizione": "Bigliettini veloci, anche con una scadenza", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "zaino", "nome": "Zaino pronto", "icona": "🎒", "descrizione": "Cosa portare oggi e domani, da spuntare: pattinaggio, aerea, nuoto, scuola", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "settimana", "nome": "La mia settimana", "icona": "🗓️", "descrizione": "Oggi c'è… a icone grandi, con chi accompagna (dall'Agenda di coppia)", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "turni", "nome": "Calendario e turni", "icona": "🗓️", "descrizione": "Calendario del mese, turni di lavoro, ore effettuate e giorni di riposo; dopo qualche giorno chiede cosa cambiare", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"]}];
+ const CAT0=[{"id": "lista", "nome": "Lista condivisa", "icona": "🛒", "descrizione": "Spesa e cose da fare, con chi scegli", "stato": "in prova", "per": ["a"], "sezione": "noi"}, {"id": "regali", "nome": "Regali", "icona": "🎁", "descrizione": "Chi regala cosa e a che punto è", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "agenda", "nome": "Agenda di coppia", "icona": "📅", "descrizione": "Appuntamenti e accompagnamenti, con chi se ne occupa", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "note", "nome": "Note e promemoria", "icona": "📝", "descrizione": "Bigliettini veloci, anche con una scadenza", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "zaino", "nome": "Zaino pronto", "icona": "🎒", "descrizione": "Cosa portare oggi e domani, da spuntare: pattinaggio, aerea, nuoto, scuola", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "settimana", "nome": "La mia settimana", "icona": "🗓️", "descrizione": "Oggi c'è… a icone grandi, con chi accompagna", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "turni", "nome": "Calendario e turni", "icona": "🗓️", "descrizione": "Calendario del mese, turni di lavoro, ore e giorni di riposo", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"]}];
  const catalogo=()=>fetch("../family/moduli/catalogo.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(c=>Array.isArray(c)&&c.length?c:CAT0).catch(()=>CAT0);
  const oggiK=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
  /* il prossimo tram, dagli stessi dati di Muoviti */
