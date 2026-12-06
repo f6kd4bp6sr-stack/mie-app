@@ -14,7 +14,7 @@ JSQR = R / "licenze/jsqr.js"
 MEMBRI = [  # lettera dell'ingresso, linee GTT già pronte, colore, versione semplificata (nessun nome: l'abbinamento è solo in Regia)
     {"code": "a", "linee": [{"lin": "3", "pal": ["193", ""]}], "colore": "#d9534f"},
     {"code": "b", "linee": ["4"], "colore": "#2e86de", "semplice": True},
-    {"code": "c", "linee": [], "colore": "#1e9e5a"},
+    {"code": "c", "linee": [], "posti": [{"n": "San Donato → Sacchi", "da": "Via San Donato, Torino", "ind": "Via Sacchi, Torino"}], "colore": "#1e9e5a"},
     {"code": "d", "linee": ["13"], "colore": "#8e44ad"},
     {"code": "e", "linee": [{"lin": "10", "pal": ["951", "387"]}, {"lin": "60", "pal": ["2719", "3463"]}], "colore": "#ff5fa2"},
 ]
