@@ -219,6 +219,7 @@ html.fm-aperta #fmTab{background:rgba(255,255,255,.95);border-top-color:#e3e3e8}
 html.mv-chiaro .pal,html.mv-chiaro .sum,html.mv-chiaro .card,html.mv-chiaro details,html.mv-chiaro .live a,html.mv-chiaro .live button,html.mv-chiaro .sfbtn,html.mv-chiaro #fmRegia .tile:not(.regia),html.mv-chiaro #fmRegia .oggi-tram{border-color:transparent}
 html.mv-chiaro .sfbtn{background:#fff}
 /* barra in basso più bassa (7/12/2026): icone più piccole e meno vuoto sotto; le etichette restano leggibili */
+html .pgt button{min-height:52px;gap:2px;font-size:15px}html .pgt button span{font-size:22px}
 html #fmTab{padding:4px 4px max(8px,calc(env(safe-area-inset-bottom) - 10px))}
 html #fmTab button{min-height:0;gap:1px;line-height:1.1}
 html #fmTab button span{font-size:30px;padding:2px 14px;border-radius:15px}
@@ -357,7 +358,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
  </div></details>
 
 </div>
-<p class="vers">Versione 7b53a523d2</p>
+<p class="vers">Versione c30ecd9684</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <div class="dis" data-dis="muoviti"></div>
@@ -890,7 +891,7 @@ function autoPop(){const d=new Date(),k=d.toDateString(),m=d.getHours()*60+d.get
 const carica=()=>{try{autoPop()}catch(e){}return Promise.allSettled([loadAvv(),loadMeteo(),caricaRT([...new Set([K10("A"),K10("R"),...chiavi()])])]).then(()=>{try{render()}catch(e){}try{if(!$("pop").hidden)popup()}catch(e){}})};
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="7b53a523d2";window.FM_VER=VER;
+const VER="c30ecd9684";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 const libero=()=>$("pop").hidden&&$("go").hidden&&!(window.FM_SCRIVE&&window.FM_SCRIVE());
@@ -912,10 +913,10 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=7b53a523d2"></script>
-<script src="vicino.js?v=7b53a523d2"></script>
-<script src="disegni.js?v=7b53a523d2"></script>
-<script src="festa.js?v=7b53a523d2"></script>
+<script src="family-motore.js?v=c30ecd9684"></script>
+<script src="vicino.js?v=c30ecd9684"></script>
+<script src="disegni.js?v=c30ecd9684"></script>
+<script src="festa.js?v=c30ecd9684"></script>
 <script>if(window.mvDisegni)mvDisegni()</script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
