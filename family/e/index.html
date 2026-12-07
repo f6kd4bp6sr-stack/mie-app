@@ -119,7 +119,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "d8604a5979"; window.FM_VER = VER;
+const VER = "e42de7b08f"; window.FM_VER = VER;
 const P = {"code": "e", "linee": [{"lin": "10", "pal": ["951", "387"]}, {"lin": "60", "pal": ["2719", "3463"]}], "colore": "#ff5fa2", "ruolo": "membro", "titolo": "Family", "percorsi": {}};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -157,11 +157,11 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=d8604a5979"></script>
-<script src="avvisi.js?v=d8604a5979"></script>
-<script src="vicino.js?v=d8604a5979"></script>
-<script src="disegni.js?v=d8604a5979"></script>
-<script src="festa.js?v=d8604a5979"></script>
+<script src="motore.js?v=e42de7b08f"></script>
+<script src="avvisi.js?v=e42de7b08f"></script>
+<script src="vicino.js?v=e42de7b08f"></script>
+<script src="disegni.js?v=e42de7b08f"></script>
+<script src="festa.js?v=e42de7b08f"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -511,6 +511,7 @@ const quartoOggi = () => { if (conLista()) return ["🛒", "la lista", "della sp
   if (ids.includes("turni")) return ["💼", "i miei", "turni", s];
   if (s && FM.SEZIONI[s].i !== "🗓️") { const n = s === "angolo" && FM.proprietario(s) === P.code ? "il mio angolo" : FM.nomeSezione(s).toLowerCase(); return [FM.SEZIONI[s].i, "apri", n.length > 14 ? n.slice(0, 13) + "…" : n, s]; }
   return ["💡", "le mie", "idee", "idee"]; };
+window.FM_DIS_RINFRESCA = () => { if (!$("nav").hidden) disPagina(true); }; // un modulo (Turni) chiede di ridisegnare il disegno in alto dopo un salvataggio
 function disPagina(su) { const d = $("fmDis"); if (!d || !window.FM_DISEGNI) return;
   const k = !su ? "" : pagina === "casa" ? "oggi" : pagina === "messaggi" || pagina === "calendario" ? pagina : sezioniAttive().includes(pagina) ? disSezione(pagina) : "";
   let o; try { o = k === "calendario" ? FM_DISEGNI.datiCalendario(FM) : k === "turni" ? FM_DISEGNI.datiTurni(FM) : k === "oggi" ? { quarto: quartoOggi() } : undefined; } catch (x) { o = undefined; }
