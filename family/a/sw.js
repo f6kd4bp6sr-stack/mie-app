@@ -1,7 +1,7 @@
-// Family: funziona anche senza internet. Cache family-a-e6fb2960f1
-const CACHE = 'family-a-e6fb2960f1';
+// Family: funziona anche senza internet. Cache family-a-fc31326a9e
+const CACHE = 'family-a-fc31326a9e';
 const PREF = CACHE.replace(/-[0-9a-f]+$/, '-');
-const FILES = ['./', './index.html', './motore.js', './vicino.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
+const FILES = ['./', './index.html', './motore.js', './vicino.js', './disegni.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith(PREF) && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 const SCOPE = new URL(self.registration.scope).pathname;
