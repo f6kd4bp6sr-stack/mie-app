@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <title>Family</title>
 <style>
-:root{--c:#1e9e5a;--fm-acc:#1e9e5a;--fm-bg:#fff;--fm-card:#f5f5f7;--fm-ink:#1c1c1e;--fm-mut:#6e6e73;--fm-line:#e3e3e8}
+:root{--fm-sotto:max(60px,calc(env(safe-area-inset-bottom) + 42px));--c:#1e9e5a;--fm-acc:#1e9e5a;--fm-bg:#fff;--fm-card:#f5f5f7;--fm-ink:#1c1c1e;--fm-mut:#6e6e73;--fm-line:#e3e3e8}
 @media (prefers-color-scheme:dark){:root:not([data-tema=chiaro]){--fm-bg:#000;--fm-card:#1c1c1e;--fm-ink:#f2f2f7;--fm-mut:#98989f;--fm-line:#2c2c2e}}
 :root[data-tema=scuro]{--fm-bg:#000;--fm-card:#1c1c1e;--fm-ink:#f2f2f7;--fm-mut:#98989f;--fm-line:#2c2c2e}
 :root[data-tema=chiaro]{color-scheme:light}:root[data-tema=scuro]{color-scheme:dark}
@@ -25,7 +25,7 @@ header .dot{width:32px;height:32px;border-radius:10px;background:var(--c);color:
 header h1{font-size:24px;margin:0;flex:1}
 header button{border:0;background:none;font-size:22px;padding:4px}
 main{padding:4px 16px calc(env(safe-area-inset-bottom) + 74px);max-width:640px;margin:0 auto}
-nav{position:fixed;left:0;right:0;bottom:0;z-index:3;display:flex;justify-content:space-around;padding:4px 4px max(8px,calc(env(safe-area-inset-bottom) - 10px));background:color-mix(in srgb,var(--fm-card) 88%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--fm-line)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:3;display:flex;justify-content:space-around;padding:4px 4px max(6px,calc(env(safe-area-inset-bottom) - 16px));background:color-mix(in srgb,var(--fm-card) 88%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--fm-line)}
 nav button{position:relative;flex:1;border:0;background:none;color:var(--fm-mut);font:500 11px -apple-system,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;gap:1px;padding:1px 0;line-height:1.1}
 nav button span{font-size:29px;line-height:1;padding:2px 14px;border-radius:15px;filter:saturate(.95);opacity:.95}nav button.on{color:var(--c);font-weight:700}
 nav button.on span{filter:saturate(1.35) contrast(1.06);opacity:1;background:color-mix(in srgb,var(--c) 32%,var(--fm-bg));box-shadow:0 2px 10px color-mix(in srgb,var(--c) 40%,transparent);animation:fmSalto .35s ease-out}
@@ -115,7 +115,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "3fe462a27c"; window.FM_VER = VER;
+const VER = "90ffaff190"; window.FM_VER = VER;
 const P = {"code": "c", "linee": [{"lin": "4", "pal": ["1112", "242"]}], "discese": {"4-0": "245", "4-1": "1914"}, "colore": "#1e9e5a", "ruolo": "membro", "titolo": "Family", "percorsi": {"4": {"min": 1.6, "versi": [{"verso": "Falchera", "fermate": [["285", "Drosso cap."], ["3359", "Farinelli"], ["3361", "Pavese"], ["3363", "Barbera"], ["3365", "Vigliani"], ["805", "Caio Mario"], ["803", "Traiano"], ["1370", "Park Caio Mario"], ["2542", "Tazzoli"], ["2540", "Giambone"], ["2538", "San Marino"], ["2536", "Montevideo"], ["2534", "Filadelfia"], ["2532", "Sebastopoli"], ["2530", "Caserma Morelli"], ["2528", "Lepanto"], ["2526", "Ospedale Mauriziano"], ["2527", "Vespucci"], ["1112", "Sommeiller (via Sacchi)"], ["1114", "Pastrengo (via Sacchi)"], ["1916", "Stati Uniti (via Sacchi)"], ["253", "Porta Nuova (via Sacchi)"], ["249", "Arcivescovado"], ["247", "Bertola"], ["245", "Garibaldi (vicino a via Milano)"], ["243", "Duomo - Musei Reali"], ["84", "Porta Palazzo Nord"], ["241", "Borgo Dora"], ["236", "Emilia"], ["238", "Carmagnola"], ["235", "Novara"], ["233", "Palermo"], ["231", "Lauro Rossi"], ["1285", "Gottardo"], ["3216", "Derna"], ["3222", "Oxilia"], ["3224", "Scotellaro"], ["3226", "Stura Lazio"], ["3228", "Cascinette"], ["3233", "Stazione Stura"], ["3237", "Ulivi"], ["3239", "Abeti"], ["3241", "Tigli"], ["3219", "Falchera cap."]]}, {"verso": "Drosso", "fermate": [["3219", "Falchera cap."], ["3240", "Abeti"], ["3238", "Ulivi"], ["3234", "Stazione Stura"], ["3229", "Cascinette"], ["3227", "Ivrea"], ["3225", "Scotellaro"], ["3223", "Oxilia"], ["3217", "Derna"], ["3218", "Gottardo"], ["237", "Lauro Rossi"], ["232", "Palermo"], ["234", "Novara"], ["239", "Carmagnola"], ["1216", "Emilia"], ["240", "Borgo Dora"], ["200", "Porta Palazzo Sud (via Milano)"], ["242", "Corte d'Appello (via Milano)"], ["244", "Monte di Pietà"], ["246", "Bertola"], ["248", "Arcivescovado"], ["250", "San Quintino"], ["3492", "Porta Nuova (via Sacchi)"], ["1915", "Stati Uniti (via Sacchi)"], ["1220", "Pastrengo (via Sacchi)"], ["1914", "Sommeiller (via Sacchi)"], ["1913", "Vespucci"], ["2523", "Ospedale Mauriziano"], ["1105", "Lepanto"], ["272", "Caserma Morelli"], ["274", "Sebastopoli"], ["2533", "Filadelfia"], ["276", "Montevideo"], ["2537", "San Marino"], ["278", "Giambone"], ["280", "Tazzoli Est"], ["1372", "Park Caio Mario"], ["282", "Traiano"], ["3368", "Caio Mario"], ["3366", "Settembrini"], ["3364", "Biscaretti"], ["3362", "Pavese"], ["3360", "Plava"], ["3358", "Castello di Mirafiori"], ["285", "Drosso cap."]]}]}}};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -153,11 +153,11 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=3fe462a27c"></script>
-<script src="avvisi.js?v=3fe462a27c"></script>
-<script src="vicino.js?v=3fe462a27c"></script>
-<script src="disegni.js?v=3fe462a27c"></script>
-<script src="festa.js?v=3fe462a27c"></script>
+<script src="motore.js?v=90ffaff190"></script>
+<script src="avvisi.js?v=90ffaff190"></script>
+<script src="vicino.js?v=90ffaff190"></script>
+<script src="disegni.js?v=90ffaff190"></script>
+<script src="festa.js?v=90ffaff190"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -315,6 +315,12 @@ function uiTrasporti(el) {
 function minLinea(i) { const l = linee()[i]; if (!l) return null; let best = null;
   (l.pal || []).filter(Boolean).forEach(p => { const r = RTS[p + "|" + l.lin], e = r && r.ts ? r.t.find(x => x.m >= nowF()) : null; if (e && (best == null || e.m - nowF() < best)) best = Math.max(0, Math.round(e.m - nowF())); });
   return best; }
+/* messaggi rapidi di Family legati ai propri mezzi: «Prendo il 4 delle 18:12, arrivo verso le 18:30» (dagli orari chiesti con «Aggiorna orario») */
+window.FM_RAPIDI = () => { const v = [];
+  try { linee().forEach(l => (l.pal || []).forEach((p, j) => { const r = p && RTS[p + "|" + l.lin]; if (!r || !r.ts || Date.now() - r.ts > 15 * 60000) return; const e = r.t.find(x => x.m >= nowF()); if (!e || e.m - nowF() > 90) return;
+    const hm = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0"); }, viaggio = +(discesa(l.lin, j) || {}).min || 0;
+    v.push({ m: e.m, t: `${TRAM.includes(String(l.lin)) ? "🚋" : "🚌"} Prendo il ${l.lin} delle ${hm(e.m)}${viaggio ? `, arrivo verso le ${hm(e.m + viaggio)}` : ""}` }); })); } catch (e) {}
+  return v.sort((a, b) => a.m - b.m).slice(0, 2).map(x => x.t); };
 function disTr(el, carica) { if (!window.FM_DISEGNI) return; el.querySelectorAll("#pager .dis").forEach(d => { const p = d.closest(".pg"), k = p ? [...p.parentNode.children].indexOf(p) : -1, vuoi = k === pgT ? d.dataset.dis : "";
     const l = vuoi === "muoviti" ? linee()[+d.dataset.l] : null, o = l ? (carica === +d.dataset.l ? { carica: true } : { min: minLinea(+d.dataset.l), ico: TRAM.includes(String(l.lin)) ? "🚋" : "🚌" }) : undefined;
     const firma = vuoi + (o ? "|" + JSON.stringify(o) : ""); if (d.dataset.ora !== firma) { d.dataset.ora = firma; d.innerHTML = vuoi ? FM_DISEGNI.svg(vuoi, o) : ""; } }); }
