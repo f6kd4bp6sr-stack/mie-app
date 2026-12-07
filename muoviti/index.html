@@ -357,7 +357,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
  </div></details>
 
 </div>
-<p class="vers">Versione 28ed587c22</p>
+<p class="vers">Versione 7b53a523d2</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <div class="dis" data-dis="muoviti"></div>
@@ -890,7 +890,7 @@ function autoPop(){const d=new Date(),k=d.toDateString(),m=d.getHours()*60+d.get
 const carica=()=>{try{autoPop()}catch(e){}return Promise.allSettled([loadAvv(),loadMeteo(),caricaRT([...new Set([K10("A"),K10("R"),...chiavi()])])]).then(()=>{try{render()}catch(e){}try{if(!$("pop").hidden)popup()}catch(e){}})};
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="28ed587c22";window.FM_VER=VER;
+const VER="7b53a523d2";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 const libero=()=>$("pop").hidden&&$("go").hidden&&!(window.FM_SCRIVE&&window.FM_SCRIVE());
@@ -912,10 +912,10 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=28ed587c22"></script>
-<script src="vicino.js?v=28ed587c22"></script>
-<script src="disegni.js?v=28ed587c22"></script>
-<script src="festa.js?v=28ed587c22"></script>
+<script src="family-motore.js?v=7b53a523d2"></script>
+<script src="vicino.js?v=7b53a523d2"></script>
+<script src="disegni.js?v=7b53a523d2"></script>
+<script src="festa.js?v=7b53a523d2"></script>
 <script>if(window.mvDisegni)mvDisegni()</script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
@@ -971,7 +971,8 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
    attivi=FM.CODICI.filter(k=>{if(k==="r")return false;const d=FM.tutti()[k];if(!d||!d.at)return false;const t=new Date(d.at);return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0")===ok}).length;
   FM.setVista("marco");
   const pres=c?FM.presenti(c):0;
-  let h=`<div id="fmVic"></div><div class="oggi-griglia">`+
+  /* la prossima festa (24 dicembre o un compleanno) quando mancano 10 giorni o meno: lo stesso riquadrino delle app di famiglia */
+  let h=(window.FM_FESTA?FM_FESTA.conto(FM,"r"):"")+`<div id="fmVic"></div><div class="oggi-griglia">`+
    tile("messaggi","💬 Messaggi",`<span class="gr">${n}</span>`,n?(n===1?"da leggere":"da leggere"):"nessuno nuovo",n?"nuovo":"")+
    tile("calendario","🗓️ Calendario",ev?`<b>${E(FM.titoloEv(ev))}</b>`:"<b>Niente in programma</b>",ev?E(FM.quandoTxt(ev.q)):"aggiungi un appuntamento")+
    (c&&(!ev||c.id!==ev.id)?tile("calendario","🍝 Cena",`<b>${E(FM.quandoTxt(c.q))}</b>`,pres?pres+(pres===1?" presente":" presenti"):"nessuna risposta"):"")+
