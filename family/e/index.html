@@ -119,7 +119,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "faf69fc818"; window.FM_VER = VER;
+const VER = "3bef345fcf"; window.FM_VER = VER;
 const P = {"code": "e", "linee": [{"lin": "10", "pal": ["951", "387"]}, {"lin": "60", "pal": ["2719", "3463"]}], "colore": "#ff5fa2", "ruolo": "membro", "titolo": "Family", "percorsi": {}};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -157,11 +157,11 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=faf69fc818"></script>
-<script src="avvisi.js?v=faf69fc818"></script>
-<script src="vicino.js?v=faf69fc818"></script>
-<script src="disegni.js?v=faf69fc818"></script>
-<script src="festa.js?v=faf69fc818"></script>
+<script src="motore.js?v=3bef345fcf"></script>
+<script src="avvisi.js?v=3bef345fcf"></script>
+<script src="vicino.js?v=3bef345fcf"></script>
+<script src="disegni.js?v=3bef345fcf"></script>
+<script src="festa.js?v=3bef345fcf"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -513,7 +513,7 @@ const quartoOggi = () => { if (conLista()) return ["🛒", "la lista", "della sp
   return ["💡", "le mie", "idee", "idee"]; };
 function disPagina(su) { const d = $("fmDis"); if (!d || !window.FM_DISEGNI) return;
   const k = !su ? "" : pagina === "casa" ? "oggi" : pagina === "messaggi" || pagina === "calendario" ? pagina : sezioniAttive().includes(pagina) ? disSezione(pagina) : "";
-  let o; try { o = k === "calendario" ? FM_DISEGNI.datiCalendario(FM) : k === "oggi" ? { quarto: quartoOggi() } : undefined; } catch (x) { o = undefined; }
+  let o; try { o = k === "calendario" ? FM_DISEGNI.datiCalendario(FM) : k === "turni" ? FM_DISEGNI.datiTurni(FM) : k === "oggi" ? { quarto: quartoOggi() } : undefined; } catch (x) { o = undefined; }
   const firma = k + "|" + new Date().toDateString() + "|" + (o ? JSON.stringify(o) : ""); if (d.dataset.ora !== firma) { d.dataset.ora = firma; d.innerHTML = k ? FM_DISEGNI.svg(k, o) : ""; } }
 /* i riquadri del disegno di Oggi sono scorciatoie */
 function vaiDa(v) { if (v === "fermate") { pgT = linee().length + 1; L.set("pgT", pgT); apri("trasporti"); return; }

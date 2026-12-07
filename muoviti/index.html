@@ -364,7 +364,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
  </div></details>
 
 </div>
-<p class="vers">Versione 89369d04f1</p>
+<p class="vers">Versione 0f15984779</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <div class="dis" data-dis="muoviti"></div>
@@ -437,7 +437,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=89369d04f1"></script>
+<script src="avvisi.js?v=0f15984779"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -913,7 +913,7 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="89369d04f1";window.FM_VER=VER;
+const VER="0f15984779";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 const libero=()=>$("pop").hidden&&$("go").hidden&&!(window.FM_SCRIVE&&window.FM_SCRIVE());
@@ -935,10 +935,10 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=89369d04f1"></script>
-<script src="vicino.js?v=89369d04f1"></script>
-<script src="disegni.js?v=89369d04f1"></script>
-<script src="festa.js?v=89369d04f1"></script>
+<script src="family-motore.js?v=0f15984779"></script>
+<script src="vicino.js?v=0f15984779"></script>
+<script src="disegni.js?v=0f15984779"></script>
+<script src="festa.js?v=0f15984779"></script>
 <script>if(window.mvDisegni)mvDisegni()</script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
@@ -1039,7 +1039,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
  const DIS={oggi:{oggi:"oggi",noi:"noi",angolo:"angolo"},messaggi:{messaggi:"messaggi"},calendario:{calendario:"calendario"},regia:{bacheca:"regia",messaggi:"messaggi",calendario:"calendario",turni:"turni"}};
  /* calendario: la settimana di oggi e il prossimo appuntamento (disegni.js, lo stesso calcolo delle app di tutti) */
  const datiCal=()=>FM_DISEGNI.datiCalendario(FM);
- function disFam(){const d=$f("fmDis");if(!d||!window.FM_DISEGNI)return;const k=tab==="muoviti"?"":((DIS[tab]||{})[sub]||"");let o;try{o=k==="calendario"?datiCal():undefined}catch(x){o=undefined}
+ function disFam(){const d=$f("fmDis");if(!d||!window.FM_DISEGNI)return;const k=tab==="muoviti"?"":((DIS[tab]||{})[sub]||"");let o;try{o=k==="calendario"?datiCal():k==="turni"?FM_DISEGNI.datiTurni(FM):undefined}catch(x){o=undefined}
   const firma=k+"|"+new Date().toDateString()+"|"+(o?JSON.stringify(o):"");if(d.dataset.ora!==firma){d.dataset.ora=firma;d.innerHTML=k?FM_DISEGNI.svg(k,o):""}
   /* Oggi: i riquadri del disegno sono scorciatoie */
   d.onclick=e=>{const g=e.target.closest("[data-vai]");if(g)vaiDa(g.dataset.vai)};d.onkeydown=e=>{const g=e.target.closest&&e.target.closest("[data-vai]");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();vaiDa(g.dataset.vai)}};
