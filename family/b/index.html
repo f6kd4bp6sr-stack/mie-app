@@ -126,7 +126,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "ea1de2bda9"; window.FM_VER = VER;
+const VER = "69c3c123d7"; window.FM_VER = VER;
 const P = {"code": "b", "linee": ["4"], "colore": "#2e86de", "ruolo": "membro", "titolo": "Family", "percorsi": {"4": {"min": 1.6, "versi": [{"verso": "Falchera", "fermate": [["285", "Drosso cap."], ["3359", "Farinelli"], ["3361", "Pavese"], ["3363", "Barbera"], ["3365", "Vigliani"], ["805", "Caio Mario"], ["803", "Traiano"], ["1370", "Park Caio Mario"], ["2542", "Tazzoli"], ["2540", "Giambone"], ["2538", "San Marino"], ["2536", "Montevideo"], ["2534", "Filadelfia"], ["2532", "Sebastopoli"], ["2530", "Caserma Morelli"], ["2528", "Lepanto"], ["2526", "Ospedale Mauriziano"], ["2527", "Vespucci"], ["1112", "Sommeiller (via Sacchi)"], ["1114", "Pastrengo (via Sacchi)"], ["1916", "Stati Uniti (via Sacchi)"], ["253", "Porta Nuova (via Sacchi)"], ["249", "Arcivescovado"], ["247", "Bertola"], ["245", "Garibaldi (vicino a via Milano)"], ["243", "Duomo - Musei Reali"], ["84", "Porta Palazzo Nord"], ["241", "Borgo Dora"], ["236", "Emilia"], ["238", "Carmagnola"], ["235", "Novara"], ["233", "Palermo"], ["231", "Lauro Rossi"], ["1285", "Gottardo"], ["3216", "Derna"], ["3222", "Oxilia"], ["3224", "Scotellaro"], ["3226", "Stura Lazio"], ["3228", "Cascinette"], ["3233", "Stazione Stura"], ["3237", "Ulivi"], ["3239", "Abeti"], ["3241", "Tigli"], ["3219", "Falchera cap."]]}, {"verso": "Drosso", "fermate": [["3219", "Falchera cap."], ["3240", "Abeti"], ["3238", "Ulivi"], ["3234", "Stazione Stura"], ["3229", "Cascinette"], ["3227", "Ivrea"], ["3225", "Scotellaro"], ["3223", "Oxilia"], ["3217", "Derna"], ["3218", "Gottardo"], ["237", "Lauro Rossi"], ["232", "Palermo"], ["234", "Novara"], ["239", "Carmagnola"], ["1216", "Emilia"], ["240", "Borgo Dora"], ["200", "Porta Palazzo Sud (via Milano)"], ["242", "Corte d'Appello (via Milano)"], ["244", "Monte di Pietà"], ["246", "Bertola"], ["248", "Arcivescovado"], ["250", "San Quintino"], ["3492", "Porta Nuova (via Sacchi)"], ["1915", "Stati Uniti (via Sacchi)"], ["1220", "Pastrengo (via Sacchi)"], ["1914", "Sommeiller (via Sacchi)"], ["1913", "Vespucci"], ["2523", "Ospedale Mauriziano"], ["1105", "Lepanto"], ["272", "Caserma Morelli"], ["274", "Sebastopoli"], ["2533", "Filadelfia"], ["276", "Montevideo"], ["2537", "San Marino"], ["278", "Giambone"], ["280", "Tazzoli Est"], ["1372", "Park Caio Mario"], ["282", "Traiano"], ["3368", "Caio Mario"], ["3366", "Settembrini"], ["3364", "Biscaretti"], ["3362", "Pavese"], ["3360", "Plava"], ["3358", "Castello di Mirafiori"], ["285", "Drosso cap."]]}]}}};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -170,11 +170,11 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=ea1de2bda9"></script>
-<script src="avvisi.js?v=ea1de2bda9"></script>
-<script src="vicino.js?v=ea1de2bda9"></script>
-<script src="disegni.js?v=ea1de2bda9"></script>
-<script src="festa.js?v=ea1de2bda9"></script>
+<script src="motore.js?v=69c3c123d7"></script>
+<script src="avvisi.js?v=69c3c123d7"></script>
+<script src="vicino.js?v=69c3c123d7"></script>
+<script src="disegni.js?v=69c3c123d7"></script>
+<script src="festa.js?v=69c3c123d7"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -551,11 +551,11 @@ const quartoOggi = () => { if (conLista()) return ["🛒", "la lista", "della sp
   const s = sezioniAttive().find(k => k !== "noi"), ids = s ? FM.idsSezione(s) : [];
   if (ids.includes("zaino")) return ["🎒", "lo zaino", "per domani", s];
   if (ids.includes("barzellette")) return ["😂", "il libro delle", "barzellette", "mod:" + s + ":barzellette"];
-  if (ids.includes("turni")) return ["💼", "i miei", "turni", s];
+  if (ids.includes("turni")) return ["💼", "i miei", "turni", "mod:" + s + ":turni"];
   if (s && FM.SEZIONI[s].i !== "🗓️") { const n = s === "angolo" && FM.proprietario(s) === P.code ? "il mio angolo" : FM.nomeSezione(s).toLowerCase(); return [FM.SEZIONI[s].i, "apri", n.length > 14 ? n.slice(0, 13) + "…" : n, s]; }
   return ["💡", "le mie", "idee", "idee"]; };
 /* la barra in basso: le quattro pagine e, per chi ce l'ha, il primo ampliamento in evidenza (Calcio, Barzellette), così si trova subito */
-function disNav() { const n = FM.nonLetti(), x = inEvidenza()[0], suMod = x && pagina === x.k && FM.sezioneAperta() === x.id;
+function disNav() { const n = FM.nonLetti(), x = inEvidenza().find(y => y.c.barra), suMod = x && pagina === x.k && FM.sezioneAperta() === x.id;
   const h = Object.keys(PAGINE).map(k => `<button data-k="${k}" class="${k === pagina && !suMod ? "on" : ""}"><span>${ESC(PAGINE[k].i)}</span>${ESC(PAGINE[k].n)}${k === "messaggi" && n ? `<em>${n}</em>` : ""}</button>`).join("") +
     (x ? `<button data-m="${ESC(x.k + ":" + x.id)}" class="${suMod ? "on" : ""}"><span>${ESC(x.c.icona)}</span>${ESC(x.c.breve || x.c.nome)}</button>` : "");
   const nav = $("nav"); if (nav.dataset.h !== h) { nav.dataset.h = h; nav.innerHTML = h; nav.classList.toggle("c5", !!x); } }
@@ -598,8 +598,10 @@ function apriAmpliamento(k, id) { if (!sezioniAttive().includes(k)) return; apri
 function vociMenu() { return Object.assign({}, PAGINE, { checkin: NASCOSTE.checkin }, vociSezioni(), { idee: NASCOSTE.idee, guida: NASCOSTE.guida, imp: NASCOSTE.imp }); }
 function apriMenu() { if (L.get("passo", 0) < PASSI.length || !FM.cfg()) return; const V = vociMenu(), ks = Object.keys(V), n = FM.nonLetti();
   const ev = inEvidenza();
-  $("menuV").innerHTML = ks.map((k, i) => (k === "checkin" || k === "idee" ? "<hr>" : "") + `<button data-k="${k}" class="${k === pagina ? "on" : ""}"><span>${ESC(V[k].i)}</span>${ESC(V[k].n)}${k === "messaggi" && n ? ` (${n})` : ""}</button>` +
-    ev.filter(x => x.k === k).map(x => `<button data-m="${ESC(x.k + ":" + x.id)}" class="${pagina === x.k && FM.sezioneAperta() === x.id ? "on" : ""}"><span>${ESC(x.c.icona)}</span>${ESC(x.c.nome)}</button>`).join("")).join("");
+  /* una sezione i cui ampliamenti hanno tutti la loro voce (Turni e Calcio in «Per me») non ha bisogno della propria */
+  const tuttaFuori = k => FM.SEZIONI[k] && FM.idsSezione(k).every(id => ev.some(x => x.k === k && x.id === id));
+  $("menuV").innerHTML = ks.map((k, i) => (k === "checkin" || k === "idee" ? "<hr>" : "") + (tuttaFuori(k) ? "" : `<button data-k="${k}" class="${k === pagina && !ev.some(x => x.k === k && FM.sezioneAperta() === x.id) ? "on" : ""}"><span>${ESC(V[k].i)}</span>${ESC(V[k].n)}${k === "messaggi" && n ? ` (${n})` : ""}</button>`) +
+    ev.filter(x => x.k === k).map(x => `<button data-m="${ESC(x.k + ":" + x.id)}" class="${pagina === x.k && FM.sezioneAperta() === x.id ? "on" : ""}"><span>${ESC(x.c.icona)}</span>${ESC(x.c.breve || x.c.nome)}</button>`).join("")).join("");
   $("menu").classList.add("aperto"); $("menu").setAttribute("aria-hidden", "false"); $("menuBtn").setAttribute("aria-expanded", "true"); }
 function chiudiMenu() { $("menu").classList.remove("aperto"); $("menu").setAttribute("aria-hidden", "true"); $("menuBtn").setAttribute("aria-expanded", "false"); }
 $("menuBtn").onclick = () => $("menu").classList.contains("aperto") ? chiudiMenu() : apriMenu();
