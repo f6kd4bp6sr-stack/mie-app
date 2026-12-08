@@ -65,6 +65,7 @@ Pagine comuni:
 | `b9_chimica_plus.js`, `b10_biologia_plus_a.js`, `b11_biologia_plus_b.js`, `b12_fisica_plus.js` | Ampliamento 2026: domande nuove su tutte le voci del syllabus, test d'ingresso (6 domande per unità), paragrafi ed esempi. |
 | `b13_chimica_plus2.js`, `b14_biologia_plus2a.js`, `b15_biologia_plus2b.js`, `b16_fisica_plus2.js` | Terza tornata: domande sui tipi più frequenti nelle prove 2025, esempi svolti e paragrafo «Come si ragiona negli esercizi» per ogni argomento. |
 | `b17_spiegazioni_estese.js` | Spiegazioni riscritte (ragionamento con i numeri, perché è giusta, errore tipico del distrattore) per tutte le domande delle prove reali e per quelle che avevano una spiegazione troppo corta: 968 domande. |
+| `b18_spiegazioni_estese2.js` | Seconda serie di spiegazioni riscritte (8–9 dicembre 2026) per le domande che avevano ancora una spiegazione di meno di 120 caratteri; autore + revisore indipendente. Generato, si applica dopo `b17`. |
 | `b7_pt_spiegazioni.js` | Test d'ingresso: per ogni domanda l'argomento da ripassare, perché la risposta giusta è giusta e, per ogni opzione sbagliata, il ragionamento che porta all'errore (`PT_EXPL`). |
 | `c_anim.js` | Motore delle animazioni (`mountAnim`) e 25 animazioni di Fisica. |
 | `c2_anim_chi_bio.js` | 19 animazioni di Chimica e Biologia. |
