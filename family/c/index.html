@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Family">
 <meta name="theme-color" content="#1e9e5a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://api.github.com https://gist.githubusercontent.com https://www.gtt.to.it https://gpa.madbob.org https://r.jina.ai; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://a.espncdn.com; media-src 'self' blob:; connect-src 'self' https://api.github.com https://gist.githubusercontent.com https://www.gtt.to.it https://gpa.madbob.org https://r.jina.ai https://site.api.espn.com; base-uri 'none'; form-action 'none'">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <title>Family</title>
@@ -124,7 +124,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "4af564fbe2"; window.FM_VER = VER;
+const VER = "e788373c52"; window.FM_VER = VER;
 const P = {"code": "c", "linee": [{"lin": "4", "pal": ["1112", "242"]}], "discese": {"4-0": "245", "4-1": "1914"}, "colore": "#1e9e5a", "ruolo": "membro", "titolo": "Family", "percorsi": {"4": {"min": 1.6, "versi": [{"verso": "Falchera", "fermate": [["285", "Drosso cap."], ["3359", "Farinelli"], ["3361", "Pavese"], ["3363", "Barbera"], ["3365", "Vigliani"], ["805", "Caio Mario"], ["803", "Traiano"], ["1370", "Park Caio Mario"], ["2542", "Tazzoli"], ["2540", "Giambone"], ["2538", "San Marino"], ["2536", "Montevideo"], ["2534", "Filadelfia"], ["2532", "Sebastopoli"], ["2530", "Caserma Morelli"], ["2528", "Lepanto"], ["2526", "Ospedale Mauriziano"], ["2527", "Vespucci"], ["1112", "Sommeiller (via Sacchi)"], ["1114", "Pastrengo (via Sacchi)"], ["1916", "Stati Uniti (via Sacchi)"], ["253", "Porta Nuova (via Sacchi)"], ["249", "Arcivescovado"], ["247", "Bertola"], ["245", "Garibaldi (vicino a via Milano)"], ["243", "Duomo - Musei Reali"], ["84", "Porta Palazzo Nord"], ["241", "Borgo Dora"], ["236", "Emilia"], ["238", "Carmagnola"], ["235", "Novara"], ["233", "Palermo"], ["231", "Lauro Rossi"], ["1285", "Gottardo"], ["3216", "Derna"], ["3222", "Oxilia"], ["3224", "Scotellaro"], ["3226", "Stura Lazio"], ["3228", "Cascinette"], ["3233", "Stazione Stura"], ["3237", "Ulivi"], ["3239", "Abeti"], ["3241", "Tigli"], ["3219", "Falchera cap."]]}, {"verso": "Drosso", "fermate": [["3219", "Falchera cap."], ["3240", "Abeti"], ["3238", "Ulivi"], ["3234", "Stazione Stura"], ["3229", "Cascinette"], ["3227", "Ivrea"], ["3225", "Scotellaro"], ["3223", "Oxilia"], ["3217", "Derna"], ["3218", "Gottardo"], ["237", "Lauro Rossi"], ["232", "Palermo"], ["234", "Novara"], ["239", "Carmagnola"], ["1216", "Emilia"], ["240", "Borgo Dora"], ["200", "Porta Palazzo Sud (via Milano)"], ["242", "Corte d'Appello (via Milano)"], ["244", "Monte di Pietà"], ["246", "Bertola"], ["248", "Arcivescovado"], ["250", "San Quintino"], ["3492", "Porta Nuova (via Sacchi)"], ["1915", "Stati Uniti (via Sacchi)"], ["1220", "Pastrengo (via Sacchi)"], ["1914", "Sommeiller (via Sacchi)"], ["1913", "Vespucci"], ["2523", "Ospedale Mauriziano"], ["1105", "Lepanto"], ["272", "Caserma Morelli"], ["274", "Sebastopoli"], ["2533", "Filadelfia"], ["276", "Montevideo"], ["2537", "San Marino"], ["278", "Giambone"], ["280", "Tazzoli Est"], ["1372", "Park Caio Mario"], ["282", "Traiano"], ["3368", "Caio Mario"], ["3366", "Settembrini"], ["3364", "Biscaretti"], ["3362", "Pavese"], ["3360", "Plava"], ["3358", "Castello di Mirafiori"], ["285", "Drosso cap."]]}]}}};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -168,11 +168,11 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=4af564fbe2"></script>
-<script src="avvisi.js?v=4af564fbe2"></script>
-<script src="vicino.js?v=4af564fbe2"></script>
-<script src="disegni.js?v=4af564fbe2"></script>
-<script src="festa.js?v=4af564fbe2"></script>
+<script src="motore.js?v=e788373c52"></script>
+<script src="avvisi.js?v=e788373c52"></script>
+<script src="vicino.js?v=e788373c52"></script>
+<script src="disegni.js?v=e788373c52"></script>
+<script src="festa.js?v=e788373c52"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -536,12 +536,14 @@ if (!L.get("guida", 0)) pagina = "guida"; /* alla prima apertura: la lettera e c
 pgT = L.get("pgT", 0);
 function apri(k) { k = VECCHIE[k] || k; chiudiMenu(); if (pagina === "guida" && k !== "guida") L.set("guida", 1); if (k !== "messaggi") FM.chiudiChat(); FM.chiudiSezione(); if (FM.cfg()) FM.uso(k); pagina = PAGINE[k] || NASCOSTE[k] || sezioniAttive().includes(k) ? k : "casa"; L.set("pagina", pagina); render(); scrollTo(0, 0); }
 /* disegno sopra la pagina (disegni.js, come in Muoviti): si riscrive solo se cambia, così l'animazione non riparte a ogni sincronizzazione */
-const disSezione = k => { const ids = FM.idsSezione(k); return k === "noi" ? "noi" : k === "angolo" || ids.includes("zaino") ? "angolo" : ids.includes("turni") ? "turni" : ""; };
+/* il disegno parla di un ampliamento preciso (zaino, turni): se quello non c'è, o se è aperto un altro ampliamento (Calcio, barzellette), niente disegno */
+const disSezione = k => { const ids = FM.idsSezione(k), ap = FM.sezioneAperta(); if (k === "noi") return "noi"; if (ids.includes("zaino")) return !ap || ap === "zaino" || ap === "settimana" ? "angolo" : ""; return ids.includes("turni") && (!ap || ap === "turni") ? "turni" : ""; };
 const conLista = () => sezioniAttive().find(k => FM.idsSezione(k).includes("lista"));
 /* Oggi: il quarto riquadro è la lista della spesa, o la prima sezione accesa da Regia, o le mie idee */
 const quartoOggi = () => { if (conLista()) return ["🛒", "la lista", "della spesa", "spesa"];
   const s = sezioniAttive().find(k => k !== "noi"), ids = s ? FM.idsSezione(s) : [];
   if (ids.includes("zaino")) return ["🎒", "lo zaino", "per domani", s];
+  if (ids.includes("barzellette")) return ["😂", "il libro delle", "barzellette", s];
   if (ids.includes("turni")) return ["💼", "i miei", "turni", s];
   if (s && FM.SEZIONI[s].i !== "🗓️") { const n = s === "angolo" && FM.proprietario(s) === P.code ? "il mio angolo" : FM.nomeSezione(s).toLowerCase(); return [FM.SEZIONI[s].i, "apri", n.length > 14 ? n.slice(0, 13) + "…" : n, s]; }
   return ["💡", "le mie", "idee", "idee"]; };
@@ -592,10 +594,18 @@ $("menu").addEventListener("click", e => { const b = e.target.closest("[data-k]"
 
 /* Trasporti: trascinando in basso dalla cima si aggiorna la pagina che stai guardando (linea, metro, fermate vicine).
    Vale solo un gesto chiaramente verticale: se il dito va di lato è lo scorrimento delle pagine e non si aggiorna niente. */
+/* l'ampliamento aperto in questo momento, se ha la funzione chiesta (aggiorna = «trascina per aggiornare») */
+const moduloChe = f => { try { const id = FM.SEZIONI[pagina] && FM.sezioneAperta(), m = id && FM.moduli[id]; return m && typeof m[f] === "function" ? m : null; } catch (e) { return null; } };
+/* all'apertura dell'app (e tornandoci): gli ampliamenti accesi che lo prevedono si aggiornano da soli (Calcio: risultati e classifica) */
+let tApertura = 0; /* non più di una volta al minuto: la chiama anche render(), così parte appena finita la prima configurazione */
+function aperturaModuli() { try { if (L.get("passo", 0) < PASSI.length || !FM.cfg() || Date.now() - tApertura < 60000) return; tApertura = Date.now(); const ids = sezioniAttive().flatMap(k => FM.idsSezione(k)); if (!ids.length) return;
+  FM.caricaModuli(ids.filter(id => !FM.moduli[id])).then(() => ids.forEach(id => { const m = FM.moduli[id]; if (m && typeof m.apertura === "function") Promise.resolve(m.apertura()).then(nuovo => { if (nuovo && pagina === "casa" && !scrive()) render(); }).catch(() => {}); })).catch(() => {}); } catch (e) {} }
+setTimeout(aperturaModuli, 1500); document.addEventListener("visibilitychange", () => { if (!document.hidden) setTimeout(aperturaModuli, 900); });
 (function () { const P = $("ptr"); let y0 = null, x0 = 0, d = 0, verso = "", busy = false;
   const via = () => { y0 = null; verso = ""; if (!busy) P.classList.remove("on"); };
   addEventListener("touchstart", e => { const pg = document.getElementById("pager");
-    const ok = !busy && pagina === "trasporti" && pg && e.touches.length === 1 && (window.scrollY || document.documentElement.scrollTop) <= 0 && !$("menu").classList.contains("aperto") && !e.target.closest("input,select,textarea,.vc-mappa") && pg.scrollLeft % Math.max(1, pg.clientWidth) < 2;
+    const libero = !busy && e.touches.length === 1 && (window.scrollY || document.documentElement.scrollTop) <= 0 && !$("menu").classList.contains("aperto") && !e.target.closest("input,select,textarea,.vc-mappa");
+    const ok = libero && ((pagina === "trasporti" && pg && pg.scrollLeft % Math.max(1, pg.clientWidth) < 2) || !!moduloChe("aggiorna")); /* anche gli ampliamenti che sanno aggiornarsi (Calcio) */
     y0 = ok ? e.touches[0].clientY : null; x0 = ok ? e.touches[0].clientX : 0; d = 0; verso = ""; }, { passive: true });
   addEventListener("touchmove", e => { if (y0 == null) return; if (e.touches.length !== 1) return via(); const dy = e.touches[0].clientY - y0, dx = e.touches[0].clientX - x0;
     if (!verso) { if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return; verso = dy > 0 && dy > Math.abs(dx) * 2 ? "giu" : "no"; }
@@ -603,8 +613,9 @@ $("menu").addEventListener("click", e => { const b = e.target.closest("[data-k]"
     d = dy; P.classList.toggle("on", d > 30); P.textContent = d > 90 ? "↻ Rilascia per aggiornare" : "↓ Trascina per aggiornare"; }, { passive: true });
   addEventListener("touchend", async () => { if (y0 == null || verso !== "giu") { via(); return; } y0 = null; verso = ""; if (d <= 90) { P.classList.remove("on"); return; }
     busy = true; P.textContent = "Aggiorno…";
-    try { const n = linee().length, m = $("main");
-      if (pgT < n) { const b = m.querySelector(`[data-gtt="${pgT}"]`); if (b) b.click(); }
+    try { const n = linee().length, m = $("main"), mo = moduloChe("aggiorna");
+      if (mo) await mo.aggiorna(true);
+      else if (pgT < n) { const b = m.querySelector(`[data-gtt="${pgT}"]`); if (b) b.click(); }
       else if (pgT === n) { const b = m.querySelector('#metroBox [data-a="aggiorna"]'); if (b) b.click(); }
       else if (pgT > n && pgT <= n + 4 && window.VICINO) await VICINO.aggiorna(VICINO.SEZ[pgT - n - 1][0]); } catch (x) {}
     P.textContent = "Aggiornato ✓"; setTimeout(() => { P.classList.remove("on"); busy = false; }, 800); }, { passive: true });
