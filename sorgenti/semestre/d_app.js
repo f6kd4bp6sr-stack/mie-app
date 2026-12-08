@@ -77,7 +77,7 @@ function summaryAll(){const o={date:new Date().toISOString(),exams:{}};EXORD.for
 function armed(b,msg){if(b.dataset.armed){if(Date.now()-(+b.dataset.armed)<600)return false;delete b.dataset.armed;clearTimeout(b._t);if(b._txt!=null)b.textContent=b._txt;return true;}
   b._txt=b.textContent;b.dataset.armed=Date.now();b.textContent=msg;b.classList.add("armed");b._t=setTimeout(()=>{delete b.dataset.armed;b.textContent=b._txt;b.classList.remove("armed");},5000);return false;}
 /* ================= QUIZ ================= */
-const nrm=s=>String(s||"").toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/\s+/g,"").replace(/,/g,".").replace(/−/g,"-");
+const nrm=s=>String(s||"").toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/\s+/g,"").replace(/['’‘`]/g,"").replace(/([A-ZΑ-Ω])[-‐‑](?=[A-ZΑ-Ω])/g,"$1").replace(/,/g,".").replace(/−/g,"-");
 /* valori numerici possibili di una risposta scritta (gestisce 20.0, 3,0, 49.050 / 49 050, 4,9·10^4, 4.9e4, unità dopo il numero) */
 const SUPN="⁰¹²³⁴⁵⁶⁷⁸⁹";
 function numVals(v,strict){let t=String(v==null?"":v).trim().replace(/−/g,"-").replace(/[\u00a0\u202f]/g," ");
@@ -89,7 +89,11 @@ function numVals(v,strict){let t=String(v==null?"":v).trim().replace(/−/g,"-")
   if(dots&&coms){const last=Math.max(raw.lastIndexOf("."),raw.lastIndexOf(","));cand.add(raw.slice(0,last).replace(/[.,]/g,"")+"."+raw.slice(last+1));}
   else if(dots+coms===0)cand.add(raw);
   else if(dots+coms>1)cand.add(raw.replace(/[.,]/g,""));
-  else{const r2=raw.replace(",",".");cand.add(r2);if(/^[-+]?\d{1,3}[.,]\d{3}$/.test(raw))cand.add(raw.replace(/[.,]/g,""));}
+  else{const r2=raw.replace(",","."),th=/^[-+]?\d{1,3}[.,]\d{3}$/.test(raw);
+    /* 8/12/2026: nelle risposte previste (strict) «8.000» vale solo 8000 e «0,002» o «0.002» solo 0,002: prima valevano entrambe le letture e veniva accettato anche un risultato sbagliato di un fattore 1000. Per ciò che scrive lo studente restano tutte e due. */
+    if(strict&&th){if(coms||/^[-+]?0[.,]/.test(raw))cand.add(r2);else cand.add(raw.replace(/[.,]/g,""));}
+    /* ciò che scrive lo studente: «0,002» e «1,875» (virgola) sono solo decimali; «8.000» (punto) può essere 8000 oppure 8,000 */
+    else{cand.add(r2);if(th&&!coms&&!/^[-+]?0[.,]/.test(raw))cand.add(raw.replace(/[.,]/g,""));}}
   return [...cand].map(x=>parseFloat(x)*Math.pow(10,ex)).filter(isFinite);}
 const cpOK=(q,v)=>{if(q.a.map(nrm).includes(nrm(v)))return true;
   const want=q.a.map(a=>numVals(a,true)).filter(x=>x.length).flat();if(!want.length)return false;

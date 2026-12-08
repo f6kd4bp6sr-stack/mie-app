@@ -107,7 +107,7 @@ CHI_QB.push(
 {t:"c2c",k:"m",q:"Se si perde acqua pura (sudorazione intensa senza bere), il liquido extracellulare diventa ipertonico e le cellule:",o:["si rigonfiano","non cambiano volume","scoppiano","assorbono sodio","perdono acqua e si raggrinziscono"],a:4,s:"L'acqua si muove per osmosi verso il compartimento più concentrato, cioè fuori dalle cellule."},
 {t:"c2c",k:"m",q:"Ordina dalla più alta alla più bassa la temperatura di congelamento delle soluzioni acquose 0,1 m di glucosio, NaCl e CaCl₂.",o:["CaCl₂ > NaCl > glucosio","NaCl > glucosio > CaCl₂","glucosio > NaCl > CaCl₂","sono uguali","glucosio > CaCl₂ > NaCl"],a:2,s:"Più particelle (i = 1, 2, 3) → maggiore abbassamento crioscopico → si congela più in basso."},
 {t:"c2c",k:"c",q:"L'osmolarità di una soluzione che contiene NaCl 0,1 M e glucosio 0,1 M è ____ mOsm/L.",a:["300"],s:"NaCl: 2 · 100 = 200 mOsm/L; glucosio: 100 mOsm/L; totale 300."},
-{t:"c2c",k:"c",q:"Due soluzioni che esercitano la stessa pressione osmotica si dicono ____.",a:["ISOTONICHE","ISOOSMOTICHE","ISOSMOTICHE","ISOTONICA"],s:"Esempi rispetto al plasma: NaCl 0,9% e glucosio 5%."},
+{t:"c2c",k:"c",q:"Due soluzioni che esercitano la stessa pressione osmotica si dicono ____.",a:["ISOTONICHE","ISOOSMOTICHE","ISOSMOTICHE","ISOTONICA"],s:"Hanno la stessa concentrazione di particelle (stessa osmolarità). Esempi rispetto al plasma: NaCl 0,9% e glucosio 5%; la glucosata è isosmotica ma nel corpo il glucosio entra nelle cellule, quindi non resta isotonica."},
 
 /* c3a */
 {t:"c3a",k:"m",q:"Bilanciando CH₄ + O₂ → CO₂ + H₂O con i coefficienti interi minimi, il coefficiente dell'O₂ è:",o:["1","3","2","4","5"],a:2,s:"CH₄ + 2 O₂ → CO₂ + 2 H₂O: a destra 2 + 2 = 4 atomi di O."},
@@ -162,7 +162,7 @@ CHI_QB.push(
 {t:"c5a",k:"m",q:"Quale di queste molecole è chirale?",o:["2-butanolo","CH₂Cl₂","propano","etanolo","acido acetico"],a:0,s:"Nel 2-butanolo il C2 porta H, OH, CH₃ e CH₂CH₃: quattro gruppi diversi."},
 {t:"c5a",k:"m",q:"Un atomo di carbonio legato a quattro gruppi tutti diversi si chiama:",o:["carbonio anomerico","carbonio quaternario","carbonio carbonilico","stereocentro (carbonio chirale)","carbonio primario"],a:3,s:"È all'origine dell'enantiomeria; un carbonio quaternario è invece legato a quattro altri carboni."},
 {t:"c5a",k:"c",q:"Un composto di formula C₅H₁₀ ha ____ insaturazione (anello o doppio legame).",a:["1","UNA","UNO"],s:"(2·5 + 2 − 10)/2 = 1: può essere un pentene o il ciclopentano."},
-{t:"c5a",k:"c",q:"Il prefisso IUPAC che indica una catena di 5 atomi di carbonio è ____.",a:["PENT","PENTA","PENT-"],s:"Met-, et-, prop-, but-, pent-, es-, ept-, ott-…"},
+{t:"c5a",k:"c",q:"Il prefisso IUPAC che indica una catena di 5 atomi di carbonio è ____.",a:["PENT","PENT-"],s:"Met-, et-, prop-, but-, pent-, es-, ept-, ott-…"},
 
 /* c5b */
 {t:"c5b",k:"m",q:"L'addizione di Br₂ all'etene produce:",o:["bromoetano","1,1-dibromoetano","bromoetene","1,2-dibromoetano","etano e HBr"],a:3,s:"I due atomi di bromo si legano ai due carboni del doppio legame, che diventa singolo."},

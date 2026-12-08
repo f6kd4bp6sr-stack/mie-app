@@ -359,7 +359,7 @@ const CHI_QB=[
 {t:"c7a",k:"m",q:"Il punto isoelettrico è il pH al quale un amminoacido:",o:["è tutto protonato","ha carica netta zero","precipita sempre","è tutto deprotonato","ha pKa uguale a 7"],a:1,s:"Zwitterione con carica netta nulla."},
 {t:"c7a",k:"m",q:"La struttura secondaria di una proteina è stabilizzata soprattutto da:",o:["ponti disolfuro","legami idrogeno tra gruppi dello scheletro peptidico","legami ionici tra catene laterali","legami glicosidici","interazioni con il DNA"],a:1,s:"α-elica e foglietto β."},
 {t:"c7a",k:"c",q:"L'amminoacido non essenziale che si ottiene dalla fenilalanina è la ____.",a:["TIROSINA"],s:"Tipo 2025."},
-{t:"c7a",k:"c",q:"Le proteine sono polimeri di ____.",a:["AMMINOACIDI","AMINOACIDI","ALFAAMMINOACIDI"],s:"Tipo 2025."},
+{t:"c7a",k:"c",q:"Le proteine sono polimeri di ____.",a:["AMMINOACIDI","AMINOACIDI","ALFAAMMINOACIDI","αAMMINOACIDI"],s:"Tipo 2025."},
 {t:"c7a",k:"c",q:"Il dipeptide Asp–Gly ha ____ gruppo amminico libero (numero).",a:["1","UNO"],s:"Quello della glicina è nel legame peptidico (tipo 2025)."},
 /* c7b carboidrati */
 {t:"c7b",k:"m",q:"Quale affermazione sul glicogeno è corretta?",o:["è un eteropolisaccaride","è la riserva di glucosio di fegato e muscoli","ha legami β1→4","è digerito solo dai ruminanti","è un disaccaride"],a:1,s:"Omopolisaccaride di glucosio α1→4 con ramificazioni α1→6 (tipo 2025)."},

@@ -310,7 +310,7 @@ GEN.bio.push(
    return{q:`Quanti tipi di gameti geneticamente diversi può produrre un individuo ${g} (geni indipendenti)?`,a,w:U(a,[2**k,h,2*h,3**h,4**h,2**(h+1),k]),
     s:`Ogni locus eterozigote dà 2 tipi di alleli nei gameti, ogni locus omozigote uno solo. Loci eterozigoti: ${h} → 2^${h} = ${a} tipi di gameti.`};}
   const[sp,N]=r.pk([["il moscerino della frutta",8],["il pisello",14],["l'uomo",46],["il mais",20],["una specie con 2n = 6",6]]),n=N/2,a=`2${sup_(n)}`;
-  return{q:`Considerando solo l'assortimento indipendente degli omologhi (senza crossing-over), quante combinazioni cromosomiche diverse possono avere i gameti prodotti da ${sp}${sp.startsWith("una")?"":` (2n = ${N})`}?`,a,w:U(a,[`2${sup_(N)}`,String(n),String(N),`${n}²`,`4${sup_(n)}`]),
+  return{q:`Considerando solo l'assortimento indipendente degli omologhi (senza crossing-over), quante combinazioni cromosomiche diverse possono avere i gameti ${sp.startsWith("una")?"di "+sp:sp.startsWith("l'")?"dell'"+sp.slice(2):"del "+sp.slice(3)}${sp.startsWith("una")?"":` (2n = ${N})`}?`,a,w:U(a,[`2${sup_(N)}`,String(n),String(N),`${n}³`,`4${sup_(n)}`]),
    s:`In metafase I ciascuna delle n = ${n} coppie di omologhi si orienta a caso: 2ⁿ = 2${sup_(n)}${n<=10?` = ${2**n}`:" (circa 8,4 milioni)"} combinazioni. Il crossing-over aumenta ancora la variabilità.`};}},
  {g:"atpres",t:"b5c",f(r){const m=r.pk([0,1,2]);
   if(m===0){const x=r.pk([2,4,6,8,10]),y=r.pk([1,2,4]),A=2.5*x+1.5*y;
