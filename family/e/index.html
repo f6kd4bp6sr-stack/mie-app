@@ -124,7 +124,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "a2a0133c91"; window.FM_VER = VER;
+const VER = "4af564fbe2"; window.FM_VER = VER;
 const P = {"code": "e", "linee": [{"lin": "10", "pal": ["951", "387"]}, {"lin": "60", "pal": ["2719", "3463"]}], "colore": "#ff5fa2", "ruolo": "membro", "titolo": "Family", "percorsi": {}};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -168,11 +168,11 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=a2a0133c91"></script>
-<script src="avvisi.js?v=a2a0133c91"></script>
-<script src="vicino.js?v=a2a0133c91"></script>
-<script src="disegni.js?v=a2a0133c91"></script>
-<script src="festa.js?v=a2a0133c91"></script>
+<script src="motore.js?v=4af564fbe2"></script>
+<script src="avvisi.js?v=4af564fbe2"></script>
+<script src="vicino.js?v=4af564fbe2"></script>
+<script src="disegni.js?v=4af564fbe2"></script>
+<script src="festa.js?v=4af564fbe2"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -708,7 +708,7 @@ document.addEventListener("visibilitychange", () => { if (document.hidden) { nas
 async function controlla() {
   try { const r = await fetch("version.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) return; const v = (await r.json()).v;
     if (v && v !== VER) { const k = "fm-rl-" + P.code + "-" + v; let n = 0; try { n = +sessionStorage.getItem(k) || 0; } catch (e) {}
-      const a = document.activeElement, attivo = (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) || !!document.querySelector(".fm-busta,.fm-festa,.benv,#fmStampa") || !!(FM.occupato && FM.occupato()); // un campo attivo, la busta, la festa o un modulo aperto rimandano l'aggiornamento
+      const a = document.activeElement, attivo = (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) || !!document.querySelector(".fm-busta,.fm-festa,.benv") || !!(FM.occupato && FM.occupato()); // un campo attivo, la busta, la festa o un modulo aperto rimandano l'aggiornamento
       if (n < 1 && !attivo) { try { sessionStorage.setItem(k, "1"); } catch (e) {} location.reload(); } } } catch (e) {}
 }
 if ("serviceWorker" in navigator && !DEMO) navigator.serviceWorker.register("sw.js").catch(() => {});

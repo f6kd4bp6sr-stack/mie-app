@@ -365,7 +365,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
  </div></details>
 
 </div>
-<p class="vers">Versione f2a69ddceb</p>
+<p class="vers">Versione a2f946f179</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <div class="dis" data-dis="muoviti"></div>
@@ -438,7 +438,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=f2a69ddceb"></script>
+<script src="avvisi.js?v=a2f946f179"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -915,12 +915,12 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="f2a69ddceb";window.FM_VER=VER;
+const VER="a2f946f179";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 /* si aggiorna quando non si sta scrivendo (un campo attivo) e non c'è il popup della partenza; i campi già compilati
    (pausa, paga, note dei turni…) non bloccano più l'aggiornamento */
-const libero=()=>{const a=document.activeElement;return $("pop").hidden&&$("go").hidden&&!(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))&&!document.querySelector(".fm-busta,.fm-festa,#fmStampa")&&!(window.FM&&FM.occupato&&FM.occupato())};
+const libero=()=>{const a=document.activeElement;return $("pop").hidden&&$("go").hidden&&!(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))&&!document.querySelector(".fm-busta,.fm-festa")&&!(window.FM&&FM.occupato&&FM.occupato())};
 function aggiorna(v){let n=0;try{n=+sessionStorage.getItem("mv-rl-"+v)||0}catch(e){}
  if(n>=1)return; // già tentato per questa versione: niente loop, riprova alla prossima apertura
  try{sessionStorage.setItem("mv-rl-"+v,String(n+1))}catch(e){}
@@ -939,10 +939,10 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=f2a69ddceb"></script>
-<script src="vicino.js?v=f2a69ddceb"></script>
-<script src="disegni.js?v=f2a69ddceb"></script>
-<script src="festa.js?v=f2a69ddceb"></script>
+<script src="family-motore.js?v=a2f946f179"></script>
+<script src="vicino.js?v=a2f946f179"></script>
+<script src="disegni.js?v=a2f946f179"></script>
+<script src="festa.js?v=a2f946f179"></script>
 <script>if(window.mvDisegni)mvDisegni()</script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
