@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:00+01:00",
+ "updated": "2026-12-08T13:00+01:00",
  "nota": "Materiali ufficiali pubblicati (piattaforma MUR-CRUI-CISIA e avvisi UPO). Ogni voce è inserita solo dopo doppia verifica: due letture indipendenti della fonte e conferma da una seconda fonte quando esiste.",
  "fonti": [
   {
@@ -16,6 +16,26 @@
   }
  ],
  "voci": [
+  {
+   "date": "2026-12-02",
+   "tipo": "esami",
+   "titolo": "Linee guida per gli esami",
+   "dettaglio": "Convocazione UPO alle 9:00; prima prova alle 11:00, in ordine Chimica e propedeutica biochimica, Fisica, Biologia, 50 minuti ciascuna con 30 minuti di pausa al proprio posto. Penna fornita in aula; vietati telefoni, auricolari, calcolatrici, libri e appunti; bevande a terra. Nessuno esce prima della fine della terza prova. Voto in trentesimi con lode (un punto in più), arrotondato all'unità solo se almeno 18/30. Esiti il 23 dicembre 2026 e il 20 gennaio 2027. Accettazione o rifiuto del voto per ogni insegnamento entro le 23:59 del 21 gennaio 2027: senza risposta il voto si considera accettato.",
+   "materie": {
+    "fis": [],
+    "chi": [],
+    "bio": []
+   },
+   "stato": "in vigore",
+   "fonte": "UPO",
+   "url": "https://www.uniupo.it/sites/default/files/brochure-linee-guida-semestre-aperto-3.pdf",
+   "verifica": {
+    "letture": 2,
+    "seconda_fonte": "nessuna seconda fonte disponibile (due letture indipendenti del PDF UPO delle linee guida, coincidenti su orari, ordine delle prove, voto ed esiti; il PDF CINECA su Universitaly non è leggibile)",
+    "url2": "https://www.uniupo.it/it/infostudenti/modalit%C3%A0-di-accesso-medicina-e-chirurgia-aa-20262027",
+    "controllato": "2026-12-08T13:00+01:00"
+   }
+  },
   {
    "date": "2026-11-27",
    "tipo": "esami",
@@ -40,13 +60,13 @@
    "date": "2026-11-26",
    "tipo": "esami",
    "titolo": "Prolungata la visione delle registrazioni e la disdetta dall'appello",
-   "dettaglio": "UPO prolunga fino al 30 novembre 2026 la visione delle registrazioni delle lezioni online utili alla frequenza. La disdetta dell'iscrizione all'appello del 10 dicembre 2026 è possibile entro il 30 novembre 2026; per quello dell'11 gennaio 2027 entro il 17 dicembre 2026. Per mancate iscrizioni: semestrefiltro@uniupo.it.",
+   "dettaglio": "Ancora valida: la disdetta dall'appello dell'11 gennaio 2027 si fa entro il 17 dicembre 2026. Già scadute (30 novembre) la visione delle registrazioni e la disdetta per il 10 dicembre. Per mancate iscrizioni: semestrefiltro@uniupo.it.",
    "materie": {
     "fis": [],
     "chi": [],
     "bio": []
    },
-   "stato": "in corso",
+   "stato": "scaduta in parte",
    "fonte": "UPO",
    "url": "https://www.uniupo.it/it/infostudenti/modalit%C3%A0-di-accesso-medicina-e-chirurgia-aa-20262027",
    "verifica": {
@@ -66,7 +86,7 @@
     "chi": [],
     "bio": []
    },
-   "stato": "in corso",
+   "stato": "superata",
    "fonte": "UPO",
    "url": "https://www.uniupo.it/it/infostudenti/modalit%C3%A0-di-accesso-medicina-e-chirurgia-aa-20262027",
    "verifica": {
@@ -100,7 +120,7 @@
    "date": "2026-09-18",
    "tipo": "esercitazioni",
    "titolo": "Esercitazioni ufficiali sulle prime due unità didattiche dei tre insegnamenti",
-   "dettaglio": "Sulla piattaforma semestreaperto-medodovet.it sono online le esercitazioni sulle prime due unità didattiche di ogni insegnamento; altre verranno aggiunte fino a fine ottobre. La piattaforma comprende anche gli esercizi di valutazione delle conoscenze in ingresso e i MOOC; il portale conta circa 32.000 iscritti.",
+   "dettaglio": "Sulla piattaforma semestreaperto-medodovet.it sono online le esercitazioni sulle prime due unità didattiche di ogni insegnamento; altre verranno aggiunte fino a fine ottobre. Il portale conta circa 32.000 iscritti.",
    "materie": {
     "fis": [
      "u1",

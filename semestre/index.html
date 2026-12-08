@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
 <title>Semestre filtro</title>
-<script>window.APP_VERSION="477c36be67";window.APP_BUILD="2026-11-30T21:03+01:00";</script>
+<script>window.APP_VERSION="5b6d741fc5";window.APP_BUILD="2026-12-08T12:39+01:00";</script>
 <style>
 :root{--bg:#f3f4f7;--card:#ffffff;--ink:#15181d;--muted:#6b7280;--line:#e4e6eb;--navy:#163054;--accent:#1f5fae;--seg:#e6e8ee;
   --ok:#2e7d5b;--ok-bg:#e3f3ea;--warn:#b3261e;--warn-bg:#fdecea;--soon:#b7791f;--soon-bg:#fdf1dc;--lp:#a24a24;--lp-bg:#f9e6dc;--fam:#6d4bb8;--fam-bg:#ece6fa;--ben:#2b7a83;--ben-bg:#dff1f2;--euro:#1f5fae;--euro-bg:#e3edf9;
@@ -7970,7 +7970,7 @@ function newsBanner(){const L=newsItems();const top=L[0];return `<button class="
 
 /* ---------- materiali ufficiali pubblicati (piattaforma MUR-CRUI-CISIA, avvisi UPO): solo informazioni datate ---------- */
 const UKEY="semestre-ufficiale";let UFF={
- "updated": "2026-11-30T12:00+01:00",
+ "updated": "2026-12-08T13:00+01:00",
  "nota": "Materiali ufficiali pubblicati (piattaforma MUR-CRUI-CISIA e avvisi UPO). Ogni voce è inserita solo dopo doppia verifica: due letture indipendenti della fonte e conferma da una seconda fonte quando esiste.",
  "fonti": [
   {
@@ -7987,6 +7987,26 @@ const UKEY="semestre-ufficiale";let UFF={
   }
  ],
  "voci": [
+  {
+   "date": "2026-12-02",
+   "tipo": "esami",
+   "titolo": "Linee guida per gli esami",
+   "dettaglio": "Convocazione UPO alle 9:00; prima prova alle 11:00, in ordine Chimica e propedeutica biochimica, Fisica, Biologia, 50 minuti ciascuna con 30 minuti di pausa al proprio posto. Penna fornita in aula; vietati telefoni, auricolari, calcolatrici, libri e appunti; bevande a terra. Nessuno esce prima della fine della terza prova. Voto in trentesimi con lode (un punto in più), arrotondato all'unità solo se almeno 18/30. Esiti il 23 dicembre 2026 e il 20 gennaio 2027. Accettazione o rifiuto del voto per ogni insegnamento entro le 23:59 del 21 gennaio 2027: senza risposta il voto si considera accettato.",
+   "materie": {
+    "fis": [],
+    "chi": [],
+    "bio": []
+   },
+   "stato": "in vigore",
+   "fonte": "UPO",
+   "url": "https://www.uniupo.it/sites/default/files/brochure-linee-guida-semestre-aperto-3.pdf",
+   "verifica": {
+    "letture": 2,
+    "seconda_fonte": "nessuna seconda fonte disponibile (due letture indipendenti del PDF UPO delle linee guida, coincidenti su orari, ordine delle prove, voto ed esiti; il PDF CINECA su Universitaly non è leggibile)",
+    "url2": "https://www.uniupo.it/it/infostudenti/modalit%C3%A0-di-accesso-medicina-e-chirurgia-aa-20262027",
+    "controllato": "2026-12-08T13:00+01:00"
+   }
+  },
   {
    "date": "2026-11-27",
    "tipo": "esami",
@@ -8011,13 +8031,13 @@ const UKEY="semestre-ufficiale";let UFF={
    "date": "2026-11-26",
    "tipo": "esami",
    "titolo": "Prolungata la visione delle registrazioni e la disdetta dall'appello",
-   "dettaglio": "UPO prolunga fino al 30 novembre 2026 la visione delle registrazioni delle lezioni online utili alla frequenza. La disdetta dell'iscrizione all'appello del 10 dicembre 2026 è possibile entro il 30 novembre 2026; per quello dell'11 gennaio 2027 entro il 17 dicembre 2026. Per mancate iscrizioni: semestrefiltro@uniupo.it.",
+   "dettaglio": "Ancora valida: la disdetta dall'appello dell'11 gennaio 2027 si fa entro il 17 dicembre 2026. Già scadute (30 novembre) la visione delle registrazioni e la disdetta per il 10 dicembre. Per mancate iscrizioni: semestrefiltro@uniupo.it.",
    "materie": {
     "fis": [],
     "chi": [],
     "bio": []
    },
-   "stato": "in corso",
+   "stato": "scaduta in parte",
    "fonte": "UPO",
    "url": "https://www.uniupo.it/it/infostudenti/modalit%C3%A0-di-accesso-medicina-e-chirurgia-aa-20262027",
    "verifica": {
@@ -8037,7 +8057,7 @@ const UKEY="semestre-ufficiale";let UFF={
     "chi": [],
     "bio": []
    },
-   "stato": "in corso",
+   "stato": "superata",
    "fonte": "UPO",
    "url": "https://www.uniupo.it/it/infostudenti/modalit%C3%A0-di-accesso-medicina-e-chirurgia-aa-20262027",
    "verifica": {
@@ -8071,7 +8091,7 @@ const UKEY="semestre-ufficiale";let UFF={
    "date": "2026-09-18",
    "tipo": "esercitazioni",
    "titolo": "Esercitazioni ufficiali sulle prime due unità didattiche dei tre insegnamenti",
-   "dettaglio": "Sulla piattaforma semestreaperto-medodovet.it sono online le esercitazioni sulle prime due unità didattiche di ogni insegnamento; altre verranno aggiunte fino a fine ottobre. La piattaforma comprende anche gli esercizi di valutazione delle conoscenze in ingresso e i MOOC; il portale conta circa 32.000 iscritti.",
+   "dettaglio": "Sulla piattaforma semestreaperto-medodovet.it sono online le esercitazioni sulle prime due unità didattiche di ogni insegnamento; altre verranno aggiunte fino a fine ottobre. Il portale conta circa 32.000 iscritti.",
    "materie": {
     "fis": [
      "u1",
@@ -8163,8 +8183,7 @@ const UKEY="semestre-ufficiale";let UFF={
   }
  ],
  "in_verifica": []
-}
-;try{const c=JSON.parse(localStorage.getItem(UKEY)||"null");if(c&&c.updated&&(!UFF||c.updated>=UFF.updated))UFF=c;}catch(e){}
+};try{const c=JSON.parse(localStorage.getItem(UKEY)||"null");if(c&&c.updated&&(!UFF||c.updated>=UFF.updated))UFF=c;}catch(e){}
 function uffRefresh(){fetch("ufficiale.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.voci)&&(!UFF||j.updated>=UFF.updated)){UFF=j;try{localStorage.setItem(UKEY,JSON.stringify(j));}catch(e){}}}).catch(()=>{});}
 const uffDate=d=>{const x=new Date(d+"T12:00:00"),g=x.getDate();return (g===1?"1°":g)+" "+x.toLocaleDateString("it-IT",{month:"long",year:"numeric"});};
 const dalD=d=>{const g=new Date(d+"T12:00:00").getDate();return ([8,11].includes(g)?"dall'":"dal ")+uffDate(d);};
