@@ -1,7 +1,7 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-08T05:11+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-08T13:02+01:00",
   "sezioni": {
     "italia": [
       {
@@ -29,6 +29,18 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/centrosinistra-cerca-sprint-su-programma-e-attacca-atreju-divisi-su-le-pen_1fad0dc3-7565-4e36-9e1a-89fd5e9f587e.html"
+          }
+        ]
+      },
+      {
+        "id": "it-kata",
+        "t": "Firenze, riaperta l'inchiesta sulla scomparsa della piccola Kata",
+        "s": "La procura di Firenze ha riaperto le indagini sulla scomparsa della bambina, secondo un lancio ANSA di oggi.",
+        "d": "2026-12-08",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/flash/2026/12/08/-riaperta-a-firenze-linchiesta-sulla-scomparsa-di-kata-_843bc927-463b-480b-8adc-85c54d4b48a9.html"
           }
         ]
       },
@@ -61,30 +73,6 @@
         ]
       },
       {
-        "id": "it-meteo",
-        "t": "Immacolata con sole, freddo e nebbie; da domani prime piogge a Nord-Ovest",
-        "s": "Oggi alta pressione, nebbie persistenti in Pianura Padana e qualche piovasco mattutino tra Sicilia e Calabria. Mercoledì l'anticiclone si indebolisce: più nubi al Nord-Ovest e sul Tirreno, con possibili piogge serali tra Liguria e alta Toscana.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/sole-e-freddo-fino-a-martedi-poi-possibili-piogge_9b544a0d-8600-411d-b1a5-2de507c028d0.html"
-          }
-        ]
-      },
-      {
-        "id": "it-marigliano",
-        "t": "Napoli, uomo di 61 anni ucciso durante una rapina a Marigliano",
-        "s": "È stato raggiunto da due colpi di pistola dopo aver reagito a un rapinatore con il volto coperto, poi fuggito con la sua auto, ritrovata bruciata. Indagano i carabinieri; il prefetto ha convocato il comitato per la sicurezza.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/reagisce-a-una-rapina-61enne-ucciso-con-due-colpi-di-pistola_57f4277c-f80d-4c02-889a-b282161019ac.html"
-          }
-        ]
-      },
-      {
         "id": "it-freda",
         "t": "È morto a 85 anni Franco Freda, ideologo dell'estrema destra",
         "s": "Editore neofascista, è morto ad Avellino. Per la strage di piazza Fontana del 1969 fu condannato in primo grado e poi assolto nei successivi gradi di appello.",
@@ -103,19 +91,65 @@
     ],
     "mondo": [
       {
-        "id": "mo-israele",
-        "t": "Israele, il governo di minoranza di Eisenkot attende la fiducia",
-        "s": "L'ex generale ha notificato alla Knesset il nuovo esecutivo, che per ora non ha la maggioranza di 61 seggi; trattative in corso con gli ultraortodossi. Il voto, secondo indiscrezioni, non arriverà prima di giovedì. Netanyahu resta in carica ad interim.",
-        "d": "2026-12-07",
+        "id": "mo-russia-berlino",
+        "t": "Mosca: «atto ostile» la possibile intelligence tedesca a Kiev per colpire in Russia",
+        "s": "Il Cremlino giudica ostile l'intenzione di Berlino, riferita dalla tv WDR, di fornire dati a Kiev per attacchi in territorio russo e di inviare specialisti. Alla Duma, intanto, lettera ai parlamenti di Francia e Regno Unito con toni minacciosi, e Volodin evoca l'arsenale nucleare.",
+        "d": "2026-12-08",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html"
-          },
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/cremlino-atto-ostile-di-berlino-fornire-dati-a-kiev-per-raid-sulla_2f5ec65e-66bf-48d4-a856-562bcd9d18ce.html"
+          }
+        ]
+      },
+      {
+        "id": "mo-shutdown",
+        "t": "Usa, Trump lega lo shutdown al ritiro delle truppe dall'Europa e allo stop a Kiev",
+        "s": "I fondi federali scadono venerdì e il Congresso non ha un accordo. Trump minaccia di spostare truppe da Asia, Europa e Africa; gli analisti parlano di tattica negoziale e ricordano i limiti di legge sul taglio sotto 76mila soldati in Europa.",
+        "d": "2026-12-08",
+        "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+            "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid",
             "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-iran",
+        "t": "Guerra con l'Iran: Teheran chiede una pace vera, Trump dice che non serve trattare",
+        "s": "Il ministro degli Esteri iraniano Araghchi vuole un accordo che garantisca pace reale; Trump sostiene che l'Iran sia «alla fine della strada». Il Brent scende per il quarto giorno a 89,59 dollari. All'Onu la riunione sul nucleare si è tenuta senza Teheran.",
+        "d": "2026-12-08",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-afd",
+        "t": "Sassonia-Anhalt, l'AfD manca per un voto l'elezione del governatore al primo scrutinio",
+        "s": "Il candidato AfD Ulrich Siegmund ottiene 41 voti su 83, uno sotto la maggioranza, segno che almeno due deputati di altri partiti lo hanno votato. Al terzo scrutinio basterà la maggioranza semplice. Greens e Spd sostengono la cristiano-democratica Zieschang.",
+        "d": "2026-12-08",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-eisenkot",
+        "t": "Israele, via libera del rabbino Lando ai colloqui di coalizione con Eisenkot",
+        "s": "La guida spirituale di Ebraismo unito, il rabbino Dov Lando, ha autorizzato la prosecuzione delle trattative con il partito Yashar di Gadi Eisenkot, secondo una nota del suo ufficio.",
+        "d": "2026-12-08",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/rabbino-lando-da-il-via-libera-verso-accordo-con-eisenkot_1b5497a6-7496-44af-bf6b-3cda92af72b1.html"
           }
         ]
       },
@@ -146,50 +180,6 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/verso-un-patto-di-coalizione-tra-i-centristi-alleurocamera_ed887ded-e1f3-4caf-922c-8569ca4f5bb3.html"
-          }
-        ]
-      },
-      {
-        "id": "mo-gaza",
-        "t": "Gaza, raid israeliano su Gaza City: almeno due morti",
-        "s": "L'attacco ha colpito il quartiere di Sheikh Radwan e ha causato anche feriti gravi, secondo fonti ospedaliere. Per l'emittente israeliana Kan l'obiettivo era un comandante di Hamas.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-pakistan",
-        "t": "Pakistan, attacco alla miniera di Reko Diq: Islamabad accusa l'India",
-        "s": "Nell'assalto rivendicato da separatisti beluci sono morti civili, tra cui stranieri, e un soldato; uccisi gli assalitori. Nuova Delhi definisce infondate le accuse. La società Barrick ha sospeso le attività.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-hormuz",
-        "t": "Hormuz, gli Usa: F-16 abbattuto per errore da un altro aereo americano",
-        "s": "Il comando centrale statunitense spiega che il pilota si è salvato e che l'inchiesta continua; il caccia è caduto venerdì, dopo attacchi dei Pasdaran a navi e forze Usa. Teheran chiede a Washington di lasciare la regione.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
-            "l": "en"
-          },
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
-            "l": "en"
           }
         ]
       }
@@ -256,23 +246,6 @@
             "l": "en"
           }
         ]
-      },
-      {
-        "id": "es-notredame",
-        "t": "Parigi, a Notre-Dame sei nuove vetrate contemporanee tra le polemiche",
-        "s": "Inaugurate alla presenza di Macron, sono firmate da Claire Tabouret e sostituiscono vetrate ottocentesche rimaste intatte dopo l'incendio. Associazioni del patrimonio hanno presentato ricorso; il costo è di circa 4 milioni di euro.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/07/notre-dame-unveils-six-new-stained-glass-windows-six-and-a-half-years-after-fire",
-            "l": "en"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/07/macron-inaugura-le-nuove-controverse-vetrate-di-notre-dame-de-paris_97e46bac-4f49-45aa-85f1-8af878a583de.html"
-          }
-        ]
       }
     ],
     "economia": [
@@ -333,58 +306,22 @@
             "l": "en"
           }
         ]
-      },
-      {
-        "id": "ec-tredicesime",
-        "t": "Tredicesime, Confcommercio stima 48,6 miliardi destinati ai consumi",
-        "s": "È il valore nominale più alto registrato, 1,7 miliardi in più del 2025. La spesa media per famiglia è di 1.922 euro, stabile in termini reali; per i regali si scende a 8,4 miliardi.",
-        "d": "2026-12-05",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/confcom-dalle-tredicesime-486-miliardi-per-i-consumi-livello-record_59cce099-f392-41cd-b099-769e6ad406c1.html"
-          }
-        ]
       }
     ],
     "torino": [
       {
-        "id": "to-notav",
-        "t": "Val di Susa, oggi la marcia No Tav da San Giuliano a Susa",
-        "s": "Il corteo parte dalle 12 dal presidio e arriva alla stazione di Susa. La fermata di Salbertrand è sospesa anche oggi; ordinanze del prefetto prevedono divieti in cinque comuni. Nei controlli i carabinieri hanno sequestrato artifizi pirotecnici.",
-        "d": "2026-12-07",
+        "id": "to-natale",
+        "t": "Natale a Torino: albero a Palazzo civico, boschetto in via Roma, iniziative fino al 6 gennaio",
+        "s": "Il Comune presenta il programma natalizio: albero in piazza, boschetto in via Roma e incontri a Porta Palazzo; il calendario delle iniziative va dal primo dicembre al 6 gennaio.",
+        "d": "2026-12-08",
         "fonti": [
           {
-            "n": "L'Agenda News",
-            "url": "https://www.lagendanews.com/marcia-no-tav-a-susa-san-giuliano-stazione/"
+            "n": "TorinoToday",
+            "url": "https://www.torinotoday.it/eventi/programma-natale-2026-albero-boschetto-porta-palazzo.html"
           },
           {
-            "n": "L'Agenda News",
-            "url": "https://www.lagendanews.com/controlli-in-valsusa-marcia-no-tav-sequestrati-razzi/"
-          }
-        ]
-      },
-      {
-        "id": "to-star",
-        "t": "Oggi navette Star gratis, ma in centro le strisce blu si pagano",
-        "s": "Le linee Star 1 e Star 2 di Gtt non si pagano sabato e festivi. In centro, invece, le strisce blu restano a pagamento anche l’8, il 13 e il 20 dicembre, dalle 8 alle 19.30.",
-        "d": "2026-12-03",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/03/leggi-notizia/argomenti/viabilita-1/articolo/bus-star-gratis-nei-weekend-di-natale-ma-nel-centro-di-torino-le-strisce-blu-si-pagano-anche-domeni.html"
-          }
-        ]
-      },
-      {
-        "id": "to-mercati",
-        "t": "Immacolata, oggi aperture straordinarie nei mercati rionali",
-        "s": "Per le feste il Comune prevede aperture extra dei mercati oggi e in alcune domeniche successive. Giorni e orari cambiano da mercato a mercato: il calendario è sul sito del Comune.",
-        "d": "2026-12-05",
-        "fonti": [
-          {
-            "n": "Comune di Torino",
-            "url": "https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026"
+            "n": "TorinoToday",
+            "url": "https://www.torinotoday.it/eventi/natale-iniziative-1-dicembre-6-gennaio.html"
           }
         ]
       },
@@ -397,18 +334,6 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html"
-          }
-        ]
-      },
-      {
-        "id": "to-strade",
-        "t": "Da domani chiusure per lavori a Grugliasco, Vigone e San Ponso",
-        "s": "Corso Allamano a Grugliasco è chiuso dal 9 all'11 dicembre, 8-18, con deviazione sul controviale; la provinciale 152 a Vigone il 9 e 10; la 36 a San Ponso nei feriali dal 9 al 23.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/07/leggi-notizia/argomenti/viabilita-1/articolo/interruzioni-per-lavori-sulle-provinciali-7-36-152-e-188.html"
           }
         ]
       },
@@ -433,6 +358,18 @@
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/07/leggi-notizia/argomenti/attualita-31/articolo/accendiamo-la-speranza-al-via-la-seconda-edizione-della-raccolta-alimentare.html"
+          }
+        ]
+      },
+      {
+        "id": "to-arsenale",
+        "t": "San Giusto Canavese, denunciato un pensionato con un arsenale in casa",
+        "s": "Nel corso di controlli straordinari tra Ivrea e il Canavese sono state sequestrate cinque pistole, quattro fucili, due sciabole, un pugnale e una katana.",
+        "d": "2026-12-08",
+        "fonti": [
+          {
+            "n": "TorinoToday",
+            "url": "https://www.torinotoday.it/cronaca/katana-denunce-arresti-sanzioni-controlli-straordinari-ivrea-canavese-dicembre-2026.html"
           }
         ]
       }
@@ -539,21 +476,6 @@
         "costo": "ingresso gratis; giostre 2 € il martedì"
       },
       {
-        "id": "ev-musei",
-        "t": "Oggi aperti GAM, MAO e Palazzo Madama",
-        "s": "Apertura straordinaria del martedì per i tre musei civici nell'ultimo giorno del ponte.",
-        "d": "2026-12-08",
-        "fonti": [
-          {
-            "n": "GAM Torino",
-            "url": "https://www.gamtorino.it/it/evento/musei-aperti-per-il-ponte-dellimmacolata/"
-          }
-        ],
-        "quando": "mar 8 dic, 10-18",
-        "dove": "GAM, MAO e Palazzo Madama, Torino",
-        "costo": "tariffe ordinarie"
-      },
-      {
         "id": "ev-avvento",
         "t": "Calendario dell’Avvento in piazza Castello",
         "s": "Ogni pomeriggio i Vigili del fuoco aprono una nuova casella del grande calendario.",
@@ -640,7 +562,7 @@
             "url": "https://www.quotidianopiemontese.it/2026/11/14/asti-govone-magico-paese-natale/"
           }
         ],
-        "quando": "Asti fino all'8 dic e 10-13, 17-20 dic, 10-20; Govone sab e dom fino al 20 dic, 7 e 8 dic, 10-19",
+        "quando": "Asti 10-13 e 17-20 dic, 10-20; Govone sab e dom fino al 20 dic",
         "dove": "Asti e Govone (Cuneo)",
         "costo": "mercatini gratis; alcune attrazioni a pagamento"
       },
@@ -878,21 +800,6 @@
         ],
         "quando": "gio 10 dic 20:00; ven 11 e sab 12 14:30 e 20:00; dom 13 15:00",
         "dove": "Teatro Regio, Torino"
-      },
-      {
-        "id": "spe-tea-malloppo",
-        "t": "In fuga col malloppo, commedia di Ray Cooney",
-        "s": "Adattamento e regia di Claudio Insegno, in scena con Andrea Beltramo.",
-        "d": "2026-12-03",
-        "fonti": [
-          {
-            "n": "Torino Spettacoli",
-            "url": "https://www.torinospettacoli.com/spettacoli/in-fuga-col-malloppo/"
-          }
-        ],
-        "quando": "mar 8 dic 16:00",
-        "dove": "Teatro Erba, Torino",
-        "costo": "22,50-24,50 € più 1,50 €; ridotto da 16,50 €"
       }
     ],
     "concerti": [
@@ -1457,6 +1364,18 @@
     ],
     "tecnologia": [
       {
+        "id": "te-cloud",
+        "t": "Ue: Amazon Web Services e Microsoft Azure designati «gatekeeper» per il cloud",
+        "s": "La Commissione europea applica per la prima volta il Digital Markets Act ai servizi cloud: le due società hanno sei mesi per adeguarsi. Bruxelles motiva la scelta con la difficoltà dei clienti di cambiare fornitore.",
+        "d": "2026-12-08",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/08/scatta-la-sorveglianza-ue-sui-servizi-cloud-di-amazon-e-microsoft_cb4aac28-deaf-4544-bf04-b244902ca635.html"
+          }
+        ]
+      },
+      {
         "id": "te-onu",
         "t": "Onu, Guterres: con l'IA cresce il rischio di armi biologiche",
         "s": "A Ginevra il segretario generale ha detto che la tecnologia corre più delle istituzioni chiamate a governarla e ha chiesto controlli più forti, a sostegno della Convenzione sulle armi biologiche.",
@@ -1480,28 +1399,16 @@
             "url": "https://it.euronews.com/2026/12/07/youtube-taglia-i-ricavi-ai-brani-creati-dallia-e-lancia-nuovi-strumenti-per-gli-artisti"
           }
         ]
-      },
-      {
-        "id": "te-hacker",
-        "t": "Usa, un attacco informatico blocca un sistema di pagamenti federale",
-        "s": "Secondo NBC News, ripresa da ANSA, uno strumento del Dipartimento di Stato per trasferire denaro nel mondo è stato disattivato dopo un'intrusione. La notizia si basa su fonti informate sui fatti.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_259db8a9-7b90-4956-96bf-495128b77172.html"
-          }
-        ]
       }
     ],
     "sport": []
   },
   "controlli": [
     {
-      "at": "2026-12-08T05:11+01:00",
-      "edizione": "mattina",
-      "notizie": 99,
-      "note": "Fonti: ANSA, AGI, Adnkronos, Sky TG24, Tgcom24, Torino Oggi, L'Agenda News, Radio Gold, La Voce di Asti; estere Al Jazeera, Euronews (en, fr, de), CBS News. Ricerca rifiutata su Reuters, BBC, Le Monde (e sul gruppo con AP, Guardian, El País). Non letti: TorinoToday, thespacecinema.it, una pagina ANSA Piemonte. Orari The Space riferiti al 7 dicembre. Concerti ripresi."
+      "at": "2026-12-08T13:02+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 93,
+      "note": "Fonti: ANSA, AGI (titolo), TorinoToday (solo titoli), Al Jazeera, Euronews; le altre notizie riprese dall'edizione del mattino. Non letti: AGI shutdown, pagine TorinoToday (errore di lettura). Ricerca non tentata su Reuters/BBC. Concerti e cinema ripresi dal mattino."
     }
   ]
 }
