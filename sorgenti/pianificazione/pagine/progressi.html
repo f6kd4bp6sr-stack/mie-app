@@ -463,6 +463,18 @@ function truccoCard(A){
   return h;
 }
 
+/* 🌙 Raccontami una storia (dall'8/12/2026): solo quante storie ha aperto, quando e in che modo. Il nome della protagonista e le risposte restano sull'iPad. */
+function storieCard(A){
+  const D=A.D||{},S=D.storie&&typeof D.storie==="object"?D.storie:null,V=S&&S.visti&&typeof S.visti==="object"?S.visti:{};
+  const ids=Object.keys(V).filter(k=>/^s\d+$/.test(k));if(!ids.length)return "";
+  const R=[[1,8,"Crescere"],[9,16,"Storie dal mondo"],[17,24,"Fiabe e meraviglie"],[25,32,"Storie di lontano"],[33,40,"Un passo alla volta"]];
+  const days=ids.map(k=>String(V[k]||"")).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)).sort(),last=days[days.length-1],lim=new Date(Date.now()-7*864e5).toISOString().slice(0,10),w=days.filter(d=>d>=lim).length;
+  let h=`<h2>🌙 Raccontami una storia</h2><div class="kpi"><div><b>${ids.length}</b><span>storie aperte</span></div><div><b>${w}</b><span>negli ultimi 7 giorni</span></div><div><b>${S.modo==="leggo"?"📖":"🔊"}</b><span>${S.modo==="leggo"?"di solito legge lei":"di solito ascolta"}</span></div></div>`;
+  h+=`<p class="lbl" style="margin-top:8px">${R.map(r=>{const n=ids.filter(k=>{const i=+k.slice(1);return i>=r[0]&&i<=r[1];}).length;return esc(r[2])+": "+n+" di "+(r[1]-r[0]+1);}).join(" · ")}</p>`;
+  if(last)h+=`<p class="lbl">Ultima storia: ${new Date(last+"T12:00").toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short"})}</p>`;
+  return h;
+}
+
 /* 🌸 Il mio corpo che cresce (dal 17/11/2026): solo schede lette, kit e storia a scelte. Il calendario del ciclo resta sull'iPad della bambina e qui non arriva (scelta del genitore). */
 function corpoCard(A){
   const D=A.D||{},L=D["corpo-letto"]&&typeof D["corpo-letto"]==="object"?D["corpo-letto"]:{},K=D["corpo-kit"]&&typeof D["corpo-kit"]==="object"?D["corpo-kit"]:{},S=D["corpo-scena"]||{};
@@ -602,6 +614,7 @@ function render(pack,hist){
   ${vestoCard(A)}
   ${truccoCard(A)}
   ${corpoCard(A)}
+  ${storieCard(A)}
   ${prev?`<p class="lbl" style="margin:8px 4px">Confronto con la copia del ${fmt(prev.d)}: matematica ${now.math-prev.math>=0?"+":""}${now.math-prev.math} esercizi, scienze ${now.sci-prev.sci>=0?"+":""}${now.sci-prev.sci} argomenti, diario ${now.diary-prev.diary>=0?"+":""}${now.diary-prev.diary} pagine.</p>`:""}
   <details class="more"><summary>ℹ️ Come leggere questi dati</summary><div class="note">${A.prog?"Le percentuali di risposte giuste vengono dal registro delle risposte di «Il mio mondo».":"Le carenze si basano sulle tabelline, sui livelli e sulla costanza: le risposte dei quiz arriveranno quando l’app le invia."} Qui compare solo quello che ha già usato: materie e giochi mai aperti non sono elencati. I numeri «x/y» delle sfide indicano quante domande diverse sono già uscite rispetto al totale disponibile.</div></details>`;
   tidySubjects(out);

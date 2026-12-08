@@ -13,7 +13,7 @@
   "use strict";
   if (window.__mondoSyncLoaded) return; window.__mondoSyncLoaded = true;
   var CFG = "msync-cfg", API = "https://api.github.com", FILE = "mondo.json";
-  var KEEP = ["days", "prog", "prog-days", "math-done", "sci-done", "games-done", "tab-best", "simon-best", "clock-level", "oro-passi", "oro-esame20", "cuoca-level", "moves-done", "dragon", "diary", "m-steps", "m-open", "m-frasi", "path-day", "gems", "piggy", "diff-level", "vid-log", "misure", "looks", "col-fav", "trucchi", "trucco-check", "scopi-visti", "corpo-letto", "corpo-kit", "corpo-scena"];
+  var KEEP = ["days", "prog", "prog-days", "math-done", "sci-done", "games-done", "tab-best", "simon-best", "clock-level", "oro-passi", "oro-esame20", "cuoca-level", "moves-done", "dragon", "diary", "m-steps", "m-open", "m-frasi", "path-day", "gems", "piggy", "diff-level", "vid-log", "misure", "looks", "col-fav", "trucchi", "trucco-check", "scopi-visti", "corpo-letto", "corpo-kit", "corpo-scena", "storie"];
   var KEEP_PREFIX = ["deck-", "mis-"];
 
   function cfg() { try { return JSON.parse(localStorage.getItem(CFG) || "null"); } catch (e) { return null; } }
@@ -49,6 +49,8 @@
         try { data[n] = JSON.parse(localStorage.getItem(k)); } catch (e) {}
       }
     } catch (e) {}
+    // storie della sera: solo quali storie ha aperto e in che modo (il nome scelto per la protagonista e le domande restano sull'iPad)
+    if (data.storie && typeof data.storie === "object") data.storie = { visti: data.storie.visti && typeof data.storie.visti === "object" ? data.storie.visti : {}, modo: data.storie.modo === "leggo" ? "leggo" : "ascolta" };
     // diario: per ogni giorno emozione, intensità, presenza e testo (ultimi 400 giorni); liste del metodo → quante voci
     if (data.diary && typeof data.diary === "object") {
       var dd = {}, lim = new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10);
