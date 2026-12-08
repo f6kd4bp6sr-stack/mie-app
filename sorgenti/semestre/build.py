@@ -15,7 +15,7 @@ APP = ROOT + "semestre/"
 APP_URL = "https://f6kd4bp6sr-stack.github.io/mie-app/semestre/"
 now = datetime.datetime.now().astimezone().strftime("%Y-%m-%dT%H:%M%z")
 BUILD = now[:-2] + ":" + now[-2:]
-BODY = ["b_data.js", "b3_spiegazioni_fis.js", "b6_fis_esercizi.js", "b2_other.js", "b4_chimica.js", "b5_biologia.js", "b7_pt_spiegazioni.js", "b8_prove_reali.js", "b9_chimica_plus.js", "b10_biologia_plus_a.js", "b11_biologia_plus_b.js", "b12_fisica_plus.js", "b13_chimica_plus2.js", "b14_biologia_plus2a.js", "b15_biologia_plus2b.js", "b16_fisica_plus2.js", "b17_spiegazioni_estese.js", "b18_spiegazioni_estese2.js", "c_anim.js", "c2_anim_chi_bio.js", "c3_anim_fis_extra.js", "c4_anim_chimica_plus.js", "c5_anim_bio_plus_a.js", "c6_anim_bio_plus_b.js", "f_gen.js", "f2_gen_plus.js", "d2_storico.js", "d4_extra.js", "d_app.js"]   # ordine di caricamento
+BODY = ["b_data.js", "b3_spiegazioni_fis.js", "b6_fis_esercizi.js", "b2_other.js", "b4_chimica.js", "b5_biologia.js", "b7_pt_spiegazioni.js", "b8_prove_reali.js", "b9_chimica_plus.js", "b10_biologia_plus_a.js", "b11_biologia_plus_b.js", "b12_fisica_plus.js", "b13_chimica_plus2.js", "b14_biologia_plus2a.js", "b15_biologia_plus2b.js", "b16_fisica_plus2.js", "b19_domande_syllabus.js", "b17_spiegazioni_estese.js", "b18_spiegazioni_estese2.js", "c_anim.js", "c2_anim_chi_bio.js", "c3_anim_fis_extra.js", "c4_anim_chimica_plus.js", "c5_anim_bio_plus_a.js", "c6_anim_bio_plus_b.js", "f_gen.js", "f2_gen_plus.js", "d2_storico.js", "d4_extra.js", "d_app.js"]   # ordine di caricamento
 
 def rd(p): return open(p, encoding="utf-8").read()
 def wr(p, s): open(p, "w", encoding="utf-8").write(s)
