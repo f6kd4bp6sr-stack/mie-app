@@ -6,7 +6,10 @@
    La protagonista ha il nome scelto dalla bambina ({N} nei testi): resta solo sull'iPad, nella chiave «storie».
    Sul finale l'avatar sbadiglia, si addormenta e russa; poi la domanda «E tu?», che si può portare nel 📅 Diario.
    Niente stelle, gemme o coriandoli: è il momento calmo della sera.
-   Dati sul dispositivo: storie = { n: nome della protagonista, visti: { id: ultimo giorno }, modo, nq: { k: giorno, q: domanda } } */
+   Dati sul dispositivo: storie = { n: nome della protagonista, visti: { id: ultimo giorno }, modo, nq: { k: giorno, q: domanda },
+   sc: raccolta aperta nella libreria (facoltativo, dall'8/12/2026; «ap» delle versioni prima resta ma non si usa più) }
+   Scene del lettore: ogni disegno può avere da 1 a 4 momenti (f1…f4), distribuiti lungo i paragrafi: vedi stFasi e
+   l'intestazione di data/domande/storie-disegni.js. */
 if (!$('p-storie')) { const sec = document.createElement('section'); sec.id = 'p-storie'; sec.dataset.page = ''; sec.hidden = true; $('main').appendChild(sec); }
 HOME_DO.unshift(['storie', '🌙', 'Raccontami una storia']);
 const ST_NOMI = ['Bea', 'Nina', 'Luna', 'Mia', 'Zoe', 'Emma'];
@@ -14,7 +17,7 @@ const ST_GIORNI = ['', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerd�
 let ST = null;             /* storia aperta: { x, mode, P, i, j, play, solo, timer, wd, snore } */
 const stState = () => Object.assign({ n: '', visti: {}, modo: 'ascolta' }, store.get('storie', {}));
 const stSave = s => store.set('storie', s);
-const stTutte = () => (typeof STORIE !== 'undefined' ? STORIE : []).reduce((a, r) => a.concat(r.storie.map(x => Object.assign({ r: r.id }, x))), []);
+const stTutte = () => (typeof STORIE !== 'undefined' ? STORIE : []).reduce((a, r, i) => a.concat(r.storie.map(x => Object.assign({ r: r.id, ri: i }, x))), []);
 const stNome = () => stState().n || ST_NOMI[0];
 const stTxt = t => String(t).replace(/\{N\}/g, stNome());
 const stGiorno = d => ((d || new Date()).getDay() + 6) % 7 + 1;   /* 1 lunedì … 7 domenica */
@@ -33,33 +36,111 @@ const stPet = cls => '<div class="st-pet ' + (cls || '') + '">' + avatarSVG(leve
 /* cielo di stelline (posizioni fisse, calcolate una volta): sfondo del lettore, del finale e della testata */
 const stCielo = (n, cls) => '<div class="st-sky ' + (cls || '') + '" aria-hidden="true">' + Array.from({ length: n }, (_, k) => { const a = (k * 73 + 11) % 100, b = (k * 37 + 7) % 100, z = 2 + (k * 13) % 4; return '<i style="left:' + a + '%;top:' + b + '%;width:' + z + 'px;height:' + z + 'px;animation-delay:' + ((k * 0.41) % 3).toFixed(2) + 's"></i>'; }).join('') + '<b class="st-cometa"></b></div>';
 const stLucciole = n => '<div class="st-lucciole" aria-hidden="true">' + Array.from({ length: n }, (_, k) => '<i style="left:' + ((k * 29 + 9) % 92) + '%;animation-delay:-' + (k * 1.7).toFixed(1) + 's;animation-duration:' + (9 + (k * 3) % 7) + 's"></i>').join('') + '</div>';
-/* le raccolte, ognuna con il suo scaffale */
-const stRaccolte = () => (typeof STORIE !== 'undefined' ? STORIE : []).map(r => ({ id: r.id, titolo: r.titolo || 'Storie', storie: r.storie.map(x => Object.assign({ r: r.id }, x)) }));
-const ST_RIC = { r1: '🌱', r2: '🌍', r3: '✨' };
-
-/* ---------- la pagina: la libreria, dove sceglie lei il racconto ---------- */
-const stScena = (id, cls) => { const d = typeof ST_DISEGNI !== 'undefined' && ST_DISEGNI[id]; return d ? '<svg class="sd ' + (cls || '') + '" viewBox="0 0 400 240" aria-hidden="true">' + d.svg + '</svg>' : ''; };
+/* ---------- la libreria (8/12/2026): il libro di stasera in evidenza, filtri, uno scaffale alla volta ----------
+   Le raccolte sono linguette in fila (tutte sempre visibili, con quanti libri ha letto); sotto si vede uno scaffale
+   solo, al massimo 8 libri in due file: niente scorrimento infinito né libri nascosti di lato.
+   L'aspetto di ogni raccolta (colore, motivo, forma dell'etichetta e del dorso) si calcola dal suo posto nell'elenco
+   (stLook): una raccolta nuova (data/storie/raccolta-N.json) ha subito il suo aspetto, senza toccare questo codice. */
+const ST_RIC = { r1: '🌱', r2: '🌍', r3: '✨' };   /* icona della raccolta solo se nel file manca «ic» */
+const stRaccolte = () => (typeof STORIE !== 'undefined' ? STORIE : []).map((r, i) => ({ id: r.id, i, ic: r.ic || ST_RIC[r.id] || '📚', titolo: r.titolo || 'Storie', storie: r.storie.map(x => Object.assign({ r: r.id, ri: i }, x)) }));
+/* i motivi delle copertine: piastrelle SVG 24×24, una diversa per raccolta (poi ricominciano con un altro colore) */
+const ST_MOTIVI = [
+  c => '<circle cx="6" cy="6" r="2.4" fill="' + c + '"/><circle cx="18" cy="18" r="2.4" fill="' + c + '"/>',
+  c => '<path d="M0 16 q6 -7 12 0 t12 0" fill="none" stroke="' + c + '" stroke-width="2.2"/>',
+  c => '<path d="M12 4 l1.9 4.6 4.9 .4 -3.8 3.2 1.2 4.8 -4.2 -2.6 -4.2 2.6 1.2 -4.8 -3.8 -3.2 4.9 -.4z" fill="' + c + '"/>',
+  c => '<path d="M12 3 q7 7 0 15 q-7 -8 0 -15z" fill="' + c + '"/><path d="M0 21 h4 M20 21 h4" stroke="' + c + '" stroke-width="2"/>',
+  c => '<rect x="8.5" y="8.5" width="7" height="7" transform="rotate(45 12 12)" fill="' + c + '"/><circle cx="0" cy="0" r="2" fill="' + c + '"/><circle cx="24" cy="24" r="2" fill="' + c + '"/>',
+  c => '<path d="M0 18 l6 -6 6 6 6 -6 6 6" fill="none" stroke="' + c + '" stroke-width="2.2"/>'
+];
+const stLook = i => ({ h: (148 + i * 71) % 360, m: i % ST_MOTIVI.length, lab: i % 4, dor: i % 3 });
+/* una regola CSS per raccolta (.st-rcK): tinta e motivo; forme con le classi labN / dorN */
+function stLooks(R) {
+  const css = R.map(r => { const L = stLook(r.i), tile = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24">' + ST_MOTIVI[L.m]('#ffffff') + '</svg>';
+    return '.st-rc' + r.i + '{--h:' + L.h + ';--mot:url("data:image/svg+xml,' + encodeURIComponent(tile) + '")}'; }).join('');
+  let st = $('st-looks'); if (!st) { st = document.createElement('style'); st.id = 'st-looks'; document.head.appendChild(st); }
+  if (st.textContent !== css) st.textContent = css;
+}
+const stScena = (id, cls) => { const d = typeof ST_DISEGNI !== 'undefined' && ST_DISEGNI[id]; return d ? '<svg class="sd ' + (cls || 'fase1') + '" viewBox="0 0 400 240" aria-hidden="true">' + d.svg + '</svg>' : ''; };
+/* la copertina: dorso, finestra con il disegno, etichetta con emoji, titolo e origine; segnalibro se già letta */
+function stCopertina(y, o) {
+  const L = stLook(y.ri), s = o.s;
+  return '<span class="st-cov st-rc' + y.ri + ' lab' + L.lab + ' dor' + L.dor + '"><i class="st-dorso" aria-hidden="true"></i>' +
+    '<span class="st-win">' + (stScena(y.id) || '<span class="st-ci">' + y.ic + '</span>') + (y.vera ? '<i class="st-vera">🔎 storia vera</i>' : '') + (o.oggi ? '<i class="st-stasera">🌙 ' + (stSera() ? 'stasera' : 'oggi') + '</i>' : '') + '</span>' +
+    '<span class="st-lab"><b>' + y.ic + ' ' + esc(stTxt(y.t)) + '</b>' + (y.da ? '<small>' + esc(y.da) + '</small>' : '') + '</span>' +
+    (s.visti[y.id] ? '<i class="st-segno" aria-hidden="true"></i>' : '') + '</span>';
+}
+/* i filtri: si vedono solo quelli che hanno almeno un libro (si ricavano dai campi «vera» e «da») */
+const ST_FILTRI = [
+  ['tutte', '📚 Tutte', () => true],
+  ['nuove', '📖 Da leggere', (y, s) => !s.visti[y.id]],
+  ['vere', '🔎 Storie vere', y => !!y.vera],
+  ['fiabe', '🏰 Fiabe', y => !y.vera && !!y.da],
+  ['crescere', '🌱 Crescere', y => !y.vera && !y.da]
+];
+const ST_UI = { f: 'tutte', q: '' };   /* filtro e parola cercata: solo per questa visita, non si salvano */
+const stNorm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+function stPassa(y, r, s) {
+  const f = ST_FILTRI.find(z => z[0] === ST_UI.f) || ST_FILTRI[0];
+  if (!f[2](y, s)) return false;
+  const q = stNorm(ST_UI.q); return !q || stNorm([stTxt(y.t), y.tema, y.da, r.titolo].join(' ')).includes(q);
+}
 PAGES.storie = el => {
   if (!D) { el.innerHTML = ''; return; }
   const s = stState();
   if (!s.n) return stScegliNome(el);
-  const x = stOggi(), T = stTutte(), oggi = todayIso(), n = T.filter(y => s.visti[y.id]).length, asc = s.modo !== 'leggo';
-  let kk = 0;
-  const libro = y => '<button type="button" class="st-book' + (x && y.id === x.id ? ' oggi' : '') + (s.visti[y.id] ? ' letto' : '') + (y.vera ? ' vera' : '') + '" data-st="' + y.id + '" style="--k:' + (kk++) + '">' +
-      '<span class="st-cover">' + (stScena(y.id) || '<span class="st-ci">' + y.ic + '</span>') + '<i class="st-lucido" aria-hidden="true"></i>' + (x && y.id === x.id ? '<i class="st-nastro">' + (s.visti[y.id] === oggi ? '✅ letta oggi' : stSera() ? '⭐ per stasera' : '⭐ per oggi') + '</i>' : s.visti[y.id] ? '<i class="st-nastro ok">✅</i>' : '') + (y.vera ? '<i class="st-vera">storia vera</i>' : '') + '</span>' +
-      '<b>' + y.ic + ' ' + esc(stTxt(y.t)) + '</b><small>' + (y.da ? '<span class="st-da">' + esc(y.da) + '</span> · ' : '') + esc(y.tema) + ' · ' + stMin(y) + ' min</small></button>';
-  el.innerHTML = '<div class="st-hero">' + stCielo(26, 'hero') + '<span class="st-luna" aria-hidden="true"></span>' + stPet('sveglio') + '<div class="st-hi"><div class="st-kick">🌙 Raccontami una storia</div>' +
-    '<h1 class="st-title">La libreria di ' + esc(s.n) + '</h1><p class="st-meta">Scegli un libro: ogni storia dura circa 3 minuti. ' + (n ? 'Ne hai già ' + (n === 1 ? 'aperto 1' : 'aperti ' + n) + ' su ' + T.length + '.' : 'Quale apri per primo?') + '</p>' +
-    '<div class="st-modo" role="group" aria-label="Come vuoi la storia"><button type="button" data-m="ascolta" aria-pressed="' + asc + '">🔊 Ascolto</button><button type="button" data-m="leggo" aria-pressed="' + !asc + '">📖 Leggo io</button></div>' +
-    '<div class="st-prog" role="img" aria-label="Storie aperte: ' + n + ' su ' + T.length + '">' + T.map(y => '<i class="' + (s.visti[y.id] ? 'on' : '') + '">★</i>').join('') + '</div></div></div>' +
-    stRaccolte().map(r => { const m = r.storie.filter(y => s.visti[y.id]).length; const ap = s.ap && r.id in s.ap ? s.ap[r.id] : (x ? x.r === r.id : r.id === 'r1');   /* scaffali apri-e-chiudi: di suo è aperto quello della storia di oggi */
-      return '<details class="st-racc" data-r="' + r.id + '"' + (ap ? ' open' : '') + '><summary class="st-rh"><span><i class="st-fr" aria-hidden="true">▸</i>' + (ST_RIC[r.id] || '📚') + ' ' + esc(r.titolo) + '</span><small>' + (m === r.storie.length ? '✅ lette tutte' : m + ' di ' + r.storie.length) + '</small></summary><div class="st-shelf">' + r.storie.map(libro).join('') + '</div></details>'; }).join('') +
+  const R = stRaccolte(), T = stTutte(), x = stOggi(), oggi = todayIso(), n = T.filter(y => s.visti[y.id]).length;
+  stLooks(R);
+  const xo = x && Object.assign({}, x, { ri: (R.find(r => r.id === x.r) || { i: 0 }).i });
+  const fatta = x && s.visti[x.id] === oggi;
+  el.innerHTML = '<div class="st-sera">' + stCielo(16, 'hero') + '<span class="st-luna" aria-hidden="true"></span>' +
+    (xo ? '<button type="button" class="st-book big" data-st="' + xo.id + '" aria-label="Apri ' + esc(stTxt(xo.t)) + '">' + stCopertina(xo, { s }) + '</button>' : '') +
+    '<div class="st-sera-t"><div class="st-kick">🌙 La libreria di ' + esc(s.n) + '</div>' +
+    (xo ? '<span class="st-pill">' + (stSera() ? 'Per stasera' : 'Il libro di oggi') + ', ' + ST_GIORNI[stGiorno()] + (fatta ? ' · ✅ già letto' : '') + '</span>' +
+      '<h1 class="st-title">' + xo.ic + ' ' + esc(stTxt(xo.t)) + '</h1><p class="st-meta">' + (xo.da ? esc(xo.da) + ' · ' : '') + esc(xo.tema) + ' · circa ' + stMin(xo) + ' minuti' + (xo.vera ? ' · storia vera' : '') + '</p>' +
+      '<div class="st-azioni"><button type="button" class="btn st-b1" data-ap="ascolta">🔊 Ascolta</button><button type="button" class="btn st-b3" data-ap="leggo">📖 Leggo io</button></div>'
+      : '<h1 class="st-title">Scegli un libro</h1>') +
+    '<p class="st-conta">' + (n ? 'Hai già aperto ' + (n === 1 ? '1 libro' : n + ' libri') + ' su ' + T.length + '. Oppure scegline un altro qui sotto.' : 'Oppure scegli tu un altro libro qui sotto.') + '</p></div>' +
+    stPet('sveglio') + '</div>' +
+    '<div class="st-tools"><div class="st-fils" role="group" aria-label="Quali libri vedere">' + ST_FILTRI.filter(f => f[0] === 'tutte' || T.some(y => f[2](y, s))).map(f => '<button type="button" class="st-fil" data-f="' + f[0] + '" aria-pressed="' + (ST_UI.f === f[0]) + '">' + f[1] + '</button>').join('') + '</div>' +
+    '<label class="st-cerca"><span aria-hidden="true">🔍</span><input type="search" id="st-q" placeholder="Cerca titolo, tema o paese" autocomplete="off" enterkeyhint="search" value="' + esc(ST_UI.q) + '"><button type="button" id="st-qx" aria-label="Cancella la ricerca"' + (ST_UI.q ? '' : ' hidden') + '>✕</button></label></div>' +
+    '<div id="st-lib"></div>' +
     '<p class="st-who">La bambina delle storie si chiama <b>' + esc(s.n) + '</b>. <button type="button" class="btn small ghost" id="st-ren">✏️ Cambia nome</button></p>';
-  el.querySelectorAll('details.st-racc').forEach(d => d.addEventListener('toggle', () => { const t = stState(); t.ap = t.ap || {}; t.ap[d.dataset.r] = d.open; stSave(t); }));
-  el.querySelectorAll('[data-st]').forEach(b => b.addEventListener('click', () => { b.classList.add('apre'); setTimeout(() => stOpen(b.dataset.st, stState().modo), reduce ? 0 : 420); }));
-  el.querySelectorAll('.st-modo button').forEach(b => b.addEventListener('click', () => { const t = stState(); t.modo = b.dataset.m; stSave(t); el.querySelectorAll('.st-modo button').forEach(c => c.setAttribute('aria-pressed', c === b)); }));
+  const apri = (b, m) => { b.classList.add('apre'); setTimeout(() => stOpen(b.dataset.st, m || stState().modo), reduce ? 0 : 380); };
+  el.querySelectorAll('[data-ap]').forEach(b => b.addEventListener('click', () => apri(el.querySelector('.st-book.big'), b.dataset.ap)));
+  const big = el.querySelector('.st-book.big'); if (big) big.addEventListener('click', () => apri(big));
+  el.querySelectorAll('.st-fil').forEach(b => b.addEventListener('click', () => { ST_UI.f = b.dataset.f; el.querySelectorAll('.st-fil').forEach(c => c.setAttribute('aria-pressed', c === b)); stScaffale(el); }));
+  const q = $('st-q'), qx = $('st-qx');
+  q.addEventListener('input', () => { ST_UI.q = q.value; qx.hidden = !q.value; stScaffale(el); });
+  q.addEventListener('keydown', e => { if (e.key === 'Enter') q.blur(); });
+  qx.addEventListener('click', () => { q.value = ''; ST_UI.q = ''; qx.hidden = true; stScaffale(el); });
   $('st-ren').addEventListener('click', () => stScegliNome(el, true));
+  stScaffale(el);
 };
+/* le linguette delle raccolte e lo scaffale aperto (si ridisegna da solo quando cambiano filtro o ricerca) */
+function stScaffale(el) {
+  const box = el.querySelector('#st-lib'); if (!box) return;
+  const s = stState(), R = stRaccolte(), x = stOggi(), filtro = ST_UI.f !== 'tutte' || !!stNorm(ST_UI.q);
+  const M = R.map(r => r.storie.filter(y => stPassa(y, r, s)));
+  let k = R.findIndex(r => r.id === s.sc); if (k < 0) k = Math.max(0, R.findIndex(r => x && r.id === x.r));
+  if (filtro && !M[k].length) { const j = M.findIndex(m => m.length); if (j >= 0) k = j; }   /* con un filtro si apre da sola una raccolta che ha libri */
+  const tot = M.reduce((a, m) => a + m.length, 0), r = R[k];
+  const libro = y => '<button type="button" class="st-book' + (s.visti[y.id] ? ' letto' : '') + '" data-st="' + y.id + '" aria-label="' + esc(stTxt(y.t)) + (s.visti[y.id] ? ', già letta' : '') + (y.vera ? ', storia vera' : '') + '">' +
+    stCopertina(y, { s, oggi: x && y.id === x.id }) + '<small class="st-tema">' + esc(y.tema) + ' · ' + stMin(y) + ' min</small></button>';
+  const via = ' <button type="button" class="st-tutti" id="st-tutti">Mostra tutti i libri</button>';
+  if (filtro && tot <= 8) {   /* pochi libri trovati: tutti insieme su un solo scaffale, ognuno con l'aspetto della sua raccolta */
+    box.innerHTML = '<div class="st-scaff mix"><p class="st-trov">' + (tot ? (tot === 1 ? 'Ho trovato 1 libro' : 'Ho trovato ' + tot + ' libri') + (R.length > 1 ? ' in tutte le raccolte.' : '.') : 'Nessun libro trovato. Prova un\'altra parola o un altro filtro.') + via + '</p>' +
+      (tot ? '<div class="st-grid">' + M.reduce((a, m) => a.concat(m), []).map(libro).join('') + '</div>' : '') + '</div>';
+  } else
+  box.innerHTML = '<div class="st-tabs" role="tablist" aria-label="Le raccolte">' + R.map((q, j) => { const m = q.storie.filter(y => s.visti[y.id]).length, L = stLook(q.i);
+      return '<button type="button" role="tab" class="st-tab st-rc' + q.i + ' lab' + L.lab + (filtro && !M[j].length ? ' vuota' : '') + '" data-sc="' + q.id + '" aria-selected="' + (j === k) + '"><span class="st-tab-ic" aria-hidden="true">' + q.ic + '</span><span class="st-tab-t"><b>' + esc(q.titolo) + '</b><small>' +
+        (filtro ? (M[j].length ? (M[j].length === 1 ? '1 trovato' : M[j].length + ' trovati') : 'nessuno') : m === q.storie.length ? '✅ letti tutti' : m + ' di ' + q.storie.length + ' letti') + '</small></span></button>'; }).join('') + '</div>' +
+    (!r ? '' : '<div class="st-scaff st-rc' + r.i + '" role="tabpanel">' +
+      (filtro ? '<p class="st-trov">Ho trovato ' + tot + ' libri: qui ' + (M[k].length === 1 ? 'c\'è 1' : 'ce ne sono ' + M[k].length) + ', gli altri nelle linguette con il numero.' + via + '</p>' : '') +
+      (M[k].length ? '<div class="st-grid">' + M[k].map(libro).join('') + '</div>' : '') + '</div>');
+  box.querySelectorAll('.st-tab').forEach(b => b.addEventListener('click', () => { const t = stState(); t.sc = b.dataset.sc; stSave(t); stScaffale(el); }));
+  box.querySelectorAll('.st-grid .st-book').forEach(b => b.addEventListener('click', () => { b.classList.add('apre'); setTimeout(() => stOpen(b.dataset.st, stState().modo), reduce ? 0 : 380); }));
+  const tt = $('st-tutti'); if (tt) tt.addEventListener('click', () => { ST_UI.f = 'tutte'; ST_UI.q = ''; PAGES.storie(el); });
+}
 /* il nome della protagonista: lo sceglie lei (uno proposto, il suo, oppure inventato) */
 function stScegliNome(el, cambia) {
   const s = stState(), mio = childName(), nomi = (mio ? [mio] : []).concat(ST_NOMI.filter(n => n.toLowerCase() !== mio.toLowerCase()));
@@ -80,11 +161,28 @@ function stSplit(par) {
   if (out.length > 1 && out[out.length - 1].trim().length < 25) { const l = out.pop(); out[out.length - 1] += l; }
   return out;
 }
+/* i momenti del disegno: da quale paragrafo (da 0) comincia ciascuno.
+   «f»: [0, 2, 4, 6] scritto nel disegno; altrimenti «f2» (le storie a due momenti); altrimenti i momenti f1…fN trovati
+   nel disegno (o «n») divisi in parti uguali lungo i paragrafi. */
+function stFasi(id, np) {
+  const d = typeof ST_DISEGNI !== 'undefined' && ST_DISEGNI[id]; if (!d) return [0];
+  if (Array.isArray(d.f) && d.f.length) return d.f.map(v => Math.max(0, Math.min(np - 1, +v || 0)));
+  let n = +d.n || 0;
+  if (!n) String(d.svg).replace(/class="([^"]*)"/g, (_, c) => { c.split(/\s+/).forEach(w => { const m = /^f([1-9])$/.exec(w); if (m) n = Math.max(n, +m[1]); }); return ''; });
+  if (n <= 1) return [0];
+  if (n === 2 && d.f2 != null) return [0, +d.f2];
+  return Array.from({ length: n }, (_, k) => Math.round(k * np / n));
+}
+function stFase(svg, F, i) {
+  if (!svg || !F) return;
+  let k = 0; F.forEach((v, j) => { if (i >= v) k = j; });
+  for (let j = 1; j <= Math.max(F.length, 2); j++) svg.classList.toggle('fase' + j, j === k + 1);
+}
 function stOpen(id, mode) {
   const x = stTutte().find(y => y.id === id); if (!x || !D) return;
   stClose(true);
   const s = stState(); s.modo = mode === 'leggo' ? 'leggo' : 'ascolta'; stSave(s);
-  ST = { x, mode: s.modo, P: x.p.map(stSplit), i: 0, j: 0, play: s.modo === 'ascolta', solo: false, timer: null, wd: null, snore: null };
+  ST = { x, mode: s.modo, P: x.p.map(stSplit), F: stFasi(x.id, x.p.length), i: 0, j: 0, play: s.modo === 'ascolta', solo: false, timer: null, wd: null, snore: null };
   let ov = $('st-ov'); if (!ov) { ov = document.createElement('div'); ov.id = 'st-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'La storia'); document.body.appendChild(ov); }
   ov.hidden = false; ov.classList.remove('fine'); document.body.classList.add('in-lesson');
   ov.innerHTML = stCielo(40) + '<span class="st-luna" aria-hidden="true"></span>' + stLucciole(6) + '<div class="st-top"><span class="st-epn">' + x.ic + '</span><b>' + esc(stTxt(x.t)) + (x.da ? '<small class="st-da">' + esc(x.da) + '</small>' : '') + '</b><button type="button" class="st-sw" id="st-sw"></button><button type="button" class="st-x" id="st-x" aria-label="Chiudi">✕</button></div>' +
@@ -121,7 +219,7 @@ function stGo(i, j) {
   const scn = $('st-scene'); if (scn && i !== prima) { scn.classList.remove('cambia'); void scn.offsetWidth; scn.classList.add('cambia'); }
   box.innerHTML = '<p>' + ST.P[i].map(t => '<span>' + esc(t) + '</span>').join('') + '</p>'; box.classList.add('in'); if (indietro) box.classList.add('back'); box.scrollTop = 0;
   $('st-dots').querySelectorAll('i').forEach((e, k) => { e.className = k < i ? 'on' : k === i ? 'cur' : ''; });
-  const sc = document.querySelector('#st-scene .sd'), dd = typeof ST_DISEGNI !== 'undefined' && ST_DISEGNI[ST.x.id]; if (sc && dd) sc.classList.toggle('fase2', i >= dd.f2);   /* il disegno cambia a metà storia */
+  stFase(document.querySelector('#st-scene .sd'), ST.F, i);   /* il disegno passa da un momento all'altro (f1 … f4) */
   stCtl(); stHi();
   if (ST.play) stSay();
 }

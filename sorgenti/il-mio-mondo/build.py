@@ -24,8 +24,8 @@ _cur = {}
 for _f in sorted(glob.glob(D+'data/verifiche/rev4/cur_*.json')):
     _cur[_f.split('cur_')[1][:-5]] = _json.load(open(_f, encoding='utf-8'))
 open(D+'data/_gen/cur.js','w',encoding='utf-8').write('/* figurine della curiosità (verificate, fonti in rev4) */\nconst CURIOSITA = ' + _json.dumps(_cur, ensure_ascii=False) + ';\n')
-# 🌙 Raccontami una storia: una raccolta per file (data/storie/raccolta-N.json), controllate da tools/controlla.py
-open(D+'data/_gen/storie.js','w',encoding='utf-8').write('/* storie: generato da data/storie/*.json */\nconst STORIE = ' + _json.dumps([{k: v for k, v in _json.load(open(_f, encoding='utf-8')).items() if not k.startswith('_')} for _f in sorted(glob.glob(D+'data/storie/*.json'))], ensure_ascii=False, separators=(',', ':')) + ';\n')
+# 🌙 Raccontami una storia: una raccolta per file (data/storie/raccolta-N.json, in ordine di numero: la 10 viene dopo la 9), controllate da tools/controlla.py
+open(D+'data/_gen/storie.js','w',encoding='utf-8').write('/* storie: generato da data/storie/*.json */\nconst STORIE = ' + _json.dumps([{k: v for k, v in _json.load(open(_f, encoding='utf-8')).items() if not k.startswith('_')} for _f in sorted(glob.glob(D+'data/storie/*.json'), key=lambda f: (int((re.findall(r'\d+', os.path.basename(f)) or [0])[0]), f))], ensure_ascii=False, separators=(',', ':')) + ';\n')
 _quiz = {}
 for _f in sorted(glob.glob(D+'data/domande/quiz/*.json')):
     _quiz[_f.split('/')[-1][:-5]] = _json.load(open(_f, encoding='utf-8'))

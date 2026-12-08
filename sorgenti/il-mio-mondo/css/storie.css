@@ -6,9 +6,6 @@
 .st-kick{font-weight:900;font-size:14px;letter-spacing:.4px;opacity:.85}
 .st-title{font-family:var(--font-display);font-size:30px;line-height:1.1;margin:2px 0 4px;color:#fff}
 .st-meta{margin:0 0 12px;font-weight:700;opacity:.9}
-.st-modo{display:inline-flex;gap:4px;padding:4px;border-radius:16px;background:rgba(255,255,255,.14)}
-.st-modo button{border:0;border-radius:12px;padding:10px 16px;min-height:44px;font:inherit;font-weight:900;font-size:16px;color:#fdf6e3;background:transparent;cursor:pointer}
-.st-modo button[aria-pressed="true"]{background:#ffd23f;color:#33304a;box-shadow:0 3px 0 #c99a12}
 .st-pet{position:relative;flex:0 0 auto;width:104px;height:104px}
 .st-pet .dragon{width:100%;height:100%;display:block}
 .st-pet.sveglio .dragon{animation:st-bob 2.6s ease-in-out infinite;transform-origin:50% 90%}
@@ -26,22 +23,7 @@
 @keyframes st-respira{0%,100%{transform:rotate(72deg) translate(6px,8px) scale(1)}45%{transform:rotate(72deg) translate(6px,8px) scale(1.07)}}
 @keyframes st-zz{0%{opacity:0;transform:translate(0,0) rotate(-8deg)}20%{opacity:1}100%{opacity:0;transform:translate(26px,-46px) rotate(12deg)}}
 
-.st-shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px 18px;margin:22px 0 8px;padding:0 4px}
-.st-book{position:relative;display:grid;gap:4px;padding:0 0 12px;border:0;background:none;font:inherit;color:var(--ink);text-align:left;cursor:pointer;animation:st-entra .5s ease-out both;animation-delay:calc(var(--k) * 70ms)}
-.st-book::after{content:"";position:absolute;left:-10px;right:-10px;bottom:0;height:10px;border-radius:5px;background:linear-gradient(#c9905f,#a8713f);box-shadow:0 4px 0 #8a5a30}
-.st-cover{position:relative;display:block;aspect-ratio:5/3;border-radius:6px 14px 14px 6px;overflow:hidden;border:3px solid #33304a;border-left-width:9px;box-shadow:5px 5px 0 rgba(51,48,74,.18);background:#4a4a86;transform-origin:0 50%;transition:transform .35s ease,box-shadow .35s ease}
-.st-cover .sd{width:100%;height:100%;display:block}
-.st-book:active .st-cover,.st-book.apre .st-cover{transform:perspective(700px) rotateY(-28deg) scale(1.03);box-shadow:16px 8px 0 rgba(51,48,74,.14)}
-.st-book.oggi .st-cover{border-color:#e8a800;box-shadow:0 0 0 4px #ffd23f,5px 5px 0 rgba(51,48,74,.18)}
-.st-book b{font-family:var(--font-display);font-size:19px;line-height:1.15;margin-top:6px}
-.st-book small{color:var(--ink-soft);font-weight:700}
-.st-nastro{position:absolute;top:8px;right:-2px;font-style:normal;font-weight:900;font-size:13px;padding:4px 10px 4px 12px;border-radius:999px 0 0 999px;background:#ffd23f;color:#33304a;border:2px solid #33304a;border-right:0}
-.st-nastro.ok{background:#d8f5ee}
 .st-ci{display:grid;place-items:center;width:100%;height:100%;font-size:64px}
-/* nella libreria i disegni restano fermi finché il libro non è toccato: meno distrazioni, iPad più leggero */
-.st-cover .sd *{animation-play-state:paused}
-.st-book:hover .st-cover .sd *,.st-book:focus-visible .st-cover .sd *,.st-book.oggi .st-cover .sd *,.st-book.apre .st-cover .sd *{animation-play-state:running}
-@keyframes st-entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .st-who{margin:18px 4px 0;color:var(--ink-soft);font-weight:700}
 .st-nome{flex-wrap:wrap}
 .st-nomi{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
@@ -95,9 +77,9 @@ body.v2 .btn.st-b2,.btn.st-b2{--bc:#a879ff;background:#a879ff;color:#fff;box-sha
 @media (min-width:700px){#st-ov{padding-left:28px;padding-right:28px}.st-pet{width:124px;height:124px}.st-title{font-size:36px}}
 @media (max-height:560px){.st-scene{height:28vh}}
 
-/* ---- i disegni: due momenti e animazioni ---- */
-.sd .f1,.sd .f2{transition:opacity .9s ease}
-.sd .f2{opacity:0}.sd.fase2 .f2{opacity:1}.sd.fase2 .f1{opacity:0}
+/* ---- i disegni: da 1 a 4 momenti (f1…f4; il lettore mette sul disegno la classe faseN) e animazioni ---- */
+.sd .f1,.sd .f2,.sd .f3,.sd .f4,.sd .f5,.sd .f6{opacity:0;transition:opacity .9s ease}
+.sd.fase1 .f1,.sd.fase2 .f2,.sd.fase3 .f3,.sd.fase4 .f4,.sd.fase5 .f5,.sd.fase6 .f6{opacity:1}
 .sd [class*="sd-"]{transform-box:fill-box;transform-origin:center}
 .sd-rain{animation:sd-rain .9s linear infinite}
 .sd-float{animation:sd-float 3s ease-in-out infinite}
@@ -141,7 +123,8 @@ body.v2 .btn.st-b2,.btn.st-b2{--bc:#a879ff;background:#a879ff;color:#fff;box-sha
   .st-cover{transition:none}
 }
 
-/* ================= 13/11/2026 · nuova grafica: cielo, luna, scaffali per raccolta, passaggi di scena ================= */
+
+/* ================= 13/11/2026 · cielo, luna, lucciole, passaggi di scena ================= */
 /* cielo di stelline e cometa */
 .st-sky{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .st-sky i{position:absolute;border-radius:50%;background:#fff8dc;box-shadow:0 0 6px rgba(255,248,220,.8);opacity:.3;animation:st-luccica 3.2s ease-in-out infinite}
@@ -166,25 +149,6 @@ body.v2 .btn.st-b2,.btn.st-b2{--bc:#a879ff;background:#a879ff;color:#fff;box-sha
 .st-hero>.st-pet,.st-hero>.st-hi{z-index:1}
 .st-hero{padding-right:104px;box-shadow:0 6px 0 #1a1c45}
 .st-cielo{display:none}
-/* stelline del progresso: una per storia */
-.st-prog{display:flex;flex-wrap:wrap;gap:3px;margin-top:10px;font-size:15px;line-height:1}
-.st-prog i{font-style:normal;color:rgba(255,255,255,.28)}
-.st-prog i.on{color:#ffd23f;text-shadow:0 0 8px rgba(255,210,63,.7)}
-/* uno scaffale per raccolta */
-.st-racc{margin-top:22px}
-.st-rh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 4px 2px;font-family:var(--font-display);font-size:23px;color:var(--ink)}
-.st-rh small{font-family:inherit;font-size:14px;font-weight:800;color:var(--ink-soft);background:var(--surface);border:2px solid var(--line);border-radius:999px;padding:3px 12px;white-space:nowrap}
-.st-racc .st-shelf{margin:12px 0 8px;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 18px}
-@media (max-width:900px){.st-racc .st-shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.st-book::after{height:12px;background:linear-gradient(#d9a36f,#b47a45 55%,#9a6535);box-shadow:0 5px 0 #7c4f28,0 12px 14px -6px rgba(51,48,74,.35)}
-.st-book:nth-child(odd) .st-cover{transform:rotate(-.8deg)}.st-book:nth-child(even) .st-cover{transform:rotate(.7deg)}
-.st-book:hover .st-cover,.st-book:focus-visible .st-cover{transform:translateY(-6px) rotate(0);box-shadow:8px 12px 0 rgba(51,48,74,.16)}
-.st-book:active .st-cover,.st-book.apre .st-cover{transform:perspective(700px) rotateY(-28deg) scale(1.03);box-shadow:16px 8px 0 rgba(51,48,74,.14)}
-.st-cover{border-radius:6px 16px 16px 6px}
-.st-lucido{position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,rgba(255,255,255,.34) 0,rgba(255,255,255,0) 16%,rgba(255,255,255,0) 60%,rgba(255,255,255,.12) 61%,rgba(255,255,255,0) 72%),linear-gradient(90deg,rgba(0,0,0,.16),rgba(0,0,0,0) 7%)}
-.st-book.letto .st-cover::after{content:"";position:absolute;left:18px;top:-2px;width:16px;height:34px;background:#ff5c8a;border:2px solid #33304a;border-top:0;clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
-.st-vera{position:absolute;left:10px;bottom:8px;font-style:normal;font-weight:900;font-size:13px;padding:3px 10px;border-radius:999px;background:#fff;color:#33304a;border:2px solid #33304a}
-.st-da{font-weight:900;color:var(--ink)}
 .st-top b .st-da{display:block;font-family:var(--font-body,inherit);font-size:13px;font-weight:800;color:#fdf6e3;opacity:.75;margin-top:1px}
 /* il lettore: la scena respira e cambia con una dissolvenza; il testo gira come una pagina */
 .st-scene{box-shadow:0 14px 34px -12px rgba(0,0,0,.6),0 0 0 6px rgba(255,255,255,.06);overflow:visible}
@@ -210,31 +174,114 @@ body.v2 .btn.st-b2,.btn.st-b2{--bc:#a879ff;background:#a879ff;color:#fff;box-sha
   .st-sky i,.st-cometa,.st-luna,.st-lucciole i,.st-scene .sd,.st-scene.cambia .sd,.st-text.in,.st-text.in.back,.st-card-end{animation:none!important}
   .st-sky i{opacity:.6}.st-lucciole{display:none}
   #st-ov>.st-luna,#st-ov.fine>.st-luna{transition:none}
-  .st-book:nth-child(odd) .st-cover,.st-book:nth-child(even) .st-cover{transform:none}
 }
 
-/* 13/11/2026 (richiesta del proprietario: «riduci l'altezza e reimpagina»): libreria compatta, scaffali apri-e-chiudi */
-.st-hero{padding:14px 104px 14px 18px;gap:14px}
-.st-hero .st-pet{width:84px;height:84px}
-.st-title{font-size:27px}.st-meta{margin-bottom:8px;font-size:15px}
-.st-modo button{min-height:44px;padding:8px 14px}
-.st-hero .st-hi{display:grid;grid-template-columns:1fr auto;column-gap:14px;align-items:center}
-.st-hero .st-kick,.st-hero .st-title,.st-hero .st-meta,.st-hero .st-prog{grid-column:1}
-.st-hero .st-modo{grid-column:2;grid-row:1 / span 3;align-self:center}
-.st-prog{margin-top:4px}
-details.st-racc{margin-top:12px;border-radius:18px;background:var(--surface);border:2px solid var(--line);padding:0 12px}
-details.st-racc[open]{padding-bottom:6px}
-summary.st-rh{list-style:none;cursor:pointer;min-height:48px;align-items:center;margin:0;font-size:21px}
-summary.st-rh::-webkit-details-marker{display:none}
-.st-fr{display:inline-block;font-style:normal;font-size:16px;margin-right:8px;transition:transform .2s;color:var(--ink-soft)}
-details.st-racc[open] .st-fr{transform:rotate(90deg)}
-.st-racc .st-shelf{margin:4px 0 6px;padding:0 6px;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 16px}
-.st-cover{aspect-ratio:2/1}
-.st-cover .sd{height:auto;aspect-ratio:5/3;margin-top:-5%}
-.st-book{gap:2px;padding-bottom:10px}
-.st-book b{font-size:16px;line-height:1.2;margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.st-book small{font-size:13px;line-height:1.3;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.st-book::after{height:8px;left:-8px;right:-8px}
-.st-who{margin-top:12px}
-@media (max-width:900px){.st-racc .st-shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.st-hero .st-hi{display:block}}
-@media (prefers-reduced-motion:reduce){.st-fr{transition:none}}
+/* ================= 8/12/2026 · la libreria nuova: il libro di stasera, filtri, linguette delle raccolte, uno scaffale alla volta =================
+   L'aspetto di ogni raccolta viene da js/sezioni/storie.js (stLook): --h = tinta, --mot = motivo SVG, labN = forma
+   dell'etichetta, dorN = forma del dorso. Qui solo le regole comuni: niente colori scritti raccolta per raccolta. */
+.st-sera{--ink-libro:#2f2b45;position:relative;overflow:hidden;display:grid;grid-template-columns:270px minmax(0,1fr) auto;align-items:center;gap:26px;padding:16px 24px 16px 20px;border-radius:24px;color:#fdf6e3;background:linear-gradient(160deg,#23265c,#4a2f7a 70%,#6a3a86);box-shadow:0 6px 0 #1a1c45}
+.st-sera>*{position:relative;z-index:1}
+.st-sera>.st-sky,.st-sera>.st-luna{position:absolute;z-index:0}
+.st-sera .st-luna{right:30px;top:18px}
+.st-sera-t{min-width:0}
+.st-sera .st-kick{font-size:15px;opacity:.9}
+.st-pill{display:inline-block;margin:8px 0 2px;padding:4px 12px;border-radius:999px;font-weight:900;font-size:14px;color:#ffe08a;background:rgba(255,210,63,.16);border:1px solid rgba(255,210,63,.45)}
+.st-sera .st-title{font-size:34px;margin:6px 0 4px}
+.st-sera .st-meta{font-size:16px;margin:0 0 14px;opacity:.92}
+.st-azioni{display:flex;flex-wrap:wrap;gap:12px}
+.st-azioni .btn{min-height:54px;padding:0 24px;font-size:19px}
+body.v2 .btn.st-b3,.btn.st-b3{--bc:rgba(255,255,255,.14);background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.45);box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.st-conta{margin:14px 0 0;font-size:15px;font-weight:700;opacity:.85}
+.st-sera>.st-pet{align-self:end;width:88px;height:88px;margin-top:64px}
+
+/* il libro: copertina con dorso, finestra con il disegno, etichetta; sotto, tema e minuti */
+.st-book{position:relative;display:flex;flex-direction:column;gap:6px;padding:0 0 16px;border:0;background:none;font:inherit;color:var(--ink);text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;animation:st-entra .35s ease-out both}
+.st-grid .st-book::after{content:"";position:absolute;left:-12px;right:-12px;bottom:0;height:9px;border-radius:4px;background:linear-gradient(#d9a36f,#b47a45 55%,#9a6535);box-shadow:0 4px 0 #7c4f28,0 10px 12px -6px rgba(51,48,74,.35)}
+.st-cov{--c:hsl(var(--h) 48% 52%);--cd:hsl(var(--h) 42% 33%);--cl:hsl(var(--h) 70% 96%);position:relative;display:flex;flex-direction:column;gap:8px;padding:10px 10px 10px 26px;border-radius:5px 14px 14px 5px;border:3px solid var(--ink-libro,#2f2b45);background:var(--c);box-shadow:5px 6px 0 rgba(47,43,69,.16);transition:transform .3s ease,box-shadow .3s ease;transform-origin:0 50%}
+.st-cov::before{content:"";position:absolute;inset:0;border-radius:inherit;background-image:var(--mot);background-size:24px 24px;opacity:.24;pointer-events:none}
+.st-cov>*{position:relative}
+.st-book>.st-cov{flex:1}
+.st-dorso{position:absolute!important;left:0;top:0;bottom:0;width:16px;border-radius:2px 0 0 2px;background-color:var(--cd);box-shadow:inset -3px 0 0 rgba(0,0,0,.18)}
+.dor0 .st-dorso{background-image:linear-gradient(transparent 10%,rgba(255,255,255,.55) 10% 14%,transparent 14% 86%,rgba(255,255,255,.55) 86% 90%,transparent 90%)}
+.dor1 .st-dorso{background-image:radial-gradient(circle,rgba(255,255,255,.65) 1.7px,transparent 2.2px);background-size:16px 11px;background-position:0 4px}
+.dor2 .st-dorso{background-image:linear-gradient(transparent 42%,#ffd23f 42% 58%,transparent 58%);border-right:2px solid rgba(255,255,255,.35)}
+.st-win{position:relative;display:block;aspect-ratio:5/3;border-radius:8px;overflow:hidden;border:3px solid var(--ink-libro,#2f2b45);background:#4a4a86}
+.st-win .sd{display:block;width:100%;height:100%}
+.st-ci{display:grid;place-items:center;width:100%;height:100%;font-size:64px}
+.st-lab{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:68px;padding:7px 12px;text-align:center;background:var(--cl);color:var(--ink-libro,#2f2b45)}
+.st-lab b{font-family:var(--font-display);font-size:17px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.st-lab small{margin-top:2px;font-size:13px;line-height:1.25;font-weight:800;color:#5c5778;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* quattro forme dell'etichetta (anche nelle linguette) */
+.lab0 .st-lab,.lab0 .st-tab-t{border-radius:10px;box-shadow:0 0 0 2px var(--cd)}
+.lab1 .st-lab,.lab1 .st-tab-t{border-radius:0;padding-left:20px;padding-right:20px;clip-path:polygon(0 0,100% 0,calc(100% - 11px) 50%,100% 100%,0 100%,11px 50%)}
+.lab2 .st-lab,.lab2 .st-tab-t{border-radius:0;clip-path:polygon(11px 0,calc(100% - 11px) 0,100% 11px,100% calc(100% - 11px),calc(100% - 11px) 100%,11px 100%,0 calc(100% - 11px),0 11px)}
+.lab3 .st-lab,.lab3 .st-tab-t{border-radius:7px;outline:2px dashed var(--cd);outline-offset:-5px;padding:9px 14px}
+/* targhette sulla finestra e segnalibro */
+.st-vera,.st-stasera{position:absolute;font-style:normal;font-weight:900;font-size:13px;line-height:1.2;padding:3px 9px;border-radius:999px;border:2px solid var(--ink-libro,#2f2b45);color:var(--ink-libro,#2f2b45)}
+.st-vera{left:7px;bottom:7px;background:#fff}
+.st-stasera{left:7px;top:7px;background:#ffd23f}
+.st-segno{position:absolute!important;top:-5px;right:20px;width:18px;height:46px;background:#ff5c8a;border:2px solid var(--ink-libro,#2f2b45);border-top:0;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%);z-index:2;filter:drop-shadow(0 2px 0 rgba(0,0,0,.2))}
+.st-tema{padding:0 4px;font-size:14px;font-weight:700;line-height:1.3;color:var(--ink-soft)}
+.st-book:hover .st-cov,.st-book:focus-visible .st-cov{transform:translateY(-4px);box-shadow:7px 10px 0 rgba(47,43,69,.16)}
+.st-book:active .st-cov,.st-book.apre .st-cov{transform:perspective(800px) rotateY(-24deg) scale(1.02);box-shadow:14px 8px 0 rgba(47,43,69,.14)}
+/* in libreria i disegni stanno fermi (iPad più leggero); si muove solo quello di stasera */
+.st-grid .st-cov .sd *{animation-play-state:paused}
+.st-book.big{padding:0;animation:none}
+.st-book.big .st-cov{--ink-libro:#1a1838;box-shadow:8px 10px 0 rgba(0,0,0,.28)}
+.st-book.big .st-lab{display:none}   /* il titolo è già lì accanto, grande */
+@keyframes st-entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* filtri e ricerca */
+.st-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 2px 0}
+.st-fils{display:flex;flex-wrap:wrap;gap:8px}
+.st-fil{min-height:44px;padding:6px 15px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:16px;font-weight:800;cursor:pointer}
+.st-fil[aria-pressed="true"]{background:#4a2f7a;border-color:#4a2f7a;color:#fff;box-shadow:0 3px 0 #2c1b4d}
+.st-cerca{flex:1 1 230px;display:flex;align-items:center;gap:6px;min-height:46px;padding:0 6px 0 14px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink-soft)}
+.st-cerca:focus-within{border-color:#7a5cc4}
+.st-cerca input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:16px;font-weight:700;padding:8px 0;-webkit-appearance:none;appearance:none}
+.st-cerca input::-webkit-search-cancel-button{display:none}
+.st-cerca input::placeholder{color:var(--ink-soft);opacity:1}
+.st-cerca button{width:36px;height:36px;border:0;border-radius:50%;background:var(--surface-2);color:var(--ink);font:inherit;font-size:15px;font-weight:900;cursor:pointer}
+.st-cerca button[hidden]{display:none}
+
+/* le linguette delle raccolte: tutte visibili, una sola aperta */
+.st-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:16px 0 0}
+.st-tab{--c:hsl(var(--h) 48% 52%);--cd:hsl(var(--h) 42% 33%);--cl:hsl(var(--h) 70% 96%);position:relative;display:flex;align-items:center;gap:8px;min-height:64px;padding:8px 10px;border-radius:16px;border:3px solid transparent;background:var(--c);color:#2f2b45;font:inherit;text-align:left;cursor:pointer;filter:saturate(.55) brightness(1.06);transition:filter .2s,transform .2s}
+.st-tab::before{content:"";position:absolute;inset:0;border-radius:13px;background-image:var(--mot);background-size:24px 24px;opacity:.24;pointer-events:none}
+.st-tab>*{position:relative}
+.st-tab-ic{flex:0 0 auto;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--cl);font-size:22px;box-shadow:0 0 0 2px var(--cd)}
+.st-tab-t{flex:1;min-width:0;display:flex;flex-direction:column;padding:5px 10px;background:var(--cl)}
+.st-tab-t b{font-family:var(--font-display);font-size:17px;line-height:1.1}
+.st-tab-t small{font-size:13px;font-weight:800;color:#5c5778}
+.st-tab[aria-selected="true"]{filter:none;border-color:#2f2b45;transform:translateY(-2px);box-shadow:0 5px 0 rgba(47,43,69,.25)}
+.st-tab[aria-selected="true"]::after{content:"";position:absolute;left:50%;bottom:-14px;margin-left:-11px;border:11px solid transparent;border-bottom:0;border-top-color:#2f2b45}
+.st-tab.vuota{filter:saturate(.2) brightness(1.1);opacity:.75}
+/* lo scaffale aperto: prende la tinta della sua raccolta */
+.st-scaff{margin-top:16px;padding:20px 22px 12px;border-radius:22px;background:hsl(var(--h) 55% 96%);border:2px solid hsl(var(--h) 38% 82%)}
+.st-scaff.mix{--h:258}
+.st-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 22px}
+.st-trov{margin:0 0 16px;font-size:16px;font-weight:800;color:var(--ink)}
+.st-tutti{margin-left:6px;min-height:40px;padding:4px 14px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.st-who{margin:16px 4px 0;color:var(--ink-soft);font-weight:700}
+
+/* tema scuro: libri un po' più scuri, scaffale nella penombra */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .st-cov,:root:not([data-theme="light"]) .st-tab{--c:hsl(var(--h) 36% 40%);--cd:hsl(var(--h) 34% 24%);--cl:hsl(var(--h) 34% 88%)}
+  :root:not([data-theme="light"]) .st-sera{background:linear-gradient(160deg,#171a44,#35225c 70%,#4a2a64);box-shadow:0 6px 0 #0c0d24}
+  :root:not([data-theme="light"]) .st-scaff{background:hsl(var(--h) 20% 15%);border-color:hsl(var(--h) 22% 28%)}
+  :root:not([data-theme="light"]) .st-grid .st-book::after{background:linear-gradient(#7a5434,#5e3f26);box-shadow:0 4px 0 #3e2916,0 10px 12px -6px rgba(0,0,0,.6)}
+  :root:not([data-theme="light"]) .st-fil[aria-pressed="true"]{background:#7a5cc4;border-color:#7a5cc4;box-shadow:0 3px 0 #4a2f7a}
+  :root:not([data-theme="light"]) .st-tab[aria-selected="true"]{border-color:#f6f0e6}
+  :root:not([data-theme="light"]) .st-tab[aria-selected="true"]::after{border-top-color:#f6f0e6}
+  :root:not([data-theme="light"]) .st-tab{filter:saturate(.6) brightness(.85)}
+  :root:not([data-theme="light"]) .st-tab.vuota{filter:saturate(.2) brightness(.7)}
+  :root:not([data-theme="light"]) .st-tab[aria-selected="true"]{filter:none}
+  :root:not([data-theme="light"]) .st-cov{box-shadow:5px 6px 0 rgba(0,0,0,.35)}
+}
+@media (max-width:900px){.st-sera{grid-template-columns:220px minmax(0,1fr)}.st-sera>.st-pet{display:none}.st-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Riduci movimento: tutto fermo, anche i passaggi tra un momento e l'altro del disegno */
+@media (prefers-reduced-motion:reduce){
+  .st-book,.st-cov,.st-tab{animation:none!important;transition:none!important}
+  .st-book:hover .st-cov,.st-book:focus-visible .st-cov,.st-book:active .st-cov,.st-book.apre .st-cov{transform:none}
+  .sd .f1,.sd .f2,.sd .f3,.sd .f4,.sd .f5,.sd .f6{transition:none}
+}

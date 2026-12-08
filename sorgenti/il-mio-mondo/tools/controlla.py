@@ -134,8 +134,8 @@ def run(write=True):
                 if not ok: err.append(f'{w}: collegamento «{c}» inesistente')
                 if cu == u and ct == t: err.append(f'{w}: collegamento a se stesso')
     # 🌙 Raccontami una storia (data/storie/raccolta-N.json): codici fissi, testo breve, domanda finale, niente termini vietati
-    st_ids = set()
-    for f in sorted(glob.glob(D + 'data/storie/*.json')):
+    st_ids, st_np = set(), {}
+    for f in sorted(glob.glob(D + 'data/storie/*.json'), key=lambda f: (int((re.findall(r'\d+', os.path.basename(f)) or [0])[0]), f)):
         b = os.path.basename(f)
         try: R = json.load(open(f, encoding='utf-8'))
         except Exception as e: err.append(f'storie/{b}: JSON non valido ({e})'); continue
@@ -145,7 +145,7 @@ def run(write=True):
             for k in ('id', 'ic', 't', 'tema', 'p', 'd'):
                 if not x.get(k): err.append(f'{w}: manca «{k}»')
             if x.get('id') in st_ids: err.append(f'{w}: codice ripetuto')
-            st_ids.add(x.get('id'))
+            st_ids.add(x.get('id')); st_np[x.get('id')] = len(x.get('p') or [])
             if not x.get('bonus') and x.get('g') not in (1, 2, 3, 4, 5, 6, 7): err.append(f'{w}: «g» deve essere il giorno (1-7), oppure «bonus»')
             P = x.get('p') or []
             if not isinstance(P, list) or not all(isinstance(t, str) and t.strip() for t in P): err.append(f'{w}: «p» deve essere un elenco di paragrafi'); continue
@@ -158,6 +158,19 @@ def run(write=True):
             if re.search(r'\{(?!N\})', txt) or '}' in txt.replace('{N}', ''): err.append(f'{w}: nel testo si usa solo il segnaposto {{N}}')
             if x.get('vera') and not x.get('fonti'): err.append(f'{w}: una storia vera deve avere le «fonti»')
             if guarda(txt.lower(), REGOLE): err.append(f'{w}: termine vietato')
+    # 🌙 disegni delle storie (data/domande/storie-disegni.js): «f» = paragrafo da cui comincia ogni momento (f1…f4)
+    sd_f = D + 'data/domande/storie-disegni.js'
+    if os.path.exists(sd_f):
+        sd = re.sub(r'/\*.*?\*/', '', open(sd_f, encoding='utf-8').read(), flags=re.S)   # senza commenti (l'esempio in testa non conta)
+        sd_ids = set(re.findall(r'^\s*(s\d+)\s*:\s*\{', sd, re.M)) | set(re.findall(r'ST_DISEGNI\.(s\d+)\s*=', sd))
+        for sid in sorted(st_ids - sd_ids): warn.append(f'storie: «{sid}» non ha ancora il disegno (si vede l\'icona)')
+        for sid, fl in re.findall(r'(?:^\s*|ST_DISEGNI\.)(s\d+)\s*[:=]\s*\{\s*f\s*:\s*\[([^\]]*)\]', sd, re.M):
+            try: F = [int(v) for v in fl.split(',') if v.strip()]
+            except ValueError: err.append(f'storie-disegni [{sid}]: «f» deve contenere solo numeri'); continue
+            np_ = st_np.get(sid)
+            if not F or F[0] != 0 or any(b <= a for a, b in zip(F, F[1:])): err.append(f'storie-disegni [{sid}]: «f» deve cominciare da 0 e crescere ({F})')
+            elif len(F) > 4: err.append(f'storie-disegni [{sid}]: al massimo 4 momenti')
+            elif np_ is not None and F[-1] >= np_: err.append(f'storie-disegni [{sid}]: «f» arriva al paragrafo {F[-1]}, la storia ne ha {np_} (da 0 a {np_ - 1})')
     # curiosità, missioni e testi delle materie (data/domande/*.js)
     for f in sorted(glob.glob(D + 'data/domande/*.js')):
         if guarda(open(f, encoding='utf-8').read(), REGOLE): err.append(f'{os.path.basename(f)}: termine vietato')
