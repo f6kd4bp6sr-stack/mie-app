@@ -365,7 +365,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
  </div></details>
 
 </div>
-<p class="vers">Versione af81ac1b73</p>
+<p class="vers">Versione 29ae9f88d4</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <div class="dis" data-dis="muoviti"></div>
@@ -438,7 +438,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=af81ac1b73"></script>
+<script src="avvisi.js?v=29ae9f88d4"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -915,7 +915,7 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="af81ac1b73";window.FM_VER=VER;
+const VER="29ae9f88d4";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 /* si aggiorna quando non si sta scrivendo (un campo attivo) e non c'è il popup della partenza; i campi già compilati
@@ -939,10 +939,10 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=af81ac1b73"></script>
-<script src="vicino.js?v=af81ac1b73"></script>
-<script src="disegni.js?v=af81ac1b73"></script>
-<script src="festa.js?v=af81ac1b73"></script>
+<script src="family-motore.js?v=29ae9f88d4"></script>
+<script src="vicino.js?v=29ae9f88d4"></script>
+<script src="disegni.js?v=29ae9f88d4"></script>
+<script src="festa.js?v=29ae9f88d4"></script>
 <script>if(window.mvDisegni)mvDisegni()</script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
@@ -953,7 +953,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
  FM.setBaseModuli("../family/moduli/");
  FM.osservaPieghe($f("fmCorpo"));
  /* catalogo degli ampliamenti: dalla rete, con una copia dentro la pagina se la rete non risponde */
- const CAT0=[{"id": "lista", "nome": "Lista condivisa", "icona": "🛒", "descrizione": "Spesa e cose da fare, con chi scegli", "stato": "in prova", "per": ["a"], "sezione": "noi"}, {"id": "regali", "nome": "Regali", "icona": "🎁", "descrizione": "Chi regala cosa e a che punto è", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "agenda", "nome": "Agenda di coppia", "icona": "📅", "descrizione": "Appuntamenti e accompagnamenti, con chi se ne occupa", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "note", "nome": "Note e promemoria", "icona": "📝", "descrizione": "Bigliettini veloci, anche con una scadenza", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "zaino", "nome": "Zaino pronto", "icona": "🎒", "descrizione": "Cosa portare oggi e domani, da spuntare: pattinaggio, aerea, nuoto, scuola", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "settimana", "nome": "La mia settimana", "icona": "🗓️", "descrizione": "Oggi c'è… a icone grandi, con chi accompagna", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "turni", "nome": "Calendario e turni", "icona": "🗓️", "descrizione": "Turni di lavoro, ore e giorni di riposo", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"], "solo": ["d", "e"]}];
+ const CAT0=[{"id": "lista", "nome": "Lista condivisa", "icona": "🛒", "descrizione": "Spesa e cose da fare, con chi scegli", "stato": "in prova", "per": ["a"], "sezione": "noi"}, {"id": "regali", "nome": "Regali", "icona": "🎁", "descrizione": "Chi regala cosa e a che punto è", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "agenda", "nome": "Agenda di coppia", "icona": "📅", "descrizione": "Appuntamenti e accompagnamenti, con chi se ne occupa", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "note", "nome": "Note e promemoria", "icona": "📝", "descrizione": "Bigliettini veloci, anche con una scadenza", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "zaino", "nome": "Zaino pronto", "icona": "🎒", "descrizione": "Cosa portare oggi e domani, da spuntare: pattinaggio, aerea, nuoto, scuola", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "solo": ["a", "b"]}, {"id": "settimana", "nome": "La mia settimana", "icona": "🗓️", "descrizione": "Oggi c'è… a icone grandi, con chi accompagna", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "turni", "nome": "Calendario e turni", "icona": "🗓️", "descrizione": "Turni di lavoro, ore e giorni di riposo", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"], "solo": ["d", "e"]}];
  let catMem=null;
  const catalogo=()=>fetch("../family/moduli/catalogo.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(c=>Array.isArray(c)&&c.length?c:CAT0).catch(()=>CAT0);
  const oggiK=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
@@ -1020,9 +1020,9 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
    if(k==="spesa"){sub="noi";localStorage.setItem("fm-sub-oggi","noi");FM.chiudiChat();FM.apriModulo("lista");disegna();R.scrollTop=0;return}if(k==="pallino"){try{await FM.attivaPallino();badge();disegna()}catch(x){alert(x.message)}return}vaiSub(k)}}
  const PAG={
   oggi:{oggi:["🏠 Oggi",oggi],checkin:["📍 Check-in",el=>FM.ui.checkin(el)],imp:["⚙️ Impostazioni",impostazioni]},
-  messaggi:{messaggi:["💬 Messaggi",el=>FM.ui.messaggi(el)]},
+  messaggi:{messaggi:["💬 Famiglia",el=>FM.ui.messaggi(el)]},/* una sola chat, quella di famiglia */
   calendario:{calendario:["🗓️ Calendario",el=>FM.ui.calendario(el)]},
-  regia:{bacheca:["🏠 Bacheca",el=>FM.ui.bacheca(el)],messaggi:["💬 Messaggi di tutti",el=>FM.ui.messaggi(el)],calendario:["🗓️ Calendario di tutti",el=>FM.ui.calendario(el)],turni:["💼 Turni",el=>{el.classList.add("fm");el.onclick=null;el.onchange=null;const g=el.dataset.giro;FM.caricaModuli(["turni"]).then(()=>{if(el.dataset.giro!==g)return;const m=FM.moduli.turni;if(!m){el.innerHTML='<div class="card"><p>Non riesco a caricare il modulo dei turni: controlla la connessione e riprova.</p></div>';return}el.innerHTML='<div id="fmMod"></div>';try{m.pagina(el.querySelector("#fmMod"))}catch(e){el.innerHTML='<div class="card"><p>Il modulo dei turni ha dati che non riesce a leggere.</p></div>'}})}],richieste:["📥 Richieste",el=>FM.ui.richiesteRegia(el)],stat:["📊 Statistiche",el=>FM.ui.statistiche(el)],ampliamenti:["🧩 Moduli",el=>{/* il catalogo si scarica una volta per apertura dell'app; a ogni ridisegno si usa quello già letto (niente «Carico…» né salto in cima); se nel frattempo si è cambiata pagina non si disegna */
+  regia:{bacheca:["🏠 Bacheca",el=>FM.ui.bacheca(el)],calendario:["🗓️ Calendario di tutti",el=>FM.ui.calendario(el)],turni:["💼 Turni",el=>{el.classList.add("fm");el.onclick=null;el.onchange=null;const g=el.dataset.giro;FM.caricaModuli(["turni"]).then(()=>{if(el.dataset.giro!==g)return;const m=FM.moduli.turni;if(!m){el.innerHTML='<div class="card"><p>Non riesco a caricare il modulo dei turni: controlla la connessione e riprova.</p></div>';return}el.innerHTML='<div id="fmMod"></div>';try{m.pagina(el.querySelector("#fmMod"))}catch(e){el.innerHTML='<div class="card"><p>Il modulo dei turni ha dati che non riesce a leggere.</p></div>'}})}],richieste:["📥 Richieste",el=>FM.ui.richiesteRegia(el)],stat:["📊 Statistiche",el=>FM.ui.statistiche(el)],ampliamenti:["🧩 Moduli",el=>{/* il catalogo si scarica una volta per apertura dell'app; a ogni ridisegno si usa quello già letto (niente «Carico…» né salto in cima); se nel frattempo si è cambiata pagina non si disegna */
    const g=el.dataset.giro;if(catMem){FM.ui.ampliamenti(el,catMem);return}el.innerHTML='<p style="color:var(--mut)">Carico il catalogo…</p>';catalogo().then(c=>{catMem=c;if(el.dataset.giro===g)FM.ui.ampliamenti(el,c)}).catch(()=>{if(el.dataset.giro===g)FM.ui.ampliamenti(el,[])})}],collega:["🔗 Collegamenti",el=>FM.ui.collegamenti(el,window.qrcode)],biglietti:["🎄 Biglietti",el=>FM.ui.biglietti(el,window.qrcode)],festa:["🎂 Compleanni",provaFesta]}};
  const TIT={oggi:"Oggi",messaggi:"Messaggi",calendario:"Calendario",regia:"Regia"};
  const pagine=()=>{const o=Object.assign({},PAG[tab]||{});if(tab==="oggi")["noi","angolo","altro"].forEach(s=>{FM.setVista("marco");if(FM.idsSezione(s).length)o[s]=[FM.SEZIONI[s].i+" "+FM.nomeSezione(s),el=>FM.ui.sezione(el,s,()=>{})]});return o};
@@ -1043,7 +1043,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
   $f("fmTit").textContent=solo?"Turni":tab==="regia"?"Regia · "+P[sub][0].replace(/^\S+\s/,""):sub===Object.keys(P)[0]?TIT[tab]:P[sub][0].replace(/^\S+\s/,"");$f("fmRegia").querySelector(".dot").textContent=tab==="regia"?"R":"M";
   const on=$f("fmChips").querySelector(".on");if(on)on.scrollIntoView({inline:"nearest",block:"nearest"});disFam();const c=$f("fmCorpo");c.dataset.giro=String(+(c.dataset.giro||0)+1);c.onclick=null;c.onchange=null;c.oninput=null;P[sub][1](c);badge()}
  /* disegno della pagina di Family (sopra il contenuto); si riscrive solo se cambia pagina, così l'animazione non riparte a ogni aggiornamento */
- const DIS={oggi:{oggi:"oggi",noi:"noi",angolo:"angolo"},messaggi:{messaggi:"messaggi"},calendario:{calendario:"calendario"},regia:{bacheca:"regia",messaggi:"messaggi",calendario:"calendario",turni:"turni"}};
+ const DIS={oggi:{oggi:"oggi",noi:"noi",angolo:"angolo"},messaggi:{messaggi:"messaggi"},calendario:{calendario:"calendario"},regia:{bacheca:"regia",calendario:"calendario",turni:"turni"}};
  /* calendario: la settimana di oggi e il prossimo appuntamento (disegni.js, lo stesso calcolo delle app di tutti) */
  const datiCal=()=>FM_DISEGNI.datiCalendario(FM);
  function disFam(){const d=$f("fmDis");if(!d||!window.FM_DISEGNI)return;const k=tab==="muoviti"?"":((DIS[tab]||{})[sub]||"");let o;try{o=k==="calendario"?datiCal():k==="turni"?FM_DISEGNI.datiTurni(FM):undefined}catch(x){o=undefined}

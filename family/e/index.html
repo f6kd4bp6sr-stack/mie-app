@@ -120,7 +120,7 @@ html.locked #lockScr{display:grid}
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "86387a5078"; window.FM_VER = VER;
+const VER = "33c0840f52"; window.FM_VER = VER;
 const P = {"code": "e", "linee": [{"lin": "10", "pal": ["951", "387"]}, {"lin": "60", "pal": ["2719", "3463"]}], "colore": "#ff5fa2", "ruolo": "membro", "titolo": "Family", "percorsi": {}};
 window.FM_NS = P.code; // memoria propria di questo ingresso: non tocca le altre app né Regia
 const $ = id => document.getElementById(id);
@@ -158,11 +158,11 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=86387a5078"></script>
-<script src="avvisi.js?v=86387a5078"></script>
-<script src="vicino.js?v=86387a5078"></script>
-<script src="disegni.js?v=86387a5078"></script>
-<script src="festa.js?v=86387a5078"></script>
+<script src="motore.js?v=33c0840f52"></script>
+<script src="avvisi.js?v=33c0840f52"></script>
+<script src="vicino.js?v=33c0840f52"></script>
+<script src="disegni.js?v=33c0840f52"></script>
+<script src="festa.js?v=33c0840f52"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -344,7 +344,7 @@ function avvLinea(lin) { if (!window.FM_AVVISI) return ""; const d = FM_AVVISI.d
 /* ---------- primo avvio ---------- */
 const INTERESSI = ["Sport", "Musica", "Film e serie", "Viaggi", "Cucina", "Studio", "Lavoro", "Soldi e risparmio", "Giochi", "Salute e allenamento", "Tecnologia", "Libri", "Foto"];
 const TESTO_BENVENUTO = () => ({ titolo: "Benvenuto in Family",
-  testo: "Un regalo di Natale di Marco: messaggi a tutti o solo ad alcuni, il calendario di famiglia con le cene, i tuoi mezzi GTT in tempo reale e un'app che cresce con le tue idee." });
+  testo: "Un regalo di Natale di Marco: la chat di famiglia, il calendario con le cene, i tuoi mezzi GTT in tempo reale e un'app che cresce con le tue idee." });
 const PASSI = ["benvenuto", "collega", "foto", "aspetto", "interessi", "linee", "idea"];
 const opz = (nome, valori, scelto, multi, etichette) => `<div class="opz" data-opz="${nome}" data-multi="${multi ? 1 : ""}">${valori.map(v => `<button type="button" data-v="${ESC(v)}" aria-pressed="${multi ? (scelto || []).includes(v) : scelto === v}">${ESC((etichette || {})[v] || v)}</button>`).join("")}</div>`;
 const PAGNOMI = { casa: "Oggi", messaggi: "Messaggi", trasporti: "Muoviti", calendario: "Calendario" };
@@ -356,7 +356,7 @@ function wizard(el) {
   if (passo === "benvenuto") {
     el.innerHTML = barra + `<p class="big">${TESTO_BENVENUTO().titolo} 🎁</p>
       <div class="card"><p style="color:inherit">${TESTO_BENVENUTO().testo}</p></div>
-      <div class="card"><h3>Cosa vede Regia</h3><p>Marco, dalla sua app di Regia, può leggere tutti i messaggi di Family, comprese le conversazioni tra voi e quelle solo per alcuni, e vede tutto il calendario, check-in, linee, preferenze, idee e le statistiche d'uso (aperture e sezioni visitate). Fuori dalla famiglia nessuno: su internet i dati viaggiano cifrati e restano illeggibili. Tra voi, chi vede cosa lo decide l'app: è una regola di famiglia, non un lucchetto.</p></div>
+      <div class="card"><h3>Cosa vede Regia</h3><p>Marco, dalla sua app di Regia, legge come tutti la chat di famiglia (è una sola, per tutti) e vede tutto il calendario, check-in, linee, preferenze, idee e le statistiche d'uso (aperture e sezioni visitate). Fuori dalla famiglia nessuno: su internet i dati viaggiano cifrati e restano illeggibili. Tra voi, chi vede cosa lo decide l'app: è una regola di famiglia, non un lucchetto.</p></div>
       <button class="w" data-a="ok">Ho letto e accetto, entro</button>`;
     el.onclick = e => { if (e.target.closest('[data-a="ok"]')) { FM.profilo({ consenso: Date.now() }); avanti(); } };
   } else if (passo === "collega") {
