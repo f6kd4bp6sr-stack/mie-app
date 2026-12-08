@@ -365,7 +365,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
  </div></details>
 
 </div>
-<p class="vers">Versione e3fc6eb871</p>
+<p class="vers">Versione 858b3d7359</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <div class="dis" data-dis="muoviti"></div>
@@ -438,7 +438,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=e3fc6eb871"></script>
+<script src="avvisi.js?v=858b3d7359"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -915,7 +915,7 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="e3fc6eb871";window.FM_VER=VER;
+const VER="858b3d7359";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 /* si aggiorna quando non si sta scrivendo (un campo attivo) e non c'è il popup della partenza; i campi già compilati
@@ -939,10 +939,10 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=e3fc6eb871"></script>
-<script src="vicino.js?v=e3fc6eb871"></script>
-<script src="disegni.js?v=e3fc6eb871"></script>
-<script src="festa.js?v=e3fc6eb871"></script>
+<script src="family-motore.js?v=858b3d7359"></script>
+<script src="vicino.js?v=858b3d7359"></script>
+<script src="disegni.js?v=858b3d7359"></script>
+<script src="festa.js?v=858b3d7359"></script>
 <script>if(window.mvDisegni)mvDisegni()</script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
@@ -953,7 +953,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
  FM.setBaseModuli("../family/moduli/");
  FM.osservaPieghe($f("fmCorpo"));
  /* catalogo degli ampliamenti: dalla rete, con una copia dentro la pagina se la rete non risponde */
- const CAT0=[{"id": "lista", "nome": "Lista condivisa", "icona": "🛒", "descrizione": "Spesa e cose da fare, con chi scegli", "stato": "in prova", "per": ["a"], "sezione": "noi"}, {"id": "regali", "nome": "Regali", "icona": "🎁", "descrizione": "Chi regala cosa e a che punto è", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "agenda", "nome": "Agenda di coppia", "icona": "📅", "descrizione": "Appuntamenti e accompagnamenti, con chi se ne occupa", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "note", "nome": "Note e promemoria", "icona": "📝", "descrizione": "Bigliettini veloci, anche con una scadenza", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "zaino", "nome": "Zaino pronto", "icona": "🎒", "descrizione": "Cosa portare oggi e domani, da spuntare: pattinaggio, aerea, nuoto, scuola", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "solo": ["a", "b"], "nascosto": true}, {"id": "barzellette", "nome": "Libro delle barzellette", "icona": "😂", "descrizione": "Colmi, indovinelli e freddure: una al giorno e le tue preferite", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "solo": ["a", "b"]}, {"id": "settimana", "nome": "La mia settimana", "icona": "🗓️", "descrizione": "Oggi c'è… a icone grandi, con chi accompagna", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "turni", "nome": "Calendario e turni", "icona": "🗓️", "descrizione": "Turni di lavoro, ore e giorni di riposo", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"], "solo": ["d", "e"]}, {"id": "calcio", "nome": "Calcio", "icona": "⚽", "descrizione": "Serie A: la tua squadra, partite, classifica e giocatori, aggiornati quando vuoi", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"], "solo": ["d", "e"]}];
+ const CAT0=[{"id": "lista", "nome": "Lista condivisa", "icona": "🛒", "descrizione": "Spesa e cose da fare, con chi scegli", "stato": "in prova", "per": ["a"], "sezione": "noi"}, {"id": "regali", "nome": "Regali", "icona": "🎁", "descrizione": "Chi regala cosa e a che punto è", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "agenda", "nome": "Agenda di coppia", "icona": "📅", "descrizione": "Appuntamenti e accompagnamenti, con chi se ne occupa", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "note", "nome": "Note e promemoria", "icona": "📝", "descrizione": "Bigliettini veloci, anche con una scadenza", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "zaino", "nome": "Zaino pronto", "icona": "🎒", "descrizione": "Cosa portare oggi e domani, da spuntare: pattinaggio, aerea, nuoto, scuola", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "solo": ["a", "b"], "nascosto": true}, {"id": "barzellette", "nome": "Libro delle barzellette", "breve": "Barzellette", "icona": "😂", "descrizione": "Colmi, indovinelli e freddure: una al giorno e le tue preferite", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "solo": ["a", "b"], "evidenza": true}, {"id": "settimana", "nome": "La mia settimana", "icona": "🗓️", "descrizione": "Oggi c'è… a icone grandi, con chi accompagna", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "turni", "nome": "Calendario e turni", "icona": "🗓️", "descrizione": "Turni di lavoro, ore e giorni di riposo", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"], "solo": ["d", "e"]}, {"id": "calcio", "nome": "Calcio", "icona": "⚽", "descrizione": "Serie A: la tua squadra, partite, classifica e giocatori, aggiornati quando vuoi", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"], "solo": ["d", "e"], "evidenza": true}];
  let catMem=null;
  const catalogo=()=>fetch("../family/moduli/catalogo.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(c=>Array.isArray(c)&&c.length?c:CAT0).catch(()=>CAT0);
  const oggiK=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
