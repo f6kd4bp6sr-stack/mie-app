@@ -11,7 +11,7 @@ const PI_V=[["sett","🗓️ Settimana"],["fare","✅ Da fare"],["strada","🛣�
 const PI_AREE=[["salute","🧘","Salute e movimento","taichi.html"],["vol","🤲","Volontariato","taichi.html#ikigai"],["fam","👨‍👩‍👧","Famiglia e amici",""],["imp","📚","Imparare","#cd"],["casa","🏠","Casa e cose pratiche",""],["altro","✨","Altro",""]];
 const PI_LIV=[["","—"],["1","🌱 iniziato"],["2","🌿 in cammino"],["3","🌳 fatto mio"]];
 const PI_GG=["Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato","Domenica"],PI_FAS=[["m","mattina"],["p","pomeriggio"],["s","sera"]];
-let piV=(()=>{try{const v=sessionStorage.getItem("pn-piano-v");return PI_V.some(x=>x[0]===v)?v:"sett";}catch(e){return "sett";}})(),piF="sett";
+let piV=(()=>{try{const v=sessionStorage.getItem("pn-piano-v");return PI_V.some(x=>x[0]===v)?v:"sett";}catch(e){return "sett";}})(),piF="sett",piEdit=null;
 function PI(){if(!P.piano||typeof P.piano!=="object")P.piano={};const p=P.piano;
   p.todo=Array.isArray(p.todo)?p.todo:[];p.rev=p.rev&&typeof p.rev==="object"?p.rev:{};p.tappe=Array.isArray(p.tappe)?p.tappe:[];
   p.obi=Array.isArray(p.obi)?p.obi:[];p.sett=p.sett&&typeof p.sett==="object"?p.sett:{};return p;}
@@ -38,7 +38,8 @@ function piDone(k){const[s,id]=[k.slice(0,1),k.slice(2)];
   else if(s==="t"){const x=PI().todo.find(z=>z.id===id);if(x){x.done=today();}}
   save();}
 function piRow(x,btn){const b=piBucket(x.d);
-  return `<div class="row pi-it"><div class="grow"><b>${esc(x.t)}</b><small>${x.d?`<span class="${b==="rit"?"pi-rit":""}">${b==="rit"?"⚠️ ":""}${piFd(x.d)}</span> · `:""}${x.src}</small></div>${btn!==false&&x.ok?`<button class="btn sm" data-pidone="${esc(x.k)}">✓</button>`:""}${x.go?`<button class="lnk" data-pigo="${x.go}">Apri ›</button>`:""}</div>`;}
+  if(x.mio&&piEdit===x.k.slice(2))return `<div class="row pi-it"><div class="form" style="flex:1 1 100%"><label class="wide">Che cosa<input id="piEdT" maxlength="140" value="${esc(x.t)}"></label><label>Entro il<input id="piEdD" type="date" value="${esc(x.d||"")}"></label></div><div class="btns" style="flex:1 1 100%"><button class="btn sm pri" data-pi="edsave" data-pid="${esc(x.k.slice(2))}">Salva</button><button class="btn sm" data-pi="edno">Annulla</button></div></div>`;
+  return `<div class="row pi-it"><div class="grow"><b>${esc(x.t)}</b><small>${x.d?`<span class="${b==="rit"?"pi-rit":""}">${b==="rit"?"⚠️ ":""}${piFd(x.d)}</span> · `:""}${x.src}</small></div>${btn!==false&&x.ok?`<button class="btn sm" data-pidone="${esc(x.k)}">✓</button>`:""}${x.go?`<button class="lnk" data-pigo="${x.go}">Apri ›</button>`:""}${x.mio?`<button class="btn sm" data-piedit="${esc(x.k.slice(2))}" aria-label="Modifica">✏️</button><button class="btn sm" data-pitodel="${esc(x.k.slice(2))}" aria-label="Togli">🗑️</button>`:""}</div>`;}
 function piFare(){const I=piItems(),F=[["oggi","Fino a oggi"],["sett","Questa settimana"],["mese","Prossimi 30 giorni"],["tutto","Tutto"]];
   const lim={oggi:["rit","oggi"],sett:["rit","oggi","sett"],mese:["rit","oggi","sett","mese"],tutto:["rit","oggi","sett","mese","poi","nd"]}[piF];
   const V=I.filter(x=>lim.includes(piBucket(x.d))),pr=piPrio();
@@ -109,7 +110,7 @@ function piSoldi(){let K=null;try{K=cassaCalc();}catch(e){}
   const reg=R.filter(r=>!r.L.some(x=>x.k&&x.k.startsWith("inc:"))),me=reg.length?reg.reduce((a,r)=>a+r.e,0)/reg.length:0,mu=reg.length?reg.reduce((a,r)=>a+r.u,0)/reg.length:0;
   let o=`<div class="card k-piano"><h3>💶 Soldi dal congedo in poi <button class="lnk" data-pigocassa="1" style="margin-left:auto">Cassa ›</button></h3>
     <p class="lbl" style="margin-top:0">Presi dalla Cassa della Pensione (stesse cifre, solo riassunte). Nessun consiglio: sono le entrate e le uscite che hai inserito o che arrivano dalla scheda.</p>
-    <div class="kpi"><div><b>${c(me)}</b><span>entrate di un mese normale</span></div><div><b>${c(mu)}</b><span>uscite di un mese normale</span></div><div><b>${c(me-mu)}</b><span>differenza al mese</span></div><div><b>${c(K.min)}</b><span>punto più basso (${ymLab(K.minM)})</span></div></div>
+    <div class="kpi"><div><b>${c(me)}</b><span>entrate di un mese normale</span></div><div><b>${c(mu)}</b><span>uscite di un mese normale</span></div><div><b>${c(me-mu)}</b><span>differenza al mese</span></div><div><b>${c(K.min)}</b><span>punto più basso (${K.minD?fmt(K.minD,{day:"numeric",month:"short",year:"numeric"}):ymLab(K.minM)})</span></div></div>
     <div class="tw"><table class="pi-tab"><thead><tr><th>Mese</th><th>Entrate</th><th>Uscite</th><th>Saldo a fine mese</th><th>Voci grandi</th></tr></thead><tbody>
     ${R.map(r=>{const big=r.L.filter(x=>Math.abs(x.imp)>=2000).map(x=>esc(x.t)).join(" · ");return `<tr${r.fin<0?' class="neg"':""}><td>${ymLab(r.ym,1)}</td><td>${c(r.e)}</td><td>${c(-r.u)}</td><td>${c(r.fin)}</td><td class="lbl">${big}</td></tr>`;}).join("")}</tbody></table></div></div>`;
   return o;}
@@ -150,6 +151,8 @@ function bindPiano(){const qa=s=>document.querySelectorAll(s),R=()=>render(),gv=
   qa("[data-piv]").forEach(b=>b.onclick=()=>{piV=b.dataset.piv;try{sessionStorage.setItem("pn-piano-v",piV);}catch(e){}R();scrollTo({top:0});});
   qa("[data-pif]").forEach(b=>b.onclick=()=>{piF=b.dataset.pif;R();});
   qa("[data-pidone]").forEach(b=>b.onclick=()=>{piDone(b.dataset.pidone);toast("Fatto ✓");R();});
+  qa("[data-piedit]").forEach(b=>b.onclick=()=>{piEdit=b.dataset.piedit;R();});
+  qa("[data-pitodel]").forEach(b=>b.onclick=()=>{if(!confirm("Togliere questa cosa da fare?"))return;const p=PI();p.todo=p.todo.filter(x=>x.id!==b.dataset.pitodel);if(piEdit===b.dataset.pitodel)piEdit=null;save();R();toast("Tolta");});
   qa("[data-piundo]").forEach(b=>b.onclick=()=>{const x=PI().todo.find(z=>z.id===b.dataset.piundo);if(x){x.done=false;save();R();}});
   qa("[data-pigo]").forEach(b=>b.onclick=()=>go(b.dataset.pigo));
   qa("[data-pigocassa]").forEach(b=>b.onclick=()=>{try{pensV="cassa";}catch(e){}go("pens");});
@@ -159,7 +162,12 @@ function bindPiano(){const qa=s=>document.querySelectorAll(s),R=()=>render(),gv=
   qa("[data-pis]").forEach(i=>i.onchange=()=>{const[g,k]=i.dataset.pis.split("-"),S=PI().sett;S[g]=S[g]||{};S[g][k]=i.value.trim();save();toast("Salvato");});
   qa("[data-pium]").forEach(b=>b.onclick=()=>{const w=piRevW(),r=PI().rev[w]||(PI().rev[w]={});r.um=+b.dataset.pium;piRevKeep();save();R();});
   qa("[data-pi]").forEach(b=>b.onclick=()=>{const a=b.dataset.pi,p=PI();
-    if(a==="add"){const t=gv("piNew");if(!t){toast("Scrivi che cosa");return;}p.todo.push({id:uid(),t,d:gv("piNewD"),done:false});save();R();}
+    if(a==="add"){const t=gv("piNew");if(!t){toast("Scrivi che cosa");return;}const d=gv("piNewD");p.todo.push({id:uid(),t,d,done:false});
+      /* 8/12/2026: l'impegno aggiunto deve restare visibile: se la data è fuori dal filtro attivo, si passa al filtro che la mostra */
+      const bk=piBucket(d),need=["rit","oggi"].includes(bk)?"oggi":bk==="sett"?"sett":bk==="mese"?"mese":"tutto",ord=["oggi","sett","mese","tutto"];
+      if(ord.indexOf(piF)<ord.indexOf(need)){piF=need;save();R();toast("Aggiunta: la vedi in «"+({oggi:"Fino a oggi",sett:"Questa settimana",mese:"Prossimi 30 giorni",tutto:"Tutto"})[need]+"»");}else{save();R();toast("Aggiunta");}}
+    else if(a==="edsave"){const x=p.todo.find(z=>z.id===b.dataset.pid),t=gv("piEdT");if(!x)return;if(!t){toast("Scrivi che cosa");return;}x.t=t;x.d=gv("piEdD");piEdit=null;save();R();toast("Salvato");}
+    else if(a==="edno"){piEdit=null;R();}
     else if(a==="tappa"){const t=gv("piTt"),d=gv("piTd");if(!t||!d){toast("Serve un nome e una data");return;}p.tappe.push({id:uid(),t,d});save();R();}
     else if(a==="obi"){const t=gv("piOt");if(!t){toast("Scrivi l'obiettivo");return;}p.obi.push({id:uid(),area:$("piOa").value,t,come:gv("piOc"),mesi:{}});save();R();}
     else if(a==="rev"){piRevKeep();const r=p.rev[piRevW()];r.at=new Date().toISOString();save();toast("✓ Revisione fatta: buona settimana");R();}});

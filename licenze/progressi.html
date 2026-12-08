@@ -39,7 +39,7 @@ button,.btn{font:inherit;border:0;border-radius:10px;padding:10px 14px;backgroun
 .kpi{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .kpi div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
 .kpi b{display:block;font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
-.kpi span{font-size:12px;color:var(--muted)}
+.kpi span{font-size:13px;color:var(--muted)}
 .ev{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media (max-width:700px){ .ev{grid-template-columns:1fr} }
 .evc{border-radius:16px;padding:14px 16px;border:2px solid}
@@ -50,7 +50,7 @@ button,.btn{font:inherit;border:0;border-radius:10px;padding:10px 14px;backgroun
 .subj{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
 .sj{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;border-top:5px solid var(--c)}
 .sj h3{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.badge{font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.badge{font-size:13px;font-weight:800;border-radius:999px;padding:3px 10px;white-space:nowrap}
 .badge.good{background:var(--good-bg);color:var(--good)} .badge.mid{background:var(--mid-bg);color:var(--mid)} .badge.bad{background:var(--bad-bg);color:var(--bad)} .badge.none{background:var(--none-bg);color:var(--none)}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
 .row:last-child{border-bottom:0}
@@ -58,14 +58,14 @@ button,.btn{font:inherit;border:0;border-radius:10px;padding:10px 14px;backgroun
 .row .v{font-weight:700;font-variant-numeric:tabular-nums;text-align:right;font-size:14px}
 .tabs-grid{display:grid;grid-template-columns:repeat(9,1fr);gap:5px;margin:8px 0 4px}
 .tabs-grid div{border-radius:9px;text-align:center;padding:6px 0;font-weight:800;font-size:13px;line-height:1.15}
-.tabs-grid div small{display:block;font-size:11px;font-weight:700;opacity:.85}
+.tabs-grid div small{display:block;font-size:13px;font-weight:700;opacity:.85}
 .t-good{background:var(--good-bg);color:var(--good)} .t-mid{background:var(--mid-bg);color:var(--mid)} .t-bad{background:var(--bad-bg);color:var(--bad)} .t-none{background:var(--none-bg);color:var(--none)}
 .dys{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;margin:10px 0 6px}
 .dy{background:var(--seg);border-radius:10px;padding:5px 2px;text-align:center;min-width:0;border-bottom:4px solid transparent}
-.dy small{display:block;font-size:10px;color:var(--muted);white-space:nowrap}
+.dy small{display:block;font-size:13px;color:var(--muted);white-space:nowrap}
 .dy span{display:block;font-size:20px;line-height:1.3}
-.dy i{display:block;font-style:normal;font-size:7px;letter-spacing:-1px;color:var(--muted);min-height:9px}
-.dy em{display:block;font-style:normal;font-size:11px;min-height:14px}
+.dy i{display:block;font-style:normal;font-size:13px;letter-spacing:-1px;color:var(--muted);min-height:9px}
+.dy em{display:block;font-style:normal;font-size:13px;min-height:14px}
 .dy.up{border-color:var(--good)} .dy.mid{border-color:var(--mid)} .dy.tired{border-color:var(--c1)} .dy.down{border-color:var(--bad);background:var(--bad-bg)}
 @media (max-width:620px){ .dys{grid-template-columns:repeat(7,1fr)} }
 .mbar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--seg);margin:8px 0 6px}
@@ -99,7 +99,7 @@ details.more>summary{cursor:pointer;font-weight:700;color:var(--accent);margin:1
 .empty{text-align:center;padding:30px 16px;border:2px dashed var(--line);border-radius:16px;color:var(--muted)}
 .empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
 .note{background:var(--seg);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--muted)}
-.trend{font-size:12px;font-weight:800;margin-left:6px}
+.trend{font-size:13px;font-weight:800;margin-left:6px}
 .trend.up{color:var(--good)} .trend.down{color:var(--bad)}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:50}
 .toast.show{opacity:1}
@@ -228,7 +228,7 @@ body[data-app=lic]{--app:var(--app-lic)}body[data-app=prog]{--app:var(--app-prog
 
 /* 21/11/2026: riga delle sezioni di Pianificazione anche nelle altre pagine */
 .secsw{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:8px auto 0;max-width:calc(100% - 32px)}
-.secsw a{display:flex;align-items:center;gap:5px;padding:7px 10px;border-radius:12px;font-weight:700;font-size:14px;text-decoration:none;color:var(--ink,#1d2433);background:var(--card,var(--surface,#fff));box-shadow:0 1px 3px rgba(0,0,0,.1);white-space:nowrap}
+.secsw a{display:flex;align-items:center;gap:5px;padding:7px 10px;border-radius:12px;font-weight:700;font-size:14px;text-decoration:none;color:var(--ink,#1d2433);background:var(--card,var(--surface,var(--sf,#fff)));box-shadow:0 1px 3px rgba(0,0,0,.1);white-space:nowrap}
 
 /* 21/11/2026, revisione: tema scuro leggibile (link chiari, testo scuro sui colori accesi) */
 @media (prefers-color-scheme:dark){
@@ -1360,7 +1360,7 @@ window.__analyze=analyze; window.__normalize=normalize;
 
 })();
 </script>
-<script>window.APP_VERSION="4809396eca";window.APP_BUILD="2026-11-30T07:26+02:00";</script>
+<script>window.APP_VERSION="5eefb23a9d";window.APP_BUILD="2026-12-08T15:35+02:00";</script>
 <script>
 /* 🔠 Testo più grande (10/11/2026): tre misure, valide in tutte le pagine; scelta in ⚙️ Impostazioni, salvata in «pn-aa» */
 (function(){var Z=[1,1.1,1.2];function ap(){var v=0;try{v=+localStorage.getItem("pn-aa")||0;}catch(e){}document.documentElement.style.zoom=Z[v]||1;return v;}
@@ -1391,12 +1391,13 @@ window.__analyze=analyze; window.__normalize=normalize;
   function bar(){
     if(document.querySelector(".updbar"))return;
     var css=document.createElement("style");
-    css.textContent=".updbar{max-width:1180px;margin:22px auto 10px;padding:0 16px;font-size:13px;color:#7a8290;text-align:center}"+
+    css.textContent=".updbar{max-width:1180px;margin:22px auto 10px;padding:0 16px;font-size:13px;color:#5d6572;text-align:center}"+
       ".updbar .u-line{font:inherit;border:0;background:none;color:inherit;cursor:pointer;padding:8px 14px;border-radius:999px;max-width:100%}"+
       ".updbar .u-line:hover,.updbar.open .u-line{background:rgba(127,127,127,.13)}"+
       ".updbar .u-more{display:none;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:center;margin-top:6px}.updbar.open .u-more{display:flex}"+
       ".updbar b{font-variant-numeric:tabular-nums}.updbar .u-more button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:6px 12px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer}"+
-      ".updbar[data-st=ok] .u-st{color:#2e8b57}.updbar[data-st=new] .u-st,.updbar[data-st=wait] .u-st{color:#c2410c;font-weight:700}";
+      ".updbar[data-st=ok] .u-st{color:#1f7a4a}.updbar[data-st=new] .u-st,.updbar[data-st=wait] .u-st{color:#c2410c;font-weight:700}"+
+      ".u-bad{color:#c2410c}@media (prefers-color-scheme:dark){.updbar{color:#9aa3af}.updbar[data-st=ok] .u-st{color:#5fd596}.u-bad,.updbar[data-st=new] .u-st,.updbar[data-st=wait] .u-st{color:#ff9a6b}}";
     document.head.appendChild(css);
     var d=document.createElement("div");d.className="updbar";
     d.innerHTML="<button type=\"button\" class=\"u-line\" aria-expanded=\"false\"></button><div class=\"u-more\"><span class=\"u-sv\" style=\"flex-basis:100%\"></span><button type=\"button\" class=\"u-bk\">💾 Salva copia su File / iCloud</button><button type=\"button\" class=\"u-cb\">☁️ Copia automatica</button><span>Versione <b>"+V+"</b>"+(BUILT?" del "+fmtBuilt():"")+"</span><span class=\"u-st\"></span><button type=\"button\" class=\"u-up\">Cerca aggiornamenti</button></div>";
@@ -1416,7 +1417,7 @@ window.__analyze=analyze; window.__normalize=normalize;
     try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf("tc_")===0){tc[k]=localStorage.getItem(k);n++;}}}catch(e){}
     var pack=lsJ("prog-mm-v1"), link=lsJ("prog-link-v1");
     var pg=pack||link?{pack:pack,hist:lsJ("prog-mm-hist-v1")||[],link:link}:null;
-    var pn=lsJ("pn-v1");
+    var pn=lsJ("pn-v1");if(pn&&pn.conti)delete pn.conti;
     if(!S&&!n&&!pg&&!pn)return null;
     var o={}; if(S)for(var x in S)o[x]=S[x]; o.taichi=tc; o.progressi=pg; if(pn)o.pianifica=pn; o.app="le-mie-app"; return o;
   }
@@ -1450,12 +1451,12 @@ window.__analyze=analyze; window.__normalize=normalize;
   /* la riga sola in fondo: ✓ se i dati hanno una copia recente (automatica o su File/iCloud negli ultimi 7 giorni) */
   function lineTxt(){var c=lsJ(CB),bk=lastBk(),old=!bk||(Date.now()-new Date(bk).getTime())>7*864e5,cloud=c&&c.gist&&!c.err&&c.last;
     var warn=c&&c.gist&&c.err?"⚠️ Copia automatica: "+c.err:(!cloud&&old?"⚠️ Fai una copia su File / iCloud (o attiva ☁️ la copia automatica)":"");
-    var up=st.state==="new"||st.state==="wait"?" · <b style=\"color:#c2410c\">"+TXT[st.state]+"</b>":"";
-    return (warn?"<b style=\"color:#c2410c\">"+esc(warn)+"</b>":"✓ Dati salvati"+(cloud?" · ☁️ copia "+when(c.last):" · copia "+when(bk)))+up+" · versione "+esc(V.slice(0,6))+" ›";}
+    var up=st.state==="new"||st.state==="wait"?" · <b class=\"u-bad\">"+TXT[st.state]+"</b>":"";
+    return (warn?"<b class=\"u-bad\">"+esc(warn)+"</b>":"✓ Dati salvati"+(cloud?" · ☁️ copia "+when(c.last):" · copia "+when(bk)))+up+" · versione "+esc(V.slice(0,6))+" ›";}
   function svTxt(){var sn=null,bk=lastBk();try{sn=localStorage.getItem("pn-lastSnap");}catch(e){}
     var old=!bk||(Date.now()-new Date(bk).getTime())>7*864e5;
-    var c=lsJ(CB),cb=c&&c.gist?(c.err?"<span style=\"color:#c2410c;font-weight:700\">⚠️ "+esc(c.err)+"</span>":when(c.last)):"<span style=\"color:#c2410c\">non attiva</span>";
-    return "💾 Salvataggio automatico attivo · copia del giorno: "+when(sn)+" · copia su File/iCloud: <span"+(old&&!(c&&c.last&&!c.err)?" style=\"color:#c2410c;font-weight:700\"":"")+">"+when(bk)+"</span> · ☁️ copia automatica: "+cb;}
+    var c=lsJ(CB),cb=c&&c.gist?(c.err?"<span class=\"u-bad\" style=\"font-weight:700\">⚠️ "+esc(c.err)+"</span>":when(c.last)):"<span class=\"u-bad\">non attiva</span>";
+    return "💾 Salvataggio automatico attivo · copia del giorno: "+when(sn)+" · copia su File/iCloud: <span"+(old&&!(c&&c.last&&!c.err)?" class=\"u-bad\" style=\"font-weight:700\"":"")+">"+when(bk)+"</span> · ☁️ copia automatica: "+cb;}
   function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[ch];});}
 
 
@@ -1474,7 +1475,7 @@ window.__analyze=analyze; window.__normalize=normalize;
 
   /* ---------- ☁️ copia automatica cifrata su GitHub (gist privato, con la chiave GitHub già usata per i Progressi) ----------
      Una volta al giorno (e dopo le modifiche, al massimo ogni 3 ore) tutta Pianificazione — Licenze, Tai Chi, Progressi,
-     Calendario, Scadenze, Pratiche con i loro file, Benessere (e i Conti, conservati anche se nascosti) — viene cifrata qui sull'iPad con la «parola della copia»
+     Calendario, Scadenze, Pratiche con i loro file, Benessere — viene cifrata qui sull'iPad con la «parola della copia»
      e salvata su GitHub. Senza la parola nessuno la può leggere. Su un iPad nuovo: ☁️ Copia automatica → Ripristina. */
   var CB="pn-copia-cloud", API="https://api.github.com", DESC="Pianificazione · copia cifrata (non modificare)", PART=900000;
   function cbCfg(){return lsJ(CB);} function cbSet(c){try{if(c)localStorage.setItem(CB,JSON.stringify(c));else localStorage.removeItem(CB);}catch(e){}}
@@ -1540,7 +1541,8 @@ window.__analyze=analyze; window.__normalize=normalize;
     var tc=o.taichi;delete o.taichi;if(tc&&typeof tc==="object"){for(var k in tc)if(k.indexOf("tc_")===0)try{localStorage.setItem(k,tc[k]);}catch(e){} await put("taichi",JSON.stringify({savedAt:new Date().toISOString(),keys:tc}));}
     var pg=o.progressi;delete o.progressi;if(pg){if(pg.link&&pg.link.gist){try{localStorage.setItem("prog-link-v1",JSON.stringify(pg.link));}catch(e){} await put("progressi-link",JSON.stringify(pg.link));}
       if(pg.pack){try{localStorage.setItem("prog-mm-v1",JSON.stringify(pg.pack));localStorage.setItem("prog-mm-hist-v1",JSON.stringify(pg.hist||[]));}catch(e){} await put("progressi",JSON.stringify({pack:pg.pack,hist:pg.hist||[]}));}}
-    var pn=o.pianifica;delete o.pianifica;if(pn){try{localStorage.setItem("pn-v1",JSON.stringify(pn));}catch(e){} await put("pianifica",JSON.stringify(pn));}
+    var pn=o.pianifica;delete o.pianifica;if(pn&&typeof pn==="object")delete pn.conti;  /* 3/12/2026: i Conti sono cancellati: una copia vecchia non li riporta */
+    if(pn){try{localStorage.setItem("pn-v1",JSON.stringify(pn));}catch(e){} await put("pianifica",JSON.stringify(pn));}
     var pf=o.pratFiles;delete o.pratFiles;if(pf)await pfRestore(pf);
     var dia=o.diario;delete o.diario;if(dia&&typeof dia==="object"){try{localStorage.setItem("pn-diario-v1",JSON.stringify(dia));}catch(e){} await put("diario",JSON.stringify(dia));}
     delete o.app; if(o.bal){o.savedAt=new Date().toISOString();var t=JSON.stringify(o);try{localStorage.setItem("licenze-marco-v1",t);}catch(e){} await put("stato",t);}

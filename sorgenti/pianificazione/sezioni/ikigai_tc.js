@@ -14,7 +14,7 @@ function kv(mode,key,val){return new Promise((res,rej)=>{try{const r=indexedDB.o
   r.onsuccess=()=>{try{const tx=r.result.transaction("kv",mode),st=tx.objectStore("kv");const q=mode==="readonly"?st.get(key):st.put(val,key);q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error);}catch(e){rej(e);}};r.onerror=()=>rej(r.error);}catch(e){rej(e);}});}
 let M={};const load=()=>{const m=(lsJ(KEY)||{}).met;M=m&&typeof m==="object"?m:{};M.occ=M.occ&&typeof M.occ==="object"?M.occ:{};};load();
 let saveT=null;
-function save(){const P=lsJ(KEY)||{ver:1};const m=P.met&&typeof P.met==="object"?P.met:{};if(M.iki)m.iki=M.iki;if(M.occ)m.occ=M.occ;P.met=m;P.savedAt=new Date().toISOString();const t=JSON.stringify(P);
+function save(){const P=lsJ(KEY)||{ver:1};delete P.conti;const m=P.met&&typeof P.met==="object"?P.met:{};if(M.iki)m.iki=M.iki;if(M.occ)m.occ=M.occ;P.met=m;P.savedAt=new Date().toISOString();const t=JSON.stringify(P);
   try{localStorage.setItem(KEY,t);}catch(e){toast("⚠️ Memoria piena: non salvato");return;}clearTimeout(saveT);saveT=setTimeout(()=>kv("readwrite","pianifica",t).catch(()=>{}),300);}
 const FKEY="pn-metfold";let FOLD=(()=>{try{return JSON.parse(localStorage.getItem(FKEY)||"{}")||{};}catch(e){return {};}})();
 function foldSave(){try{localStorage.setItem(FKEY,JSON.stringify(FOLD));}catch(e){}}

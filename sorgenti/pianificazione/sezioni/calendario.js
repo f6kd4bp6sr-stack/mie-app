@@ -1,6 +1,6 @@
 /* ---------- 📆 CALENDARIO: il punto da cui si parte ----------
    Vista Giorno · Settimana · Mese · Anno · Scadenze. Mostra insieme Licenze e presenze, Scadenze, Pratiche,
-   Famiglia, eventi del Calendario dell'iPad, Benessere e Tai Chi, «Il mio mondo» (e i pagamenti, se Conti è visibile).
+   Famiglia, eventi del Calendario dell'iPad, Benessere e Tai Chi, «Il mio mondo».
    Ogni modifica fatta su un giorno scrive nella sezione di origine (Licenze, Scadenze, Famiglia, Benessere, Tai Chi),
    così tutta l'app resta allineata. Il collegamento con il Calendario dell'iPad si imposta in ⚙️ Impostazioni. */
 const CV=[["giorno","Giorno"],["sett","Settimana"],["mese","Mese"],["anno","Anno"],["scad","Scadenze"]];
@@ -41,8 +41,8 @@ function dayData(s,V){
   const S=licS(),L=S?licDay(S,s):{k:kind(s),c:null,t:""},it=[];
   if(S&&S.ev&&S.ev[s])it.push({ic:"📅",t:S.ev[s],c:"lic",k:"licev"});
   if(S&&s===S.end)it.push({ic:"🎉",t:"Congedo",c:"lic",k:"congedo"});
-  if(HOL[s])it.push({ic:"🇮🇹",t:HOL[s],c:"hol",k:"hol"});
-  scadOn(s).forEach(o=>it.push({ic:(CAT[o.x.cat]||CAT.altro)[0],t:o.x.t,c:o.proj?"scad proj":scadState(o.x)==="warn"?"scad warn":"scad",k:"scad",id:o.x.id,proj:o.proj,sub:RIC[o.x.ric]&&o.x.ric!=="no"?RIC[o.x.ric]:""}));
+  if(HOL[s]&&!(S&&L.k==="FEST"&&L.t===HOL[s]))it.push({ic:"🇮🇹",t:HOL[s],c:"hol",k:"hol"});  /* 8/12/2026: se la riga del lavoro dice già il festivo (dalle Licenze), non si ripete */
+  scadOn(s).forEach(o=>it.push({ic:(CAT_ALL[o.x.cat]||CAT.altro)[0],t:o.x.t,c:o.proj?"scad proj":scadState(o.x)==="warn"?"scad warn":"scad",k:"scad",id:o.x.id,proj:o.proj,sub:RIC[o.x.ric]&&o.x.ric!=="no"?RIC[o.x.ric]:""}));
   famOn(s).forEach(a=>it.push({ic:"👨‍👧",t:(a.chi?a.chi+": ":"")+a.t,o:a.o||"",f:a.f||"",c:"fam",k:a.tipo==="att"?"att":"fev",id:a.id,sub:[a.tipo==="att"?(+a.ogni===2?"ogni 2 settimane":"ogni settimana"):"",a.acc?"🚗 "+a.acc:""].filter(Boolean).join(" · ")}));
   if(typeof pensOn==="function")pensOn(s).forEach(a=>it.push({ic:"🎖️",t:a.t,c:"pens",k:"pens",id:a.id}));
   if(typeof cassaOn==="function")cassaOn(s).forEach(x=>it.push(x));
@@ -219,7 +219,7 @@ function bindFixed(){
 }
 
 /* ---- 📆 richiamo: promemoria nuovi da mandare al Calendario dell'iPad (gli avvisi ad app chiusa arrivano solo da lì) ---- */
-function icsNews(){try{const opt=P.ics.opt||{abs:true,app:true,scad:true,pens:true,prat:true,pay:true,fam:true};return icsItems(opt).filter(i=>P.ics.sent[i.uid]!==i.sig).length;}catch(e){return 0;}}
+function icsNews(){try{const opt=P.ics.opt||{abs:true,app:true,scad:true,pens:true,prat:true,fam:true};return icsItems(opt).filter(i=>P.ics.sent[i.uid]!==i.sig).length;}catch(e){return 0;}}
 function icsNag(){const n=icsNews();if(!n)return "";let snooze=0;try{snooze=+localStorage.getItem("pn-icsnag")||0;}catch(e){}if(Date.now()<snooze)return "";
   const first=!Object.keys(P.ics.sent||{}).length;
   return `<div class="card k-cal icsnag"><h3>📆 Promemoria nel Calendario dell’iPad</h3><div class="row" style="border:0;padding:0"><span style="font-size:24px">📆</span><div class="grow"><b>${first?"Manda i promemoria al Calendario dell’iPad":n+(n===1?" promemoria nuovo o cambiato":" promemoria nuovi o cambiati")+" da mandare al Calendario dell’iPad"}</b><small>Così gli avvisi arrivano anche ad app chiusa (scadenze, pensione, pratiche, licenze, famiglia).</small></div>

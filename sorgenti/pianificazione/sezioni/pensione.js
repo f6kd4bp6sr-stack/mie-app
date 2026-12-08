@@ -23,7 +23,13 @@ function pensOpen(){return PENS().adem.filter(a=>!a.fatto&&a.d).concat(PENS().le
 function pensOn(s){return P.pens?pensOpen().filter(a=>a.d===s):[];}
 const pensLate=()=>P.pens?pensOpen().filter(a=>a.d<today()).length:0;
 /* ultimo giorno di presenza in ufficio secondo le Licenze */
-function lastPresence(){const S=licS();if(!S)return null;for(let s=add(S.end,-1);s>=(S.start||today());s=add(s,-1)){const d=licDay(S,s);if(d.k==="LAV"&&d.c==="P")return s;}return null;}
+/* 8/12/2026: l'ultimo giorno di servizio è sempre «in servizio» (in Licenze non può avere assenze). Se subito prima c'è un blocco di assenze
+   (licenza in coda) l'ultimo giorno in ufficio è l'ultima presenza prima di quel blocco; altrimenti è l'ultimo giorno di servizio stesso. */
+function lastPresence(){const S=licS();if(!S)return null;let p=null,coda=false;
+  for(let s=add(S.end,-1);s>=(S.start||today());s=add(s,-1)){const d=licDay(S,s);if(d.k!=="LAV")continue;if(d.c==="P"){p=s;break;}coda=true;}
+  if(coda)return p;return licDay(S,S.end).k==="LAV"?S.end:p;}
+/* «licenza in coda»: solo se tra l'ultimo giorno in ufficio e l'ultimo giorno di servizio ci sono davvero giorni lavorativi di assenza */
+function licInCoda(lp){const S=licS();if(!S||!lp)return false;for(let s=add(lp,1);s<S.end;s=add(s,1)){const d=licDay(S,s);if(d.k==="LAV"&&d.c!=="P")return true;}return false;}
 
 function vPens(){
   const p=PENS(),t=today(),D=p.dati,cess=D.cess||(licS()||{}).end;
@@ -84,7 +90,7 @@ function pensCifre(){
    incassi della scheda nel loro mese (senza doppioni con il Cedolino). Movimenti miei in P.pens.mov (una volta o ricorrenti, anche nel Calendario).
    P.pens.cassa: ini {d,imp} punto di partenza, saldi {ym: saldo reale a fine mese}, spunte {chiave: {ok, imp}}, sposta {chiave: ym}, rit, pens. */
 /* le date vengono dai dati sull'iPad (scheda e impostazioni), mai dal codice pubblico */
-const decYM=()=>((((typeof PENS==="function"?PENS().dati:null)||{}).decor)||"").slice(0,7)||ymAdd(today().slice(0,7),1);
+const decYM=()=>((((typeof PENS==="function"?PENS().dati:null)||{}).decor)||"").slice(0,7)||(()=>{const c=typeof cessAt==="function"?cessAt():"";return c?add(c,1).slice(0,7):"";})()||ymAdd(today().slice(0,7),1);  /* senza decorrenza: il mese del giorno dopo la cessazione (8/12/2026) */
 const csFineYM=()=>ymAdd(decYM(),24),Y1=()=>+decYM().slice(0,4)+1;
 const cessAt=()=>{try{const D=(PENS().dati||{});return D.cess||((typeof licS==="function"&&licS())||{}).end||"";}catch(e){return "";}};
 const CS_FREQ={una:["una volta",0],m:["ogni mese",1],"2m":["ogni 2 mesi",2],"3m":["ogni 3 mesi",3],"6m":["ogni 6 mesi",6],a:["ogni anno",12]};
@@ -128,7 +134,8 @@ function cassaCalc(){const p=PENS(),C=p.cassa,D=p.dati,t=today(),T=t.slice(0,7),
   const PQ=pen?cassaPerq():null,penY=y=>{let v=pen;for(let a=+dec.slice(0,4)+1;a<=y;a++)v+=PQ?PQ.nettoUp*Math.pow(1+PQ.inf/100,a-+dec.slice(0,4)-1):0;return Math.round(v);};
   for(let ym=dec,i=0;ym<=csFineYM()&&pen;ym=ymAdd(ym,1),i++){if(i<rit)continue;const py=penY(+ym.slice(0,4)),up=py>pen&&ym.slice(5)==="01";
     put("pen:"+ym,dayIn(ym,1),"e",i===rit&&rit?"Pensione + "+rit+" "+(rit===1?"mese":"mesi")+" arretrati":"Pensione"+(up?" (adeguata all’inflazione)":""),i===rit?pen*(rit+1):py,{src:"Ricalcolo"+(py>pen?" + perequazione":"")});
-    if(ym.slice(5)==="12"){const mesi=Math.min(12,12-(+dec.slice(0,4)===+ym.slice(0,4)?+dec.slice(5)-1:0));put("pen13:"+ym,dayIn(ym,1),"e","Tredicesima della pensione"+(mesi<12?" ("+mesi+"/12)":""),Math.round(py*mesi/12),{src:"Ricalcolo"});}}
+    if(ym.slice(5)==="12"&&ownIn(ym,"13").length)dupSkip.push({ym,t:"Tredicesima della pensione",why:"c’è già la tua entrata «"+ownIn(ym,"13")[0].t+"»"});
+    else if(ym.slice(5)==="12"){const mesi=Math.min(12,12-(+dec.slice(0,4)===+ym.slice(0,4)?+dec.slice(5)-1:0));put("pen13:"+ym,dayIn(ym,1),"e","Tredicesima della pensione"+(mesi<12?" ("+mesi+"/12)":""),Math.round(py*mesi/12),{src:"Ricalcolo"});}}
   /* tasse da mettere in conto: dichiarazione dei redditi e addizionali trattenute sulla pensione (stime tue) */
   const TX=C.tax||{};if(has(TX.dich)&&+TX.dich)put("tax:dich",(TX.dichM||(Y1()+"-08"))+"-20",+TX.dich>0?"e":"u",+TX.dich>0?"Rimborso dalla dichiarazione dei redditi":"Saldo da pagare della dichiarazione dei redditi",Math.abs(+TX.dich),{src:"Tasse (stima)"});
   if(has(TX.add)&&+TX.add)for(let ym=TX.addDa||(Y1()+"-01");ym<=(TX.addA||(Y1()+"-11"))&&ym<=csFineYM();ym=ymAdd(ym,1))put("tax:add:"+ym,ym+"-01","u","Addizionali trattenute sulla pensione",+TX.add,{src:"Tasse (stima)"});
@@ -154,7 +161,14 @@ function cassaCalc(){const p=PENS(),C=p.cassa,D=p.dati,t=today(),T=t.slice(0,7),
     const e=L.filter(i=>i.tipo==="e").reduce((a,i)=>a+i.imp,0),u=L.filter(i=>i.tipo==="u").reduce((a,i)=>a+i.imp,0),fin=balAt(eom(ym)),real=has(SA[ym])?+SA[ym]:null;
     rows.push({ym,E,L,open,e,u,fin,prev:fin,real,veri:E.filter(x=>x.ev==="c"&&x.cp!=="ini").length});if(ym>=T&&fin<min){min=fin;minM=ym;}}
   const oggi=balAt(t);
-  return{ini,start,T,t,rows,items,min,minM,oggi,balAt,fine:rows.length?rows[rows.length-1]:null,dupSkip};}
+  /* 8/12/2026: punto più basso sul saldo di fine giornata, da oggi in poi (non solo a fine mese); il saldo di oggi conta dal giorno in cui si è formato.
+     negFrom/negTo: primo periodo sotto zero (negTo vuoto = fino alla fine) */
+  let minD="",negFrom="",negTo="",negOpen=false;
+  {const pts=[];if(oggi!=null){let d0=t;for(const x of EV){if(x.d>t)break;d0=x.d;}pts.push({d:d0,v:oggi});}
+   for(let i=0;i<EV.length;i++){const x=EV[i];if(x.d<=t||x.d>eom(csFineYM()))continue;if(EV[i+1]&&EV[i+1].d===x.d)continue;pts.push({d:x.d,v:x.bal});}
+   let m2=Infinity;pts.forEach(q=>{if(q.v<m2){m2=q.v;minD=q.d;}});if(m2<Infinity){min=m2;minM=minD.slice(0,7);}
+   for(const q of pts){if(!negOpen&&q.v<0){negOpen=true;negFrom=q.d;}else if(negOpen&&q.v>=0){negTo=q.d;break;}}if(!negOpen)negFrom="";}
+  return{ini,start,T,t,rows,items,min,minM,minD,negFrom,negTo,movCat,oggi,balAt,fine:rows.length?rows[rows.length-1]:null,dupSkip};}
 /* riquadro della Cassa che si apre e si chiude: titolo a sinistra, totali a destra (stato ricordato fra un disegno e l'altro) */
 function csBox(k,title,right,open,body){return `<details class="card k-pens csm csb" data-k="cb-${k}"${open?" open":""}><summary><span class="csm-h"><b class="csb-t">${title}</b></span><span class="csm-v">${right||""}</span></summary>${body}</details>`;}
 function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,man}=cassaPen(),rit=+(C.rit||0),T=K.T;
@@ -163,13 +177,12 @@ function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,
   const mn=ym=>new Date(ym+"-15T12:00").toLocaleDateString("it-IT",{month:"long",year:"numeric"});
   if(!K.ini||csIniEd)o+=`<div class="card k-pens"><h3>💶 Da dove parti</h3><p class="lbl" style="margin-top:0">Scrivi quanto hai sul conto (o sui conti, insieme) in una data: da lì l’app conta entrate e uscite fino a giugno 2029.</p>
     <div class="form"><label>Soldi disponibili €<input id="csIniI" inputmode="decimal" value="${K.ini?esc(String(K.ini.imp).replace(".",",")):""}" placeholder="0"></label><label>Al giorno<input id="csIniD" type="date" value="${esc(K.ini?K.ini.d:K.t)}"></label></div>
-    ${(()=>{const F=contoStorico();return F?`<p class="lbl">Nei Conti il conto ${esc(F.n)} risulta ${eur0(Math.round(F.oggi))} al ${fmt(F.last<K.t?F.last:K.t,{day:"numeric",month:"short",year:"numeric"})}. <button class="lnk" data-csx="conto">Usa questo</button></p>`:"";})()}
     <div class="btns"><button class="btn sm pri" data-csx="ini">Parti da qui</button>${K.ini?`<button class="btn sm" data-csx="inino">Annulla</button>`:""}</div></div>`;
   else{const r0=K.rows.find(r=>r.ym===T),last=K.fine,neg=K.min<0;
     o+=csBox("oggi","💶 La tua cassa oggi",K.oggi!=null?`<span class="lbl">oggi</span><b>${c(Math.round(K.oggi))}</b>`:"",true,`<div class="kpi" style="margin-top:10px">
       ${K.oggi!=null?`<div><b>${c(Math.round(K.oggi))}</b><span>dovresti avere oggi</span></div>`:""}${r0?`<div><b>${c(Math.round(r0.fin))}</b><span>a fine ${ymLab(T,1)}${r0.real!=null?" (saldo vero)":""}</span></div>`:""}
-      <div><b>${c(Math.round(K.min))}</b><span>punto più basso (${ymLab(K.minM)})</span></div>${last?`<div><b>${c(Math.round(last.fin))}</b><span>a fine ${ymLab(last.ym,1)}</span></div>`:""}</div>
-      ${neg?`<p class="lbl" style="color:var(--scad);margin:8px 0 0">⚠️ In ${ymLab(K.minM,1)} il saldo previsto va sotto zero di ${eur0(-K.min)}.</p>`:""}
+      <div><b>${c(Math.round(K.min))}</b><span>punto più basso${K.minD?" ("+fmt(K.minD,{day:"numeric",month:"short",year:"numeric"})+")":""}</span></div>${last?`<div><b>${c(Math.round(last.fin))}</b><span>a fine ${ymLab(last.ym,1)}</span></div>`:""}</div>
+      ${neg?`<p class="lbl" style="color:var(--scad);margin:8px 0 0">⚠️ Il saldo previsto va sotto zero: la prima volta ${(()=>{const f=d=>fmt(d,{day:"numeric",month:"long",year:"numeric"}),u=K.negTo?add(K.negTo,-1):"";return !u?"dal "+f(K.negFrom):u===K.negFrom?"il "+f(u):"dal "+f(K.negFrom)+" al "+f(u);})()}. Il punto più basso è ${eur0(K.min)} ${K.minD<=K.t?"oggi":"il "+fmt(K.minD,{day:"numeric",month:"long",year:"numeric"})}.</p>`:""}
       <div class="btns cs-add"><span class="lbl">🔎 Saldo previsto al</span><input type="date" id="csQ" class="pin" value="${esc(csQ||"")}" min="${esc(K.ini.d)}" max="${csFineYM()}-30">${csQ?`<b>${(()=>{const v=K.balAt(csQ);return v==null?"—":c(Math.round(v));})()}</b>`:""}</div>
       <div class="btns"><button class="btn sm" data-csx="iniedit">Partenza: ${eur0(K.ini.imp)} al ${fmt(K.ini.d,{day:"numeric",month:"short",year:"numeric"})} · cambia</button></div>`);}
   if(K.ini)o+=cassaChart(K);
@@ -177,8 +190,13 @@ function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,
   const M=p.mov.slice().sort((a,b)=>a.tipo===b.tipo?(a.da<b.da?-1:1):a.tipo==="e"?-1:1),ed=csEd&&csEd!=="new"?p.mov.find(x=>x.id===csEd):null,f=ed||{tipo:"u",freq:"m",da:K.t,cal:1};
   const mrow=x=>`<div class="row"><span class="pill ${x.tipo==="e"?"ok":""}">${x.tipo==="e"?"💰":"💶"}</span><div class="grow"><b>${esc(x.t)}</b><small>${esc((CS_FREQ[x.freq]||CS_FREQ.una)[0])} · ${x.freq==="una"?fmt(x.da,{day:"numeric",month:"short",year:"numeric"}):"dal "+fmt(x.da,{day:"numeric",month:"short",year:"numeric"})+(x.a?" al "+fmt(x.a,{day:"numeric",month:"short",year:"numeric"}):"")}${x.cal?" · 📆 nel Calendario":""}</small></div><b class="amt ${x.tipo==="u"?"u":""}">${x.tipo==="e"?"+":"−"}${eur0(x.imp)}</b><button class="btn sm" data-csm="${x.id}" aria-label="Modifica">✏️</button></div>`;
   const mT=(tp)=>M.filter(x=>x.tipo===tp).reduce((a,x)=>a+movDates(x,T+"-01",T+"-31").length*(+x.imp||0),0),mE=mT("e"),mU=mT("u"),ME=M.filter(x=>x.tipo==="e"),MU=M.filter(x=>x.tipo==="u");
+  /* 8/12/2026: avvisi sulle entrate tue (nessuna modifica senza un tuo tocco) */
+  const cw=[],cess=cessAt(),decD=decYM()+"-01";
+  ME.forEach(x=>{const k=K.movCat(x);
+    if(k==="13"&&x.freq!=="una"&&x.freq!=="a")cw.push(`<div class="warnbox cs-w"><span>⚠️ <b>${esc(x.t)}</b>: la tredicesima di solito arriva una volta l’anno, a dicembre: così viene contata ${esc((CS_FREQ[x.freq]||CS_FREQ.m)[0])}.</span><span class="btns"><button class="btn sm pri" data-csm="${x.id}">Correggi</button></span></div>`);
+    else if(!k&&x.freq==="m"&&!x.a&&!x.stipNo&&cess&&x.da<=cess&&movDates(x,decD,csFineYM()+"-31").length)cw.push(`<div class="warnbox cs-w"><span>❓ <b>${esc(x.t)}</b> (ogni mese) continua anche dopo la pensione. È lo stipendio? Se sì, va fermata all’ultimo mese di servizio.</span><span class="btns"><button class="btn sm pri" data-csw="stop:${x.id}">Sì, fermala a ${esc(ymLab(cess.slice(0,7),1))}</button><button class="btn sm" data-csw="no:${x.id}">No</button></span></div>`);});
   const sub=(lab,L,tot,cl)=>L.length?`<div class="cs-sub"><b>${lab}</b><span class="amt ${cl}">${cl?"−":"+"}${eur0(tot)} in ${ymLab(T)}</span></div>`+L.map(mrow).join(""):"";
-  o+=csBox("mov","🔁 Entrate e uscite tue",M.length?`<span class="lbl">${M.length} · ${ymLab(T)}</span><span class="amt">+${eur0(mE)}</span><span class="amt u">−${eur0(mU)}</span>`:"",!M.length||!!csEd,`${M.length?sub("💰 Entrate",ME,mE,"")+sub("💶 Uscite",MU,mU,"u"):`<p class="empty">Aggiungi le spese di casa, le rate, le bollette, l’affitto che incassi, le entrate extra: una volta sola o ricorrenti.</p>`}
+  o+=csBox("mov","🔁 Entrate e uscite tue",M.length?`<span class="lbl">${M.length} · ${ymLab(T)}</span><span class="amt">+${eur0(mE)}</span><span class="amt u">−${eur0(mU)}</span>`:"",!M.length||!!csEd||!!cw.length,`${cw.join("")}${M.length?sub("💰 Entrate",ME,mE,"")+sub("💶 Uscite",MU,mU,"u"):`<p class="empty">Aggiungi le spese di casa, le rate, le bollette, l’affitto che incassi, le entrate extra: una volta sola o ricorrenti.</p>`}
     ${csEd?`<div class="form" style="margin-top:10px"><label>Tipo<select id="mvTi"><option value="u"${f.tipo==="u"?" selected":""}>💶 Uscita</option><option value="e"${f.tipo==="e"?" selected":""}>💰 Entrata</option></select></label>
       <label>Che cos’è<input id="mvT" maxlength="60" value="${esc(f.t||"")}" placeholder="per esempio spese di casa, rata auto, bolletta"></label>
       <label>Importo €<input id="mvI" inputmode="decimal" value="${has(f.imp)?esc(String(f.imp).replace(".",",")):""}" placeholder="0"></label>
@@ -220,20 +238,12 @@ function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,
     +`<p class="lbl" style="margin:8px 2px 0">Stipendi dal Cedolino (il 27, solo se non hai già uno stipendio tuo ricorrente in quel mese), pensione dal Ricalcolo (il 1°, tredicesima a dicembre in proporzione ai mesi), incassi della scheda nel loro mese; ✓ quando un movimento è arrivato o pagato, ✏️ per l’importo vero o un altro mese. Sono i tuoi numeri messi in fila, non consigli.</p>`;
   return o;
 }
-/* ---- 📈 andamento nel tempo: storico del conto principale (dai Conti, anche se la sezione è nascosta) + cassa prevista ---- */
-function contoStorico(){const c=P.conti;if(!c||!Array.isArray(c.acc)||!Array.isArray(c.mov))return null;
-  const A0=c.acc.filter(a=>!a.arch&&a.tipo==="conto"),A=A0.filter(a=>a.main).length?A0.filter(a=>a.main):A0.slice(0,1);if(!A.length)return null;
-  const ids=new Set(A.map(a=>a.id)),M=c.mov.filter(m=>ids.has(m.acc)&&m.d).sort((a,b)=>a.d<b.d?-1:1);if(!M.length)return null;
-  const sg=m=>m.tipo==="e"?+m.imp||0:-(+m.imp||0);
-  const at=d=>A.reduce((s,a)=>{let b=+a.s0||0;const d0=a.d0||"0000-00-00";M.forEach(m=>{if(m.acc!==a.id)return;if(m.d>d0&&m.d<=d)b+=sg(m);else if(m.d<=d0&&m.d>d)b-=sg(m);});return s+b;},0);
-  const t=today(),lm=[M[M.length-1].d].concat(A.map(a=>a.d0||"")).sort().pop(),last=lm<t?lm:t,end=last,T=end.slice(0,7);let ym=M[0].d.slice(0,7);const lim=ymAdd(T,-36);if(ym<lim)ym=lim;
-  const pts=[];for(;ym<=T;ym=ymAdd(ym,1)){const d=ym===T?end:ym+"-"+String(ymDays(ym)).padStart(2,"0");pts.push({ym,d,v:at(d)});}
-  return{pts,n:A.map(a=>a.n).join(" + "),last,oggi:at(end)};}
-function cassaChart(K){const F=contoStorico(),P2=[{ym:K.ini.d.slice(0,7),d:K.ini.d,v:+K.ini.imp,ini:1}].concat(K.rows.map(r=>({ym:r.ym,d:r.ym+"-"+String(ymDays(r.ym)).padStart(2,"0"),v:r.fin})));
-  const d0=F&&F.pts.length&&F.pts[0].d<P2[0].d?F.pts[0].d.slice(0,7)+"-01":P2[0].d,d1=P2[P2.length-1].d,day=d=>Date.parse(d+"T12:00:00Z")/864e5,D0=day(d0),D1=day(d1);
+/* ---- 📈 andamento nel tempo: cassa prevista (lo storico dai Conti è stato tolto il 3/12/2026 con i dati dei Conti) ---- */
+function cassaChart(K){const P2=[{ym:K.ini.d.slice(0,7),d:K.ini.d,v:+K.ini.imp,ini:1}].concat(K.rows.map(r=>({ym:r.ym,d:r.ym+"-"+String(ymDays(r.ym)).padStart(2,"0"),v:r.fin})));
+  const d0=P2[0].d,d1=P2[P2.length-1].d,day=d=>Date.parse(d+"T12:00:00Z")/864e5,D0=day(d0),D1=day(d1);
   const nar=window.innerWidth<640,W=nar?380:720,H=nar?250:230,L=nar?40:52,R=nar?8:14,TP=22,B=26,x=d=>L+(day(d)-D0)/(D1-D0||1)*(W-L-R);
   const cps=K.rows.flatMap(r=>r.E.filter(e=>e.ev==="c"&&e.cp!=="ini")),big=K.items.filter(i=>i.src==="Scheda"&&i.imp>=5000&&(!K.ini||i.d>K.ini.d));
-  const vals=P2.map(p=>p.v).concat(F?F.pts.map(p=>p.v):[]).concat(cps.map(c=>c.imp));let mn=Math.min(0,...vals),mx=Math.max(1,...vals);
+  const vals=P2.map(p=>p.v).concat(cps.map(c=>c.imp));let mn=Math.min(0,...vals),mx=Math.max(1,...vals);
   const st=[1e3,2e3,5e3,1e4,2e4,5e4,1e5,2e5].find(s=>(mx-mn)/s<=5)||5e5;mn=Math.floor(mn/st)*st;mx=Math.ceil(mx/st)*st;const y=v=>TP+(H-TP-B)*(1-(v-mn)/(mx-mn||1));
   const k=v=>Math.abs(v)>=1e3?(Math.round(v/100)/10).toLocaleString("it-IT")+" k":String(Math.round(v));
   let g="";for(let v=mn;v<=mx+1;v+=st)g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="cg${v===0?" z":""}"/><text x="${L-6}" y="${y(v)+4}" class="ct" text-anchor="end">${k(v)}</text>`;
@@ -243,24 +253,22 @@ function cassaChart(K){const F=contoStorico(),P2=[{ym:K.ini.d.slice(0,7),d:K.ini
   if(t>=d0&&t<=d1)g+=`<line x1="${x(t)}" x2="${x(t)}" y1="${TP}" y2="${H-B}" class="co"/><text x="${x(t)+4}" y="${H-B-6}" class="ct oc">oggi</text>`;
   const path=a=>a.map((p,i)=>(i?"L":"M")+x(p.d).toFixed(1)+" "+y(p.v).toFixed(1)).join(" ");
   big.forEach(i=>{const a=i.d,b=dayIn(ymAdd(i.d.slice(0,7),3),i.d.slice(8,10));if(a<d1)g+=`<rect x="${x(a)}" y="${TP}" width="${Math.max(2,x(b<d1?b:d1)-x(a))}" height="${H-TP-B}" class="cu"><title>${esc(i.t)}: periodo possibile</title></rect>`;});
-  if(F)g+=`<path d="${path(F.pts)}" class="cl s"/>`;
   g+=`<path d="${path(P2)}" class="cl p"/>`;
   big.forEach(i=>{const p=P2.find(q=>q.ym===i.ym);if(p)g+=`<circle cx="${x(p.d)}" cy="${y(p.v)}" r="4.5" class="cm p"/><text x="${x(p.d)}" y="${y(p.v)-10}" class="ct" text-anchor="middle">${esc(/TFS/.test(i.t)?"TFS":/F\.A\.F/.test(i.t)?"F.A.F.":/premio/i.test(i.t)?"premio":i.t.split(" ")[0])}</text>`;});
   cps.forEach(c=>g+=`<circle cx="${x(c.d)}" cy="${y(c.imp)}" r="5" class="cm v"/>`);
-  g+=`<g id="csX" style="display:none"><line y1="${TP}" y2="${H-B}" class="cx"/><circle r="5" class="cm p"/><circle r="5" class="cm s"/></g><rect x="${L}" y="${TP}" width="${W-L-R}" height="${H-TP-B}" fill="transparent" id="csHit"/>`;
-  window.__csCh={x0:L,x1:W-R,W,D0,D1,P2,F:F?F.pts:[],Fn:F&&F.n||"conto",y,x,day};
-  const leg=`<div class="cs-leg"><span><i class="sw p"></i>Cassa prevista</span>${F?`<span><i class="sw s"></i>${esc(F.n)} (storico dai Conti)</span>`:""}${cps.length?`<span><i class="sw v"></i>saldo vero</span>`:""}${big.length?`<span><i class="sw u"></i>periodo possibile degli incassi (3 mesi)</span>`:""}</div>`;
-  const note=F?(F.last<add(t,-10)?`<p class="lbl" style="margin:6px 0 0">Storico del conto fino al ${fmt(F.last,{day:"numeric",month:"short",year:"numeric"})}, ultimo movimento importato: per allungarlo importa l’estratto nei Conti.</p>`:"")
-    :`<p class="lbl" style="margin:6px 0 0">Per vedere anche lo storico, la linea del conto principale usa i movimenti importati nei Conti (sezione nascosta): finora non ce ne sono su questo iPad.</p>`;
-  return csBox("graf","📈 Andamento nel tempo",F?`<span class="lbl">${esc(F.n||"Conto")} ${F.last<t?"al "+fmt(F.last,{day:"numeric",month:"short"}):"oggi"}</span><b>${eur0(Math.round(F.oggi))}</b>`:`<span class="lbl">fino a giugno 2029</span>`,true,
+  g+=`<g id="csX" style="display:none"><line y1="${TP}" y2="${H-B}" class="cx"/><circle r="5" class="cm p"/></g><rect x="${L}" y="${TP}" width="${W-L-R}" height="${H-TP-B}" fill="transparent" id="csHit"/>`;
+  window.__csCh={x0:L,x1:W-R,W,D0,D1,P2,y,x,day};
+  const leg=`<div class="cs-leg"><span><i class="sw p"></i>Cassa prevista</span>${cps.length?`<span><i class="sw v"></i>saldo vero</span>`:""}${big.length?`<span><i class="sw u"></i>periodo possibile degli incassi (3 mesi)</span>`:""}</div>`;
+  const note="";
+  return csBox("graf","📈 Andamento nel tempo",`<span class="lbl">fino a giugno 2029</span>`,true,
     leg+`<svg class="cs-ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="Andamento del saldo: storico e previsione">${g}</svg><p class="cs-tip" id="csTip">Tocca il grafico per leggere il saldo di un giorno.</p>`+note);}
 function bindChart(){const S=$("csHit"),C=window.__csCh;if(!S||!C)return;const svg=S.ownerSVGElement,X=$("csX"),tip=$("csTip");
   const near=(L,dd)=>{let b=null;for(const p of L){if(!b||Math.abs(C.day(p.d)-dd)<Math.abs(C.day(b.d)-dd))b=p;}return b;};
   const show=ev=>{const r=svg.getBoundingClientRect(),px=(ev.clientX-r.left)*C.W/r.width;if(px<C.x0||px>C.x1)return;const dd=C.D0+(px-C.x0)/(C.x1-C.x0)*(C.D1-C.D0);
-    const p=near(C.P2,dd),f=C.F.length?near(C.F,dd):null,pp=p&&Math.abs(C.day(p.d)-dd)<=20?p:null,ff=f&&Math.abs(C.day(f.d)-dd)<=20?f:null;if(!pp&&!ff)return;const ref=pp||ff;
-    X.style.display="";const ln=X.querySelector("line"),cs=X.querySelectorAll("circle");ln.setAttribute("x1",C.x(ref.d));ln.setAttribute("x2",C.x(ref.d));
-    [[cs[0],pp],[cs[1],ff]].forEach(([c,q])=>{if(q){c.style.display="";c.setAttribute("cx",C.x(q.d));c.setAttribute("cy",C.y(q.v));}else c.style.display="none";});
-    tip.innerHTML=`<b>${fmt(ref.d,{day:"numeric",month:"long",year:"numeric"})}</b>${pp?` · prevista <b>${eur0(Math.round(pp.v))}</b>`:""}${ff?` · ${esc(C.Fn||"conto")} <b>${eur0(Math.round(ff.v))}</b>`:""}`;};
+    const p=near(C.P2,dd),pp=p&&Math.abs(C.day(p.d)-dd)<=20?p:null;if(!pp)return;const ref=pp;
+    X.style.display="";const ln=X.querySelector("line"),c0=X.querySelector("circle");ln.setAttribute("x1",C.x(ref.d));ln.setAttribute("x2",C.x(ref.d));
+    c0.setAttribute("cx",C.x(pp.d));c0.setAttribute("cy",C.y(pp.v));
+    tip.innerHTML=`<b>${fmt(ref.d,{day:"numeric",month:"long",year:"numeric"})}</b>· prevista <b>${eur0(Math.round(pp.v))}</b>`;};
   S.onpointerdown=show;S.onpointermove=show;}
 /* giorni del Calendario e promemoria dell'iPad per i movimenti segnati «nel Calendario» */
 function cassaOn(s){return P.pens?(PENS().mov||[]).filter(x=>x.cal&&movDates(x,s,s).length).map(x=>({ic:x.tipo==="e"?"💰":"💶",t:x.t,amt:(x.tipo==="e"?"+":"−")+eur0(x.imp),c:"pens",k:"pens",id:"mov-"+x.id,sub:(x.tipo==="e"?"+":"−")+eur0(x.imp)+" · "+(CS_FREQ[x.freq]||CS_FREQ.una)[0]})):[];}
@@ -272,7 +280,6 @@ function cassaNag(){const p=P.pens;if(!p||!p.cassa||!p.cassa.ini)return null;con
 function bindCassa(p,num){const R=()=>render(),C=p.cassa;bindChart();C.spunte=C.spunte||{};C.sposta=C.sposta||{};C.saldi=C.saldi||{};
   document.querySelectorAll("[data-csx]").forEach(b=>b.onclick=()=>{const a=b.dataset.csx;
     if(a==="ini"){const v=num($("csIniI").value),d=$("csIniD").value||today();if(v==null)return toast("Scrivi i soldi disponibili");C.ini={d,imp:v};csIniEd=false;save();R();toast("Cassa: si parte da "+eur0(v));}
-    else if(a==="conto"){const F=contoStorico();if(F){$("csIniI").value=String(Math.round(F.oggi*100)/100).replace(".",",");$("csIniD").value=F.last<today()?F.last:today();}}
     else if(a==="iniedit"){csIniEd=true;R();}else if(a==="inino"){csIniEd=false;R();}});
   document.querySelectorAll("[data-csm]").forEach(b=>b.onclick=()=>{const a=b.dataset.csm;
     if(a==="new"){csEd="new";R();const i=$("mvT");if(i)i.focus();return;}if(a==="close"){csEd=null;R();return;}
@@ -282,6 +289,8 @@ function bindCassa(p,num){const R=()=>render(),C=p.cassa;bindChart();C.spunte=C.
       const x={tipo:$("mvTi").value,t,imp:Math.abs(v),freq:fr,da:d,a:fr==="una"?"":to,cal:$("mvC").checked?1:0};
       if(csEd==="new")p.mov.push(Object.assign({id:uid()},x));else Object.assign(p.mov.find(y=>y.id===csEd)||{},x);csEd=null;save();R();toast("Salvato");return;}
     csEd=a;R();});
+  document.querySelectorAll("[data-csw]").forEach(b=>b.onclick=()=>{const[a,id]=b.dataset.csw.split(":"),x=p.mov.find(y=>y.id===id);if(!x)return;
+    if(a==="stop"){const ce=cessAt();if(!ce)return;x.a=ce;toast("Fermata a "+ymLab(ce.slice(0,7),1));}else x.stipNo=1;save();R();});
   const find=k=>cassaCalc().items.find(i=>i.k===k);
   document.querySelectorAll("[data-csk]").forEach(b=>b.onclick=()=>{const x=find(b.dataset.csk);if(!x)return;const on=!x.ok;
     if(x.inc){const y=p.incassi.find(z=>z.id===x.inc);if(y)y.ok=on?today():"";}
@@ -393,7 +402,7 @@ function pensNews(){
       <small>${(n.temi||[]).map(t=>TEMI[t]?TEMI[t][0]+" "+TEMI[t][1]:"").filter(Boolean).join(" · ")}${n.url?` · <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.fonte||"fonte")} ›</a>`:""}</small>
       ${n.effetto||tc.length?`<div class="warnbox" style="margin-top:6px;background:var(--pens-bg);border-color:var(--pens)"><b>Cosa cambia per te.</b> ${esc(n.effetto||"")}${tc.length?`<br>${tc.slice(0,3).map(x=>"• "+esc(x.t)).join("<br>")}${tc.length>3?`<br><span class="lbl">e altre ${tc.length-3} voci della tua scheda</span>`:""}`:""}</div>`:""}</div></div></div>`;};
   const all=newsList(),top=all.slice(0,3),cnt=k=>all.filter(n=>(n.temi||[]).includes(k)).length;
-  const att=x=>{const pc=v=>"+"+String(Math.round((v-1)*1e4)/100).replace(".",",")+"%",val=x.valore!=null&&x.valore!==""?(x.id==="tasso2026"?pc(x.valore):String(x.valore).replace(".",",")):x.stima!=null?(x.id==="tasso2026"?pc(x.stima):String(x.stima))+" (stima)":"—";
+  const att=x=>{const pc=v=>"+"+String(Math.round((v-1)*1e4)/100).replace(".",",")+"%",dIt=v=>/^\d{4}-\d{2}-\d{2}$/.test(String(v))?fmt(String(v),{day:"numeric",month:"short",year:"numeric"}):String(v).replace(".",","),val=x.valore!=null&&x.valore!==""?(x.id==="tasso2026"?pc(x.valore):dIt(x.valore)):x.stima!=null?(x.id==="tasso2026"?pc(x.stima):String(x.stima))+" (stima)":"—";
     return `<div class="pn-at ${x.stato==="uscito"?"ok":"wait"}"><span class="pill ${x.stato==="uscito"?"ok":"soon"}">${x.stato==="uscito"?"uscito":"atteso"}</span><b class="pn-atv">${esc(val)}</b><span class="pn-att">${esc(x.t)}</span><small>${esc(x.quando||"")}${x.url?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.fonte||"fonte")} ›</a>`:""}</small></div>`;};
   o=`<div class="card k-pens nofold pn-top"><h3>🆕 Ultime novità <span class="lbl" style="margin-left:auto;font-weight:600">${N.updated?"controllo "+whenIt(N.updated):""}</span></h3><div class="pn-topg">${top.map(nItem).join("")||'<p class="empty">Nessuna notizia.</p>'}</div></div>
   <div class="pn-nov"><div><div class="seg pn-temi" role="tablist"><button data-nt="" class="${newsTema?"":"on"}">Tutte <span class="lbl">${all.length}</span></button>${Object.keys(TEMI).map(k=>`<button data-nt="${k}" class="${newsTema===k?"on":""}">${TEMI[k][0]} ${TEMI[k][1]} <span class="lbl">${cnt(k)}</span></button>`).join("")}</div>
@@ -451,7 +460,7 @@ function pensCont(){const p=PENS(),io=p.io,fill=s=>String(s||"").replace(/\{(\w+
 /* ---------- 🗓️ Linea del tempo: da oggi a due anni dopo la decorrenza ---------- */
 let pensTp=null;
 function pensTappe(){const p=PENS(),L=p.tappe.slice(),lp=lastPresence();
-  if(lp&&!L.some(x=>x.id==="lic"))L.push({id:"lic",ic:"🏖️",t:"Inizio della licenza in coda",da:add(lp,1),nota:"ultimo giorno in ufficio "+fmt(lp,{weekday:"long",day:"numeric",month:"long"})+" (dalle Licenze)"});
+  if(lp&&licInCoda(lp)&&!L.some(x=>x.id==="lic"))L.push({id:"lic",ic:"🏖️",t:"Inizio della licenza in coda",da:add(lp,1),nota:"ultimo giorno in ufficio "+fmt(lp,{weekday:"long",day:"numeric",month:"long"})+" (dalle Licenze)"});
   return L.filter(x=>x.da).sort((a,b)=>a.da<b.da?-1:1);}
 function bindPens2(p,num){const R=()=>render();
   document.querySelectorAll("[data-tp]").forEach(b=>b.onclick=()=>{pensTp=pensTp===b.dataset.tp?null:b.dataset.tp;R();});

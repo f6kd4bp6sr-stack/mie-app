@@ -6,8 +6,8 @@ L'app «Pianificazione», sezione 🗞️ Stampa di oggi, mostra le notizie prin
 - nessuna opinione dell'agente.
 
 ## Edizioni
-- **mattina**: il giro delle 6. Le notizie della notte e quelle che segneranno la giornata.
-- **pomeriggio** (dal 7/11/2026, scelta del proprietario: il giro delle 22 non serve): il giro delle 13. Le notizie della mattinata e quelle che si stanno sviluppando nella giornata.
+- **mattina**: il giro delle 5:01. Le notizie della notte e quelle che segneranno la giornata.
+- **pomeriggio** (dal 7/11/2026, scelta del proprietario: il giro delle 22 non serve): il giro delle 13:01. Le notizie della mattinata e quelle che si stanno sviluppando nella giornata.
 
 Ogni giro **sostituisce** le notizie dell'edizione precedente, e quindi del file intero. In `controlli` resta solo la riga dell'ultimo giro (nessuno storico).
 
@@ -108,7 +108,7 @@ In `controlli` tieni **solo l'ultima riga**, quella di questo giro: sostituisci 
 1. `git pull`.
 2. Scrivi lo stesso file in `licenze/stampa-oggi.json` e in `sorgenti/pianificazione/statici/stampa-oggi.json`.
 3. `python3 sorgenti/pianificazione/strumenti/verifica_stampa.py licenze/stampa-oggi.json sorgenti/pianificazione/statici/stampa-oggi.json` deve dire ✅.
-4. Commit dei soli due file, con il messaggio «Pianificazione: stampa di oggi AAAA-MM-GG mattina|sera». Push su main; se viene rifiutato, `git pull --rebase` e riprova.
+4. Commit dei soli due file, con il messaggio «Pianificazione: stampa di oggi AAAA-MM-GG mattina|pomeriggio». Push su main; se viene rifiutato, `git pull --rebase` e riprova.
 5. Non toccare nessun altro file.
 
 

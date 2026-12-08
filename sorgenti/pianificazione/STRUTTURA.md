@@ -16,12 +16,13 @@ pian/
 ├── comune/blocco.html blocco con Face ID (passkey WebAuthn) inserito in testa a ogni pagina
 ├── comune/tema.css   tema comune: colore di ogni app nel menu in alto, riquadri morbidi di Licenze e Progressi
 ├── sezioni/calendario.js 📆 Calendario: viste Giorno/Settimana/Mese/Anno; un giorno si modifica da qui e la modifica
-│                     va nella sezione di origine (Licenze `licenze-…-v1` + database `stato`, Scadenze, Conti,
+│                     va nella sezione di origine (Licenze `licenze-…-v1` + database `stato`, Scadenze,
 │                     Famiglia, Benessere, Tai Chi `tc_sessions`); istruzioni del Calendario iPad dietro un pulsante;
 │                     attività fisse della famiglia (ogni 1 o 2 settimane, fino a, pause)
 ├── sezioni/pensione.js 🎖️ Pensione (`pn-v1` → `pens`): adempimenti (nel Calendario e nel file .ics), leve, cifre stimate/reali,
 │                     incassi, 💶 cassa da oggi a due anni dopo la decorrenza (`pens.mov` entrate e uscite una tantum o ricorrenti, anche nel Calendario e nel file .ics; `pens.cassa`: `ini` partenza, `saldi` saldo vero di fine mese, `punti` saldi veri a una data, `spunte`, `sposta`), documenti (`pf-…`); si carica dal file privato «scheda pensione»
-├── strumenti/         NOVITA.md (istruzioni dell'agente della notte (1:01), anche volontariato del lunedì), verifica_novita.py (controllo delle novità), verifica_ikigai.py (capitoli dell'Ikigai, a ogni build), verifica_occasioni.py,
+├── strumenti/         NOVITA.md (istruzioni dell'agente della notte (1:01), anche volontariato del lunedì), STAMPA.md (istruzioni della Stampa di oggi, giri delle 5:01 e 13:01), CORSI.md (ricerca dei corsi),
+│                     verifica_novita.py (novità), verifica_ikigai.py (capitoli dell'Ikigai, a ogni build), verifica_occasioni.py, verifica_corsi.py e verifica_cultura.py (a ogni build), verifica_stampa.py (Stampa di oggi),
 │                     scheda_cifrata.py (apre, chiude e verifica la scheda cifrata; chiave solo in SCHEDA_CHIAVE)
 ├── statici/occasioni-torino.json  volontariato a Torino per l'Ikigai nel Tai Chi (pubblico; lo ricontrolla l'attività il lunedì; strumenti/verifica_occasioni.py)
 ├── statici/news-pensione.json  novità pubbliche su contratto e pensione GdF (aggiornate ogni notte alle 1:01 con fonti e un breve registro degli ultimi 6 controlli; non cambiano la versione)
@@ -30,7 +31,7 @@ pian/
 ├── sezioni/diario.js 📓 Diario del passaggio (`pn-diario-v1`, fuori da `pn-v1`: dal 7/11/2026 parti 📝 Giorno, ⏳ Tappe e lettera, 🔁 Rileggi; note dei giorni in `giorni["AAAA-MM-GG"]`; restano nei dati, senza interfaccia, `sett` (risposte settimanali, si rileggono), `idee`, `prove`, `insieme`); domande in `sezioni/diario_domande.json` (autore + revisore); solo nella copia automatica cifrata, mai nella copia su file
 ├── sezioni/cultura.js 🤖 Cultura digitale (`pn-v1` → `cd`: fatte, lette, srs, novVisto, lib = letture da leggere o lette; livello 1 tolto il 27/10/2026, livelli dal file); schede in `sezioni/cultura_dati.json`, novità in `statici/cultura-novita.json` (attività programmata, primo giro del mese); controllo `strumenti/verifica_cultura.py` (parte nel build)
 ├── sezioni/cultura_img.js 🖼️ disegni di Cultura digitale (uno per scheda + introduzione, 8/11/2026): build.py li aggiunge a `cultura-dati.js` (caricato al bisogno); schede, letture e novità sono riquadri a 2 colonne, chiusi all'inizio, stato in `pn-fold` (chiavi `cd|s:…`, `cd|l:…`, `cd|n:…`)
-├── sezioni/stampa.js 🗞️ Stampa di oggi: legge `statici/stampa-oggi.json` (copia in `pn-stampa`, aperte in `pn-stampa-lette`); il file lo scrive l'attività programmata alle 6 e alle 13 seguendo `strumenti/STAMPA.md`; controllo `strumenti/verifica_stampa.py`
+├── sezioni/stampa.js 🗞️ Stampa di oggi: legge `statici/stampa-oggi.json` (copia in `pn-stampa`, aperte in `pn-stampa-lette`); il file lo scrive l'attività programmata alle 5:01 («mattina») e alle 13:01 («pomeriggio») seguendo `strumenti/STAMPA.md`; controllo `strumenti/verifica_stampa.py`
 ├── ⚡ apertura più veloce (7/11/2026): build.py mette i dati di Cultura (`cultura-dati.js`) e il codice di Investimenti (`investimenti.js`) in file a parte, caricati da `lazyJS` solo quando servono (in cache per l'uso senza rete)
 ├── sezioni/tempo.js 🎟️ Tempo libero (7/11/2026; `pn-v1` → `tl.voci`): liste libri, film e serie, teatro e concerti, musica e podcast, cose da fare (voglio → in corso → fatto, stelle, «che cosa mi resta»); data → Scadenze (id `tl-…`), costo → prova nella Cassa (uscita `tl-…`); «In programma a Torino» e ➕ Voglio andarci dalle sezioni spettacoli/concerti/eventi della Stampa; spunti nelle Prove del Diario; catalogo BCT https://bct.comperio.it/
 ├── sezioni/investimenti.js 🌱 Investimenti (`pn-v1` → `inv`: prof, ris, som, deb, sim, ipo): legge Cassa e scheda della Pensione,
@@ -39,16 +40,24 @@ pian/
 ├── sezioni/ikigai_tc.js  🌸 Ikigai nel Tai Chi: codice, illustrazioni (IKI_IMG), volontariato a Torino
 ├── sezioni/pratiche.js solo il visore dei file usato dalla Pensione (l'interfaccia di 🗂️ Pratiche è stata tolta il 7/11/2026; i dati `pn-v1` → `prat` e i file `pf-…` restano nelle copie)
 │                     file allegati nel database `licenze-…`, chiavi `pf-…` (non vanno nella copia su iCloud)
+├── sezioni/piano.js 🧭 Piano (`pn-v1` → `piano`): revisione della settimana, lista unica «Da fare» (le cose aggiunte qui si modificano ✏️ e si tolgono 🗑️), la strada fino al 2029, soldi dal congedo (riassunto della Cassa), primo anno
+├── sezioni/riordino.js 🧭 menu a 7 voci: Soldi, Benessere, Imparare e Altro raccolgono le sezioni di prima come linguette (stessi dati e indirizzi); Archivio di Auto e Licenze scadute
+├── sezioni/auto.js 🚗 Auto (`P.auto`): riconsegna del noleggio, checklist, confronto dei costi
+├── sezioni/condominio.js 🏢 Condominio (`P.condo`): spese, rendiconto e storico da un file «pianificazione-condominio» caricato a mano (nel codice nessun dato)
+├── sezioni/corsi.js 🎓 Corsi online (`P.corsi`): lista da `sezioni/corsi_dati.json`, controllata a ogni build da `strumenti/verifica_corsi.py`; istruzioni di ricerca in `strumenti/CORSI.md`
+├── sezioni/cultura_dati.json, sezioni/diario_domande.json, sezioni/metodo_dati.json  dati inseriti nelle pagine dal build
 ├── comune/barra.html  riga in fondo a ogni pagina (si apre al tocco): aggiornamenti, copie giornaliere, copia su File/iCloud, copia automatica
 ├── tools/sorgenti_pubbliche.py  copia queste sorgenti in /sorgenti/pianificazione/ del repository (con controllo dei dati personali)
-└── statici/           icone, manifest, service worker, jsQR, mondo-sync.js (usato da «Il mio mondo»)
+└── statici/           icone, manifest, service worker (cache anche di `metodo.html`), jsQR, qrcode.js, mondo-sync.js (usato da «Il mio mondo»), `metodo.html` (rimando al Tai Chi), `stampa-oggi.json`, `cultura-novita.json`, `news-pensione.json`, `occasioni-torino.json`, `scheda-pensione.cifrata.json`, `version.json` (riscritta dal build)
 ```
-Segnaposto nelle pagine: `<!--@NAV-->` (menu), `<!--@BARRA-->` (barra comune), `/*@LICENZE_DATI*/` (festivi e valori iniziali presi dalla pagina Licenze), `/*@CONTI*/` (sezioni/calendario.js + pratiche.js + pensione.js e le altre sezioni), `/*@VCENA*/` in progressi (domande per la cena, prese da index.html).
+Segnaposto nelle pagine: `<!--@NAV-->` (menu), `<!--@BARRA-->` (barra comune), `/*@LICENZE_DATI*/` (festivi e valori iniziali presi dalla pagina Licenze), `/*@CONTI*/` (nome rimasto: sezioni/calendario.js + pratiche.js + pensione.js + diario, cultura, stampa, auto, condominio, corsi, tempo, piano, riordino; i Conti non esistono più), `/*@VCENA*/` in progressi (domande per la cena, prese da index.html).
 
 Dati sul dispositivo: Licenze `licenze-…-v1`, Tai Chi `tc_*`, Progressi `prog-*` (con il diario di «Il mio mondo»), Pianificazione `pn-v1` (note dei giorni in `dn`), vista del calendario `pn-calv`, copie `pn-lastSnap`, `pn-lastBackup`, `pn-copia-cloud`, blocco `pn-lock`; copia nel database `licenze-…` (kv). Tutte le sezioni entrano nelle copie giornaliere e nel file su iCloud.
 Regola: nessun dato personale nel codice (il sito è pubblico).
 
 Collegamento della scheda: `#sk=<chiave>` salva la chiave della scheda cifrata su questo iPad, la toglie subito dall'indirizzo e apre Pensione → Documenti.
+
+Ripristini: da una copia si scarta sempre `conti` dall'oggetto `pn-v1` prima di scriverlo (Conti cancellati il 3/12/2026). La Cassaforte si ferma da sola se la pagina è incorniciata in un altro sito (`top!==self`).
 
 Vecchi indirizzi: `#oggi` e `#ben` aprono il Calendario sul giorno di oggi, `#fam` la vista Settimana, `#scad` la vista Scadenze, `#sic` le Impostazioni, `#conti` e `#prat` (tolte) Oggi.
 
