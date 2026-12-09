@@ -365,7 +365,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
  </div></details>
 
 </div>
-<p class="vers">Versione 3ee30e4c78</p>
+<p class="vers">Versione cf2c64b850</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <div class="dis" data-dis="muoviti"></div>
@@ -438,7 +438,7 @@ html.mv-chiaro .plist a,html.mv-chiaro .tipi label:not(:has(input:checked)),html
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=3ee30e4c78"></script>
+<script src="avvisi.js?v=cf2c64b850"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -915,7 +915,7 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="3ee30e4c78";window.FM_VER=VER;
+const VER="cf2c64b850";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 /* si aggiorna quando non si sta scrivendo (un campo attivo) e non c'è il popup della partenza; i campi già compilati
@@ -939,10 +939,10 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=3ee30e4c78"></script>
-<script src="vicino.js?v=3ee30e4c78"></script>
-<script src="disegni.js?v=3ee30e4c78"></script>
-<script src="festa.js?v=3ee30e4c78"></script>
+<script src="family-motore.js?v=cf2c64b850"></script>
+<script src="vicino.js?v=cf2c64b850"></script>
+<script src="disegni.js?v=cf2c64b850"></script>
+<script src="festa.js?v=cf2c64b850"></script>
 <script>if(window.mvDisegni)mvDisegni()</script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
@@ -1074,15 +1074,18 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
  /* menu ☰ da destra (anche scorrendo verso sinistra): tutte le pagine, poi quelle di Regia */
  const M=$f("fmMenu");
  function apriMenu(){const voce=(t,k,lab,cls)=>`<button type="button" data-t="${t}" data-k="${k}" class="${cls||""} ${tab===t&&(sub===k||!k)?"on":""}">${lab.replace(/^(\S+)\s/,"<span>$1</span>")}</button>`;
-  FM.setVista("marco");const sez=["noi","angolo","altro"].filter(s=>FM.idsSezione(s).length).map(s=>voce("oggi",s,FM.SEZIONI[s].i+" "+E(FM.nomeSezione(s)))).join("");FM.setVista(tab==="regia"?"regia":"marco");
-  $f("fmMenuV").innerHTML=voce("oggi","oggi","🏠 Oggi")+voce("muoviti","","🚋 Muoviti")+voce("messaggi","messaggi","💬 Messaggi")+voce("calendario","calendario","🗓️ Calendario")+voce("oggi","checkin","📍 Check-in")+sez+voce("oggi","imp","⚙️ Impostazioni")+
+  FM.setVista("marco");const sez=["noi","angolo","altro"].filter(s=>FM.idsSezione(s).length).map(s=>voce("oggi",s,FM.SEZIONI[s].i+" "+E(FM.nomeSezione(s)))).join("");
+  /* gli ampliamenti «in evidenza» delle sezioni che vedo anch'io (per esempio le Barzellette): una voce a parte, che li apre direttamente */
+  const evid=["noi","angolo"].flatMap(s=>FM.idsSezione(s).map(id=>[s,FM.catalogo().find(x=>x.id===id)])).filter(x=>x[1]&&x[1].evidenza).map(([s,x])=>voce("oggi",s,x.icona+" "+E(x.breve||x.nome)).replace('data-k="','data-mod="'+E(x.id)+'" data-k="').replace(' on"','"')).join("");FM.setVista(tab==="regia"?"regia":"marco");
+  $f("fmMenuV").innerHTML=voce("oggi","oggi","🏠 Oggi")+voce("muoviti","","🚋 Muoviti")+voce("messaggi","messaggi","💬 Messaggi")+voce("calendario","calendario","🗓️ Calendario")+voce("oggi","checkin","📍 Check-in")+sez+evid+voce("oggi","imp","⚙️ Impostazioni")+
    `<p>🧭 Regia</p>`+Object.keys(PAG.regia).map(k=>voce("regia",k,PAG.regia[k][0],"regia")).join("");
   M.classList.add("aperto");M.setAttribute("aria-hidden","false");$f("fmMenuBtn").setAttribute("aria-expanded","true")}
  function chiudiMenu(){M.classList.remove("aperto");M.setAttribute("aria-hidden","true");$f("fmMenuBtn").setAttribute("aria-expanded","false")}
  $f("fmMenuBtn").onclick=()=>M.classList.contains("aperto")?chiudiMenu():apriMenu();
  /* il menu ☰ anche nella pagina Muoviti: Regia e le altre pagine a un tocco */
  {const mb=document.getElementById("mvMenuBtn");if(mb){mb.hidden=false;mb.onclick=()=>M.classList.contains("aperto")?chiudiMenu():apriMenu()}}
- M.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b){chiudiMenu();const t=b.dataset.t,k=b.dataset.k;if(t!==tab)vaiTab(t);if(k&&k!==sub)vaiSub(k);return}if(e.target.classList.contains("velo"))chiudiMenu()});
+ M.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b){chiudiMenu();const t=b.dataset.t,k=b.dataset.k,mod=b.dataset.mod;if(t!==tab)vaiTab(t);if(k&&k!==sub)vaiSub(k);
+   if(mod){FM.setVista("marco");FM.chiudiChat();FM.apriModulo(mod);disegna();R.scrollTop=0;try{FM.suoni.suona(mod)}catch(x){}}return}if(e.target.classList.contains("velo"))chiudiMenu()});
  (function(){let x0=0,y0=0,ok=false;const C=$f("fmCorpo");
   C.addEventListener("touchstart",e=>{ok=!e.target.closest("input,textarea,select,.thread,.pager,.cal-g,.calp");x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
   C.addEventListener("touchend",e=>{if(!ok)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(dx<-70&&Math.abs(dy)<50)apriMenu()},{passive:true});
