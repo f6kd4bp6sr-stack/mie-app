@@ -37,7 +37,8 @@ setTimeout(cdNovFetch,2500);
 
 function vCd(){if(!cdPronto())return lazyAtt();const c=CD(),due=cdDue().length,tot=CD_D.schede.filter(cdVis).length,fatte=CD_D.schede.filter(s=>cdVis(s)&&c.fatte[s.id]).length,nn=cdNovNew();
   let o=`<h1>🤖 Cultura digitale</h1><p class="sub">Che cos'è l'intelligenza artificiale, come chiederle le cose e come usarla senza rischi. Un passo alla volta: ogni scheda ha una prova pratica e tre domande.</p>`;
-  o+=`<div class="kpi" style="margin-bottom:12px"><div><b>${fatte}/${tot}</b><span>schede fatte</span></div>${CD_LIV.map(l=>`<div><b>${cdAperto(l)?cdFatteL(l)+"/"+cdDel(l).length:"🔒"}</b><span>${l} · ${esc(CD_D.livelli[l])}</span></div>`).join("")}<div><b>${due}</b><span>domande da ripassare oggi</span></div></div>`;
+  const tth=(typeof ttHa==="function"&&ttHa("cdK"));  /* fase 2: schede fatte e ripasso stanno nella testata */
+  o+=`<div class="kpi" style="margin-bottom:12px">${tth?"":`<div><b>${fatte}/${tot}</b><span>schede fatte</span></div>`}${CD_LIV.map(l=>`<div><b>${cdAperto(l)?cdFatteL(l)+"/"+cdDel(l).length:"🔒"}</b><span>${l} · ${esc(CD_D.livelli[l])}</span></div>`).join("")}${tth?"":`<div><b>${due}</b><span>domande da ripassare oggi</span></div>`}</div>`;
   o+=`<div class="seg" role="tablist" style="margin:0 0 14px;width:max-content;max-width:100%">${CD_V.map(([k,n])=>`<button role="tab" data-cv2="${k}" class="${cdV===k?"on":""}" aria-selected="${cdV===k}">${n}${k==="rip"&&due?`<span class="n">${due}</span>`:""}${k==="nov"&&nn?`<span class="n">${nn}</span>`:""}</button>`).join("")}</div>`;
   if(cdV==="perc")o+=cdSel?cdSchedaV(cdScheda(cdSel)):cdPercorso();else if(cdV==="let")o+=cdLetture();else if(cdV==="rip")o+=cdRipasso();else o+=cdNovita();
   return o;}

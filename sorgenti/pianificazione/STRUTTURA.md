@@ -44,8 +44,16 @@ pian/
 ├── sezioni/casa.js 🏠 casa a disegni in cima a Oggi (9/12/2026): icone a tratto `ICO` (menu SECT e linguette dei gruppi), disegni delle tessere `HZ_ART`,
 │                     dati vivi `hzDati()` (solo letture di funzioni esistenti: piItems, cassaCalc, licCalc/absBlocks, tcSessions, diaHasNota, stData, `cf-avvisi-v1` → n),
 │                     tessere `HZ_T` (grandi) e `HZ_MIN` (piccole), scorciatoie ⚡ Adesso `HZ_REGOLE`, passaggio animato `hzApri` (View Transitions o dissolvenza),
-│                     `go(k,true)` = pushState (Indietro torna a Oggi); il build lo aggiunge dopo riordino.js e mette in <head> di index, licenze, taichi e progressi
+│                     `go(k,true)` = pushState (Indietro torna a Oggi); il build lo aggiunge dopo riordino.js (poi testate.js e mappa.js) e mette in <head> di index, licenze, taichi e progressi
+│                     fase 2: `HZ_D` = un dato per chiave (tessera e testata leggono lo stesso valore), `hzSaldoVis()` (interruttore del saldo), classi `hz-aa1/2` (grandezza del testo),
+│                     il passaggio atterra su `#main .tt-art` (Investimenti e Cultura si caricano prima, al massimo 450 ms)
 │                     `@view-transition{navigation:auto}` (solo senza «Riduci movimento»; la Cassaforte no)
+├── sezioni/testate.js 🖼️ testate illustrate delle sezioni (9/12/2026, fase 2): `ttSpec(k)` (disegno, colore, cifre: solo letture di HZ_D e di funzioni esistenti),
+│                     `ttHead(k)` (HTML), `ttMetti(main, html)` (prende il posto dell'<h1>, porta dentro la riga `p.sub`, sta subito sotto le linguette del gruppo),
+│                     `ttMostra`/`ttHa(id)` (le sezioni tolgono i doppioni: cess, ris, som, liq, cdK, auBig, cnBig, stEd, stN). render() in index la chiama in try/catch
+│                     PRIMA della vista; se fallisce, la sezione si ridisegna senza testata e con tutti i suoi riquadri
+├── sezioni/mappa.js 🗺️ mappa del percorso nel Piano (9/12/2026): `mpTappe()` (tappe già calcolate, con tipo `MP_TIPI` e destinazione `MP_GO`), `mpMappa()` (SVG della strada
+│                     senza scritte + colonne HTML), `mpDet()` (riquadro del dettaglio o del mese), `mpBind()`, `piStradaV()` (Mappa/Elenco; se la mappa dà errore, l'Elenco)
 ├── sezioni/riordino.js 🧭 menu a 7 voci: Soldi, Benessere, Imparare e Altro raccolgono le sezioni di prima come linguette (stessi dati e indirizzi); Archivio di Auto e Licenze scadute
 ├── sezioni/auto.js 🚗 Auto (`P.auto`): riconsegna del noleggio, checklist, confronto dei costi
 ├── sezioni/condominio.js 🏢 Condominio (`P.condo`): spese, rendiconto e storico da un file «pianificazione-condominio» caricato a mano (nel codice nessun dato)
@@ -55,6 +63,8 @@ pian/
 ├── tools/sorgenti_pubbliche.py  copia queste sorgenti in /sorgenti/pianificazione/ del repository (con controllo dei dati personali)
 └── statici/           icone, manifest, service worker (cache anche di `metodo.html`), jsQR, qrcode.js, mondo-sync.js (usato da «Il mio mondo»), `metodo.html` (rimando al Tai Chi), `stampa-oggi.json`, `cultura-novita.json`, `news-pensione.json`, `occasioni-torino.json`, `scheda-pensione.cifrata.json`, `version.json` (riscritta dal build)
 ```
+Disegni delle sezioni: le strisce esplicative `SEC_IMG` (index, blocco `/*@IMG-NUOVE*/`) e `CN_IMG` (condominio.js) dal 9/12/2026 stanno sotto la testata nel riquadro richiudibile «🖼️ Come funziona» (`secCome()` chiamata da render() in try/catch; chiuso tranne Investimenti; stato in `pn-fold` con chiave `<sezione>|come-<sezione>`). Nuovo campo facoltativo in `pn-v1`: `oggiSaldo` (false = saldo nascosto nella pagina Oggi).
+
 Segnaposto nelle pagine: `<!--@NAV-->` (menu), `<!--@BARRA-->` (barra comune), `/*@LICENZE_DATI*/` (festivi e valori iniziali presi dalla pagina Licenze), `/*@CONTI*/` (nome rimasto: sezioni/calendario.js + pratiche.js + pensione.js + diario, cultura, stampa, auto, condominio, corsi, tempo, piano, riordino; i Conti non esistono più), `/*@VCENA*/` in progressi (domande per la cena, prese da index.html).
 
 Dati sul dispositivo: Licenze `licenze-…-v1`, Tai Chi `tc_*`, Progressi `prog-*` (con il diario di «Il mio mondo»), Pianificazione `pn-v1` (note dei giorni in `dn`), vista del calendario `pn-calv`, copie `pn-lastSnap`, `pn-lastBackup`, `pn-copia-cloud`, blocco `pn-lock`; copia nel database `licenze-…` (kv). Tutte le sezioni entrano nelle copie giornaliere e nel file su iCloud.

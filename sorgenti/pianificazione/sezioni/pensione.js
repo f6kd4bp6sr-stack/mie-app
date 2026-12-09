@@ -38,7 +38,7 @@ function vPens(){
   if(!pensHas())return o+`<p class="sub">Il passaggio dal servizio alla pensione: adempimenti, leve, cifre, incassi e cassa fino al TFS.</p>`+skCard()+pensImport(true);
   const op=pensOpen(),late=op.filter(a=>a.d<t),next=op.filter(a=>a.d>=t).slice(0,1)[0],lp=lastPresence();
   o+=`<p class="sub">${esc(p.src||"Dati della scheda pensione")}${p.rev?" · scheda rev. "+esc(String(p.rev))+(p.revAt?" del "+fmt(p.revAt.slice(0,10),{day:"numeric",month:"long"}):""):""}${p.at?" · caricati il "+fmt(p.at.slice(0,10),{day:"numeric",month:"long",year:"numeric"}):""}</p>
-  <div class="pn-top"><div class="kpi">${cess?`<div><b>${Math.max(0,diff(t,cess))}</b><span>giorni alla cessazione (${fmt(cess,{day:"numeric",month:"short",year:"numeric"})})</span></div>`:""}
+  <div class="pn-top"><div class="kpi">${cess&&!(typeof ttHa==="function"&&ttHa("cess"))?`<div><b>${Math.max(0,diff(t,cess))}</b><span>giorni alla cessazione (${fmt(cess,{day:"numeric",month:"short",year:"numeric"})})</span></div>`:""}
     ${lp?`<div><b>${fmt(lp,{day:"numeric",month:"short"})}</b><span>ultimo giorno in ufficio (dalle Licenze)</span></div>`:""}
     <div><b style="${late.length?"color:var(--scad)":""}">${late.length||op.length}</b><span>${late.length?"scadenze passate da guardare":"adempimenti e leve aperti"}</span></div>
     ${next?`<div><b>${fmt(next.d,{day:"numeric",month:"short"})}</b><span>prossima: ${esc(next.t.slice(0,60))}</span></div>`:""}</div>${window.innerWidth<640?pensTimeline2():""}</div>`;
@@ -459,8 +459,10 @@ function pensCont(){const p=PENS(),io=p.io,fill=s=>String(s||"").replace(/\{(\w+
   return o+`<p class="lbl">Bozze da controllare prima dell’invio (con il patronato o l’ufficio): non sono pareri legali.</p>`;}
 /* ---------- 🗓️ Linea del tempo: da oggi a due anni dopo la decorrenza ---------- */
 let pensTp=null;
+/* primo giorno lavorativo di assenza dopo l'ultimo giorno in ufficio (non il sabato o il festivo che lo segue) */
+function licCodaDa(lp){try{const S=licS();if(S)for(let s=add(lp,1);s<S.end;s=add(s,1)){const d=licDay(S,s);if(d.k==="LAV"&&d.c!=="P")return s;}}catch(e){}return add(lp,1);}
 function pensTappe(){const p=PENS(),L=p.tappe.slice(),lp=lastPresence();
-  if(lp&&licInCoda(lp)&&!L.some(x=>x.id==="lic"))L.push({id:"lic",ic:"🏖️",t:"Inizio della licenza in coda",da:add(lp,1),nota:"ultimo giorno in ufficio "+fmt(lp,{weekday:"long",day:"numeric",month:"long"})+" (dalle Licenze)"});
+  if(lp&&licInCoda(lp)&&!L.some(x=>x.id==="lic"))L.push({id:"lic",ic:"🏖️",t:"Inizio della licenza in coda",da:licCodaDa(lp),nota:"ultimo giorno in ufficio "+fmt(lp,{weekday:"long",day:"numeric",month:"long"})+" (dalle Licenze)"});
   return L.filter(x=>x.da).sort((a,b)=>a.da<b.da?-1:1);}
 function bindPens2(p,num){const R=()=>render();
   document.querySelectorAll("[data-tp]").forEach(b=>b.onclick=()=>{pensTp=pensTp===b.dataset.tp?null:b.dataset.tp;R();});
@@ -522,7 +524,7 @@ function pensDocAttesi(){const p=PENS(),L=p.docAttesi;if(!L.length)return "";con
 /* ---------- 🗓️ linea del tempo: tappe vicine raggruppate, verticale sul telefono ---------- */
 /* 🗓️ linea del tempo accanto al titolo (3/11/2026): solo la linea con le date e «oggi»; toccando una tappa compare la descrizione */
 function pensTlLine(){const L=pensTappe();if(!L.length)return "";const t=today(),s=L.find(x=>x.id===pensTp);
-  const d0=t.slice(0,7)+"-01",d1=ymAdd(csFineYM(),1)+"-01",W=1000,H=92,X=q=>24+(W-48)*Math.max(0,Math.min(1,diff(d0,q)/diff(d0,d1)));
+  const d0=t.slice(0,7)+"-01",dMax=ymAdd(csFineYM(),1)+"-01",dUlt=L.reduce((m,x)=>{const e=x.a||x.da;return e>m?e:m;},add(t,150)),dFit=ymAdd(dUlt.slice(0,7),3)+"-01",d1=dFit<dMax?dFit:dMax, /* 9/12/2026: la linea finisce poco dopo l'ultima tappa (al più tardi dove finiva prima), così le tappe non si ammassano a sinistra */W=Math.round(Math.max(600,Math.min(1148,(window.innerWidth||1000)-40))),H=92,  /* 9/12/2026: larghezza vera (sotto la testata la linea va a tutta pagina): le date restano a 13 px */X=q=>24+(W-48)*Math.max(0,Math.min(1,diff(d0,q)/diff(d0,d1)));
   const sh=(d,y)=>fmt(d,{day:y?undefined:"numeric",month:"short",year:"2-digit"});
   let g=`<line x1="24" x2="${W-24}" y1="44" y2="44" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/><line x1="24" x2="${X(t)}" y1="44" y2="44" stroke="var(--pens)" stroke-width="4" stroke-linecap="round"/>`;
   const groups=[];L.forEach(x=>{const cx=x.a?(X(x.da)+X(x.a))/2:X(x.da),gr=groups.find(q=>Math.abs(q.cx-cx)<40);if(gr)gr.L.push(x);else groups.push({cx,L:[x]});});
@@ -530,7 +532,7 @@ function pensTlLine(){const L=pensTappe();if(!L.length)return "";const t=today()
   groups.forEach((gr,i)=>{const n=gr.L.length;gr.L.forEach((x,j)=>{const cx=gr.cx+(n>1?(j-(n-1)/2)*26:0),on=pensTp===x.id;
     g+=`<text x="${cx}" y="26" font-size="${on?22:19}" text-anchor="middle" data-tp="${x.id}" style="cursor:pointer">${x.ic||"•"}</text>`;});
     const x=gr.L[0];g+=`<text x="${gr.cx<90?Math.max(4,gr.cx-12):gr.cx>W-90?Math.min(W-4,gr.cx+12):gr.cx}" y="${i%2?84:68}" font-size="13" text-anchor="${gr.cx<90?"start":gr.cx>W-90?"end":"middle"}" fill="${gr.L.some(z=>z.id===pensTp)?"var(--pens)":"var(--muted)"}" font-weight="${gr.L.some(z=>z.id===pensTp)?800:600}" data-tp="${x.id}" style="cursor:pointer">${sh(x.da,x.a)}${x.a?"–"+fmt(x.a,{month:"short",year:"2-digit"}):""}${n>1?" +"+(n-1):""}</text>`;});
-  g+=`<circle cx="${X(t)}" cy="44" r="7" fill="var(--cal)" stroke="var(--card)" stroke-width="2"/><text x="${X(t)<90?Math.max(4,X(t)-10):X(t)}" y="${groups.some((q,i)=>!(i%2)&&Math.abs(q.cx-X(t))<60)?84:68}" font-size="12" text-anchor="${X(t)<90?"start":"middle"}" fill="var(--cal)" font-weight="800">oggi</text>`;
+  g+=`<circle cx="${X(t)}" cy="44" r="7" fill="var(--cal)" stroke="var(--card)" stroke-width="2"/><text x="${X(t)<90?Math.max(4,X(t)-10):X(t)}" y="${groups.some((q,i)=>!(i%2)&&Math.abs(q.cx-X(t))<60)?84:68}" font-size="13" text-anchor="${X(t)<90?"start":"middle"}" fill="var(--cal)" font-weight="800">oggi</text>`;
   const det=s?`<div class="pn-tld"><b>${s.ic||""} ${esc(s.t)}</b> <span class="lbl">· ${sh(s.da,s.a)}${s.a?" – "+fmt(s.a,{month:"short",year:"numeric"}):""}${s.nota?" · "+esc(s.nota):""}</span></div>`:"";
   return `<div class="pn-tl"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Linea del tempo: tocca una tappa">${g}</svg>${det}</div>`;}
 function pensTimeline2(){const L=pensTappe();if(!L.length)return "";const t=today(),narrow=window.innerWidth<640,s=L.find(x=>x.id===pensTp);

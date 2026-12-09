@@ -35,7 +35,7 @@ const stFonti=n=>`<div class="st-f">${(n.fonti||[]).map(f=>`<a href="${esc(f.url
 const stArt=(k,n,L,top)=>`<article class="st-n${top?" st-top":""}${L[n.id]?" st-read":""}"><h3 class="st-t">${esc(n.t)}</h3>${n.quando||n.dove?`<p class="st-ev">${n.quando?"📅 "+esc(n.quando):""}${n.quando&&n.dove?" · ":""}${n.dove?"📍 "+esc(n.dove):""}${n.costo?" · 💶 "+esc(n.costo):""}</p>`:""}<p class="st-s">${esc(n.s)}</p>${["eventi","spettacoli","concerti"].includes(k)?`<p class="st-ev">${typeof TL==="function"&&TL().voci.some(v=>v.src===n.id)?`<span class="pill">✓ nel 🎟️ Tempo libero</span>`:`<button class="btn sm" data-tladd="${esc(n.id)}">➕ Voglio andarci</button>`}</p>`:""}${stFonti(n)}</article>`;
 function stPrima(S,L){const pick=k=>(S[k]||[])[0],hero=pick("italia")||pick("mondo");if(!hero)return "";
   const med=["mondo","estero","economia","torino"].map(k=>[k,pick(k)]).filter(([k,n])=>n&&n!==hero),oggi=(S.torino||[]).slice(1,4),tutte=stAll(),da=tutte.filter(n=>!L[n.id]).length;
-  return `<div class="card k-st nofold st-prima"><div class="st-ph"><b>📰 Prima pagina</b><span class="lbl">${da} ${da===1?"notizia":"notizie"} da leggere su ${tutte.length}</span></div>
+  return `<div class="card k-st nofold st-prima"><div class="st-ph"><b>📰 Prima pagina</b>${(typeof ttHa==="function"&&ttHa("stN"))?"":`<span class="lbl">${da} ${da===1?"notizia":"notizie"} da leggere su ${tutte.length}</span>`}</div>
     <div class="st-pg"><div class="st-hero">${stArt("italia",hero,L,true)}</div><div class="st-med">${med.map(([k,n])=>`<article class="st-m${L[n.id]?" st-read":""}"><span class="st-k">${stIc(k)} ${esc((ST_SEZ.find(x=>x[0]===k)||[])[2]||"")}</span><b>${esc(n.t)}</b>${stFonti(n)}</article>`).join("")}</div></div>
     ${oggi.length?`<div class="st-oggi"><b>🏙️ Oggi a Torino</b>${oggi.map(n=>`<span>· ${esc(n.t)}</span>`).join("")}</div>`:""}</div>`;}
 function stSezCard(k,S,L){const s=ST_SEZ.find(x=>x[0]===k);if(!s)return "";const A0=S[k]||[],A=stSolo()?A0.filter(n=>!L[n.id]):A0;if(!A0.length)return "";
@@ -55,7 +55,7 @@ function stPerMe(){let o="";
 function vSt(){const N=stData(),S=N.sezioni||{},L=stLette(),old=stOre()>30;
   if(typeof newsFetch==="function")newsFetch(false);if(typeof cdNovFetch==="function")cdNovFetch();
   let o=`<h1>🗞️ Stampa di oggi</h1><p class="sub">Le notizie principali dai quotidiani online italiani ed esteri (tradotte in italiano), di Torino e del Piemonte, più le novità che ti riguardano: aggiornate ogni giorno alle 6 e alle 13, con le fonti per approfondire.</p>`;
-  o+=`<div class="st-head"><span class="pill st-ed">${N.updated?esc(stQuando()):"in attesa della prima edizione"}</span><button class="btn sm" id="stRefresh">🔄 Aggiorna</button><button class="btn sm${stSolo()?" pri":""}" id="stSolo">${stSolo()?"✓ ":""}Solo da leggere</button></div>`;
+  o+=`<div class="st-head">${(typeof ttHa==="function"&&ttHa("stEd"))?"":`<span class="pill st-ed">${N.updated?esc(stQuando()):"in attesa della prima edizione"}</span>`}<button class="btn sm" id="stRefresh">🔄 Aggiorna</button><button class="btn sm${stSolo()?" pri":""}" id="stSolo">${stSolo()?"✓ ":""}Solo da leggere</button></div>`;
   if(N.updated&&old)o+=`<p class="st-old">⚠️ Questa edizione ha più di un giorno: la prossima arriva alle ${new Date().getHours()<13&&new Date().getHours()>=6?"13":"6"}.</p>`;
   if(!N.updated)return o+`<div class="card k-st nofold"><p class="empty">Le notizie arrivano da internet: apri la sezione quando sei collegato.</p></div>`;
   o+=stPrima(S,L);

@@ -15,7 +15,8 @@ const ICO={
   sun:'<circle class="ac" cx="12" cy="12" r="4.3"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"/>',
   compass:'<circle cx="12" cy="12" r="8.8"/><path class="ac" d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/>',
   cal:'<rect x="3.6" y="5" width="16.8" height="15.4" rx="3"/><path d="M3.6 10h16.8M8 3v4M16 3v4"/><rect class="ac" x="12.6" y="13" width="4.4" height="4.2" rx="1"/>',
-  coins:'<ellipse class="ac" cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>',
+  /* 9/12/2026 (fase 2): «Soldi» è un portamonete (la pila di monete sembrava il simbolo di un database) */
+  wallet:'<path d="M4.4 9h13.8a2 2 0 0 1 2 2v7.2a2 2 0 0 1-2 2H6.4a2 2 0 0 1-2-2z"/><path d="M4.4 9V7.6a2 2 0 0 1 1.5-1.9l9.2-2.5a1.6 1.6 0 0 1 2 1.5V9"/><rect class="ac" x="14.6" y="12.4" width="5.6" height="4.6" rx="2.3"/>',
   lotus:'<path d="M12 20c-4.2 0-8-2.8-8-6.8 3 0 6 1.2 8 4 2-2.8 5-4 8-4 0 4-3.8 6.8-8 6.8z"/><path class="ac" d="M12 16.8c-1.9-1.9-3-4.6-3-6.8s1.4-4.4 3-6c1.6 1.6 3 3.8 3 6s-1.1 4.9-3 6.8z"/>',
   book:'<path d="M4 5.5c2.5-1 5.5-1 8 .5 2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path class="ac" d="M4 5.5c2.5-1 5.5-1 8 .5v13.5c-2.5-1.5-5.5-1.5-8-.5z"/>',
   grid:'<rect x="4" y="4" width="7" height="7" rx="2"/><rect class="ac" x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
@@ -40,7 +41,7 @@ const ICO={
 };
 const ico=(k,cl)=>ICO[k]?`<svg class="ico${cl?" "+cl:""}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICO[k]}</svg>`:"";
 /* icone del menu delle 7 sezioni (SECT) e delle linguette dei gruppi */
-const SECT_ICO={oggi:"sun",piano:"compass",cal:"cal",soldi:"coins",bene:"lotus",imp:"book",altro:"grid"};
+const SECT_ICO={oggi:"sun",piano:"compass",cal:"cal",soldi:"wallet",bene:"lotus",imp:"book",altro:"grid"};
 const TAB_ICO={pens:"hourglass",inv:"sprout",bene:"heart",dia:"note",cd:"chat",corsi:"cap",auto:"car",condo:"bldg",tl:"ticket",arch:"box",set:"gear","taichi.html":"yin","taichi.html#ikigai":"flower"};
 const noEmo=s=>String(s).replace(/^[^\p{L}\p{N}]+/u,"");
 
@@ -88,45 +89,47 @@ const hzTry=(f,d)=>{try{const v=f();return v==null?d:v;}catch(e){return d;}};
 const hzNum=n=>typeof n==="number"&&isFinite(n);
 const hzG=n=>n+" "+(n===1?"giorno":"giorni");
 const hzE=n=>eur0(n).replace(" €","\u00a0€");  /* importo senza andare a capo prima di € */
-function hzDati(){const t=today(),D={};
+/* 9/12/2026 (fase 2): un dato per chiave, così la tessera di Oggi e la testata della sezione mostrano lo stesso valore */
+const HZ_D={
   /* 🧭 Piano: cose da fare oggi e in ritardo */
-  D.piano=hzTry(()=>{const I=piItems(),late=I.filter(x=>piBucket(x.d)==="rit").length,og=I.filter(x=>piBucket(x.d)==="oggi").length,pr=piPrio().length,n=late+og;
-    return {n,late,og,v:n?String(n):"",u:n?(late?"da fare, "+late+" in ritardo":"da fare oggi"):"niente per oggi",s:pr?"🎯 "+pr+" priorità della settimana":"priorità da scegliere"};},{});
+  piano:()=>{const t=today();return hzTry(()=>{const I=piItems(),late=I.filter(x=>piBucket(x.d)==="rit").length,og=I.filter(x=>piBucket(x.d)==="oggi").length,pr=piPrio().length,n=late+og;
+    return {n,late,og,v:n?String(n):"",u:n?(late?"da fare, "+late+" in ritardo":"da fare oggi"):"niente per oggi",s:pr?"🎯 "+pr+" priorità della settimana":"priorità da scegliere"};},{});},
   /* 📆 Calendario: il giorno di oggi e la prossima scadenza */
-  D.cal=hzTry(()=>{const I=piItems().filter(x=>x.d),nx=I[0],day=parse(t).getDate();
+  cal:()=>{const t=today();return hzTry(()=>{const I=piItems().filter(x=>x.d),nx=I[0],day=parse(t).getDate();
     if(!nx)return {day,s:"nessuna scadenza aperta"};const n=diff(t,nx.d);
-    return {day,flag:n<0?"late":n<=7?"soon":"",u:nx.t,s:n<0?"scaduta da "+hzG(-n):rel(nx.d)};},{day:parse(t).getDate()});
+    return {day,flag:n<0?"late":n<=7?"soon":"",u:nx.t,s:n<0?"scaduta da "+hzG(-n):rel(nx.d)};},{day:parse(t).getDate()});},
   /* 💶 Cassa: saldo di oggi tra il punto più basso e il più alto previsti */
-  D.cassa=hzTry(()=>{if(!P.pens||!P.pens.cassa||!P.pens.cassa.ini)return {s:"scrivi da quanto parti"};if(typeof pensHas==="function"&&!pensHas())return {s:"carica la scheda pensione"};const K=cassaCalc();if(!K||!K.ini||!hzNum(K.oggi))return {s:"scrivi da quanto parti"};
+  cassa:()=>{const t=today();return hzTry(()=>{if(!P.pens||!P.pens.cassa||!P.pens.cassa.ini)return {s:"scrivi da quanto parti"};if(typeof pensHas==="function"&&!pensHas())return {s:"carica la scheda pensione"};const K=cassaCalc();if(!K||!K.ini||!hzNum(K.oggi))return {s:"scrivi da quanto parti"};
     const lim=add(t,365).slice(0,7),fins=K.rows.filter(r=>!r.ym||r.ym<=lim).map(r=>r.fin).filter(hzNum) /* scala del salvadanaio: i prossimi 12 mesi */,hi=Math.max(K.oggi,...fins),lo=Math.min(0,hzNum(K.min)?K.min:0),f=hi>lo?(K.oggi-lo)/(hi-lo):0,neg=hzNum(K.min)&&K.min<0;
-    return {f,neg,v:hzE(K.oggi),u:"saldo di oggi",s:neg?"⚠️ sotto zero "+(K.negFrom?(K.negFrom<=t?"già oggi":"dal "+fmt(K.negFrom,{day:"numeric",month:"short"})):""):(hzNum(K.min)?"punto più basso "+hzE(K.min):""),negFrom:K.negFrom||"",K};},{});
+    return {f,neg,v:hzE(K.oggi),u:"saldo di oggi",s:neg?"⚠️ sotto zero "+(K.negFrom?(K.negFrom<=t?"già oggi":"dal "+fmt(K.negFrom,{day:"numeric",month:"short"})):""):(hzNum(K.min)?"punto più basso "+hzE(K.min):""),negFrom:K.negFrom||"",K};},{});},
   /* 🎖️ Pensione: giorni al congedo (data della scheda o delle Licenze) */
-  D.pens=hzTry(()=>{const S=licS(),R=lsJ("licenze-marco-v1")||{},cess=((P.pens&&P.pens.dati)||{}).cess||R.end;if(!cess)return {s:"carica la scheda pensione"};if(cess<t)return {rem:0,s:"servizio concluso il "+fmt(cess,{day:"numeric",month:"long",year:"numeric"})};const n=Math.max(0,diff(t,cess)),st=(S&&S.start&&S.start<cess)?S.start:add(cess,-365),tot=Math.max(1,diff(st,cess));
-    return {rem:Math.min(1,n/tot),v:String(n),u:n===1?"giorno al congedo":"giorni al congedo",s:fmt(cess,{day:"numeric",month:"long",year:"numeric"})};},{});
+  pens:()=>{const t=today();return hzTry(()=>{const S=licS(),R=lsJ("licenze-marco-v1")||{},cess=((P.pens&&P.pens.dati)||{}).cess||R.end;if(!cess)return {s:"carica la scheda pensione"};if(cess<t)return {rem:0,cess,s:"servizio concluso il "+fmt(cess,{day:"numeric",month:"long",year:"numeric"})};const n=Math.max(0,diff(t,cess)),st=(S&&S.start&&S.start<cess)?S.start:add(cess,-365),tot=Math.max(1,diff(st,cess));
+    return {rem:Math.min(1,n/tot),cess,v:String(n),u:n===1?"giorno al congedo":"giorni al congedo",s:fmt(cess,{day:"numeric",month:"long",year:"numeric"})};},{});},
   /* 📅 Licenze: prossima assenza o licenza da collocare */
-  D.lic=hzTry(()=>{const S=licS();if(!S)return {s:"imposta rientro e saldi"};const L=licCalc(S),B=absBlocks(S).filter(b=>b.to>=t)[0];
+  lic:()=>{const t=today();return hzTry(()=>{const S=licS();if(!S)return {s:"imposta rientro e saldi"};const L=licCalc(S),B=absBlocks(S).filter(b=>b.to>=t)[0];
     return B?{v:B.from<=t?"a casa":fmt(B.from,{day:"numeric",month:"short"}),u:B.from<=t?"fino al "+fmt(B.to,{day:"numeric",month:"short"}):"prossima assenza",s:B.abs+" "+(B.abs===1?"giorno":"giorni")+" a casa"}
-      :{s:"nessuna assenza in programma"};},{});
+      :{s:"nessuna assenza in programma"};},{});},
   /* 📓 Diario: oggi è scritto? */
-  D.dia=hzTry(()=>{const ok=diaHasNota(t);return {ok,s:ok?"nota di oggi scritta ✓":"due righe per oggi"};},{});
+  dia:()=>{const t=today();return hzTry(()=>{const ok=diaHasNota(t);return {ok,s:ok?"nota di oggi scritta ✓":"due righe per oggi"};},{});},
   /* 🧘 Tai Chi: sessioni della settimana (pallini dei giorni) */
-  D.tc=hzTry(()=>{const m=monday(t),S=tcSessions(),wk=[0,1,2,3,4,5,6].map(i=>S.some(s=>s.d===add(m,i))),n=S.filter(s=>s.d>=m&&s.d<add(m,7)).length,og=S.some(s=>s.d===t);
-    return {wk,n,og,v:String(n),u:n===1?"sessione questa settimana":"sessioni questa settimana",s:og?"oggi fatto ✓":""};},{s:"esercizi, Ikigai, volontariato"});
+  tc:()=>{const t=today();return hzTry(()=>{const m=monday(t),S=tcSessions(),wk=[0,1,2,3,4,5,6].map(i=>S.some(s=>s.d===add(m,i))),n=S.filter(s=>s.d>=m&&s.d<add(m,7)).length,og=S.some(s=>s.d===t);
+    return {wk,n,og,v:String(n),u:n===1?"sessione questa settimana":"sessioni questa settimana",s:og?"oggi fatto ✓":""};},{s:"esercizi, Ikigai, volontariato"});},
   /* 🔐 Cassaforte: SOLO il numero di scadenze vicine (cf-avvisi-v1) */
-  D.cas=hzTry(()=>{const c=lsJ("cf-avvisi-v1"),n=c&&hzNum(+c.n)?+c.n:0;return {n,s:n?n+" "+(n===1?"scadenza vicina":"scadenze vicine"):"documenti al sicuro"};},{});
+  cas:()=>{const t=today();return hzTry(()=>{const c=lsJ("cf-avvisi-v1"),n=c&&hzNum(+c.n)?+c.n:0;return {n,s:n?n+" "+(n===1?"scadenza vicina":"scadenze vicine"):"documenti al sicuro"};},{});},
   /* 🗞️ Stampa: edizione di oggi pronta? */
-  D.st=hzTry(()=>{const u=stData().updated;if(!u)return {s:"in attesa della prima edizione"};const ok=iso(new Date(u))===t;
-    return {ok,s:ok?(stData().edizione==="pomeriggio"?"edizione del pomeriggio pronta":"edizione di oggi pronta"):"edizione di "+fmt(iso(new Date(u)),{weekday:"long"})};},{});
+  st:()=>{const t=today();return hzTry(()=>{const u=stData().updated;if(!u)return {s:"in attesa della prima edizione"};const ok=iso(new Date(u))===t;
+    return {ok,s:ok?(stData().edizione==="pomeriggio"?"edizione del pomeriggio pronta":"edizione di oggi pronta"):"edizione di "+fmt(iso(new Date(u)),{weekday:"long"})};},{});},
   /* le altre: un dato semplice */
-  D.inv={s:"riserva, somme in arrivo, simulatore"};
-  D.cd=hzTry(()=>{const n=Object.keys((P.cd&&P.cd.fatte)||{}).length;return {s:n?n+" "+(n===1?"scheda fatta":"schede fatte"):"IA e app, una scheda alla volta"};},{});
-  D.corsi=hzTry(()=>{const C=(P.corsi&&P.corsi.st)||{},v=Object.values(C),i=v.filter(x=>x==="in").length,s=v.filter(x=>x==="da").length;return {s:i?i+" in corso":s?s+" "+(s===1?"scelto":"scelti")+" con ⭐":"corsi gratuiti in italiano"};},{});
-  D.auto=hzTry(()=>{const g=auGiorni((P.auto||{}).scad);return {s:g==null?"riconsegna del noleggio":g>0?"riconsegna tra "+hzG(g):g===0?"riconsegna oggi":"riconsegna passata"};},{});
-  D.condo=hzTry(()=>{if(!P.condo||!cnHas())return {s:"rate e rendiconto"};const r=cnProssima();if(!r)return {s:"rate in regola ✓"};const g=cnGiorni(r.d);return {s:g<0?"⚠️ rata scaduta":g===0?"rata oggi":"rata tra "+hzG(g)};},{});
-  D.tl=hzTry(()=>{const n=((P.tl&&P.tl.voci)||[]).filter(v=>v.st==="corso").length;return {s:n?n+" in corso":"libri, film, teatro"};},{});
-  D.arch=hzTry(()=>{const n=(arAuto()?1:0)+(arLic()?1:0);return {s:n?n+" "+(n===1?"sezione conclusa":"sezioni concluse"):"sezioni concluse"};},{});
-  D.set={s:"blocco, copie, testo"};
-  return D;}
+  inv:()=>{const t=today();return {s:"riserva, somme in arrivo, simulatore"};},
+  cd:()=>{const t=today();return hzTry(()=>{const F=(P.cd&&P.cd.fatte)||{},n=(typeof CD_D!=="undefined"&&CD_D&&typeof cdVis==="function")?CD_D.schede.filter(s=>cdVis(s)&&F[s.id]).length:Object.keys(F).length;return {s:n?n+" "+(n===1?"scheda fatta":"schede fatte"):"IA e app, una scheda alla volta"};},{});},
+  corsi:()=>{const t=today();return hzTry(()=>{const C=(P.corsi&&P.corsi.st)||{},v=Object.values(C),i=v.filter(x=>x==="in").length,s=v.filter(x=>x==="da").length;return {s:i?i+" in corso":s?s+" "+(s===1?"scelto":"scelti")+" con ⭐":"corsi gratuiti in italiano"};},{});},
+  auto:()=>{const t=today();return hzTry(()=>{const g=auGiorni((P.auto||{}).scad);return {s:g==null?"riconsegna del noleggio":g>0?"riconsegna tra "+hzG(g):g===0?"riconsegna oggi":"riconsegna passata"};},{});},
+  condo:()=>{const t=today();return hzTry(()=>{if(!P.condo||!cnHas())return {s:"rate e rendiconto"};const r=cnProssima();if(!r)return {s:"rate in regola ✓"};const g=cnGiorni(r.d);return {s:g<0?"⚠️ rata scaduta":g===0?"rata oggi":"rata tra "+hzG(g)};},{});},
+  tl:()=>{const t=today();return hzTry(()=>{const n=((P.tl&&P.tl.voci)||[]).filter(v=>v.st==="corso").length;return {s:n?n+" in corso":"libri, film, teatro"};},{});},
+  arch:()=>{const t=today();return hzTry(()=>{const n=(arAuto()?1:0)+(arLic()?1:0);return {s:n?n+" "+(n===1?"sezione conclusa":"sezioni concluse"):"sezioni concluse"};},{});},
+  set:()=>{const t=today();return {s:"blocco, copie, testo"};},
+};
+function hzDati(){const D={};for(const k in HZ_D)D[k]=hzTry(HZ_D[k],{});return D;}
 
 /* ---------- le tessere: [chiave, nome, colore, dove porta, disegno] ----------
    dove porta: «#sezione» (con l'eventuale linguetta) oppure una pagina. Le minori stanno nella riga piccola. */
@@ -153,12 +156,14 @@ function hzTiles(){const big=HZ_T.filter(x=>hzVis(x[0])),small=HZ_MIN.filter(x=>
   return {big,small};}
 const hzHref=g=>g.h||"#"+g.s;
 const hzCol=c=>c==="cas"?"--c:var(--app-cas);--cb:color-mix(in srgb,var(--app-cas) 14%,var(--card))":`--c:var(--${c});--cb:var(--${c}-bg)`;
-function hzTile(x,D,small){const [k,n,c,g]=x,d=D[k]||{},art=HZ_ART[k]?HZ_ART[k](d):"";
+/* ⚙️ Impostazioni › «Mostra il saldo nella pagina Oggi» (pn-v1 → oggiSaldo; manca = mostra): spento, la Cassa resta il solo salvadanaio con l'eventuale avviso */
+const hzSaldoVis=()=>!(typeof P==="object"&&P&&P.oggiSaldo===false);
+function hzTile(x,D,small){const [k,n,c]=x;let d=D[k]||{};if(k==="cassa"&&!hzSaldoVis())d={f:d.f,neg:d.neg,s:d.neg?"⚠️ saldo previsto sotto zero":""};const art=HZ_ART[k]?HZ_ART[k](d):"";
   /* numeri in HTML sopra il disegno: giorno del foglietto, conteggio del Piano, scadenze della Cassaforte */
   const ov=k==="cal"&&hzNum(d.day)?`<i class="hz-day">${d.day}</i>`:k==="cas"&&d.n?`<i class="hz-n w">${d.n}</i>`:"";
   const v=small?"":d.v?`<span class="hz-v${d.late?" w":""}">${esc(d.v)}${d.u?` <small>${esc(d.u)}</small>`:""}</span>`:d.u?`<span class="hz-u">${esc(d.u)}</span>`:"";
   const s=d.s?`<span class="hz-s">${esc(d.s)}</span>`:"";
-  return `<a class="hz-t${small?" hz-sm":""}" href="${hzHref(g)}" data-hz="${k}" style="${hzCol(c)}"><span class="hz-art"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">${art}</svg>${ov}</span><span class="hz-tx"><b>${esc(n)}</b>${v}${s}</span></a>`;}
+  return `<a class="hz-t${small?" hz-sm":""}" href="${hzHref(x[3])}" data-hz="${k}" style="${hzCol(c)}"><span class="hz-art"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">${art}</svg>${ov}</span><span class="hz-tx"><b>${esc(n)}</b>${v}${s}</span></a>`;}
 
 /* ---------- ⚡ Adesso: le regole delle scorciatoie (in ordine di importanza; al massimo 3, una per regola) ----------
    1 scadenza in ritardo            (Piano, Pensione, Calendario, Auto)        → il punto della lista dove si trova
@@ -176,7 +181,7 @@ const HZ_REGOLE=[
   (t,D)=>D.cas.n>0&&{ic:"lock",c:"cas",w:1,t:D.cas.n+" "+(D.cas.n===1?"scadenza":"scadenze")+" in Cassaforte",u:"documenti da rinnovare presto",g:{h:"cassaforte.html"}},
   (t,D,I)=>{if(I.some(y=>y.d&&y.d<t))return null;const x=I.find(y=>y.d&&y.d>=t&&diff(t,y.d)<=7);return x&&{ic:"flag",c:"soon",t:x.t,u:rel(x.d)+" · "+x.src,g:hzDove(x)};},
   (t,D)=>{const K=D.cassa.K;if(!K)return null;const M=P.pens.mov||[],x=(K.items||[]).find(i=>i.d===t&&i.tipo==="e"&&(/^pen:/.test(i.k)||(i.mov&&K.movCat(M.find(m=>m.id===i.mov)||{})==="stip")));
-    return x&&{ic:"coins",c:"pens",t:/^pen:/.test(x.k)?"Oggi arriva la pensione":"Oggi arriva lo stipendio",u:hzE(x.imp)+" · nella Cassa",g:HZ_T[2][3]};},
+    return x&&{ic:"wallet",c:"pens",t:/^pen:/.test(x.k)?"Oggi arriva la pensione":"Oggi arriva lo stipendio",u:hzSaldoVis()?hzE(x.imp)+" · nella Cassa":"guarda la Cassa",g:HZ_T[2][3]};},
   (t)=>{if(arLic())return null;const S=licS();if(!S)return null;const B=absBlocks(S).find(b=>b.to>=t),d1=add(t,1);if(!B)return null;
     if(B.from===d1)return {ic:"umbrella",c:"lic",t:"Domani sei a casa",u:B.abs+" "+(B.abs===1?"giorno":"giorni")+" a casa, fino al "+fmt(B.to,{day:"numeric",month:"short"}),g:{h:"licenze.html"}};
     if(B.from<=t&&add(B.to,1)===d1&&licDay(S,d1).c==="P")return {ic:"umbrella",c:"lic",t:"Domani si rientra in ufficio",u:"finisce il periodo a casa",g:{h:"licenze.html"}};return null;},
@@ -193,13 +198,15 @@ function hzAdesso(out){if(!out.length)return "";
 let hzQ=[],hzFirst=true;
 function vCasa(){const D=hzDati(),{big,small}=hzTiles();
   const Q=hzScelte(D),now=hzAdesso(Q);hzQ=Q.map(x=>x.g);  /* le scorciatoie ricordano dove portano */
-  const o=now+`<section class="hz-home${hzFirst?" hz-anim":""}" aria-label="Le funzioni"><div class="hz-grid">${big.map(x=>hzTry(()=>hzTile(x,D),"")).join("")}</div>`+
+  /* grandezza del testo (pn-aa, applicata con zoom da comune/barra.html): con «Grande» e «Molto grande» meno colonne, niente testi tagliati */
+  const aa=hzTry(()=>+localStorage.getItem("pn-aa")||0,0);
+  const o=now+`<section class="hz-home${hzFirst?" hz-anim":""}${aa>0?" hz-aa"+aa:""}" aria-label="Le funzioni"><div class="hz-grid">${big.map(x=>hzTry(()=>hzTile(x,D),"")).join("")}</div>`+
     (small.length?`<div class="hz-mini">${small.map(x=>hzTry(()=>hzTile(x,D,true),"")).join("")}</div>`:"")+`</section>`;
   hzFirst=false;return o;}
 
 /* ---------- passaggio animato ---------- */
 const hzRid=()=>!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
-let hzBusy=0;
+let hzBusy=0,hzVtOn=0;
 function hzApri(g,el){if(hzBusy&&Date.now()-hzBusy<400)return;hzBusy=Date.now();
   const art=el&&el.querySelector(".hz-art,.ico");
   if(g.h){ /* un'altra pagina: transizione tra documenti se il browser la sa fare (e non è la Cassaforte), altrimenti breve dissolvenza */
@@ -208,11 +215,16 @@ function hzApri(g,el){if(hzBusy&&Date.now()-hzBusy<400)return;hzBusy=Date.now();
     if(el)el.classList.add("hz-out");setTimeout(()=>{location.href=g.h;},160);return;}
   const fai=()=>{if(g.pre)hzTry(g.pre);go(g.s,true);};
   if(hzRid()){fai();hzBusy=0;return;}
+  /* fase 2: Investimenti e Cultura digitale si caricano a parte; se non sono ancora pronti si aspetta un attimo (al massimo 450 ms) così il disegno atterra sulla testata */
+  const lz={inv:"investimenti.js",cd:"cultura-dati.js"}[g.s];
+  if(lz&&!g.lz&&typeof lazyJS==="function"&&typeof LAZY!=="undefined"&&!(LAZY[lz]&&LAZY[lz].st==="ok")){let fatto=0;const via=()=>{if(fatto)return;fatto=1;hzBusy=0;hzApri(Object.assign({},g,{lz:1}),el);};
+    try{lazyJS(lz,via);}catch(e){}setTimeout(via,450);return;}
+  const meta=()=>document.querySelector("#main .tt-art")||document.querySelector("#main h1");
   if(document.startViewTransition&&art){
-    art.style.viewTransitionName="hz-eroe";
-    let vt;try{vt=document.startViewTransition(()=>{fai();const h=document.querySelector("#main h1");if(h)h.style.viewTransitionName="hz-eroe";});}catch(e){art.style.viewTransitionName="";fai();hzBusy=0;return;}
+    art.style.viewTransitionName="hz-eroe";hzVtOn=1;  /* durante il passaggio la testata non fa la sua animazione d'ingresso: si muove solo il disegno */
+    let vt;try{vt=document.startViewTransition(()=>{fai();const h=meta();if(h)h.style.viewTransitionName="hz-eroe";});}catch(e){art.style.viewTransitionName="";hzVtOn=0;fai();hzBusy=0;return;}
     vt.ready.catch(()=>{});vt.updateCallbackDone.catch(()=>{});
-    vt.finished.catch(()=>{}).finally(()=>{const h=document.querySelector("#main h1");if(h)h.style.viewTransitionName="";hzBusy=0;});return;}
+    vt.finished.catch(()=>{}).finally(()=>{const h=meta();if(h)h.style.viewTransitionName="";art.style.viewTransitionName="";hzBusy=0;hzVtOn=0;});return;}
   fai();const m=$("main");m.classList.remove("hz-in");void m.offsetWidth;m.classList.add("hz-in");setTimeout(()=>{m.classList.remove("hz-in");hzBusy=0;},320);}
 /* transizioni tra pagine interrotte (per esempio un secondo tocco o Indietro durante il passaggio): nessun errore */
 ["pagereveal","pageswap"].forEach(ev=>window.addEventListener(ev,e=>{const v=e.viewTransition;if(v){if(ev==="pageswap"&&/cassaforte\.html/.test(((e.activation||{}).entry||{}).url||""))v.skipTransition();  /* la Cassaforte non aderisce */

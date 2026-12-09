@@ -49,7 +49,7 @@ function vCondo(){
   o+=`<div class="cn-anni">${Y.map(y=>`<button class="chip${y===coY?" on":""}" data-cny="${y}">${y}</button>`).join("")}</div>`;
   /* in breve */
   o+=`<div class="card k-condo"><h3>📌 In breve${C.info.nome?" · "+esc(C.info.nome):""}</h3>`+
-    (nx?`<p class="au-big">${(g=>g>0?`Prossima rata tra <b>${g}</b> ${g===1?"giorno":"giorni"}`:g===0?"<b>Una rata scade oggi</b>":`<span class="cn-warn">Una rata è scaduta da ${-g} ${g===-1?"giorno":"giorni"}</span>`)(cnGiorni(nx.d))}: ${esc(nx.n)}, <b>${euro(nx.i)}</b> · ${fmt(nx.d,{weekday:"long",day:"numeric",month:"long"})}</p>`:`<p class="au-big">✅ Tutte le rate caricate risultano pagate.</p>`)+
+    ((typeof ttHa==="function"&&ttHa("cnBig"))?"":nx?`<p class="au-big">${(g=>g>0?`Prossima rata tra <b>${g}</b> ${g===1?"giorno":"giorni"}`:g===0?"<b>Una rata scade oggi</b>":`<span class="cn-warn">Una rata è scaduta da ${-g} ${g===-1?"giorno":"giorni"}</span>`)(cnGiorni(nx.d))}: ${esc(nx.n)}, <b>${euro(nx.i)}</b> · ${fmt(nx.d,{weekday:"long",day:"numeric",month:"long"})}</p>`:`<p class="au-big">✅ Tutte le rate caricate risultano pagate.</p>`)+
     `<div class="kpi cn-kpi"><div class="k"><div class="n">${euro(tot)}</div><div class="l">da versare nel ${coY}</div></div><div class="k"><div class="n">${euro(pag)}</div><div class="l">segnato come pagato</div></div><div class="k"><div class="n">${euro(tot-pag)}</div><div class="l">ancora da pagare</div></div></div>`+
     (tot?`<div class="cn-bar" role="img" aria-label="Pagato ${Math.round(pag/tot*100)} per cento"><i style="width:${Math.min(100,pag/tot*100)}%"></i></div>`:"")+
     `<p class="lbl">${[C.info.unita?"Unità "+esc(C.info.unita):"",C.info.amm?"Amministratore: "+esc(C.info.amm):""].filter(Boolean).join(" · ")}</p>`+

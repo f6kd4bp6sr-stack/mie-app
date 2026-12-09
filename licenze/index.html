@@ -35,7 +35,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.42 -apple-system
 main{min-width:0;--c:var(--cal)}main[data-sec=prat]{--c:var(--prat)}main[data-sec=set]{--c:var(--set)}main[data-sec=pens]{--c:var(--pens)}main[data-sec=dia]{--c:var(--dia)}main[data-sec=cd]{--c:var(--cd)}main[data-sec=st]{--c:var(--st)}
 h1{font-size:28px;margin:4px 0 2px;letter-spacing:-.01em}
 /* 🖼️ disegno della sezione sotto il titolo (3/11/2026) */
-.sec-img{margin:2px 0 12px}.sec-img svg{width:100%;height:auto;max-height:150px;display:block}
+
 .sub{color:var(--muted);margin:0 0 14px}
 h2{font-size:18px;margin:20px 2px 8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
@@ -379,11 +379,76 @@ main.hz-in{animation:hzIn .26s ease-out}main.hz-tab{animation:hzTab .22s ease-ou
 @keyframes hzIn{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:none}}@keyframes hzTab{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}
 .hz-anim .hz-fill,.hz-anim .hz-sand{transform-box:fill-box;transform-origin:50% 100%;animation:hzRise .6s ease-out both}@keyframes hzRise{from{transform:scaleY(0)}}
 @media (prefers-color-scheme:dark){.hz-n,.hz-art .ck{color:#0f1115}.hz-n{color:#0f1115}.hz-art .ck{stroke:#0f1115}.hz-art .g{fill:#e8ad35}}
-@media (prefers-reduced-motion:reduce){.hz-anim *,main.hz-in,main.hz-tab{animation:none!important}.hz-t,.hz-q,.sect button,.seg button,.og-p{transition:none!important}.hz-t:active,.hz-q:active{transform:none}
+/* ⚡ Adesso: un titolo lungo si ferma a 2 righe */
+.hz-q b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 🔠 «Grande» e «Molto grande» (zoom da comune/barra.html): meno colonne, tessere in verticale, niente testi tagliati */
+.hz-aa1 .hz-grid,.hz-aa2 .hz-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hz-aa2 .hz-t{grid-template-columns:1fr;justify-items:center;text-align:center;padding:16px 12px 14px;gap:10px}.hz-aa2 .hz-tx{justify-items:center}.hz-aa2 .hz-v small{display:block}
+.hz-aa2 .hz-mini{flex-wrap:wrap}.hz-aa2 .hz-sm{flex:1 1 30%;max-width:none}
+@media (max-width:1000px){.hz-aa2 .hz-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hz-aa2 .hz-sm{grid-template-columns:52px minmax(0,1fr);justify-items:start;text-align:left;flex-basis:45%}}
+/* 🖼️ testate illustrate delle sezioni (9/12/2026, fase 2: sezioni/testate.js) */
+.tt{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:18px;min-height:96px;margin:0 0 14px;padding:10px 22px 10px 10px;border-radius:24px;background:linear-gradient(100deg,color-mix(in srgb,var(--cb) 75%,var(--card)) 0,var(--card) 42%);box-shadow:var(--shadow)}
+.tt h1{margin:0;font-size:28px;line-height:1.15}.tt-tx{min-width:0}
+.tt-sub{margin:2px 0 0;font-size:15px;font-weight:700;color:var(--muted);line-height:1.3}.tt-d{margin:4px 0 0;font-size:14px;color:var(--muted);line-height:1.38;max-width:640px}
+.tt-f{display:flex;align-items:center;justify-content:flex-end;gap:10px 0;min-width:0}
+.tt-n{display:grid;gap:2px;min-width:0;max-width:230px;text-align:right;padding:0 0 0 22px}.tt-n+.tt-n{margin-left:22px;border-left:1.5px solid var(--line)}
+.tt-n b{font-size:26px;font-weight:800;line-height:1.1;color:var(--c);font-variant-numeric:tabular-nums;white-space:nowrap}.tt-n.w b{color:var(--scad)}
+.tt-n span{font-size:13px;color:var(--muted);line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tt .hz-art{width:96px;height:96px}
+@media (max-width:1000px){.tt{grid-template-columns:80px minmax(0,1fr) auto;gap:14px;padding-right:16px}.tt .hz-art{width:80px;height:80px;border-radius:22px}.tt .hz-art svg{width:70px;height:70px}.tt .hz-day{top:36px;font-size:24px}.tt h1{font-size:24px}.tt-n b{font-size:22px}.tt-n{max-width:200px;padding-left:16px}.tt-n+.tt-n{margin-left:16px}}
+@media (max-width:640px){.tt{grid-template-columns:64px minmax(0,1fr)}.tt .hz-art{width:64px;height:64px;border-radius:18px}.tt .hz-art svg{width:56px;height:56px}.tt .hz-day{top:28px;font-size:20px}.tt-f{grid-column:1/-1;justify-content:flex-start}.tt-n{text-align:left;padding-left:0}.tt-n+.tt-n{padding-left:16px}}
+.tt.tt-aa2{grid-template-columns:80px minmax(0,1fr) auto;gap:14px}.tt.tt-aa2 .hz-art{width:80px;height:80px;border-radius:22px}.tt.tt-aa2 .hz-art svg{width:70px;height:70px}.tt.tt-aa2 .hz-day{top:36px;font-size:24px}.tt.tt-aa2 .tt-n b{font-size:22px}
+@media (max-width:1000px){.tt.tt-aa1,.tt.tt-aa2{grid-template-columns:64px minmax(0,1fr)}.tt.tt-aa1 .hz-art,.tt.tt-aa2 .hz-art{width:64px;height:64px;border-radius:18px}.tt.tt-aa1 .hz-art svg,.tt.tt-aa2 .hz-art svg{width:56px;height:56px}.tt.tt-aa1 .hz-day,.tt.tt-aa2 .hz-day{top:28px;font-size:20px}.tt.tt-aa1 .tt-f,.tt.tt-aa2 .tt-f{grid-column:1/-1;justify-content:flex-start}.tt.tt-aa1 .tt-n,.tt.tt-aa2 .tt-n{text-align:left;padding-left:0;max-width:none}.tt.tt-aa1 .tt-n+.tt-n,.tt.tt-aa2 .tt-n+.tt-n{padding-left:16px}}
+.tt-anim .tt-art svg{animation:ttPop .5s cubic-bezier(.2,.8,.2,1) both}@keyframes ttPop{from{transform:scale(.82);opacity:.2}}
+.tt-anim .hz-fill,.tt-anim .hz-sand{transform-box:fill-box;transform-origin:50% 100%;animation:hzRise .6s ease-out both}
+.tt-anim .tt-n{animation:ttIn .4s ease-out both}.tt-anim .tt-n+.tt-n{animation-delay:.08s}@keyframes ttIn{from{opacity:0;transform:translateY(5px)}}
+.pn-h.tt-via{display:block}.cal-head.tt-via{justify-content:flex-start}
+.set-sw{font-size:16px;font-weight:700;cursor:pointer}
+/* 🖼️ Come funziona: i disegni esplicativi (SEC_IMG) in un riquadro richiudibile sotto la testata (9/12/2026) */
+.sec-cf{margin:0 0 14px}main>.sec-cf{grid-column:1/-1!important;max-height:none!important;overflow:visible!important}.sec-cf>summary{flex-wrap:wrap}.sec-cf>summary small{flex-basis:100%;font-size:13px;font-weight:500;color:var(--muted);margin-left:16px}.sec-img{margin:8px 0 2px}.sec-img svg{width:100%;height:auto;max-height:150px;display:block}
+/* 9/12/2026: i giorni sotto il grafico del benessere sono in HTML (prima testo SVG che rimpiccioliva sotto i 13 px) */
+.ben-ax{position:relative;height:20px;margin-top:-14px;font-size:13px;color:var(--muted)}.ben-ax span{position:absolute;top:0;transform:translateX(-50%)}
+/* 🗺️ mappa del percorso nel Piano (9/12/2026, fase 2: sezioni/mappa.js) */
+.mp-sw{margin:0 0 12px;width:max-content;max-width:100%}
+.mp-w{position:relative;margin:2px -4px 4px}
+.mp{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;padding:6px 4px}.mp::-webkit-scrollbar{display:none}.mp:focus-visible{outline:3px solid var(--piano);outline-offset:2px;border-radius:12px}
+.mp-w.mp-r .mp{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 64px),transparent)}
+.mp-w.mp-l .mp{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 64px),transparent)}
+.mp-w.mp-l.mp-r .mp{-webkit-mask-image:linear-gradient(to right,transparent,#000 64px,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(to right,transparent,#000 64px,#000 calc(100% - 64px),transparent)}
+.mp-in{position:relative;display:grid;grid-template-rows:auto 72px auto;width:max-content;margin:0 auto}
+.mp-rd{grid-row:2;grid-column:1/-1;display:block;overflow:visible}
+.mp-rd path{fill:none;stroke-linecap:round}.mp-rd .r0{stroke:color-mix(in srgb,var(--piano) 32%,var(--line));stroke-width:30}.mp-rd .r1{stroke:var(--piano-bg);stroke-width:25}.mp-rd .rp{stroke:var(--seg);stroke-width:25}
+.mp-rd .rc{stroke:var(--card);stroke-width:2.5;stroke-dasharray:10 11;stroke-linecap:butt}.mp-rd .st{fill:var(--card);stroke:var(--piano);stroke-width:3.5}.mp-rd .st.p{stroke:var(--muted)}.mp-rd .gp{fill:var(--muted)}
+.mp-rd .og0{fill:color-mix(in srgb,var(--cal) 25%,transparent)}.mp-rd .og{fill:var(--cal);stroke:var(--card);stroke-width:3}.mp-rd .fl0{fill:var(--ink)}.mp-rd .fl1{fill:#f2b53a}
+.mp-up,.mp-dn{display:grid;grid-template-rows:repeat(2,auto);grid-auto-flow:column;gap:8px 12px;padding:0 7px;position:relative;min-width:0}
+.mp-up{grid-row:1;align-self:end;align-content:end;padding-bottom:10px}.mp-dn{grid-row:3;align-self:start;align-content:start;padding-top:10px}
+.mp-up::after,.mp-dn::before{content:"";position:absolute;left:50%;height:10px;border-left:2px dotted color-mix(in srgb,var(--piano) 55%,transparent)}.mp-up::after{bottom:0}.mp-dn::before{top:0}
+.mp-t{display:grid;grid-template-columns:34px minmax(0,1fr);gap:9px;align-items:center;width:100%;min-height:54px;text-align:left;border:0;border-radius:14px;padding:8px 10px 8px 8px;background:var(--card);box-shadow:0 0 0 1.5px color-mix(in srgb,var(--c) 28%,var(--line)),var(--shadow);font:inherit;color:var(--ink);cursor:pointer;transition:transform .15s}
+.mp-t .ico{width:34px;height:34px;padding:6px;border-radius:10px;background:var(--cb);color:var(--c);stroke-width:2}.mp-t .ico .ac{fill-opacity:.4}
+.mp-t span{min-width:0}.mp-t b{display:block;font-size:14px;line-height:1.2;color:var(--c);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mp-t small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.28;color:var(--ink)}
+.mp-t.past{opacity:.5;box-shadow:0 0 0 1px var(--line)}.mp-t.late{box-shadow:0 0 0 2px var(--scad),var(--shadow)}.mp-t.on{box-shadow:0 0 0 2.5px var(--c),var(--shadow)}
+.mp-t:active,.mp-more:active{transform:scale(.97)}.mp-t:focus-visible,.mp-more:focus-visible{outline:3px solid var(--c,var(--piano));outline-offset:2px}
+.mp-more{font:inherit;font-size:14px;font-weight:700;color:var(--piano);background:var(--piano-bg);border:0;border-radius:12px;padding:8px 10px;min-height:40px;cursor:pointer}
+.mp-m{align-self:end;text-align:center;font-size:14px;font-weight:700;color:var(--muted);padding:6px 4px;line-height:1.3}.mp-m.mp-oggi{color:var(--cal)}.mp-m[style*="grid-row:3"]{align-self:start}
+.mp-ol{display:block;width:max-content;margin:3px auto 0;padding:1px 10px;border-radius:999px;background:var(--cal);color:#fff;font-size:13px;font-weight:800}
+.mp-g{grid-row:3;align-self:center;text-align:center;font-size:13px;color:var(--muted);padding:6px 2px}
+.mp-vuoto{margin:0;padding:10px;border-radius:12px;background:var(--seg);color:var(--muted);font-size:14px;text-align:center}
+.mp-a{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.18),var(--shadow);color:var(--piano);font:inherit;font-size:26px;font-weight:700;line-height:1;cursor:pointer;display:none}
+.mp-a.l{left:2px}.mp-a.r{right:2px}.mp-w.mp-l .mp-a.l,.mp-w.mp-r .mp-a.r{display:block}
+.mp-leg{margin:8px 2px 0}
+.mp-det{margin-top:12px;box-shadow:inset 0 4px 0 var(--c,var(--piano)),var(--shadow)}.mp-dh{display:flex;align-items:center;gap:10px}.mp-dh b{flex:1;font-size:17px}.mp-dh .ico{width:34px;height:34px;padding:6px;border-radius:10px;background:var(--cb);color:var(--c);stroke-width:2}
+.mp-dd{margin:8px 0 2px;font-weight:700}.mp-r{width:100%;font:inherit;color:inherit;background:none;border:0;border-top:1px solid var(--line);text-align:left;cursor:pointer}.mp-r .ico{width:30px;height:30px;padding:5px;border-radius:9px;background:var(--cb);color:var(--c);stroke-width:2}.mp-det .mp-dh+.mp-r{border-top:0}
+/* 9/12/2026: in chiaro le cifre e le date colorate usano una tinta più scura del colore della sezione (contrasto ≥4,5:1); la stampa mostra tutta la strada */
+@media (prefers-color-scheme:light){.tt-n b,.mp-t b,main .csb-t{color:color-mix(in srgb,var(--c,var(--pens)) 78%,#000)}.tt-n.w b{color:color-mix(in srgb,var(--scad) 85%,#000)}}
+@media print{.mp{overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important}.mp-a{display:none!important}.mp-w{overflow:visible}}
+.mp-anim .mp-rd{animation:mpFade .45s ease-out both}.mp-anim .mp-t{animation:mpIn .4s ease-out both}@keyframes mpFade{from{opacity:0}}@keyframes mpIn{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-color-scheme:dark){.mp-ol{color:#0f1115}.mp-rd .fl1{fill:#e8ad35}}
+@media (prefers-reduced-motion:reduce){.hz-anim *,.tt-anim *,.mp-anim *,main.hz-in,main.hz-tab{animation:none!important}.hz-t,.hz-q,.sect button,.seg button,.og-p{transition:none!important}.hz-t:active,.hz-q:active{transform:none}
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
 
 </style>
-<script>window.APP_VERSION="f4af140078";window.APP_BUILD="2026-12-09T14:59+02:00";</script>
+<script>window.APP_VERSION="bf22a6069c";window.APP_BUILD="2026-12-09T17:10+02:00";</script>
 </head>
 <body>
 <style id="lockCss">
@@ -1344,7 +1409,7 @@ function vPens(){
   if(!pensHas())return o+`<p class="sub">Il passaggio dal servizio alla pensione: adempimenti, leve, cifre, incassi e cassa fino al TFS.</p>`+skCard()+pensImport(true);
   const op=pensOpen(),late=op.filter(a=>a.d<t),next=op.filter(a=>a.d>=t).slice(0,1)[0],lp=lastPresence();
   o+=`<p class="sub">${esc(p.src||"Dati della scheda pensione")}${p.rev?" · scheda rev. "+esc(String(p.rev))+(p.revAt?" del "+fmt(p.revAt.slice(0,10),{day:"numeric",month:"long"}):""):""}${p.at?" · caricati il "+fmt(p.at.slice(0,10),{day:"numeric",month:"long",year:"numeric"}):""}</p>
-  <div class="pn-top"><div class="kpi">${cess?`<div><b>${Math.max(0,diff(t,cess))}</b><span>giorni alla cessazione (${fmt(cess,{day:"numeric",month:"short",year:"numeric"})})</span></div>`:""}
+  <div class="pn-top"><div class="kpi">${cess&&!(typeof ttHa==="function"&&ttHa("cess"))?`<div><b>${Math.max(0,diff(t,cess))}</b><span>giorni alla cessazione (${fmt(cess,{day:"numeric",month:"short",year:"numeric"})})</span></div>`:""}
     ${lp?`<div><b>${fmt(lp,{day:"numeric",month:"short"})}</b><span>ultimo giorno in ufficio (dalle Licenze)</span></div>`:""}
     <div><b style="${late.length?"color:var(--scad)":""}">${late.length||op.length}</b><span>${late.length?"scadenze passate da guardare":"adempimenti e leve aperti"}</span></div>
     ${next?`<div><b>${fmt(next.d,{day:"numeric",month:"short"})}</b><span>prossima: ${esc(next.t.slice(0,60))}</span></div>`:""}</div>${window.innerWidth<640?pensTimeline2():""}</div>`;
@@ -1765,8 +1830,10 @@ function pensCont(){const p=PENS(),io=p.io,fill=s=>String(s||"").replace(/\{(\w+
   return o+`<p class="lbl">Bozze da controllare prima dell’invio (con il patronato o l’ufficio): non sono pareri legali.</p>`;}
 /* ---------- 🗓️ Linea del tempo: da oggi a due anni dopo la decorrenza ---------- */
 let pensTp=null;
+/* primo giorno lavorativo di assenza dopo l'ultimo giorno in ufficio (non il sabato o il festivo che lo segue) */
+function licCodaDa(lp){try{const S=licS();if(S)for(let s=add(lp,1);s<S.end;s=add(s,1)){const d=licDay(S,s);if(d.k==="LAV"&&d.c!=="P")return s;}}catch(e){}return add(lp,1);}
 function pensTappe(){const p=PENS(),L=p.tappe.slice(),lp=lastPresence();
-  if(lp&&licInCoda(lp)&&!L.some(x=>x.id==="lic"))L.push({id:"lic",ic:"🏖️",t:"Inizio della licenza in coda",da:add(lp,1),nota:"ultimo giorno in ufficio "+fmt(lp,{weekday:"long",day:"numeric",month:"long"})+" (dalle Licenze)"});
+  if(lp&&licInCoda(lp)&&!L.some(x=>x.id==="lic"))L.push({id:"lic",ic:"🏖️",t:"Inizio della licenza in coda",da:licCodaDa(lp),nota:"ultimo giorno in ufficio "+fmt(lp,{weekday:"long",day:"numeric",month:"long"})+" (dalle Licenze)"});
   return L.filter(x=>x.da).sort((a,b)=>a.da<b.da?-1:1);}
 function bindPens2(p,num){const R=()=>render();
   document.querySelectorAll("[data-tp]").forEach(b=>b.onclick=()=>{pensTp=pensTp===b.dataset.tp?null:b.dataset.tp;R();});
@@ -1828,7 +1895,7 @@ function pensDocAttesi(){const p=PENS(),L=p.docAttesi;if(!L.length)return "";con
 /* ---------- 🗓️ linea del tempo: tappe vicine raggruppate, verticale sul telefono ---------- */
 /* 🗓️ linea del tempo accanto al titolo (3/11/2026): solo la linea con le date e «oggi»; toccando una tappa compare la descrizione */
 function pensTlLine(){const L=pensTappe();if(!L.length)return "";const t=today(),s=L.find(x=>x.id===pensTp);
-  const d0=t.slice(0,7)+"-01",d1=ymAdd(csFineYM(),1)+"-01",W=1000,H=92,X=q=>24+(W-48)*Math.max(0,Math.min(1,diff(d0,q)/diff(d0,d1)));
+  const d0=t.slice(0,7)+"-01",dMax=ymAdd(csFineYM(),1)+"-01",dUlt=L.reduce((m,x)=>{const e=x.a||x.da;return e>m?e:m;},add(t,150)),dFit=ymAdd(dUlt.slice(0,7),3)+"-01",d1=dFit<dMax?dFit:dMax, /* 9/12/2026: la linea finisce poco dopo l'ultima tappa (al più tardi dove finiva prima), così le tappe non si ammassano a sinistra */W=Math.round(Math.max(600,Math.min(1148,(window.innerWidth||1000)-40))),H=92,  /* 9/12/2026: larghezza vera (sotto la testata la linea va a tutta pagina): le date restano a 13 px */X=q=>24+(W-48)*Math.max(0,Math.min(1,diff(d0,q)/diff(d0,d1)));
   const sh=(d,y)=>fmt(d,{day:y?undefined:"numeric",month:"short",year:"2-digit"});
   let g=`<line x1="24" x2="${W-24}" y1="44" y2="44" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/><line x1="24" x2="${X(t)}" y1="44" y2="44" stroke="var(--pens)" stroke-width="4" stroke-linecap="round"/>`;
   const groups=[];L.forEach(x=>{const cx=x.a?(X(x.da)+X(x.a))/2:X(x.da),gr=groups.find(q=>Math.abs(q.cx-cx)<40);if(gr)gr.L.push(x);else groups.push({cx,L:[x]});});
@@ -1836,7 +1903,7 @@ function pensTlLine(){const L=pensTappe();if(!L.length)return "";const t=today()
   groups.forEach((gr,i)=>{const n=gr.L.length;gr.L.forEach((x,j)=>{const cx=gr.cx+(n>1?(j-(n-1)/2)*26:0),on=pensTp===x.id;
     g+=`<text x="${cx}" y="26" font-size="${on?22:19}" text-anchor="middle" data-tp="${x.id}" style="cursor:pointer">${x.ic||"•"}</text>`;});
     const x=gr.L[0];g+=`<text x="${gr.cx<90?Math.max(4,gr.cx-12):gr.cx>W-90?Math.min(W-4,gr.cx+12):gr.cx}" y="${i%2?84:68}" font-size="13" text-anchor="${gr.cx<90?"start":gr.cx>W-90?"end":"middle"}" fill="${gr.L.some(z=>z.id===pensTp)?"var(--pens)":"var(--muted)"}" font-weight="${gr.L.some(z=>z.id===pensTp)?800:600}" data-tp="${x.id}" style="cursor:pointer">${sh(x.da,x.a)}${x.a?"–"+fmt(x.a,{month:"short",year:"2-digit"}):""}${n>1?" +"+(n-1):""}</text>`;});
-  g+=`<circle cx="${X(t)}" cy="44" r="7" fill="var(--cal)" stroke="var(--card)" stroke-width="2"/><text x="${X(t)<90?Math.max(4,X(t)-10):X(t)}" y="${groups.some((q,i)=>!(i%2)&&Math.abs(q.cx-X(t))<60)?84:68}" font-size="12" text-anchor="${X(t)<90?"start":"middle"}" fill="var(--cal)" font-weight="800">oggi</text>`;
+  g+=`<circle cx="${X(t)}" cy="44" r="7" fill="var(--cal)" stroke="var(--card)" stroke-width="2"/><text x="${X(t)<90?Math.max(4,X(t)-10):X(t)}" y="${groups.some((q,i)=>!(i%2)&&Math.abs(q.cx-X(t))<60)?84:68}" font-size="13" text-anchor="${X(t)<90?"start":"middle"}" fill="var(--cal)" font-weight="800">oggi</text>`;
   const det=s?`<div class="pn-tld"><b>${s.ic||""} ${esc(s.t)}</b> <span class="lbl">· ${sh(s.da,s.a)}${s.a?" – "+fmt(s.a,{month:"short",year:"numeric"}):""}${s.nota?" · "+esc(s.nota):""}</span></div>`:"";
   return `<div class="pn-tl"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Linea del tempo: tocca una tappa">${g}</svg>${det}</div>`;}
 function pensTimeline2(){const L=pensTappe();if(!L.length)return "";const t=today(),narrow=window.innerWidth<640,s=L.find(x=>x.id===pensTp);
@@ -2150,7 +2217,8 @@ setTimeout(cdNovFetch,2500);
 
 function vCd(){if(!cdPronto())return lazyAtt();const c=CD(),due=cdDue().length,tot=CD_D.schede.filter(cdVis).length,fatte=CD_D.schede.filter(s=>cdVis(s)&&c.fatte[s.id]).length,nn=cdNovNew();
   let o=`<h1>🤖 Cultura digitale</h1><p class="sub">Che cos'è l'intelligenza artificiale, come chiederle le cose e come usarla senza rischi. Un passo alla volta: ogni scheda ha una prova pratica e tre domande.</p>`;
-  o+=`<div class="kpi" style="margin-bottom:12px"><div><b>${fatte}/${tot}</b><span>schede fatte</span></div>${CD_LIV.map(l=>`<div><b>${cdAperto(l)?cdFatteL(l)+"/"+cdDel(l).length:"🔒"}</b><span>${l} · ${esc(CD_D.livelli[l])}</span></div>`).join("")}<div><b>${due}</b><span>domande da ripassare oggi</span></div></div>`;
+  const tth=(typeof ttHa==="function"&&ttHa("cdK"));  /* fase 2: schede fatte e ripasso stanno nella testata */
+  o+=`<div class="kpi" style="margin-bottom:12px">${tth?"":`<div><b>${fatte}/${tot}</b><span>schede fatte</span></div>`}${CD_LIV.map(l=>`<div><b>${cdAperto(l)?cdFatteL(l)+"/"+cdDel(l).length:"🔒"}</b><span>${l} · ${esc(CD_D.livelli[l])}</span></div>`).join("")}${tth?"":`<div><b>${due}</b><span>domande da ripassare oggi</span></div>`}</div>`;
   o+=`<div class="seg" role="tablist" style="margin:0 0 14px;width:max-content;max-width:100%">${CD_V.map(([k,n])=>`<button role="tab" data-cv2="${k}" class="${cdV===k?"on":""}" aria-selected="${cdV===k}">${n}${k==="rip"&&due?`<span class="n">${due}</span>`:""}${k==="nov"&&nn?`<span class="n">${nn}</span>`:""}</button>`).join("")}</div>`;
   if(cdV==="perc")o+=cdSel?cdSchedaV(cdScheda(cdSel)):cdPercorso();else if(cdV==="let")o+=cdLetture();else if(cdV==="rip")o+=cdRipasso();else o+=cdNovita();
   return o;}
@@ -2292,7 +2360,7 @@ const stFonti=n=>`<div class="st-f">${(n.fonti||[]).map(f=>`<a href="${esc(f.url
 const stArt=(k,n,L,top)=>`<article class="st-n${top?" st-top":""}${L[n.id]?" st-read":""}"><h3 class="st-t">${esc(n.t)}</h3>${n.quando||n.dove?`<p class="st-ev">${n.quando?"📅 "+esc(n.quando):""}${n.quando&&n.dove?" · ":""}${n.dove?"📍 "+esc(n.dove):""}${n.costo?" · 💶 "+esc(n.costo):""}</p>`:""}<p class="st-s">${esc(n.s)}</p>${["eventi","spettacoli","concerti"].includes(k)?`<p class="st-ev">${typeof TL==="function"&&TL().voci.some(v=>v.src===n.id)?`<span class="pill">✓ nel 🎟️ Tempo libero</span>`:`<button class="btn sm" data-tladd="${esc(n.id)}">➕ Voglio andarci</button>`}</p>`:""}${stFonti(n)}</article>`;
 function stPrima(S,L){const pick=k=>(S[k]||[])[0],hero=pick("italia")||pick("mondo");if(!hero)return "";
   const med=["mondo","estero","economia","torino"].map(k=>[k,pick(k)]).filter(([k,n])=>n&&n!==hero),oggi=(S.torino||[]).slice(1,4),tutte=stAll(),da=tutte.filter(n=>!L[n.id]).length;
-  return `<div class="card k-st nofold st-prima"><div class="st-ph"><b>📰 Prima pagina</b><span class="lbl">${da} ${da===1?"notizia":"notizie"} da leggere su ${tutte.length}</span></div>
+  return `<div class="card k-st nofold st-prima"><div class="st-ph"><b>📰 Prima pagina</b>${(typeof ttHa==="function"&&ttHa("stN"))?"":`<span class="lbl">${da} ${da===1?"notizia":"notizie"} da leggere su ${tutte.length}</span>`}</div>
     <div class="st-pg"><div class="st-hero">${stArt("italia",hero,L,true)}</div><div class="st-med">${med.map(([k,n])=>`<article class="st-m${L[n.id]?" st-read":""}"><span class="st-k">${stIc(k)} ${esc((ST_SEZ.find(x=>x[0]===k)||[])[2]||"")}</span><b>${esc(n.t)}</b>${stFonti(n)}</article>`).join("")}</div></div>
     ${oggi.length?`<div class="st-oggi"><b>🏙️ Oggi a Torino</b>${oggi.map(n=>`<span>· ${esc(n.t)}</span>`).join("")}</div>`:""}</div>`;}
 function stSezCard(k,S,L){const s=ST_SEZ.find(x=>x[0]===k);if(!s)return "";const A0=S[k]||[],A=stSolo()?A0.filter(n=>!L[n.id]):A0;if(!A0.length)return "";
@@ -2312,7 +2380,7 @@ function stPerMe(){let o="";
 function vSt(){const N=stData(),S=N.sezioni||{},L=stLette(),old=stOre()>30;
   if(typeof newsFetch==="function")newsFetch(false);if(typeof cdNovFetch==="function")cdNovFetch();
   let o=`<h1>🗞️ Stampa di oggi</h1><p class="sub">Le notizie principali dai quotidiani online italiani ed esteri (tradotte in italiano), di Torino e del Piemonte, più le novità che ti riguardano: aggiornate ogni giorno alle 6 e alle 13, con le fonti per approfondire.</p>`;
-  o+=`<div class="st-head"><span class="pill st-ed">${N.updated?esc(stQuando()):"in attesa della prima edizione"}</span><button class="btn sm" id="stRefresh">🔄 Aggiorna</button><button class="btn sm${stSolo()?" pri":""}" id="stSolo">${stSolo()?"✓ ":""}Solo da leggere</button></div>`;
+  o+=`<div class="st-head">${(typeof ttHa==="function"&&ttHa("stEd"))?"":`<span class="pill st-ed">${N.updated?esc(stQuando()):"in attesa della prima edizione"}</span>`}<button class="btn sm" id="stRefresh">🔄 Aggiorna</button><button class="btn sm${stSolo()?" pri":""}" id="stSolo">${stSolo()?"✓ ":""}Solo da leggere</button></div>`;
   if(N.updated&&old)o+=`<p class="st-old">⚠️ Questa edizione ha più di un giorno: la prossima arriva alle ${new Date().getHours()<13&&new Date().getHours()>=6?"13":"6"}.</p>`;
   if(!N.updated)return o+`<div class="card k-st nofold"><p class="empty">Le notizie arrivano da internet: apri la sezione quando sei collegato.</p></div>`;
   o+=stPrima(S,L);
@@ -2365,7 +2433,7 @@ function vAuto(){
   const A=auD(),g=auGiorni(A.scad),done=AU_CHECK.filter((_,i)=>A.chk[i]).length;
   let o=`<h1>🚗 Auto</h1><p class="sub">Fine del noleggio, riconsegna e confronto dei costi della prossima auto. I dati restano solo su questo iPad.</p>`;
   o+=`<div class="card k-auto"><h3>📅 Riconsegna</h3>`+
-    (A.scad?`<p class="au-big">${g>0?`Mancano <b>${g}</b> ${g===1?"giorno":"giorni"}`:g===0?"<b>È oggi!</b>":`Era ${-g} ${g===-1?"giorno":"giorni"} fa`} · ${new Date(A.scad+"T12:00").toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}${A.ora?" alle "+esc(A.ora):""}</p>`:`<p class="empty">Scrivi la data di fine del noleggio: la metto anche nelle Scadenze del Calendario.</p>`)+
+    (A.scad?(typeof ttHa==="function"&&ttHa("auBig"))?"":`<p class="au-big">${g>0?`Mancano <b>${g}</b> ${g===1?"giorno":"giorni"}`:g===0?"<b>È oggi!</b>":`Era ${-g} ${g===-1?"giorno":"giorni"} fa`} · ${new Date(A.scad+"T12:00").toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}${A.ora?" alle "+esc(A.ora):""}</p>`:`<p class="empty">Scrivi la data di fine del noleggio: la metto anche nelle Scadenze del Calendario.</p>`)+
     `<div class="au-form"><label>Data<input type="date" id="auScad" value="${esc(A.scad||"")}"></label><label>Ora<input type="time" id="auOra" value="${esc(A.ora||"")}"></label><label class="au-w">Dove<input id="auLuogo" maxlength="80" placeholder="es. sede o concessionaria" value="${esc(A.luogo||"")}"></label><label>Km attuali<input id="auKm" inputmode="numeric" maxlength="7" value="${esc(A.km||"")}"></label></div>`+
     `<div class="btns"><button class="btn" id="auSave">💾 Salva</button>${A.scad?`<button class="btn sm" id="auCal">📌 ${P.scad.some(x=>x.id==="auto-riconsegna")?"Aggiorna nel":"Metti nel"} Calendario</button>`:""}</div></div>`;
   o+=`<div class="card k-auto"><h3>✅ Checklist della riconsegna <span class="pill">${done} su ${AU_CHECK.length}</span></h3>`+
@@ -2453,7 +2521,7 @@ function vCondo(){
   o+=`<div class="cn-anni">${Y.map(y=>`<button class="chip${y===coY?" on":""}" data-cny="${y}">${y}</button>`).join("")}</div>`;
   /* in breve */
   o+=`<div class="card k-condo"><h3>📌 In breve${C.info.nome?" · "+esc(C.info.nome):""}</h3>`+
-    (nx?`<p class="au-big">${(g=>g>0?`Prossima rata tra <b>${g}</b> ${g===1?"giorno":"giorni"}`:g===0?"<b>Una rata scade oggi</b>":`<span class="cn-warn">Una rata è scaduta da ${-g} ${g===-1?"giorno":"giorni"}</span>`)(cnGiorni(nx.d))}: ${esc(nx.n)}, <b>${euro(nx.i)}</b> · ${fmt(nx.d,{weekday:"long",day:"numeric",month:"long"})}</p>`:`<p class="au-big">✅ Tutte le rate caricate risultano pagate.</p>`)+
+    ((typeof ttHa==="function"&&ttHa("cnBig"))?"":nx?`<p class="au-big">${(g=>g>0?`Prossima rata tra <b>${g}</b> ${g===1?"giorno":"giorni"}`:g===0?"<b>Una rata scade oggi</b>":`<span class="cn-warn">Una rata è scaduta da ${-g} ${g===-1?"giorno":"giorni"}</span>`)(cnGiorni(nx.d))}: ${esc(nx.n)}, <b>${euro(nx.i)}</b> · ${fmt(nx.d,{weekday:"long",day:"numeric",month:"long"})}</p>`:`<p class="au-big">✅ Tutte le rate caricate risultano pagate.</p>`)+
     `<div class="kpi cn-kpi"><div class="k"><div class="n">${euro(tot)}</div><div class="l">da versare nel ${coY}</div></div><div class="k"><div class="n">${euro(pag)}</div><div class="l">segnato come pagato</div></div><div class="k"><div class="n">${euro(tot-pag)}</div><div class="l">ancora da pagare</div></div></div>`+
     (tot?`<div class="cn-bar" role="img" aria-label="Pagato ${Math.round(pag/tot*100)} per cento"><i style="width:${Math.min(100,pag/tot*100)}%"></i></div>`:"")+
     `<p class="lbl">${[C.info.unita?"Unità "+esc(C.info.unita):"",C.info.amm?"Amministratore: "+esc(C.info.amm):""].filter(Boolean).join(" · ")}</p>`+
@@ -2881,7 +2949,7 @@ function vPiano(){const I=piItems(),wk=I.filter(x=>["rit","oggi","sett"].include
   let o=`<h1>🧭 Piano</h1><p class="sub">Tenere le fila: la revisione della settimana, tutte le cose da fare in una lista, la strada fino al 2029, i soldi dal congedo e il primo anno di pensione.</p>`;
   o+=`<div class="kpi" style="margin-bottom:12px"><div><b>${wk}</b><span>da fare questa settimana</span></div><div><b>${piRevDue()?"da fare":(PI().rev[piRevW()]||{}).at?"fatta ✓":"domenica"}</b><span>revisione</span></div><div><b>${T?diff(today(),T.d):"—"}</b><span>${T?"giorni a: "+esc(T.t):"prossima tappa"}</span></div></div>`;
   o+=`<div class="seg" role="tablist" style="margin:0 0 14px;width:max-content;max-width:100%">${PI_V.map(([k,n])=>`<button role="tab" data-piv="${k}" class="${piV===k?"on":""}" aria-selected="${piV===k}">${n}</button>`).join("")}</div>`;
-  return o+({sett:piSett,fare:piFare,strada:piStrada,soldi:piSoldi,anno:piAnno}[piV]||piSett)();}
+  return o+({sett:piSett,fare:piFare,strada:typeof piStradaV==="function"?piStradaV:piStrada,soldi:piSoldi,anno:piAnno}[piV]||piSett)();}  /* 9/12/2026: la strada si vede come mappa (sezioni/mappa.js) o come elenco */
 /* riquadro in Oggi */
 function piOggiCard(){const pr=piPrio(),I=piItems().filter(x=>["rit","oggi"].includes(piBucket(x.d))),T=piTappe().find(x=>x.d>=today());
   return `<div class="card k-piano"><h3>🧭 Piano <a href="#piano">Apri ›</a></h3>
@@ -2892,6 +2960,8 @@ function piOggiCard(){const pr=piPrio(),I=piItems().filter(x=>["rit","oggi"].inc
 function bindPiano(){const qa=s=>document.querySelectorAll(s),R=()=>render(),gv=id=>{const e=$(id);return e?e.value.trim():"";};
   qa("[data-piv]").forEach(b=>b.onclick=()=>{piV=b.dataset.piv;try{sessionStorage.setItem("pn-piano-v",piV);}catch(e){}R();scrollTo({top:0});});
   qa("[data-pif]").forEach(b=>b.onclick=()=>{piF=b.dataset.pif;R();});
+  qa("[data-pisv]").forEach(b=>b.onclick=()=>{piSV=b.dataset.pisv;mpSel=null;try{sessionStorage.setItem("pn-piano-sv",piSV);}catch(e){}R();});
+  if(typeof mpBind==="function")try{mpBind();}catch(e){}
   qa("[data-pidone]").forEach(b=>b.onclick=()=>{piDone(b.dataset.pidone);toast("Fatto ✓");R();});
   qa("[data-piedit]").forEach(b=>b.onclick=()=>{piEdit=b.dataset.piedit;R();});
   qa("[data-pitodel]").forEach(b=>b.onclick=()=>{if(!confirm("Togliere questa cosa da fare?"))return;const p=PI();p.todo=p.todo.filter(x=>x.id!==b.dataset.pitodel);if(piEdit===b.dataset.pitodel)piEdit=null;save();R();toast("Tolta");});
@@ -3022,7 +3092,8 @@ const ICO={
   sun:'<circle class="ac" cx="12" cy="12" r="4.3"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"/>',
   compass:'<circle cx="12" cy="12" r="8.8"/><path class="ac" d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/>',
   cal:'<rect x="3.6" y="5" width="16.8" height="15.4" rx="3"/><path d="M3.6 10h16.8M8 3v4M16 3v4"/><rect class="ac" x="12.6" y="13" width="4.4" height="4.2" rx="1"/>',
-  coins:'<ellipse class="ac" cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>',
+  /* 9/12/2026 (fase 2): «Soldi» è un portamonete (la pila di monete sembrava il simbolo di un database) */
+  wallet:'<path d="M4.4 9h13.8a2 2 0 0 1 2 2v7.2a2 2 0 0 1-2 2H6.4a2 2 0 0 1-2-2z"/><path d="M4.4 9V7.6a2 2 0 0 1 1.5-1.9l9.2-2.5a1.6 1.6 0 0 1 2 1.5V9"/><rect class="ac" x="14.6" y="12.4" width="5.6" height="4.6" rx="2.3"/>',
   lotus:'<path d="M12 20c-4.2 0-8-2.8-8-6.8 3 0 6 1.2 8 4 2-2.8 5-4 8-4 0 4-3.8 6.8-8 6.8z"/><path class="ac" d="M12 16.8c-1.9-1.9-3-4.6-3-6.8s1.4-4.4 3-6c1.6 1.6 3 3.8 3 6s-1.1 4.9-3 6.8z"/>',
   book:'<path d="M4 5.5c2.5-1 5.5-1 8 .5 2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path class="ac" d="M4 5.5c2.5-1 5.5-1 8 .5v13.5c-2.5-1.5-5.5-1.5-8-.5z"/>',
   grid:'<rect x="4" y="4" width="7" height="7" rx="2"/><rect class="ac" x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
@@ -3047,7 +3118,7 @@ const ICO={
 };
 const ico=(k,cl)=>ICO[k]?`<svg class="ico${cl?" "+cl:""}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICO[k]}</svg>`:"";
 /* icone del menu delle 7 sezioni (SECT) e delle linguette dei gruppi */
-const SECT_ICO={oggi:"sun",piano:"compass",cal:"cal",soldi:"coins",bene:"lotus",imp:"book",altro:"grid"};
+const SECT_ICO={oggi:"sun",piano:"compass",cal:"cal",soldi:"wallet",bene:"lotus",imp:"book",altro:"grid"};
 const TAB_ICO={pens:"hourglass",inv:"sprout",bene:"heart",dia:"note",cd:"chat",corsi:"cap",auto:"car",condo:"bldg",tl:"ticket",arch:"box",set:"gear","taichi.html":"yin","taichi.html#ikigai":"flower"};
 const noEmo=s=>String(s).replace(/^[^\p{L}\p{N}]+/u,"");
 
@@ -3095,45 +3166,47 @@ const hzTry=(f,d)=>{try{const v=f();return v==null?d:v;}catch(e){return d;}};
 const hzNum=n=>typeof n==="number"&&isFinite(n);
 const hzG=n=>n+" "+(n===1?"giorno":"giorni");
 const hzE=n=>eur0(n).replace(" €","\u00a0€");  /* importo senza andare a capo prima di € */
-function hzDati(){const t=today(),D={};
+/* 9/12/2026 (fase 2): un dato per chiave, così la tessera di Oggi e la testata della sezione mostrano lo stesso valore */
+const HZ_D={
   /* 🧭 Piano: cose da fare oggi e in ritardo */
-  D.piano=hzTry(()=>{const I=piItems(),late=I.filter(x=>piBucket(x.d)==="rit").length,og=I.filter(x=>piBucket(x.d)==="oggi").length,pr=piPrio().length,n=late+og;
-    return {n,late,og,v:n?String(n):"",u:n?(late?"da fare, "+late+" in ritardo":"da fare oggi"):"niente per oggi",s:pr?"🎯 "+pr+" priorità della settimana":"priorità da scegliere"};},{});
+  piano:()=>{const t=today();return hzTry(()=>{const I=piItems(),late=I.filter(x=>piBucket(x.d)==="rit").length,og=I.filter(x=>piBucket(x.d)==="oggi").length,pr=piPrio().length,n=late+og;
+    return {n,late,og,v:n?String(n):"",u:n?(late?"da fare, "+late+" in ritardo":"da fare oggi"):"niente per oggi",s:pr?"🎯 "+pr+" priorità della settimana":"priorità da scegliere"};},{});},
   /* 📆 Calendario: il giorno di oggi e la prossima scadenza */
-  D.cal=hzTry(()=>{const I=piItems().filter(x=>x.d),nx=I[0],day=parse(t).getDate();
+  cal:()=>{const t=today();return hzTry(()=>{const I=piItems().filter(x=>x.d),nx=I[0],day=parse(t).getDate();
     if(!nx)return {day,s:"nessuna scadenza aperta"};const n=diff(t,nx.d);
-    return {day,flag:n<0?"late":n<=7?"soon":"",u:nx.t,s:n<0?"scaduta da "+hzG(-n):rel(nx.d)};},{day:parse(t).getDate()});
+    return {day,flag:n<0?"late":n<=7?"soon":"",u:nx.t,s:n<0?"scaduta da "+hzG(-n):rel(nx.d)};},{day:parse(t).getDate()});},
   /* 💶 Cassa: saldo di oggi tra il punto più basso e il più alto previsti */
-  D.cassa=hzTry(()=>{if(!P.pens||!P.pens.cassa||!P.pens.cassa.ini)return {s:"scrivi da quanto parti"};if(typeof pensHas==="function"&&!pensHas())return {s:"carica la scheda pensione"};const K=cassaCalc();if(!K||!K.ini||!hzNum(K.oggi))return {s:"scrivi da quanto parti"};
+  cassa:()=>{const t=today();return hzTry(()=>{if(!P.pens||!P.pens.cassa||!P.pens.cassa.ini)return {s:"scrivi da quanto parti"};if(typeof pensHas==="function"&&!pensHas())return {s:"carica la scheda pensione"};const K=cassaCalc();if(!K||!K.ini||!hzNum(K.oggi))return {s:"scrivi da quanto parti"};
     const lim=add(t,365).slice(0,7),fins=K.rows.filter(r=>!r.ym||r.ym<=lim).map(r=>r.fin).filter(hzNum) /* scala del salvadanaio: i prossimi 12 mesi */,hi=Math.max(K.oggi,...fins),lo=Math.min(0,hzNum(K.min)?K.min:0),f=hi>lo?(K.oggi-lo)/(hi-lo):0,neg=hzNum(K.min)&&K.min<0;
-    return {f,neg,v:hzE(K.oggi),u:"saldo di oggi",s:neg?"⚠️ sotto zero "+(K.negFrom?(K.negFrom<=t?"già oggi":"dal "+fmt(K.negFrom,{day:"numeric",month:"short"})):""):(hzNum(K.min)?"punto più basso "+hzE(K.min):""),negFrom:K.negFrom||"",K};},{});
+    return {f,neg,v:hzE(K.oggi),u:"saldo di oggi",s:neg?"⚠️ sotto zero "+(K.negFrom?(K.negFrom<=t?"già oggi":"dal "+fmt(K.negFrom,{day:"numeric",month:"short"})):""):(hzNum(K.min)?"punto più basso "+hzE(K.min):""),negFrom:K.negFrom||"",K};},{});},
   /* 🎖️ Pensione: giorni al congedo (data della scheda o delle Licenze) */
-  D.pens=hzTry(()=>{const S=licS(),R=lsJ("licenze-marco-v1")||{},cess=((P.pens&&P.pens.dati)||{}).cess||R.end;if(!cess)return {s:"carica la scheda pensione"};if(cess<t)return {rem:0,s:"servizio concluso il "+fmt(cess,{day:"numeric",month:"long",year:"numeric"})};const n=Math.max(0,diff(t,cess)),st=(S&&S.start&&S.start<cess)?S.start:add(cess,-365),tot=Math.max(1,diff(st,cess));
-    return {rem:Math.min(1,n/tot),v:String(n),u:n===1?"giorno al congedo":"giorni al congedo",s:fmt(cess,{day:"numeric",month:"long",year:"numeric"})};},{});
+  pens:()=>{const t=today();return hzTry(()=>{const S=licS(),R=lsJ("licenze-marco-v1")||{},cess=((P.pens&&P.pens.dati)||{}).cess||R.end;if(!cess)return {s:"carica la scheda pensione"};if(cess<t)return {rem:0,cess,s:"servizio concluso il "+fmt(cess,{day:"numeric",month:"long",year:"numeric"})};const n=Math.max(0,diff(t,cess)),st=(S&&S.start&&S.start<cess)?S.start:add(cess,-365),tot=Math.max(1,diff(st,cess));
+    return {rem:Math.min(1,n/tot),cess,v:String(n),u:n===1?"giorno al congedo":"giorni al congedo",s:fmt(cess,{day:"numeric",month:"long",year:"numeric"})};},{});},
   /* 📅 Licenze: prossima assenza o licenza da collocare */
-  D.lic=hzTry(()=>{const S=licS();if(!S)return {s:"imposta rientro e saldi"};const L=licCalc(S),B=absBlocks(S).filter(b=>b.to>=t)[0];
+  lic:()=>{const t=today();return hzTry(()=>{const S=licS();if(!S)return {s:"imposta rientro e saldi"};const L=licCalc(S),B=absBlocks(S).filter(b=>b.to>=t)[0];
     return B?{v:B.from<=t?"a casa":fmt(B.from,{day:"numeric",month:"short"}),u:B.from<=t?"fino al "+fmt(B.to,{day:"numeric",month:"short"}):"prossima assenza",s:B.abs+" "+(B.abs===1?"giorno":"giorni")+" a casa"}
-      :{s:"nessuna assenza in programma"};},{});
+      :{s:"nessuna assenza in programma"};},{});},
   /* 📓 Diario: oggi è scritto? */
-  D.dia=hzTry(()=>{const ok=diaHasNota(t);return {ok,s:ok?"nota di oggi scritta ✓":"due righe per oggi"};},{});
+  dia:()=>{const t=today();return hzTry(()=>{const ok=diaHasNota(t);return {ok,s:ok?"nota di oggi scritta ✓":"due righe per oggi"};},{});},
   /* 🧘 Tai Chi: sessioni della settimana (pallini dei giorni) */
-  D.tc=hzTry(()=>{const m=monday(t),S=tcSessions(),wk=[0,1,2,3,4,5,6].map(i=>S.some(s=>s.d===add(m,i))),n=S.filter(s=>s.d>=m&&s.d<add(m,7)).length,og=S.some(s=>s.d===t);
-    return {wk,n,og,v:String(n),u:n===1?"sessione questa settimana":"sessioni questa settimana",s:og?"oggi fatto ✓":""};},{s:"esercizi, Ikigai, volontariato"});
+  tc:()=>{const t=today();return hzTry(()=>{const m=monday(t),S=tcSessions(),wk=[0,1,2,3,4,5,6].map(i=>S.some(s=>s.d===add(m,i))),n=S.filter(s=>s.d>=m&&s.d<add(m,7)).length,og=S.some(s=>s.d===t);
+    return {wk,n,og,v:String(n),u:n===1?"sessione questa settimana":"sessioni questa settimana",s:og?"oggi fatto ✓":""};},{s:"esercizi, Ikigai, volontariato"});},
   /* 🔐 Cassaforte: SOLO il numero di scadenze vicine (cf-avvisi-v1) */
-  D.cas=hzTry(()=>{const c=lsJ("cf-avvisi-v1"),n=c&&hzNum(+c.n)?+c.n:0;return {n,s:n?n+" "+(n===1?"scadenza vicina":"scadenze vicine"):"documenti al sicuro"};},{});
+  cas:()=>{const t=today();return hzTry(()=>{const c=lsJ("cf-avvisi-v1"),n=c&&hzNum(+c.n)?+c.n:0;return {n,s:n?n+" "+(n===1?"scadenza vicina":"scadenze vicine"):"documenti al sicuro"};},{});},
   /* 🗞️ Stampa: edizione di oggi pronta? */
-  D.st=hzTry(()=>{const u=stData().updated;if(!u)return {s:"in attesa della prima edizione"};const ok=iso(new Date(u))===t;
-    return {ok,s:ok?(stData().edizione==="pomeriggio"?"edizione del pomeriggio pronta":"edizione di oggi pronta"):"edizione di "+fmt(iso(new Date(u)),{weekday:"long"})};},{});
+  st:()=>{const t=today();return hzTry(()=>{const u=stData().updated;if(!u)return {s:"in attesa della prima edizione"};const ok=iso(new Date(u))===t;
+    return {ok,s:ok?(stData().edizione==="pomeriggio"?"edizione del pomeriggio pronta":"edizione di oggi pronta"):"edizione di "+fmt(iso(new Date(u)),{weekday:"long"})};},{});},
   /* le altre: un dato semplice */
-  D.inv={s:"riserva, somme in arrivo, simulatore"};
-  D.cd=hzTry(()=>{const n=Object.keys((P.cd&&P.cd.fatte)||{}).length;return {s:n?n+" "+(n===1?"scheda fatta":"schede fatte"):"IA e app, una scheda alla volta"};},{});
-  D.corsi=hzTry(()=>{const C=(P.corsi&&P.corsi.st)||{},v=Object.values(C),i=v.filter(x=>x==="in").length,s=v.filter(x=>x==="da").length;return {s:i?i+" in corso":s?s+" "+(s===1?"scelto":"scelti")+" con ⭐":"corsi gratuiti in italiano"};},{});
-  D.auto=hzTry(()=>{const g=auGiorni((P.auto||{}).scad);return {s:g==null?"riconsegna del noleggio":g>0?"riconsegna tra "+hzG(g):g===0?"riconsegna oggi":"riconsegna passata"};},{});
-  D.condo=hzTry(()=>{if(!P.condo||!cnHas())return {s:"rate e rendiconto"};const r=cnProssima();if(!r)return {s:"rate in regola ✓"};const g=cnGiorni(r.d);return {s:g<0?"⚠️ rata scaduta":g===0?"rata oggi":"rata tra "+hzG(g)};},{});
-  D.tl=hzTry(()=>{const n=((P.tl&&P.tl.voci)||[]).filter(v=>v.st==="corso").length;return {s:n?n+" in corso":"libri, film, teatro"};},{});
-  D.arch=hzTry(()=>{const n=(arAuto()?1:0)+(arLic()?1:0);return {s:n?n+" "+(n===1?"sezione conclusa":"sezioni concluse"):"sezioni concluse"};},{});
-  D.set={s:"blocco, copie, testo"};
-  return D;}
+  inv:()=>{const t=today();return {s:"riserva, somme in arrivo, simulatore"};},
+  cd:()=>{const t=today();return hzTry(()=>{const F=(P.cd&&P.cd.fatte)||{},n=(typeof CD_D!=="undefined"&&CD_D&&typeof cdVis==="function")?CD_D.schede.filter(s=>cdVis(s)&&F[s.id]).length:Object.keys(F).length;return {s:n?n+" "+(n===1?"scheda fatta":"schede fatte"):"IA e app, una scheda alla volta"};},{});},
+  corsi:()=>{const t=today();return hzTry(()=>{const C=(P.corsi&&P.corsi.st)||{},v=Object.values(C),i=v.filter(x=>x==="in").length,s=v.filter(x=>x==="da").length;return {s:i?i+" in corso":s?s+" "+(s===1?"scelto":"scelti")+" con ⭐":"corsi gratuiti in italiano"};},{});},
+  auto:()=>{const t=today();return hzTry(()=>{const g=auGiorni((P.auto||{}).scad);return {s:g==null?"riconsegna del noleggio":g>0?"riconsegna tra "+hzG(g):g===0?"riconsegna oggi":"riconsegna passata"};},{});},
+  condo:()=>{const t=today();return hzTry(()=>{if(!P.condo||!cnHas())return {s:"rate e rendiconto"};const r=cnProssima();if(!r)return {s:"rate in regola ✓"};const g=cnGiorni(r.d);return {s:g<0?"⚠️ rata scaduta":g===0?"rata oggi":"rata tra "+hzG(g)};},{});},
+  tl:()=>{const t=today();return hzTry(()=>{const n=((P.tl&&P.tl.voci)||[]).filter(v=>v.st==="corso").length;return {s:n?n+" in corso":"libri, film, teatro"};},{});},
+  arch:()=>{const t=today();return hzTry(()=>{const n=(arAuto()?1:0)+(arLic()?1:0);return {s:n?n+" "+(n===1?"sezione conclusa":"sezioni concluse"):"sezioni concluse"};},{});},
+  set:()=>{const t=today();return {s:"blocco, copie, testo"};},
+};
+function hzDati(){const D={};for(const k in HZ_D)D[k]=hzTry(HZ_D[k],{});return D;}
 
 /* ---------- le tessere: [chiave, nome, colore, dove porta, disegno] ----------
    dove porta: «#sezione» (con l'eventuale linguetta) oppure una pagina. Le minori stanno nella riga piccola. */
@@ -3160,12 +3233,14 @@ function hzTiles(){const big=HZ_T.filter(x=>hzVis(x[0])),small=HZ_MIN.filter(x=>
   return {big,small};}
 const hzHref=g=>g.h||"#"+g.s;
 const hzCol=c=>c==="cas"?"--c:var(--app-cas);--cb:color-mix(in srgb,var(--app-cas) 14%,var(--card))":`--c:var(--${c});--cb:var(--${c}-bg)`;
-function hzTile(x,D,small){const [k,n,c,g]=x,d=D[k]||{},art=HZ_ART[k]?HZ_ART[k](d):"";
+/* ⚙️ Impostazioni › «Mostra il saldo nella pagina Oggi» (pn-v1 → oggiSaldo; manca = mostra): spento, la Cassa resta il solo salvadanaio con l'eventuale avviso */
+const hzSaldoVis=()=>!(typeof P==="object"&&P&&P.oggiSaldo===false);
+function hzTile(x,D,small){const [k,n,c]=x;let d=D[k]||{};if(k==="cassa"&&!hzSaldoVis())d={f:d.f,neg:d.neg,s:d.neg?"⚠️ saldo previsto sotto zero":""};const art=HZ_ART[k]?HZ_ART[k](d):"";
   /* numeri in HTML sopra il disegno: giorno del foglietto, conteggio del Piano, scadenze della Cassaforte */
   const ov=k==="cal"&&hzNum(d.day)?`<i class="hz-day">${d.day}</i>`:k==="cas"&&d.n?`<i class="hz-n w">${d.n}</i>`:"";
   const v=small?"":d.v?`<span class="hz-v${d.late?" w":""}">${esc(d.v)}${d.u?` <small>${esc(d.u)}</small>`:""}</span>`:d.u?`<span class="hz-u">${esc(d.u)}</span>`:"";
   const s=d.s?`<span class="hz-s">${esc(d.s)}</span>`:"";
-  return `<a class="hz-t${small?" hz-sm":""}" href="${hzHref(g)}" data-hz="${k}" style="${hzCol(c)}"><span class="hz-art"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">${art}</svg>${ov}</span><span class="hz-tx"><b>${esc(n)}</b>${v}${s}</span></a>`;}
+  return `<a class="hz-t${small?" hz-sm":""}" href="${hzHref(x[3])}" data-hz="${k}" style="${hzCol(c)}"><span class="hz-art"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">${art}</svg>${ov}</span><span class="hz-tx"><b>${esc(n)}</b>${v}${s}</span></a>`;}
 
 /* ---------- ⚡ Adesso: le regole delle scorciatoie (in ordine di importanza; al massimo 3, una per regola) ----------
    1 scadenza in ritardo            (Piano, Pensione, Calendario, Auto)        → il punto della lista dove si trova
@@ -3183,7 +3258,7 @@ const HZ_REGOLE=[
   (t,D)=>D.cas.n>0&&{ic:"lock",c:"cas",w:1,t:D.cas.n+" "+(D.cas.n===1?"scadenza":"scadenze")+" in Cassaforte",u:"documenti da rinnovare presto",g:{h:"cassaforte.html"}},
   (t,D,I)=>{if(I.some(y=>y.d&&y.d<t))return null;const x=I.find(y=>y.d&&y.d>=t&&diff(t,y.d)<=7);return x&&{ic:"flag",c:"soon",t:x.t,u:rel(x.d)+" · "+x.src,g:hzDove(x)};},
   (t,D)=>{const K=D.cassa.K;if(!K)return null;const M=P.pens.mov||[],x=(K.items||[]).find(i=>i.d===t&&i.tipo==="e"&&(/^pen:/.test(i.k)||(i.mov&&K.movCat(M.find(m=>m.id===i.mov)||{})==="stip")));
-    return x&&{ic:"coins",c:"pens",t:/^pen:/.test(x.k)?"Oggi arriva la pensione":"Oggi arriva lo stipendio",u:hzE(x.imp)+" · nella Cassa",g:HZ_T[2][3]};},
+    return x&&{ic:"wallet",c:"pens",t:/^pen:/.test(x.k)?"Oggi arriva la pensione":"Oggi arriva lo stipendio",u:hzSaldoVis()?hzE(x.imp)+" · nella Cassa":"guarda la Cassa",g:HZ_T[2][3]};},
   (t)=>{if(arLic())return null;const S=licS();if(!S)return null;const B=absBlocks(S).find(b=>b.to>=t),d1=add(t,1);if(!B)return null;
     if(B.from===d1)return {ic:"umbrella",c:"lic",t:"Domani sei a casa",u:B.abs+" "+(B.abs===1?"giorno":"giorni")+" a casa, fino al "+fmt(B.to,{day:"numeric",month:"short"}),g:{h:"licenze.html"}};
     if(B.from<=t&&add(B.to,1)===d1&&licDay(S,d1).c==="P")return {ic:"umbrella",c:"lic",t:"Domani si rientra in ufficio",u:"finisce il periodo a casa",g:{h:"licenze.html"}};return null;},
@@ -3200,13 +3275,15 @@ function hzAdesso(out){if(!out.length)return "";
 let hzQ=[],hzFirst=true;
 function vCasa(){const D=hzDati(),{big,small}=hzTiles();
   const Q=hzScelte(D),now=hzAdesso(Q);hzQ=Q.map(x=>x.g);  /* le scorciatoie ricordano dove portano */
-  const o=now+`<section class="hz-home${hzFirst?" hz-anim":""}" aria-label="Le funzioni"><div class="hz-grid">${big.map(x=>hzTry(()=>hzTile(x,D),"")).join("")}</div>`+
+  /* grandezza del testo (pn-aa, applicata con zoom da comune/barra.html): con «Grande» e «Molto grande» meno colonne, niente testi tagliati */
+  const aa=hzTry(()=>+localStorage.getItem("pn-aa")||0,0);
+  const o=now+`<section class="hz-home${hzFirst?" hz-anim":""}${aa>0?" hz-aa"+aa:""}" aria-label="Le funzioni"><div class="hz-grid">${big.map(x=>hzTry(()=>hzTile(x,D),"")).join("")}</div>`+
     (small.length?`<div class="hz-mini">${small.map(x=>hzTry(()=>hzTile(x,D,true),"")).join("")}</div>`:"")+`</section>`;
   hzFirst=false;return o;}
 
 /* ---------- passaggio animato ---------- */
 const hzRid=()=>!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
-let hzBusy=0;
+let hzBusy=0,hzVtOn=0;
 function hzApri(g,el){if(hzBusy&&Date.now()-hzBusy<400)return;hzBusy=Date.now();
   const art=el&&el.querySelector(".hz-art,.ico");
   if(g.h){ /* un'altra pagina: transizione tra documenti se il browser la sa fare (e non è la Cassaforte), altrimenti breve dissolvenza */
@@ -3215,11 +3292,16 @@ function hzApri(g,el){if(hzBusy&&Date.now()-hzBusy<400)return;hzBusy=Date.now();
     if(el)el.classList.add("hz-out");setTimeout(()=>{location.href=g.h;},160);return;}
   const fai=()=>{if(g.pre)hzTry(g.pre);go(g.s,true);};
   if(hzRid()){fai();hzBusy=0;return;}
+  /* fase 2: Investimenti e Cultura digitale si caricano a parte; se non sono ancora pronti si aspetta un attimo (al massimo 450 ms) così il disegno atterra sulla testata */
+  const lz={inv:"investimenti.js",cd:"cultura-dati.js"}[g.s];
+  if(lz&&!g.lz&&typeof lazyJS==="function"&&typeof LAZY!=="undefined"&&!(LAZY[lz]&&LAZY[lz].st==="ok")){let fatto=0;const via=()=>{if(fatto)return;fatto=1;hzBusy=0;hzApri(Object.assign({},g,{lz:1}),el);};
+    try{lazyJS(lz,via);}catch(e){}setTimeout(via,450);return;}
+  const meta=()=>document.querySelector("#main .tt-art")||document.querySelector("#main h1");
   if(document.startViewTransition&&art){
-    art.style.viewTransitionName="hz-eroe";
-    let vt;try{vt=document.startViewTransition(()=>{fai();const h=document.querySelector("#main h1");if(h)h.style.viewTransitionName="hz-eroe";});}catch(e){art.style.viewTransitionName="";fai();hzBusy=0;return;}
+    art.style.viewTransitionName="hz-eroe";hzVtOn=1;  /* durante il passaggio la testata non fa la sua animazione d'ingresso: si muove solo il disegno */
+    let vt;try{vt=document.startViewTransition(()=>{fai();const h=meta();if(h)h.style.viewTransitionName="hz-eroe";});}catch(e){art.style.viewTransitionName="";hzVtOn=0;fai();hzBusy=0;return;}
     vt.ready.catch(()=>{});vt.updateCallbackDone.catch(()=>{});
-    vt.finished.catch(()=>{}).finally(()=>{const h=document.querySelector("#main h1");if(h)h.style.viewTransitionName="";hzBusy=0;});return;}
+    vt.finished.catch(()=>{}).finally(()=>{const h=meta();if(h)h.style.viewTransitionName="";art.style.viewTransitionName="";hzBusy=0;hzVtOn=0;});return;}
   fai();const m=$("main");m.classList.remove("hz-in");void m.offsetWidth;m.classList.add("hz-in");setTimeout(()=>{m.classList.remove("hz-in");hzBusy=0;},320);}
 /* transizioni tra pagine interrotte (per esempio un secondo tocco o Indietro durante il passaggio): nessun errore */
 ["pagereveal","pageswap"].forEach(ev=>window.addEventListener(ev,e=>{const v=e.viewTransition;if(v){if(ev==="pageswap"&&/cassaforte\.html/.test(((e.activation||{}).entry||{}).url||""))v.skipTransition();  /* la Cassaforte non aderisce */
@@ -3232,6 +3314,195 @@ function bindCasa(){const T=HZ_T.concat(HZ_MIN);
 let hzTab=false;
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".seg button,.sect button,.grp-tabs button");if(b)hzTab=true;},true);
 function hzDopo(m){if(!hzTab)return;hzTab=false;if(hzRid())return;m.classList.remove("hz-tab");void m.offsetWidth;m.classList.add("hz-tab");clearTimeout(hzDopo.t);hzDopo.t=setTimeout(()=>m.classList.remove("hz-tab"),260);}
+
+/* ---------- 🖼️ TESTATE ILLUSTRATE (9/12/2026, rinnovo grafico fase 2) ----------
+   Ogni sezione si apre con una fascia bassa (circa 100 px): il disegno della sezione (lo stesso della tessera di Oggi, HZ_ART,
+   con gli stessi dati vivi HZ_D), il titolo e accanto una o due cifre prese da funzioni già presenti (nessun calcolo nuovo).
+   Il passaggio animato dalla tessera atterra sul disegno della testata (.tt-art, in sezioni/casa.js → hzApri).
+   Prende il posto del vecchio disegno a striscia (SEC_IMG) e del titolo <h1> (che resta, dentro la testata).
+   Le cifre mostrate qui non si ripetono subito sotto: le sezioni guardano ttHa("…") e tolgono il doppione dal loro riepilogo.
+   Tutto è protetto: se qualcosa va storto la sezione si apre come prima, con il suo titolo. Nessun dato personale nel codice. */
+let ttMostra={},ttUlt="";
+const ttHa=id=>!!(ttMostra&&ttMostra[id]);
+const ttData=(d,o)=>fmt(d,o||{day:"numeric",month:"short",year:"numeric"});
+const ttG=(n,a,b)=>n===1?a:b;
+/* nomi e colori delle testate (la chiave del disegno è quella della tessera di Oggi) */
+const TT_NOMI={piano:"Piano",cal:"Calendario",pens:"Pensione",inv:"Investimenti",dia:"Diario",cd:"Cultura digitale",corsi:"Corsi online",auto:"Auto",condo:"Condominio",tl:"Tempo libero",st:"Stampa di oggi",arch:"Archivio",set:"Impostazioni",bene:"Come sto",altro:"Altro"};
+/* un disegno in più per «Altro» (quattro tessere colorate), stesso stile di HZ_ART */
+const TT_ART={altro:()=>`<rect class="a" x="16" y="16" width="31" height="31" rx="9"/><rect class="w o" x="53" y="16" width="31" height="31" rx="9"/><rect class="w o" x="16" y="53" width="31" height="31" rx="9"/><rect class="g" x="53" y="53" width="31" height="31" rx="9"/><circle class="w" cx="31.5" cy="31.5" r="6"/><rect class="b" x="60" y="29" width="17" height="5" rx="2.5"/>`};
+
+/* ---------- che cosa mostra ogni testata: {a: disegno, c: colore, d: dati del disegno, f: [cifre {v, l, w}], na: nome} ---------- */
+function ttSpec(k){const t=today();
+  if(k==="piano"){const d=HZ_D.piano();return {a:"piano",c:"piano",d,f:[{v:String(d.og||0),l:ttG(d.og||0,"cosa da fare oggi","cose da fare oggi")},{v:String(d.late||0),l:"in ritardo",w:(d.late||0)>0}]};}
+  if(k==="cal"){const d=HZ_D.cal(),nx=hzTry(()=>piItems().filter(x=>x.d)[0],null),f=[{v:fmt(t,{weekday:"long"}),l:fmt(t,{day:"numeric",month:"long",year:"numeric"})}];
+    if(nx){const n=diff(t,nx.d);f.push({v:n<0?"scaduta":fmt(nx.d,{day:"numeric",month:"short"}),l:nx.t+" · "+(n<0?"da "+hzG(-n):rel(nx.d)),w:n<0});}else f.push({v:"—",l:"nessuna scadenza aperta"});
+    return {a:"cal",c:"cal",d,f,ov:hzNum(d.day)?d.day:null};}
+  if(k==="pens"){
+    if(typeof pensV!=="undefined"&&pensV==="cassa"){const d=HZ_D.cassa(),K=d.K;if(!K)return {a:"cassa",c:"pens",d,na:"Cassa",f:[]};
+      return {a:"cassa",c:"pens",d,na:"Cassa",f:[{v:eur0(K.oggi),l:"saldo di oggi"},{v:eur0(K.min),l:"punto più basso · "+(K.minD?ttData(K.minD):ymLab(K.minM)),w:K.min<0}]};}
+    const d=HZ_D.pens();ttMostra.cess=!!d.cess;
+    if(!d.cess)return {a:"pens",c:"pens",d,f:[]};
+    if(d.cess<t)return {a:"pens",c:"pens",d,f:[{v:"concluso",l:"il servizio"},{v:ttData(d.cess),l:"ultimo giorno di servizio"}]};
+    return {a:"pens",c:"pens",d,f:[{v:d.v,l:d.u},{v:ttData(d.cess),l:"ultimo giorno di servizio"}]};}
+  if(k==="inv"){if(typeof riserva!=="function")return null;  /* il codice di Investimenti si carica a parte: la testata arriva con lui */
+    const K=invCassa(),S=somme(),r=riserva(),f=[{v:eurI(r),l:"riserva di sicurezza ("+(+(INV().ris.mesi||6))+" mesi di spese)"}];ttMostra.ris=1;
+    if(S.length){f.push({v:eurI(S.reduce((a,x)=>a+x.imp,0)),l:"somme in arrivo fino al "+fmt(S[S.length-1].d,{month:"short",year:"numeric"})});ttMostra.som=1;}
+    else if(K&&K.oggi!=null){f.push({v:eurI(K.oggi),l:"liquidità di oggi (Cassa)"});ttMostra.liq=1;}
+    return {a:"inv",c:"inv",d:{},f};}
+  if(k==="dia"){const d=HZ_D.dia(),m=monday(t);let n=0;for(let i=0;i<7;i++){const x=add(m,i);if(x<=t&&diaHasNota(x))n++;}
+    return {a:"dia",c:"dia",d,f:[{v:String(n),l:ttG(n,"giorno scritto questa settimana","giorni scritti questa settimana")},{v:d.ok?"scritta":"da scrivere",l:"la nota di oggi"}]};}
+  if(k==="cd"){if(typeof CD_D==="undefined"||!CD_D||typeof cdVis!=="function")return null;const c=CD(),tot=CD_D.schede.filter(cdVis).length,fatte=CD_D.schede.filter(s=>cdVis(s)&&c.fatte[s.id]).length,due=cdDue().length;ttMostra.cdK=1;
+    return {a:"cd",c:"cd",d:{},f:[{v:fatte+"/"+tot,l:"schede fatte"},{v:String(due),l:ttG(due,"domanda da ripassare oggi","domande da ripassare oggi")}]};}
+  if(k==="corsi"){const C=coD().st,L=(typeof CO_D!=="undefined"&&CO_D.corsi)||[],i=L.filter(c=>C[c.id]==="in").length,s=L.filter(c=>C[c.id]==="da").length;
+    return {a:"corsi",c:"corsi",d:{},f:[{v:String(i),l:"in corso"},{v:String(s),l:ttG(s,"scelto con ⭐","scelti con ⭐")}]};}
+  if(k==="auto"){const A=auD(),g=auGiorni(A.scad);if(g==null)return {a:"auto",c:"auto",d:{},f:[]};ttMostra.auBig=1;
+    return {a:"auto",c:"auto",d:{},f:[{v:g>0?String(g):g===0?"oggi":"passata",l:g>0?ttG(g,"giorno alla riconsegna","giorni alla riconsegna"):g===0?"la riconsegna":"la riconsegna, "+hzG(-g)+" fa"},
+      {v:fmt(A.scad,{day:"numeric",month:"short"}),l:[fmt(A.scad,{weekday:"long"})+" "+A.scad.slice(0,4),A.ora?"alle "+A.ora:"",A.luogo||""].filter(Boolean).join(" · ")}]};}
+  if(k==="condo"){if(!cnHas())return {a:"condo",c:"condo",d:{},f:[]};const r=cnProssima();ttMostra.cnBig=1;
+    if(!r)return {a:"condo",c:"condo",d:{},f:[{v:"✓",l:"tutte le rate caricate risultano pagate"}]};const g=cnGiorni(r.d);
+    return {a:"condo",c:"condo",d:{},f:[{v:g>0?String(g):g===0?"oggi":String(-g),l:g>0?ttG(g,"giorno alla prossima rata","giorni alla prossima rata"):g===0?"scade una rata":ttG(-g,"giorno di ritardo di una rata","giorni di ritardo di una rata"),w:g<0},
+      {v:euro(r.i),l:r.n+" · "+fmt(r.d,{day:"numeric",month:"short",year:"numeric"})}]};}
+  if(k==="tl"){const V=TL().voci,c=V.filter(v=>v.st==="corso").length,w=V.filter(v=>v.st==="voglio").length;
+    return {a:"tl",c:"tl",d:{},f:[{v:String(c),l:"in corso"},{v:String(w),l:"che vorrei fare"}]};}
+  if(k==="st"){const d=HZ_D.st(),N=stData();if(!N.updated)return {a:"st",c:"st",d,f:[{v:"—",l:"in attesa della prima edizione"}]};ttMostra.stEd=1;
+    const L=stLette(),tutte=stAll(),n=tutte.filter(z=>!L[z.id]).length,u=new Date(N.updated),ud=iso(u);ttMostra.stN=1;
+    return {a:"st",c:"st",d,f:[{v:String(n),l:(n===1?"notizia":"notizie")+" da leggere su "+tutte.length},
+      {v:u.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"}),l:(N.edizione==="pomeriggio"?"edizione del pomeriggio":N.edizione==="sera"?"edizione della sera":"edizione del mattino")+(ud===t?"":" di "+fmt(ud,{weekday:"long",day:"numeric",month:"short"}))}]};}
+  if(k==="arch"){const n=(arAuto()?1:0)+(arLic()?1:0);return {a:"arch",c:"set",d:{},f:[{v:String(n),l:ttG(n,"sezione conclusa","sezioni concluse")}]};}
+  if(k==="set"){const aa=typeof window.pnAa==="function"?window.pnAa():0,L=window.__pnLock,on=!!(L&&L.cfg&&(L.cfg()||{}).on);
+    return {a:"set",c:"set",d:{},f:[{v:["normale","grande","molto grande"][aa]||"normale",l:"grandezza del testo"},{v:on?"attivo":"spento",l:"blocco con Face ID"}]};}
+  if(k==="bene"){const b=beneMini(),d=HZ_D.tc();return {a:"tc",c:"ben",d,f:[{v:String(b.tc),l:ttG(b.tc,"sessione di Tai Chi questa settimana","sessioni di Tai Chi questa settimana")},{v:b.m!=null?String(b.m).replace(".",",")+"/5":"—",l:"umore medio degli ultimi 7 giorni"}]};}
+  if(k==="altro")return {a:"altro",c:"set",d:{},f:[]};
+  return null;}
+
+/* ---------- la testata (HTML) ---------- */
+function ttHead(k){ttMostra={};const S=ttSpec(k);if(!S)return "";
+  const art=(HZ_ART[S.a]||TT_ART[S.a])(S.d||{}),key=k+"|"+S.a,anim=key!==ttUlt&&!hzRid()&&!(typeof hzVtOn!=="undefined"&&hzVtOn);ttUlt=key;
+  const ov=S.ov!=null?`<i class="hz-day">${S.ov}</i>`:"";
+  const f=(S.f||[]).filter(x=>x&&x.v!=null&&x.v!=="").map(x=>`<div class="tt-n${x.w?" w":""}"><b>${esc(String(x.v))}</b><span>${esc(x.l||"")}</span></div>`).join("");
+  const aa=hzTry(()=>+localStorage.getItem("pn-aa")||0,0);  /* «Grande» e «Molto grande»: la testata si compatta (lo zoom non cambia le regole @media) */
+  return `<header class="tt${anim?" tt-anim":""}${f?"":" tt-nof"}${aa>0?" tt-aa"+aa:""}" data-tt="${k}" style="${hzCol(S.c)}"><span class="tt-art hz-art"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">${art}</svg>${ov}</span>`+
+    `<div class="tt-tx"><h1>${esc(S.na||TT_NOMI[k]||"")}</h1></div>${f?`<div class="tt-f">${f}</div>`:""}</header>`;}
+/* la testata prende il posto del titolo della sezione; il titolo di prima, se diceva altro (per esempio il mese nel Calendario), resta come sottotitolo */
+function ttMetti(m,html){const h=m.querySelector("h1");if(!h)return false;
+  const w=document.createElement("div");w.innerHTML=html;const hd=w.firstElementChild;if(!hd)return false;
+  const vecchio=(h.textContent||"").replace(/^[^\p{L}\p{N}]+/u,"").trim(),nome=(hd.querySelector("h1")||{}).textContent||"";
+  if(vecchio&&vecchio.toLowerCase()!==nome.toLowerCase()){const p=document.createElement("p");p.className="tt-sub";p.textContent=vecchio;hd.querySelector(".tt-tx").appendChild(p);}
+  const top=h.parentElement===m?h:h.closest("main > *");
+  if(top===h)h.replaceWith(hd);else{top.before(hd);h.remove();top.classList.add("tt-via");}
+  /* la testata sta subito sotto le linguette del gruppo (in Imparare prima della «prossima cosa da studiare») */
+  const g=m.querySelector(":scope > .grp");if(g&&g.nextElementSibling!==hd&&(g.compareDocumentPosition(hd)&Node.DOCUMENT_POSITION_FOLLOWING))g.after(hd);
+  /* la riga che spiega la sezione entra nella testata, sotto il titolo: meno spazio in alto, stesso testo */
+  let p=hd.nextElementSibling;for(let i=0;p&&i<2&&!(p.tagName==="P"&&p.classList.contains("sub"));i++)p=p.nextElementSibling;
+  if(p&&p.tagName==="P"&&p.classList.contains("sub")){p.classList.remove("sub");p.classList.add("tt-d");hd.querySelector(".tt-tx").appendChild(p);}
+  return true;}
+
+/* ---------- 🗺️ MAPPA DEL PERCORSO (9/12/2026, rinnovo grafico fase 2) — Piano › 🛣️ La strada › Mappa ----------
+   Una strada disegnata da oggi fino a dopo il primo giorno di pensione. Le tappe sono SOLO quelle che l'app calcola già:
+   piTappe (ultimo giorno in servizio, decorrenza, incassi della scheda, primo accredito, dichiarazione, tappe tue),
+   pensTappe (tappe della scheda e licenza in coda), lastPresence (ultimo giorno in ufficio), pensOpen (adempimenti e leve aperti),
+   diaTappe (tappe del Diario) e l'apertura della lettera sigillata. Le tappe di più di due mesi fa restano solo nell'«Elenco».
+   Una colonna per ogni mese con tappe (i mesi vuoti diventano un tratto «N mesi»), sopra e sotto la strada a colonne alterne;
+   al massimo 2 tappe una sopra l'altra: un mese con più tappe si allarga (fino a 3 file affiancate), oltre le 6 compare «+N altre». Date e nomi sono in HTML (≥13 px); il disegno non ha scritte.
+   Al tocco: la parte giusta dell'app, con lo stesso passaggio animato delle tessere (hzApri); le tappe senza destinazione
+   aprono un riquadro con il dettaglio. Se qualcosa va storto, la linguetta mostra l'Elenco di prima. */
+let piSV=(()=>{try{return sessionStorage.getItem("pn-piano-sv")==="elenco"?"elenco":"mappa";}catch(e){return "mappa";}})(),mpSel=null,mpX=null,mpT=[];
+/* tipo → [icona, colore] */
+const MP_TIPI={lic:["hourglass","lic"],uff:["bldg","lic"],coda:["umbrella","lic"],dec:["sun","pens"],pen:["wallet","pens"],inc:["euro","pens"],tax:["paper","pens"],
+  adem:["flag","scad"],leva:["sprout","pens"],dia:["note","dia"],lett:["heart","dia"],scheda:["hourglass","pens"],mia:["compass","piano"]};
+/* dove porta una tappa (stesse forme di HZ_T: {s, pre} per una sezione, {h} per un'altra pagina) */
+const MP_GO={
+  lic:()=>({h:"licenze.html"}),
+  pens:v=>({s:"pens",pre:()=>{pensV=v;try{sessionStorage.setItem("pn-pensv",v);}catch(e){}}}),
+  dia:()=>({s:"dia",pre:()=>{diaV="tappe";}}),
+  cal:d=>({s:"cal",pre:()=>{setCalV("giorno");calD=calSel=d;}})};
+const MP_DOVE=g=>!g?"":g.h==="licenze.html"?"Licenze":g.s==="cal"?"Calendario":g.s==="dia"?"Diario › Tappe":g.s==="pens"?"Pensione":"";
+
+function mpTappe(){const t=today(),da=add(t,-62),L=[],seen={};
+  const put=x=>{if(!x||!x.d||!/^\d{4}-\d{2}-\d{2}$/.test(x.d)||x.d<da)return;const k=x.d+"|"+pnNorm(x.t).replace(/[^a-z0-9]/g,"");if(seen[k])return;seen[k]=1;
+    x.past=x.d<t&&!x.late;L.push(x);};
+  hzTry(piTappe,[]).forEach(x=>{let ty="mia",g=null;
+    if(x.src==="Licenze"){ty="lic";g=MP_GO.lic();}
+    else if(x.src==="Pensione"){ty="dec";g=MP_GO.pens("cifre");}
+    else if(x.src==="Pensione · scheda"){ty="inc";g=MP_GO.pens("cassa");}
+    else if(x.src==="Pensione · cassa"){ty="pen";g=MP_GO.pens("cassa");}
+    else if(x.src==="Pensione · tasse"){ty="tax";g=MP_GO.pens("cassa");}
+    else g=MP_GO.cal(x.d);
+    put({d:x.d,t:x.t,ty,g,src:x.src==="mia"?"tappa tua, nel Piano":x.src,imp:x.imp,u:x.u});});
+  const S=hzTry(licS,null),lp=hzTry(lastPresence,null);
+  if(S&&lp&&lp!==S.end)put({d:lp,t:"Ultimo giorno in ufficio",ty:"uff",g:MP_GO.lic(),src:"Licenze"});
+  hzTry(pensTappe,[]).forEach(x=>put(x.id==="lic"?{d:x.da,t:x.t,ty:"coda",g:MP_GO.lic(),src:"Licenze",det:x.nota}:{d:x.da,a:x.a,t:x.t,ty:"scheda",g:null,src:"Pensione · scheda",det:x.nota}));
+  hzTry(()=>pensHas()?pensOpen():[],[]).forEach(a=>put({d:a.d,t:a.t,ty:a.leva?"leva":"adem",g:MP_GO.pens(a.leva?"leve":"adem"),src:a.leva?"Pensione · leve":"Pensione · adempimenti",late:a.d<t}));
+  hzTry(diaTappe,[]).forEach(x=>{if(x.id==="ultimo"&&L.some(y=>y.ty==="lic"&&y.d===x.dt))return;  /* stesso giorno dell'ultimo giorno in servizio: una tappa sola */
+    put({d:x.dt,t:x.n,ty:"dia",g:MP_GO.dia(),src:"Diario · tappe"});});
+  hzTry(()=>{const c=diaCess();if(c&&DIA.lettera&&DIA.lettera.sig)put({d:add(c,1),t:"Si apre la lettera sigillata",ty:"lett",g:MP_GO.dia(),src:"Diario · lettera"});},null);
+  return L.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);}
+
+/* ---------- il disegno della strada (SVG senza scritte) e le colonne in HTML ---------- */
+const MP_W={m:184,gap:78,fine:96},MP_H=72;
+function mpMappa(){const t=today(),T=mpTappe(),y0=t.slice(0,7),anim=!document.querySelector("#main .mp")&&!hzRid();if(anim)mpX=null;mpT=T;
+  const mi=a=>+a.slice(0,4)*12+ +a.slice(5,7),M=[...new Set(T.map(x=>x.d.slice(0,7)).concat(y0))].sort(),C=[];
+  M.forEach((m,i)=>{if(i&&mi(m)-mi(M[i-1])>1)C.push({gap:mi(m)-mi(M[i-1])-1});C.push({ym:m,L:T.map((x,j)=>[x,j]).filter(([x])=>x.d.slice(0,7)===m)});});
+  C.push({fine:1});
+  let j=0,x=0;C.forEach(c=>{if(c.ym)c.sub=c.L.length<=2?1:c.L.length<=4?2:3;c.w=c.ym?MP_W.m*c.sub:c.gap?MP_W.gap:MP_W.fine;c.x=x+c.w/2;x+=c.w;if(c.ym){c.up=j%2===0;c.k=j++;}});
+  const W=x,yy=i=>MP_H/2+(i%2?5:-5),pts=C.map((c,i)=>[c.x,c.ym?yy(c.k):i?yy(C[i-1].k||0):MP_H/2]);
+  /* strada morbida: curve tra i centri delle colonne */
+  let d=`M0 ${pts[0][1].toFixed(1)}`;let px=0,py=pts[0][1];pts.forEach(([a,b])=>{const m=(px+a)/2;d+=` C${m.toFixed(1)} ${py.toFixed(1)} ${m.toFixed(1)} ${b.toFixed(1)} ${a.toFixed(1)} ${b.toFixed(1)}`;px=a;py=b;});d+=` L${W} ${py.toFixed(1)}`;
+  const ci=C.findIndex(c=>c.ym===y0),xo=C[ci].x;
+  let svg=`<svg class="mp-rd" width="${W}" height="${MP_H}" viewBox="0 0 ${W} ${MP_H}" aria-hidden="true" focusable="false"><defs><clipPath id="mpPass"><rect x="0" y="0" width="${xo.toFixed(1)}" height="${MP_H}"/></clipPath></defs>`+
+    `<path class="r0" d="${d}"/><path class="r1" d="${d}"/><path class="rp" d="${d}" clip-path="url(#mpPass)"/><path class="rc" d="${d}"/>`;
+  C.forEach((c,i)=>{const y=pts[i][1];
+    if(c.ym&&c.ym!==y0)svg+=`<circle class="st${c.ym<y0?" p":""}" cx="${c.x.toFixed(1)}" cy="${y.toFixed(1)}" r="8"/>`;
+    if(c.gap)svg+=[-14,0,14].map(o=>`<circle class="gp" cx="${(c.x+o).toFixed(1)}" cy="${y.toFixed(1)}" r="2.6"/>`).join("");
+    if(c.fine)svg+=`<rect class="fl0" x="${(c.x-3).toFixed(1)}" y="${(y-30).toFixed(1)}" width="4" height="34" rx="2"/><path class="fl1" d="M${(c.x+1).toFixed(1)} ${(y-30).toFixed(1)}h22l-6 7 6 7h-22z"/>`;});
+  svg+=`<circle class="og0" cx="${xo.toFixed(1)}" cy="${pts[ci][1].toFixed(1)}" r="15"/><circle class="og" cx="${xo.toFixed(1)}" cy="${pts[ci][1].toFixed(1)}" r="10"/></svg>`;
+  /* una tappa */
+  const card=([x,i],n)=>{const [ic,col]=MP_TIPI[x.ty]||MP_TIPI.mia,on=mpSel&&mpSel.i===i;
+    return `<button class="mp-t${x.past?" past":""}${x.late?" late":""}${on?" on":""}" data-mpi="${i}" style="--c:var(--${col});--cb:var(--${col}-bg)${anim?";animation-delay:"+Math.min(n,8)*35+"ms":""}" aria-label="${esc(x.t)}, ${esc(fmt(x.d,{weekday:"long",day:"numeric",month:"long",year:"numeric"}))}${x.g?", apre "+esc(MP_DOVE(x.g)):", dettagli"}">${ico(ic)}<span><b>${esc(fmt(x.d,{weekday:"short",day:"numeric",month:"short"}))}${x.a?" – "+esc(fmt(x.a,{month:"short",year:"2-digit"})):""}</b><small>${esc(x.t)}</small></span></button>`;};
+  let n=0,cells="";
+  C.forEach((c,i)=>{const col=`grid-column:${i+1}`;
+    if(c.gap){cells+=`<div class="mp-g" style="${col}">${c.gap} ${c.gap===1?"mese":"mesi"}</div>`;return;}
+    if(c.fine){cells+=`<div class="mp-m mp-fin" style="${col};grid-row:3">dopo</div>`;return;}
+    const og=c.ym===y0,L=c.L,cap=c.sub*2,show=L.length>cap?L.slice(0,cap-1):L,more=L.length-show.length;
+    const stack=show.map(z=>card(z,n++)).join("")+(more?`<button class="mp-more" data-mpm="${c.ym}">+${more} ${more===1?"altra":"altre"} di ${esc(fmt(c.ym+"-01",{month:"long"}))}</button>`:"")+(og&&!L.length&&!T.length?`<p class="mp-vuoto">Nessuna tappa ancora</p>`:"");
+    const lab=`<div class="mp-m${og?" mp-oggi":""}" style="${col};grid-row:${c.up?3:1}">${esc(fmt(c.ym+"-01",{month:"long",year:"numeric"}))}${og?`<span class="mp-ol">oggi · ${esc(fmt(t,{day:"numeric",month:"short"}))}</span>`:""}</div>`;
+    cells+=lab+(stack?`<div class="${c.up?"mp-up":"mp-dn"}" style="${col};grid-template-columns:repeat(${c.sub},minmax(0,1fr))">${stack}</div>`:"");});
+  const nx=T.find(z=>z.d>=t);
+  let o=`<div class="card k-piano mp-card"><h3>🗺️ La strada fino alla pensione <span class="lbl" style="margin-left:auto">${nx?`prossimo passo: ${esc(nx.t)} · ${esc(rel(nx.d))}`:""}</span></h3>`+
+    `<div class="mp-w${anim?" mp-anim":""}"><div class="mp" tabindex="0" role="group" aria-label="Mappa del percorso: scorri in orizzontale"><div class="mp-in" style="grid-template-columns:${C.map(c=>c.w+"px").join(" ")}">${svg}${cells}</div></div>`+
+    `<button class="mp-a l" data-mps="-1" aria-label="Più indietro nel tempo">‹</button><button class="mp-a r" data-mps="1" aria-label="Più avanti nel tempo">›</button></div>`+
+    `<p class="lbl mp-leg">${T.length?"Tocca una tappa: si apre la parte dell’app che la riguarda. Le tappe passate sono più chiare. La mappa raccoglie anche le tappe del Diario, gli adempimenti e le leve aperti: per questo ne mostra più dell’Elenco.":"Le tappe arrivano da Licenze, Pensione e Diario: imposta l’ultimo giorno in Licenze e carica la scheda in Pensione."} Le cose da preparare e le tue tappe sono nell’«Elenco».</p></div>`;
+  return o+mpDet(T);}
+
+/* ---------- il riquadro del dettaglio (tappe senza destinazione e «+N altre») ---------- */
+function mpDet(T){if(!mpSel)return "";const t=today();
+  const riga=(x,i)=>{const [ic,col]=MP_TIPI[x.ty]||MP_TIPI.mia;return `<button class="row mp-r" data-mpi="${i}" style="--c:var(--${col});--cb:var(--${col}-bg)">${ico(ic)}<div class="grow"><b>${esc(x.t)}</b><small>${esc(fmt(x.d,{weekday:"short",day:"numeric",month:"long",year:"numeric"}))} · ${esc(x.src)}</small></div><span class="pill">${x.g?"Apri ›":"Dettagli"}</span></button>`;};
+  if(mpSel.m){const L=T.map((x,i)=>[x,i]).filter(([x])=>x.d.slice(0,7)===mpSel.m);if(!L.length){mpSel=null;return "";}
+    return `<div class="card k-piano nofold mp-det" id="mpDet"><div class="mp-dh"><b>${esc(fmt(mpSel.m+"-01",{month:"long",year:"numeric"}))} · ${L.length} tappe</b><button class="btn sm" data-mpx="1">Chiudi</button></div>${L.map(([x,i])=>riga(x,i)).join("")}</div>`;}
+  const x=T[mpSel.i];if(!x){mpSel=null;return "";}const [ic,col]=MP_TIPI[x.ty]||MP_TIPI.mia,n=diff(t,x.d);
+  return `<div class="card k-piano nofold mp-det" id="mpDet" style="--c:var(--${col});--cb:var(--${col}-bg)"><div class="mp-dh">${ico(ic)}<b>${esc(x.t)}</b><button class="btn sm" data-mpx="1">Chiudi</button></div>`+
+    `<p class="mp-dd">${esc(fmt(x.d,{weekday:"long",day:"numeric",month:"long",year:"numeric"}))}${x.a?" – "+esc(fmt(x.a,{month:"long",year:"numeric"})):""} · ${n>0?"tra "+hzG(n):n===0?"oggi":hzG(-n)+" fa"}</p>`+
+    `<p class="lbl" style="margin:0">${esc(x.src)}${x.imp?` · ${x.u?"−":""}${esc(eur0(x.imp))}`:""}</p>${x.det?`<p style="margin:6px 0 0">${esc(x.det)}</p>`:""}`+
+    `<div class="btns">${x.g?`<button class="btn sm pri" data-mpgo="${mpSel.i}">Apri ${esc(MP_DOVE(x.g))} ›</button>`:""}<button class="btn sm" data-mpcal="${esc(x.d)}">Il Calendario di quel giorno ›</button></div></div>`;}
+
+function mpBind(){const box=document.querySelector("#main .mp");if(!box)return;const w=box.parentElement;
+  if(mpX!=null)box.scrollLeft=mpX;else{const o=box.querySelector(".mp-oggi");if(o)box.scrollLeft=Math.max(0,o.offsetLeft-24);}
+  const upd=()=>{mpX=box.scrollLeft;w.classList.toggle("mp-l",box.scrollLeft>4);w.classList.toggle("mp-r",box.scrollLeft+box.clientWidth<box.scrollWidth-4);};upd();
+  box.addEventListener("scroll",upd,{passive:true});
+  w.querySelectorAll("[data-mps]").forEach(b=>b.onclick=()=>box.scrollBy({left:+b.dataset.mps*box.clientWidth*.7,behavior:hzRid()?"auto":"smooth"}));
+  const vai=(x,el)=>{mpSel=null;hzApri(x.g,el);};
+  document.querySelectorAll("#main [data-mpi]").forEach(b=>b.onclick=()=>{const x=mpT[+b.dataset.mpi];if(!x)return;
+    if(x.g)return vai(x,b);mpSel={i:+b.dataset.mpi};render();mpVedi();});
+  document.querySelectorAll("#main [data-mpm]").forEach(b=>b.onclick=()=>{mpSel={m:b.dataset.mpm};render();mpVedi();});
+  document.querySelectorAll("#main [data-mpx]").forEach(b=>b.onclick=()=>{mpSel=null;render();});
+  document.querySelectorAll("#main [data-mpgo]").forEach(b=>b.onclick=()=>{const x=mpT[+b.dataset.mpgo];if(x&&x.g)vai(x,b);});
+  document.querySelectorAll("#main [data-mpcal]").forEach(b=>b.onclick=()=>{mpSel=null;hzApri(MP_GO.cal(b.dataset.mpcal),b);});}
+function mpVedi(){const d=$("mpDet");if(d&&d.scrollIntoView)try{d.scrollIntoView({block:"nearest",behavior:hzRid()?"auto":"smooth"});}catch(e){}}
+
+/* la linguetta «La strada»: Mappa (predefinita) o Elenco (la vista di prima, con le cose da preparare e le tappe tue) */
+function piStradaV(){const sw=`<div class="seg mp-sw" role="tablist" aria-label="Come vedere la strada">${[["mappa","🗺️ Mappa"],["elenco","📋 Elenco"]].map(([k,n])=>`<button role="tab" data-pisv="${k}" class="${piSV===k?"on":""}" aria-selected="${piSV===k}">${n}</button>`).join("")}</div>`;
+  if(piSV==="mappa"){try{return sw+mpMappa();}catch(e){mpSel=null;}}
+  return sw+piStrada();}
 
 /* ---------- famiglia ---------- */
 const chiList=()=>[...new Set(P.fam.att.map(a=>a.chi).filter(Boolean))];
@@ -3364,7 +3635,19 @@ function go(k,push){k=mapOld(k);
   if(k==="cal")calFixed=false;if(typeof diaFlush==="function")diaFlush();if(k==="dia"&&cur!=="dia"&&typeof diaOpen==="function")diaOpen();cur=k;try{history[push?"pushState":"replaceState"](push?{hz:1}:(history.state&&history.state.hz&&k!=="oggi"?{hz:1}:null),"","#"+k);}catch(e){}render();window.scrollTo(0,0);}  /* push: dalle tessere di Oggi, così Indietro torna a Oggi */
 /* le tendine aperte restano aperte quando la pagina si ridisegna */
 const dKey=d=>d.dataset.k?cur+"|"+d.dataset.k:cur+"|"+((d.querySelector("summary")||{}).textContent||"").replace(/[\d·,()]+/g,"").trim().slice(0,40);
-function render(){side();document.querySelectorAll(".appsw a[data-a]").forEach(a=>{const on=a.dataset.a===(cur==="st"?cur:"pian");a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});const m=$("main"),op={};m.querySelectorAll("details").forEach(d=>op[dKey(d)]=d.open);m.dataset.sec=cur;grpKeep(cur);m.innerHTML=grpHead(cur)+({oggi:vToday,piano:vPiano,cal:vCal,pens:vPens,inv:vInv,dia:vDia,cd:vCd,st:vSt,auto:vAuto,condo:vCondo,corsi:vCorsi,tl:vTl,set:vSet,bene:vBene,altro:vAltro,arch:vArch}[cur]||vCal)()+'<p class="saved" id="pnSaved"></p>';{const h1=m.querySelector("h1");if(h1&&SEC_IMG[cur]){const t=h1.parentElement===m?h1:h1.closest("main > *");t.insertAdjacentHTML("afterend",'<div class="sec-img">'+SEC_IMG[cur]+'</div>');}}foldCards(m);m.querySelectorAll("details").forEach(d=>{const k=dKey(d);if(k in op)d.open=op[k];});paintSaved();bind();pnBal(m);if(typeof hzDopo==="function")hzDopo(m);}
+function render(){side();document.querySelectorAll(".appsw a[data-a]").forEach(a=>{const on=a.dataset.a===(cur==="st"?cur:"pian");a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});const m=$("main"),op={};m.querySelectorAll("details").forEach(d=>op[dKey(d)]=d.open);m.dataset.sec=cur;grpKeep(cur);
+  /* 9/12/2026 (fase 2): testata illustrata della sezione (sezioni/testate.js); se qualcosa va storto la sezione si apre come prima, con il suo titolo */
+  const tt=typeof ttHead==="function";let th="";if(tt&&cur!=="oggi"){try{th=ttHead(cur)||"";}catch(e){th="";}if(!th)ttMostra={};}
+  const V=()=>grpHead(cur)+({oggi:vToday,piano:vPiano,cal:vCal,pens:vPens,inv:vInv,dia:vDia,cd:vCd,st:vSt,auto:vAuto,condo:vCondo,corsi:vCorsi,tl:vTl,set:vSet,bene:vBene,altro:vAltro,arch:vArch}[cur]||vCal)()+'<p class="saved" id="pnSaved"></p>';
+  m.innerHTML=V();if(th){let ok=false;try{ok=ttMetti(m,th);}catch(e){}if(!ok){ttMostra={};m.innerHTML=V();}}else if(tt)ttMostra={};
+  try{secCome(m);}catch(e){}
+  foldCards(m);m.querySelectorAll("details").forEach(d=>{const k=dKey(d);if(k in op)d.open=op[k];});paintSaved();bind();pnBal(m);if(typeof hzDopo==="function")hzDopo(m);}
+/* 🖼️ Come funziona (9/12/2026): il disegno esplicativo della sezione (SEC_IMG) sotto la testata, in un riquadro che si apre e si chiude;
+   chiuso all'inizio, aperto solo in Investimenti («Tre vasi»); lo stato resta su questo iPad (details.csb → pn-fold) */
+function secCome(m){if(typeof SEC_IMG==="undefined"||!SEC_IMG[cur])return;const svg=SEC_IMG[cur],hd=m.querySelector(":scope > .tt");let top=hd;
+  if(!top){const h1=m.querySelector("h1");if(!h1)return;top=h1.parentElement===m?h1:h1.closest("main > *");const n=top.nextElementSibling;if(n&&n.tagName==="P"&&n.classList.contains("sub"))top=n;}
+  const al=((svg.match(/aria-label="([^"]*)"/)||[])[1]||"").split(/[.:]/)[0].trim(),ds=al.length>110?al.slice(0,107).replace(/\s+\S*$/,"")+"…":al;
+  top.insertAdjacentHTML("afterend",`<details class="card csb sec-cf nofold" data-k="come-${cur}"${cur==="inv"?" open":""}><summary><b class="csb-t">🖼️ Come funziona</b>${ds?`<small>${esc(ds)}</small>`:""}</summary><div class="sec-img">${svg}</div></details>`);}
 /* 21/11/2026: una scheda da sola, o molto più lunga delle altre, va a tutta larghezza (niente colonne con grandi buchi) */
 function pnBal(m){const gs=[m].concat([...m.querySelectorAll('.cols2,.grid')]);gs.forEach(g=>{if(getComputedStyle(g).display!=='grid')return;const cs=[...g.children].filter(c=>c.classList.contains('card')&&getComputedStyle(c).gridColumnStart==='auto'||c.classList.contains('pn-full'));cs.forEach(c=>c.classList.remove('pn-full'));const n=getComputedStyle(g).gridTemplateColumns.split(' ').length;if(n<2||!cs.length)return;if(cs.length===1){cs[0].classList.add('pn-full');return;}const h=cs.map(c=>c.offsetHeight),tot=h.reduce((a,b)=>a+b,0);h.forEach((x,i)=>{if(x>900&&x>1.6*(tot-x))cs[i].classList.add('pn-full');});});}
 document.addEventListener('toggle',e=>{const m=document.getElementById('main');if(m&&m.contains(e.target)){clearTimeout(pnBal.t);pnBal.t=setTimeout(()=>pnBal(m),60);}},true);
@@ -3460,8 +3743,8 @@ function benCard(){
   const line=(p,c)=>{const q=p.filter(Boolean);return q.length?`<polyline fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round" points="${q.map(a=>a.join(",")).join(" ")}"/>`+q.map(a=>`<circle cx="${a[0]}" cy="${a[1]}" r="4" fill="${c}"/>`).join(""):"";};
   const has=days.some(s=>benDay(s).umore||benDay(s).sonno),wk=[1,0].map(k=>{const m=add(monday(t),-7*k);return tc.filter(s=>s.d>=m&&s.d<add(m,7)).length;});
   return `<div class="card k-ben"><h3>🧘 Benessere <a href="taichi.html">Tai Chi ›</a></h3>
-    ${has?`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Umore e sonno delle ultime due settimane"><line x1="20" x2="${W-20}" y1="${H-20}" y2="${H-20}" stroke="var(--line)"/>${line(pts("umore",5),"var(--ben)")}${line(pts("sonno",10),"var(--cal)")}
-      ${days.map((s,i)=>i%2?"":`<text x="${x(i)}" y="${H-4}" font-size="11" text-anchor="middle" fill="var(--muted)">${parse(s).getDate()}</text>`).join("")}</svg>
+    ${has?`<svg class="chart" style="height:auto" viewBox="0 0 ${W} ${H}" role="img" aria-label="Umore e sonno delle ultime due settimane"><line x1="20" x2="${W-20}" y1="${H-20}" y2="${H-20}" stroke="var(--line)"/>${line(pts("umore",5),"var(--ben)")}${line(pts("sonno",10),"var(--cal)")}
+      </svg><div class="ben-ax" aria-hidden="true">${days.map((s,i)=>i%2?"":`<span style="left:${(x(i)/W*100).toFixed(2)}%">${parse(s).getDate()}</span>`).join("")}</div>
       <div class="lbl"><span style="color:var(--ben)">●</span> umore (1–5) · <span style="color:var(--cal)">●</span> ore di sonno · ultime 2 settimane</div>`:`<p class="empty">Segna l’umore nel giorno qui sopra: qui vedrai l’andamento di 2 settimane.</p>`}
     <div class="row"><div class="grow">Tai Chi questa settimana<small>la settimana scorsa: ${wk[0]}</small></div><b>${wk[1]}</b></div></div>`;}
 /* 📊 Il mio mondo: ultimo invio, avvisi e la settimana in breve, in un solo riquadro */
@@ -3539,6 +3822,8 @@ function vSet(){
   o+=`<div class="card k-set setl"><h3>💾 Copie di sicurezza</h3><p class="lbl" id="setSv"></p><div class="btns"><button class="btn pri" data-sa="bk">💾 Salva copia su File / iCloud</button><button class="btn" data-sa="cb">☁️ Copia automatica</button></div></div>`;
   const aa=typeof window.pnAa==="function"?window.pnAa():0;
   o+=`<div class="card k-set"><h3>🔠 Grandezza del testo</h3><p class="lbl">Vale in tutte le pagine: Pianificazione, Licenze, Tai Chi e Progressi.</p><div class="btns">${[["Normale",16],["Grande",19],["Molto grande",22]].map(([n,f],i)=>`<button class="btn${aa===i?" pri":""}" data-aa="${i}"><span style="font-size:${f}px;font-weight:800">A</span> ${n}</button>`).join("")}</div></div>`;
+  /* 9/12/2026 (fase 2): il saldo nella tessera Cassa di ☀️ Oggi si può nascondere (pn-v1 → oggiSaldo: false; se manca, si mostra) */
+  o+=`<div class="card k-set"><h3>☀️ Pagina Oggi</h3><label class="chkl set-sw"><input type="checkbox" id="setOggiSaldo"${P.oggiSaldo===false?"":" checked"}> Mostra il saldo nella pagina Oggi</label><p class="lbl" style="margin:6px 0 0">Se lo spegni, la tessera Cassa mostra solo il salvadanaio e l’eventuale avviso, senza cifre; la Cassa in Pensione resta com’è.</p></div>`;
   return o+vCalImport()+vCalExport();
 }
 /* ---------- eventi ---------- */
@@ -3567,6 +3852,7 @@ function bind(){
   if($("lkNow"))$("lkNow").onclick=()=>window.__pnLock.lockNow();
   document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>go(b.dataset.s));
   document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
+  {const sw=$("setOggiSaldo");if(sw)sw.onchange=()=>{if(sw.checked)delete P.oggiSaldo;else P.oggiSaldo=false;save();toast(sw.checked?"☀️ Il saldo si vede in Oggi":"☀️ Saldo nascosto in Oggi");};}
   document.querySelectorAll("[data-aa]").forEach(b=>b.onclick=()=>{window.pnAa(+b.dataset.aa);render();toast("🔠 Testo: "+b.textContent.replace(/^A\s*/,"").trim());});
   if(cur==="oggi"){bindOggiPiu();try{if(typeof bindCasa==="function")bindCasa();}catch(e){try{console.error(e);}catch(_){}}}
   if($("ogHealth"))$("ogHealth").onclick=()=>{if(window.pnHealth)window.pnHealth();};
@@ -3606,7 +3892,7 @@ try{new MutationObserver(()=>{clearTimeout(segFade.t);segFade.t=setTimeout(segFa
 window.addEventListener("hashchange",()=>{const k=mapOld((location.hash||"").slice(1)||"oggi");if(k!==cur){if(typeof diaFlush==="function")diaFlush();cur=k;render();window.scrollTo(0,0);}});
 window.addEventListener("pageshow",()=>{document.querySelectorAll(".hz-out").forEach(e=>e.classList.remove("hz-out"));});
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){softRender();valePull(false);newsFetch(false);schedaFetch(false);}});
-let wNarrow=window.innerWidth<640;window.addEventListener("resize",()=>{const n=window.innerWidth<640;if(n!==wNarrow){wNarrow=n;if(cur==="pens")softRender();}});
+let wNarrow=window.innerWidth<640,wLast=window.innerWidth;window.addEventListener("resize",()=>{const n=window.innerWidth<640,big=Math.abs(window.innerWidth-wLast)>80;if(n!==wNarrow||big){wNarrow=n;wLast=window.innerWidth;if(cur==="pens")softRender();}}); /* anche quando si ruota l'iPad: la linea del tempo usa la larghezza vera */
 window.addEventListener("online",()=>valePull(false));setInterval(()=>valePull(false),30*60e3);
 window.__pn={dayData,licOver,icsItems,icsText,licCalc,licS,absBlocks,get P(){return P;}};
 render(); recover(); setTimeout(()=>valePull(false),800); setTimeout(ghDaily,1500); setTimeout(()=>newsFetch(false),1200); setTimeout(()=>schedaFetch(false),1700);

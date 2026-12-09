@@ -139,7 +139,7 @@ function vPiano(){const I=piItems(),wk=I.filter(x=>["rit","oggi","sett"].include
   let o=`<h1>🧭 Piano</h1><p class="sub">Tenere le fila: la revisione della settimana, tutte le cose da fare in una lista, la strada fino al 2029, i soldi dal congedo e il primo anno di pensione.</p>`;
   o+=`<div class="kpi" style="margin-bottom:12px"><div><b>${wk}</b><span>da fare questa settimana</span></div><div><b>${piRevDue()?"da fare":(PI().rev[piRevW()]||{}).at?"fatta ✓":"domenica"}</b><span>revisione</span></div><div><b>${T?diff(today(),T.d):"—"}</b><span>${T?"giorni a: "+esc(T.t):"prossima tappa"}</span></div></div>`;
   o+=`<div class="seg" role="tablist" style="margin:0 0 14px;width:max-content;max-width:100%">${PI_V.map(([k,n])=>`<button role="tab" data-piv="${k}" class="${piV===k?"on":""}" aria-selected="${piV===k}">${n}</button>`).join("")}</div>`;
-  return o+({sett:piSett,fare:piFare,strada:piStrada,soldi:piSoldi,anno:piAnno}[piV]||piSett)();}
+  return o+({sett:piSett,fare:piFare,strada:typeof piStradaV==="function"?piStradaV:piStrada,soldi:piSoldi,anno:piAnno}[piV]||piSett)();}  /* 9/12/2026: la strada si vede come mappa (sezioni/mappa.js) o come elenco */
 /* riquadro in Oggi */
 function piOggiCard(){const pr=piPrio(),I=piItems().filter(x=>["rit","oggi"].includes(piBucket(x.d))),T=piTappe().find(x=>x.d>=today());
   return `<div class="card k-piano"><h3>🧭 Piano <a href="#piano">Apri ›</a></h3>
@@ -150,6 +150,8 @@ function piOggiCard(){const pr=piPrio(),I=piItems().filter(x=>["rit","oggi"].inc
 function bindPiano(){const qa=s=>document.querySelectorAll(s),R=()=>render(),gv=id=>{const e=$(id);return e?e.value.trim():"";};
   qa("[data-piv]").forEach(b=>b.onclick=()=>{piV=b.dataset.piv;try{sessionStorage.setItem("pn-piano-v",piV);}catch(e){}R();scrollTo({top:0});});
   qa("[data-pif]").forEach(b=>b.onclick=()=>{piF=b.dataset.pif;R();});
+  qa("[data-pisv]").forEach(b=>b.onclick=()=>{piSV=b.dataset.pisv;mpSel=null;try{sessionStorage.setItem("pn-piano-sv",piSV);}catch(e){}R();});
+  if(typeof mpBind==="function")try{mpBind();}catch(e){}
   qa("[data-pidone]").forEach(b=>b.onclick=()=>{piDone(b.dataset.pidone);toast("Fatto ✓");R();});
   qa("[data-piedit]").forEach(b=>b.onclick=()=>{piEdit=b.dataset.piedit;R();});
   qa("[data-pitodel]").forEach(b=>b.onclick=()=>{if(!confirm("Togliere questa cosa da fare?"))return;const p=PI();p.todo=p.todo.filter(x=>x.id!==b.dataset.pitodel);if(piEdit===b.dataset.pitodel)piEdit=null;save();R();toast("Tolta");});

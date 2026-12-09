@@ -35,7 +35,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.42 -apple-system
 main{min-width:0;--c:var(--cal)}main[data-sec=prat]{--c:var(--prat)}main[data-sec=set]{--c:var(--set)}main[data-sec=pens]{--c:var(--pens)}main[data-sec=dia]{--c:var(--dia)}main[data-sec=cd]{--c:var(--cd)}main[data-sec=st]{--c:var(--st)}
 h1{font-size:28px;margin:4px 0 2px;letter-spacing:-.01em}
 /* 🖼️ disegno della sezione sotto il titolo (3/11/2026) */
-.sec-img{margin:2px 0 12px}.sec-img svg{width:100%;height:auto;max-height:150px;display:block}
+
 .sub{color:var(--muted);margin:0 0 14px}
 h2{font-size:18px;margin:20px 2px 8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
@@ -379,7 +379,72 @@ main.hz-in{animation:hzIn .26s ease-out}main.hz-tab{animation:hzTab .22s ease-ou
 @keyframes hzIn{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:none}}@keyframes hzTab{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}
 .hz-anim .hz-fill,.hz-anim .hz-sand{transform-box:fill-box;transform-origin:50% 100%;animation:hzRise .6s ease-out both}@keyframes hzRise{from{transform:scaleY(0)}}
 @media (prefers-color-scheme:dark){.hz-n,.hz-art .ck{color:#0f1115}.hz-n{color:#0f1115}.hz-art .ck{stroke:#0f1115}.hz-art .g{fill:#e8ad35}}
-@media (prefers-reduced-motion:reduce){.hz-anim *,main.hz-in,main.hz-tab{animation:none!important}.hz-t,.hz-q,.sect button,.seg button,.og-p{transition:none!important}.hz-t:active,.hz-q:active{transform:none}
+/* ⚡ Adesso: un titolo lungo si ferma a 2 righe */
+.hz-q b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 🔠 «Grande» e «Molto grande» (zoom da comune/barra.html): meno colonne, tessere in verticale, niente testi tagliati */
+.hz-aa1 .hz-grid,.hz-aa2 .hz-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hz-aa2 .hz-t{grid-template-columns:1fr;justify-items:center;text-align:center;padding:16px 12px 14px;gap:10px}.hz-aa2 .hz-tx{justify-items:center}.hz-aa2 .hz-v small{display:block}
+.hz-aa2 .hz-mini{flex-wrap:wrap}.hz-aa2 .hz-sm{flex:1 1 30%;max-width:none}
+@media (max-width:1000px){.hz-aa2 .hz-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hz-aa2 .hz-sm{grid-template-columns:52px minmax(0,1fr);justify-items:start;text-align:left;flex-basis:45%}}
+/* 🖼️ testate illustrate delle sezioni (9/12/2026, fase 2: sezioni/testate.js) */
+.tt{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:18px;min-height:96px;margin:0 0 14px;padding:10px 22px 10px 10px;border-radius:24px;background:linear-gradient(100deg,color-mix(in srgb,var(--cb) 75%,var(--card)) 0,var(--card) 42%);box-shadow:var(--shadow)}
+.tt h1{margin:0;font-size:28px;line-height:1.15}.tt-tx{min-width:0}
+.tt-sub{margin:2px 0 0;font-size:15px;font-weight:700;color:var(--muted);line-height:1.3}.tt-d{margin:4px 0 0;font-size:14px;color:var(--muted);line-height:1.38;max-width:640px}
+.tt-f{display:flex;align-items:center;justify-content:flex-end;gap:10px 0;min-width:0}
+.tt-n{display:grid;gap:2px;min-width:0;max-width:230px;text-align:right;padding:0 0 0 22px}.tt-n+.tt-n{margin-left:22px;border-left:1.5px solid var(--line)}
+.tt-n b{font-size:26px;font-weight:800;line-height:1.1;color:var(--c);font-variant-numeric:tabular-nums;white-space:nowrap}.tt-n.w b{color:var(--scad)}
+.tt-n span{font-size:13px;color:var(--muted);line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tt .hz-art{width:96px;height:96px}
+@media (max-width:1000px){.tt{grid-template-columns:80px minmax(0,1fr) auto;gap:14px;padding-right:16px}.tt .hz-art{width:80px;height:80px;border-radius:22px}.tt .hz-art svg{width:70px;height:70px}.tt .hz-day{top:36px;font-size:24px}.tt h1{font-size:24px}.tt-n b{font-size:22px}.tt-n{max-width:200px;padding-left:16px}.tt-n+.tt-n{margin-left:16px}}
+@media (max-width:640px){.tt{grid-template-columns:64px minmax(0,1fr)}.tt .hz-art{width:64px;height:64px;border-radius:18px}.tt .hz-art svg{width:56px;height:56px}.tt .hz-day{top:28px;font-size:20px}.tt-f{grid-column:1/-1;justify-content:flex-start}.tt-n{text-align:left;padding-left:0}.tt-n+.tt-n{padding-left:16px}}
+.tt.tt-aa2{grid-template-columns:80px minmax(0,1fr) auto;gap:14px}.tt.tt-aa2 .hz-art{width:80px;height:80px;border-radius:22px}.tt.tt-aa2 .hz-art svg{width:70px;height:70px}.tt.tt-aa2 .hz-day{top:36px;font-size:24px}.tt.tt-aa2 .tt-n b{font-size:22px}
+@media (max-width:1000px){.tt.tt-aa1,.tt.tt-aa2{grid-template-columns:64px minmax(0,1fr)}.tt.tt-aa1 .hz-art,.tt.tt-aa2 .hz-art{width:64px;height:64px;border-radius:18px}.tt.tt-aa1 .hz-art svg,.tt.tt-aa2 .hz-art svg{width:56px;height:56px}.tt.tt-aa1 .hz-day,.tt.tt-aa2 .hz-day{top:28px;font-size:20px}.tt.tt-aa1 .tt-f,.tt.tt-aa2 .tt-f{grid-column:1/-1;justify-content:flex-start}.tt.tt-aa1 .tt-n,.tt.tt-aa2 .tt-n{text-align:left;padding-left:0;max-width:none}.tt.tt-aa1 .tt-n+.tt-n,.tt.tt-aa2 .tt-n+.tt-n{padding-left:16px}}
+.tt-anim .tt-art svg{animation:ttPop .5s cubic-bezier(.2,.8,.2,1) both}@keyframes ttPop{from{transform:scale(.82);opacity:.2}}
+.tt-anim .hz-fill,.tt-anim .hz-sand{transform-box:fill-box;transform-origin:50% 100%;animation:hzRise .6s ease-out both}
+.tt-anim .tt-n{animation:ttIn .4s ease-out both}.tt-anim .tt-n+.tt-n{animation-delay:.08s}@keyframes ttIn{from{opacity:0;transform:translateY(5px)}}
+.pn-h.tt-via{display:block}.cal-head.tt-via{justify-content:flex-start}
+.set-sw{font-size:16px;font-weight:700;cursor:pointer}
+/* 🖼️ Come funziona: i disegni esplicativi (SEC_IMG) in un riquadro richiudibile sotto la testata (9/12/2026) */
+.sec-cf{margin:0 0 14px}main>.sec-cf{grid-column:1/-1!important;max-height:none!important;overflow:visible!important}.sec-cf>summary{flex-wrap:wrap}.sec-cf>summary small{flex-basis:100%;font-size:13px;font-weight:500;color:var(--muted);margin-left:16px}.sec-img{margin:8px 0 2px}.sec-img svg{width:100%;height:auto;max-height:150px;display:block}
+/* 9/12/2026: i giorni sotto il grafico del benessere sono in HTML (prima testo SVG che rimpiccioliva sotto i 13 px) */
+.ben-ax{position:relative;height:20px;margin-top:-14px;font-size:13px;color:var(--muted)}.ben-ax span{position:absolute;top:0;transform:translateX(-50%)}
+/* 🗺️ mappa del percorso nel Piano (9/12/2026, fase 2: sezioni/mappa.js) */
+.mp-sw{margin:0 0 12px;width:max-content;max-width:100%}
+.mp-w{position:relative;margin:2px -4px 4px}
+.mp{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;padding:6px 4px}.mp::-webkit-scrollbar{display:none}.mp:focus-visible{outline:3px solid var(--piano);outline-offset:2px;border-radius:12px}
+.mp-w.mp-r .mp{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 64px),transparent)}
+.mp-w.mp-l .mp{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 64px),transparent)}
+.mp-w.mp-l.mp-r .mp{-webkit-mask-image:linear-gradient(to right,transparent,#000 64px,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(to right,transparent,#000 64px,#000 calc(100% - 64px),transparent)}
+.mp-in{position:relative;display:grid;grid-template-rows:auto 72px auto;width:max-content;margin:0 auto}
+.mp-rd{grid-row:2;grid-column:1/-1;display:block;overflow:visible}
+.mp-rd path{fill:none;stroke-linecap:round}.mp-rd .r0{stroke:color-mix(in srgb,var(--piano) 32%,var(--line));stroke-width:30}.mp-rd .r1{stroke:var(--piano-bg);stroke-width:25}.mp-rd .rp{stroke:var(--seg);stroke-width:25}
+.mp-rd .rc{stroke:var(--card);stroke-width:2.5;stroke-dasharray:10 11;stroke-linecap:butt}.mp-rd .st{fill:var(--card);stroke:var(--piano);stroke-width:3.5}.mp-rd .st.p{stroke:var(--muted)}.mp-rd .gp{fill:var(--muted)}
+.mp-rd .og0{fill:color-mix(in srgb,var(--cal) 25%,transparent)}.mp-rd .og{fill:var(--cal);stroke:var(--card);stroke-width:3}.mp-rd .fl0{fill:var(--ink)}.mp-rd .fl1{fill:#f2b53a}
+.mp-up,.mp-dn{display:grid;grid-template-rows:repeat(2,auto);grid-auto-flow:column;gap:8px 12px;padding:0 7px;position:relative;min-width:0}
+.mp-up{grid-row:1;align-self:end;align-content:end;padding-bottom:10px}.mp-dn{grid-row:3;align-self:start;align-content:start;padding-top:10px}
+.mp-up::after,.mp-dn::before{content:"";position:absolute;left:50%;height:10px;border-left:2px dotted color-mix(in srgb,var(--piano) 55%,transparent)}.mp-up::after{bottom:0}.mp-dn::before{top:0}
+.mp-t{display:grid;grid-template-columns:34px minmax(0,1fr);gap:9px;align-items:center;width:100%;min-height:54px;text-align:left;border:0;border-radius:14px;padding:8px 10px 8px 8px;background:var(--card);box-shadow:0 0 0 1.5px color-mix(in srgb,var(--c) 28%,var(--line)),var(--shadow);font:inherit;color:var(--ink);cursor:pointer;transition:transform .15s}
+.mp-t .ico{width:34px;height:34px;padding:6px;border-radius:10px;background:var(--cb);color:var(--c);stroke-width:2}.mp-t .ico .ac{fill-opacity:.4}
+.mp-t span{min-width:0}.mp-t b{display:block;font-size:14px;line-height:1.2;color:var(--c);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mp-t small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.28;color:var(--ink)}
+.mp-t.past{opacity:.5;box-shadow:0 0 0 1px var(--line)}.mp-t.late{box-shadow:0 0 0 2px var(--scad),var(--shadow)}.mp-t.on{box-shadow:0 0 0 2.5px var(--c),var(--shadow)}
+.mp-t:active,.mp-more:active{transform:scale(.97)}.mp-t:focus-visible,.mp-more:focus-visible{outline:3px solid var(--c,var(--piano));outline-offset:2px}
+.mp-more{font:inherit;font-size:14px;font-weight:700;color:var(--piano);background:var(--piano-bg);border:0;border-radius:12px;padding:8px 10px;min-height:40px;cursor:pointer}
+.mp-m{align-self:end;text-align:center;font-size:14px;font-weight:700;color:var(--muted);padding:6px 4px;line-height:1.3}.mp-m.mp-oggi{color:var(--cal)}.mp-m[style*="grid-row:3"]{align-self:start}
+.mp-ol{display:block;width:max-content;margin:3px auto 0;padding:1px 10px;border-radius:999px;background:var(--cal);color:#fff;font-size:13px;font-weight:800}
+.mp-g{grid-row:3;align-self:center;text-align:center;font-size:13px;color:var(--muted);padding:6px 2px}
+.mp-vuoto{margin:0;padding:10px;border-radius:12px;background:var(--seg);color:var(--muted);font-size:14px;text-align:center}
+.mp-a{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.18),var(--shadow);color:var(--piano);font:inherit;font-size:26px;font-weight:700;line-height:1;cursor:pointer;display:none}
+.mp-a.l{left:2px}.mp-a.r{right:2px}.mp-w.mp-l .mp-a.l,.mp-w.mp-r .mp-a.r{display:block}
+.mp-leg{margin:8px 2px 0}
+.mp-det{margin-top:12px;box-shadow:inset 0 4px 0 var(--c,var(--piano)),var(--shadow)}.mp-dh{display:flex;align-items:center;gap:10px}.mp-dh b{flex:1;font-size:17px}.mp-dh .ico{width:34px;height:34px;padding:6px;border-radius:10px;background:var(--cb);color:var(--c);stroke-width:2}
+.mp-dd{margin:8px 0 2px;font-weight:700}.mp-r{width:100%;font:inherit;color:inherit;background:none;border:0;border-top:1px solid var(--line);text-align:left;cursor:pointer}.mp-r .ico{width:30px;height:30px;padding:5px;border-radius:9px;background:var(--cb);color:var(--c);stroke-width:2}.mp-det .mp-dh+.mp-r{border-top:0}
+/* 9/12/2026: in chiaro le cifre e le date colorate usano una tinta più scura del colore della sezione (contrasto ≥4,5:1); la stampa mostra tutta la strada */
+@media (prefers-color-scheme:light){.tt-n b,.mp-t b,main .csb-t{color:color-mix(in srgb,var(--c,var(--pens)) 78%,#000)}.tt-n.w b{color:color-mix(in srgb,var(--scad) 85%,#000)}}
+@media print{.mp{overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important}.mp-a{display:none!important}.mp-w{overflow:visible}}
+.mp-anim .mp-rd{animation:mpFade .45s ease-out both}.mp-anim .mp-t{animation:mpIn .4s ease-out both}@keyframes mpFade{from{opacity:0}}@keyframes mpIn{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-color-scheme:dark){.mp-ol{color:#0f1115}.mp-rd .fl1{fill:#e8ad35}}
+@media (prefers-reduced-motion:reduce){.hz-anim *,.tt-anim *,.mp-anim *,main.hz-in,main.hz-tab{animation:none!important}.hz-t,.hz-q,.sect button,.seg button,.og-p{transition:none!important}.hz-t:active,.hz-q:active{transform:none}
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
 
 </style>
@@ -691,7 +756,19 @@ function go(k,push){k=mapOld(k);
   if(k==="cal")calFixed=false;if(typeof diaFlush==="function")diaFlush();if(k==="dia"&&cur!=="dia"&&typeof diaOpen==="function")diaOpen();cur=k;try{history[push?"pushState":"replaceState"](push?{hz:1}:(history.state&&history.state.hz&&k!=="oggi"?{hz:1}:null),"","#"+k);}catch(e){}render();window.scrollTo(0,0);}  /* push: dalle tessere di Oggi, così Indietro torna a Oggi */
 /* le tendine aperte restano aperte quando la pagina si ridisegna */
 const dKey=d=>d.dataset.k?cur+"|"+d.dataset.k:cur+"|"+((d.querySelector("summary")||{}).textContent||"").replace(/[\d·,()]+/g,"").trim().slice(0,40);
-function render(){side();document.querySelectorAll(".appsw a[data-a]").forEach(a=>{const on=a.dataset.a===(cur==="st"?cur:"pian");a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});const m=$("main"),op={};m.querySelectorAll("details").forEach(d=>op[dKey(d)]=d.open);m.dataset.sec=cur;grpKeep(cur);m.innerHTML=grpHead(cur)+({oggi:vToday,piano:vPiano,cal:vCal,pens:vPens,inv:vInv,dia:vDia,cd:vCd,st:vSt,auto:vAuto,condo:vCondo,corsi:vCorsi,tl:vTl,set:vSet,bene:vBene,altro:vAltro,arch:vArch}[cur]||vCal)()+'<p class="saved" id="pnSaved"></p>';{const h1=m.querySelector("h1");if(h1&&SEC_IMG[cur]){const t=h1.parentElement===m?h1:h1.closest("main > *");t.insertAdjacentHTML("afterend",'<div class="sec-img">'+SEC_IMG[cur]+'</div>');}}foldCards(m);m.querySelectorAll("details").forEach(d=>{const k=dKey(d);if(k in op)d.open=op[k];});paintSaved();bind();pnBal(m);if(typeof hzDopo==="function")hzDopo(m);}
+function render(){side();document.querySelectorAll(".appsw a[data-a]").forEach(a=>{const on=a.dataset.a===(cur==="st"?cur:"pian");a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});const m=$("main"),op={};m.querySelectorAll("details").forEach(d=>op[dKey(d)]=d.open);m.dataset.sec=cur;grpKeep(cur);
+  /* 9/12/2026 (fase 2): testata illustrata della sezione (sezioni/testate.js); se qualcosa va storto la sezione si apre come prima, con il suo titolo */
+  const tt=typeof ttHead==="function";let th="";if(tt&&cur!=="oggi"){try{th=ttHead(cur)||"";}catch(e){th="";}if(!th)ttMostra={};}
+  const V=()=>grpHead(cur)+({oggi:vToday,piano:vPiano,cal:vCal,pens:vPens,inv:vInv,dia:vDia,cd:vCd,st:vSt,auto:vAuto,condo:vCondo,corsi:vCorsi,tl:vTl,set:vSet,bene:vBene,altro:vAltro,arch:vArch}[cur]||vCal)()+'<p class="saved" id="pnSaved"></p>';
+  m.innerHTML=V();if(th){let ok=false;try{ok=ttMetti(m,th);}catch(e){}if(!ok){ttMostra={};m.innerHTML=V();}}else if(tt)ttMostra={};
+  try{secCome(m);}catch(e){}
+  foldCards(m);m.querySelectorAll("details").forEach(d=>{const k=dKey(d);if(k in op)d.open=op[k];});paintSaved();bind();pnBal(m);if(typeof hzDopo==="function")hzDopo(m);}
+/* 🖼️ Come funziona (9/12/2026): il disegno esplicativo della sezione (SEC_IMG) sotto la testata, in un riquadro che si apre e si chiude;
+   chiuso all'inizio, aperto solo in Investimenti («Tre vasi»); lo stato resta su questo iPad (details.csb → pn-fold) */
+function secCome(m){if(typeof SEC_IMG==="undefined"||!SEC_IMG[cur])return;const svg=SEC_IMG[cur],hd=m.querySelector(":scope > .tt");let top=hd;
+  if(!top){const h1=m.querySelector("h1");if(!h1)return;top=h1.parentElement===m?h1:h1.closest("main > *");const n=top.nextElementSibling;if(n&&n.tagName==="P"&&n.classList.contains("sub"))top=n;}
+  const al=((svg.match(/aria-label="([^"]*)"/)||[])[1]||"").split(/[.:]/)[0].trim(),ds=al.length>110?al.slice(0,107).replace(/\s+\S*$/,"")+"…":al;
+  top.insertAdjacentHTML("afterend",`<details class="card csb sec-cf nofold" data-k="come-${cur}"${cur==="inv"?" open":""}><summary><b class="csb-t">🖼️ Come funziona</b>${ds?`<small>${esc(ds)}</small>`:""}</summary><div class="sec-img">${svg}</div></details>`);}
 /* 21/11/2026: una scheda da sola, o molto più lunga delle altre, va a tutta larghezza (niente colonne con grandi buchi) */
 function pnBal(m){const gs=[m].concat([...m.querySelectorAll('.cols2,.grid')]);gs.forEach(g=>{if(getComputedStyle(g).display!=='grid')return;const cs=[...g.children].filter(c=>c.classList.contains('card')&&getComputedStyle(c).gridColumnStart==='auto'||c.classList.contains('pn-full'));cs.forEach(c=>c.classList.remove('pn-full'));const n=getComputedStyle(g).gridTemplateColumns.split(' ').length;if(n<2||!cs.length)return;if(cs.length===1){cs[0].classList.add('pn-full');return;}const h=cs.map(c=>c.offsetHeight),tot=h.reduce((a,b)=>a+b,0);h.forEach((x,i)=>{if(x>900&&x>1.6*(tot-x))cs[i].classList.add('pn-full');});});}
 document.addEventListener('toggle',e=>{const m=document.getElementById('main');if(m&&m.contains(e.target)){clearTimeout(pnBal.t);pnBal.t=setTimeout(()=>pnBal(m),60);}},true);
@@ -787,8 +864,8 @@ function benCard(){
   const line=(p,c)=>{const q=p.filter(Boolean);return q.length?`<polyline fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round" points="${q.map(a=>a.join(",")).join(" ")}"/>`+q.map(a=>`<circle cx="${a[0]}" cy="${a[1]}" r="4" fill="${c}"/>`).join(""):"";};
   const has=days.some(s=>benDay(s).umore||benDay(s).sonno),wk=[1,0].map(k=>{const m=add(monday(t),-7*k);return tc.filter(s=>s.d>=m&&s.d<add(m,7)).length;});
   return `<div class="card k-ben"><h3>🧘 Benessere <a href="taichi.html">Tai Chi ›</a></h3>
-    ${has?`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Umore e sonno delle ultime due settimane"><line x1="20" x2="${W-20}" y1="${H-20}" y2="${H-20}" stroke="var(--line)"/>${line(pts("umore",5),"var(--ben)")}${line(pts("sonno",10),"var(--cal)")}
-      ${days.map((s,i)=>i%2?"":`<text x="${x(i)}" y="${H-4}" font-size="11" text-anchor="middle" fill="var(--muted)">${parse(s).getDate()}</text>`).join("")}</svg>
+    ${has?`<svg class="chart" style="height:auto" viewBox="0 0 ${W} ${H}" role="img" aria-label="Umore e sonno delle ultime due settimane"><line x1="20" x2="${W-20}" y1="${H-20}" y2="${H-20}" stroke="var(--line)"/>${line(pts("umore",5),"var(--ben)")}${line(pts("sonno",10),"var(--cal)")}
+      </svg><div class="ben-ax" aria-hidden="true">${days.map((s,i)=>i%2?"":`<span style="left:${(x(i)/W*100).toFixed(2)}%">${parse(s).getDate()}</span>`).join("")}</div>
       <div class="lbl"><span style="color:var(--ben)">●</span> umore (1–5) · <span style="color:var(--cal)">●</span> ore di sonno · ultime 2 settimane</div>`:`<p class="empty">Segna l’umore nel giorno qui sopra: qui vedrai l’andamento di 2 settimane.</p>`}
     <div class="row"><div class="grow">Tai Chi questa settimana<small>la settimana scorsa: ${wk[0]}</small></div><b>${wk[1]}</b></div></div>`;}
 /* 📊 Il mio mondo: ultimo invio, avvisi e la settimana in breve, in un solo riquadro */
@@ -866,6 +943,8 @@ function vSet(){
   o+=`<div class="card k-set setl"><h3>💾 Copie di sicurezza</h3><p class="lbl" id="setSv"></p><div class="btns"><button class="btn pri" data-sa="bk">💾 Salva copia su File / iCloud</button><button class="btn" data-sa="cb">☁️ Copia automatica</button></div></div>`;
   const aa=typeof window.pnAa==="function"?window.pnAa():0;
   o+=`<div class="card k-set"><h3>🔠 Grandezza del testo</h3><p class="lbl">Vale in tutte le pagine: Pianificazione, Licenze, Tai Chi e Progressi.</p><div class="btns">${[["Normale",16],["Grande",19],["Molto grande",22]].map(([n,f],i)=>`<button class="btn${aa===i?" pri":""}" data-aa="${i}"><span style="font-size:${f}px;font-weight:800">A</span> ${n}</button>`).join("")}</div></div>`;
+  /* 9/12/2026 (fase 2): il saldo nella tessera Cassa di ☀️ Oggi si può nascondere (pn-v1 → oggiSaldo: false; se manca, si mostra) */
+  o+=`<div class="card k-set"><h3>☀️ Pagina Oggi</h3><label class="chkl set-sw"><input type="checkbox" id="setOggiSaldo"${P.oggiSaldo===false?"":" checked"}> Mostra il saldo nella pagina Oggi</label><p class="lbl" style="margin:6px 0 0">Se lo spegni, la tessera Cassa mostra solo il salvadanaio e l’eventuale avviso, senza cifre; la Cassa in Pensione resta com’è.</p></div>`;
   return o+vCalImport()+vCalExport();
 }
 /* ---------- eventi ---------- */
@@ -894,6 +973,7 @@ function bind(){
   if($("lkNow"))$("lkNow").onclick=()=>window.__pnLock.lockNow();
   document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>go(b.dataset.s));
   document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
+  {const sw=$("setOggiSaldo");if(sw)sw.onchange=()=>{if(sw.checked)delete P.oggiSaldo;else P.oggiSaldo=false;save();toast(sw.checked?"☀️ Il saldo si vede in Oggi":"☀️ Saldo nascosto in Oggi");};}
   document.querySelectorAll("[data-aa]").forEach(b=>b.onclick=()=>{window.pnAa(+b.dataset.aa);render();toast("🔠 Testo: "+b.textContent.replace(/^A\s*/,"").trim());});
   if(cur==="oggi"){bindOggiPiu();try{if(typeof bindCasa==="function")bindCasa();}catch(e){try{console.error(e);}catch(_){}}}
   if($("ogHealth"))$("ogHealth").onclick=()=>{if(window.pnHealth)window.pnHealth();};
@@ -933,7 +1013,7 @@ try{new MutationObserver(()=>{clearTimeout(segFade.t);segFade.t=setTimeout(segFa
 window.addEventListener("hashchange",()=>{const k=mapOld((location.hash||"").slice(1)||"oggi");if(k!==cur){if(typeof diaFlush==="function")diaFlush();cur=k;render();window.scrollTo(0,0);}});
 window.addEventListener("pageshow",()=>{document.querySelectorAll(".hz-out").forEach(e=>e.classList.remove("hz-out"));});
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){softRender();valePull(false);newsFetch(false);schedaFetch(false);}});
-let wNarrow=window.innerWidth<640;window.addEventListener("resize",()=>{const n=window.innerWidth<640;if(n!==wNarrow){wNarrow=n;if(cur==="pens")softRender();}});
+let wNarrow=window.innerWidth<640,wLast=window.innerWidth;window.addEventListener("resize",()=>{const n=window.innerWidth<640,big=Math.abs(window.innerWidth-wLast)>80;if(n!==wNarrow||big){wNarrow=n;wLast=window.innerWidth;if(cur==="pens")softRender();}}); /* anche quando si ruota l'iPad: la linea del tempo usa la larghezza vera */
 window.addEventListener("online",()=>valePull(false));setInterval(()=>valePull(false),30*60e3);
 window.__pn={dayData,licOver,icsItems,icsText,licCalc,licS,absBlocks,get P(){return P;}};
 render(); recover(); setTimeout(()=>valePull(false),800); setTimeout(ghDaily,1500); setTimeout(()=>newsFetch(false),1200); setTimeout(()=>schedaFetch(false),1700);
