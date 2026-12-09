@@ -152,6 +152,24 @@
       A(`<circle r="3.5" fill="${AC}" opacity="0">${ciclo("opacity", "0;0;1;1;0;0", "0;.17;.18;.29;.3;1", dur)}${moto("M158,66 L202,66", dur, "0;0;1;1", "0;.18;.29;1")}</circle><circle r="3.5" fill="${AC}" opacity="0">${ciclo("opacity", "0;0;1;1;0;0", "0;.39;.4;.51;.52;1", dur)}${moto("M202,84 L158,84", dur, "0;0;1;1", "0;.4;.51;1")}</circle>`));
   };
 
+  /* Striscia di «tasti funzione» (FM_DISEGNI.tasti): fino a quattro riquadri animati, ognuno fa una cosa precisa della pagina e porta un dato vero.
+     Ogni riquadro ha il suo gesto (salta, gira, batte, dondola) e si accendono uno dopo l'altro, come in Oggi. */
+  const GESTI = { salta: (t, d) => `<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -9;0 0;0 -4;0 0;0 0" keyTimes="0;${(t - .05).toFixed(2)};${t.toFixed(2)};${(t + .06).toFixed(2)};${(t + .1).toFixed(2)};${(t + .14).toFixed(2)};1" dur="${d}s" repeatCount="indefinite"/>`,
+    gira: (t, d) => `<animateTransform attributeName="transform" type="rotate" values="0;0;360;360" keyTimes="0;${(t - .05).toFixed(2)};${(t + .12).toFixed(2)};1" dur="${d}s" repeatCount="indefinite"/>`,
+    batte: (t, d) => `<animateTransform attributeName="transform" type="scale" values="1;1;1.28;1;1.14;1;1" keyTimes="0;${(t - .05).toFixed(2)};${t.toFixed(2)};${(t + .06).toFixed(2)};${(t + .1).toFixed(2)};${(t + .14).toFixed(2)};1" dur="${d}s" repeatCount="indefinite"/>`,
+    dondola: (t, d) => `<animateTransform attributeName="transform" type="rotate" values="0;0;-16;14;-8;0;0" keyTimes="0;${(t - .05).toFixed(2)};${t.toFixed(2)};${(t + .06).toFixed(2)};${(t + .11).toFixed(2)};${(t + .15).toFixed(2)};1" dur="${d}s" repeatCount="indefinite"/>` };
+  /* tes: fino a quattro [emoji, nome, riga con il dato vero, che cosa fa (data-vai), gesto, segno]; segno: "●" = sta succedendo adesso, oppure un numero (quanti).
+     I testi arrivano anche dai dati (titoli di appuntamenti, squadre…): passano sempre da X() e vengono accorciati per stare nel riquadro. */
+  const corto = (t, n) => { t = String(t == null ? "" : t); return t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t; };
+  const tasti = (lab, titolo, tes) => { tes = (tes || []).filter(Boolean).slice(0, 4); const dur = 8, n = tes.length || 1, w = n > 3 ? 80 : n === 3 ? 108 : 164, passo = w + 4, x0 = (360 - (n * passo - 4)) / 2, na = w > 100 ? 17 : 12, nb = w > 100 ? 23 : 17;
+    return S(X(lab), T(180, 14, 13.5, X(corto(titolo, 46)), { b: 800 }) + tes.map(([e, a, b, v, gesto, segno], i) => { const x = x0 + i * passo, t = .14 + i * (.66 / n), sg = segno == null ? "" : String(segno);
+      return `<g data-vai="${X(v)}" role="button" tabindex="0" aria-label="${X(a + ": " + b)}" style="cursor:pointer"><rect x="${x}" y="24" width="${w}" height="80" rx="14" fill="${AC}" fill-opacity=".11"/>` +
+        `<rect x="${x}" y="24" width="${w}" height="80" rx="14" fill="${AC}" fill-opacity=".22" stroke="${AC}" stroke-width="2.5" opacity="0">${lampo(t, dur)}</rect>` +
+        `<g transform="translate(${x + w / 2} 51)"><g>${A((GESTI[gesto] || GESTI.salta)(t, dur))}<text x="0" y="9" font-size="26" text-anchor="middle">${X(e)}</text></g></g>` +
+        T(x + w / 2, 82, 11.5, X(corto(a, na)), { b: 800 }) + T(x + w / 2, 95, 9.5, X(corto(b, nb)), { op: .78 }) +
+        (sg === "●" ? `<circle cx="${x + w - 12}" cy="36" r="5" fill="#e03131">${A(`<animate attributeName="opacity" values="1;.25;1" dur="1.2s" repeatCount="indefinite"/>`)}</circle>`
+          : sg ? `<circle cx="${x + w - 13}" cy="37" r="9.5" fill="#e03131"/><text x="${x + w - 13}" y="40.6" font-size="10.5" font-weight="800" text-anchor="middle" fill="#fff">${X(corto(sg, 2))}</text>` : "") + `</g>`; }).join(""), 108, "group"); };
+
   /* ⭐ Il mio angolo: le cose entrano nello zaino e la barra si riempie */
   D.angolo = () => {
     const dur = 8, co = ["📘", "✏️", "🍎", "⚽"], bx = 262, by = 82;
@@ -237,5 +255,5 @@
       let l = ""; if (t) { if (t.tipo === "lavoro") { const h = parseInt(String(t.da || "").slice(0, 2), 10); l = isNaN(h) ? "M" : h >= 19 || h < 4 ? "N" : h >= 12 ? "P" : "M"; } else l = { riposo: "R", ferie: "F", permesso: "X", malattia: "S" }[t.tipo] || ""; }
       return { l, h: t && t.tipo === "lavoro" ? t.da || "" : "", e: ev.length ? emo(ev[0]) : "", oggi: k === oggi }; }) };
   }
-  window.FM_DISEGNI = { datiTurni, svg: (k, o) => D[k] ? D[k](o) : "", elenco: Object.keys(D), icona, COL, datiCalendario };
+  window.FM_DISEGNI = { datiTurni, svg: (k, o) => D[k] ? D[k](o) : "", tasti, elenco: Object.keys(D), icona, COL, datiCalendario };
 })();
