@@ -36,6 +36,6 @@ python3 /home/claude/pian/tools/sorgenti_pubbliche.py /home/claude/pian pianific
 cd /home/claude/mie-app && git add -A licenze sorgenti/pianificazione
 git -c user.name="mie-app" -c user.email="mie-app@users.noreply.github.com" commit -q -m "${1:-Aggiornamento di Pianificazione}
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01WZ9PCYVjkAFsCmPtVbZLCu" || true
 git push -q origin main

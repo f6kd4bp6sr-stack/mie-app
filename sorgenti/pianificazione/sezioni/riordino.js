@@ -27,7 +27,9 @@ function arLic(){const s=lsJ("licenze-marco-v1");return s&&s.end&&s.end<today()?
 /* linguette in cima alle sezioni di un gruppo */
 function grpHead(k){const g=grpOf(k),G=GRP[g];if(!G||k==="altro")return "";
   const M=G.m.filter(([x])=>!(x==="auto"&&arAuto()&&k!=="auto"));
-  let o=`<div class="grp"><span class="grp-t">${G.ic} ${G.t}</span><div class="seg grp-tabs" role="tablist">${M.map(([x,n])=>`<button role="tab" data-s="${x}" class="${x===k?"on":""}" aria-selected="${x===k}">${n}</button>`).join("")}${(G.link||[]).map(([h,n])=>`<a class="grp-l" href="${h}">${n}</a>`).join("")}</div></div>`;
+  /* 9/12/2026: icone disegnate (sezioni/casa.js) al posto delle emoji nelle linguette */
+  const I=(k,n)=>typeof ico==="function"&&TAB_ICO[k]?ico(TAB_ICO[k])+"<span>"+noEmo(n)+"</span>":n;
+  let o=`<div class="grp"><span class="grp-t">${typeof ico==="function"&&SECT_ICO[g]?ico(SECT_ICO[g]):G.ic} ${G.t}</span><div class="seg grp-tabs" role="tablist">${M.map(([x,n])=>`<button role="tab" data-s="${x}" class="${x===k?"on":""}" aria-selected="${x===k}">${I(x,n)}</button>`).join("")}${(G.link||[]).map(([h,n])=>`<a class="grp-l" href="${h}">${I(h,n)}</a>`).join("")}</div></div>`;
   if(g==="imp")o+=impNext();
   return o;}
 

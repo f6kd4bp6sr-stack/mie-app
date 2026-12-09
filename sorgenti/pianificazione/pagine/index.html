@@ -331,6 +331,57 @@ select{max-width:100%}
 /* colonne bilanciate (21/11/2026): le schede scendono nella colonna più corta invece di restare in righe con grandi buchi */
 @media (min-width:761px){.cols2.st-cols,.cols2.tl-cols3,.cd-g{display:block;columns:2;column-gap:10px}.cols2.st-cols>*,.cols2.tl-cols3>*,.cd-g>*{break-inside:avoid;margin:0 0 10px!important;width:100%;display:block}}
 
+/* ===== 🏠 Rinnovo grafico, fase 1 (9/12/2026): casa a disegni in Oggi, icone disegnate, riquadri più ariosi (sezioni/casa.js) ===== */
+:root{--shadow:0 1px 2px rgba(20,24,32,.04),0 6px 18px rgba(20,24,32,.06)}
+.card{border-radius:20px}
+.kpi div{border-radius:16px}.kpi b{font-size:26px;font-weight:800;line-height:1.15}
+.sect button,.seg button,.og-p{transition:background-color .2s,color .2s,box-shadow .2s}
+.ico{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.25em;flex:none}
+.ico .ac{fill:var(--c,currentColor);stroke:var(--c,currentColor);fill-opacity:.9}
+.sect button .ic{display:flex}.sect button.on .ico .ac,.seg button.on .ico .ac{fill:currentColor;stroke:currentColor;fill-opacity:.35}
+.grp-tabs button,.grp-tabs .grp-l{display:inline-flex;align-items:center;gap:6px}.grp-t{display:inline-flex;align-items:center;gap:6px}.grp-t .ico{color:var(--ink);--c:var(--muted)}
+.og-head{display:flex;justify-content:space-between;align-items:flex-end;gap:8px 14px;flex-wrap:wrap;margin:0 0 6px}.og-head .sub{margin:0 0 10px}.og-head .og-pills{margin:0 0 12px}
+.hz-now{margin:6px 0 18px}.hz-h{font-size:15px;font-weight:800;color:var(--muted);margin:0 2px 8px;letter-spacing:.02em}
+.hz-nr{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.hz-q{flex:0 1 calc((100% - 24px)/3);min-width:0;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:var(--card);box-shadow:var(--shadow);color:var(--ink);text-decoration:none;transition:transform .15s}
+.hz-q .ico{width:40px;height:40px;padding:8px;border-radius:13px;background:var(--cb);color:var(--c);stroke-width:2}.hz-q .ico .ac{fill-opacity:.35}
+.hz-q span{min-width:0;flex:1}.hz-q b{display:block;font-size:15px;line-height:1.25}.hz-q small{display:block;font-size:13px;color:var(--muted);line-height:1.3}
+.hz-q i{font-style:normal;font-size:22px;color:var(--muted);flex:none}.hz-q.w{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 50%,transparent),var(--shadow)}
+.hz-home{margin:0 0 18px}
+.hz-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.hz-t{position:relative;display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;min-width:0;padding:14px 16px 14px 14px;border-radius:22px;background:var(--card);box-shadow:var(--shadow);color:var(--ink);text-decoration:none;transition:transform .15s ease,box-shadow .15s}
+.hz-t:active,.hz-q:active{transform:scale(.97)}.hz-t:focus-visible,.hz-q:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.hz-art{position:relative;width:96px;height:96px;border-radius:26px;background:var(--cb);display:grid;place-items:center}
+.hz-art svg{width:84px;height:84px;display:block;overflow:visible}
+.hz-art .a{fill:var(--c)}.hz-art .b{fill:var(--cb)}.hz-art .w{fill:var(--card)}.hz-art .o{stroke:color-mix(in srgb,var(--c) 45%,transparent);stroke-width:2.5}.hz-art .k{fill:var(--ink)}
+.hz-art .g{fill:#f2b53a}.hz-art .r{fill:#e5484d}.hz-art .v{fill:#2fa36b}.hz-art .l{fill:none;stroke:var(--c);stroke-width:5;stroke-linecap:round}.hz-art .l.g-s{stroke:#f2b53a;stroke-width:3}.hz-art .ck{fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.hz-day{position:absolute;left:0;right:0;top:44px;text-align:center;font-style:normal;font-size:28px;font-weight:800;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums;pointer-events:none}
+.hz-n{position:absolute;top:-6px;right:-6px;min-width:28px;height:28px;padding:0 7px;border-radius:14px;background:#c62a2f;color:#fff;font-style:normal;font-size:15px;font-weight:800;line-height:28px;text-align:center;box-shadow:0 0 0 3px var(--card)}.hz-n.w{background:#e5484d}
+.hz-tx{display:grid;gap:3px;min-width:0}.hz-tx b{font-size:17px;line-height:1.2}
+.hz-v{font-size:26px;font-weight:800;line-height:1.1;color:var(--c);font-variant-numeric:tabular-nums}.hz-v small{font-size:13px;font-weight:600;color:var(--muted)}.hz-v.w{color:var(--scad)}
+.hz-u{font-size:14px;font-weight:700;line-height:1.25}
+@media (min-width:1001px){.hz-v small{display:block;margin-top:1px}}
+.hz-u,.hz-s{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.hz-s{font-size:13px;color:var(--muted);line-height:1.3}
+.hz-mini{display:flex;justify-content:center;gap:12px;margin:14px 0 0}
+.hz-sm{flex:1 1 0;max-width:236px;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:10px 12px 10px 10px;border-radius:18px}
+.hz-sm .hz-art{width:52px;height:52px;border-radius:16px}.hz-sm .hz-art svg{width:44px;height:44px}.hz-sm .hz-tx b{font-size:15px}
+.hz-t.hz-out{transform:scale(.96);opacity:.7}
+.og-top{margin:0 0 12px}.og-top>.card{padding:12px 16px 12px}
+@media (max-width:1000px){.hz-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hz-t{grid-template-columns:1fr;justify-items:center;text-align:center;padding:16px 12px 14px;gap:10px}.hz-tx{justify-items:center}
+  .hz-sm{grid-template-columns:1fr;padding:12px 8px;gap:6px;max-width:none}.hz-sm .hz-art{width:56px;height:56px}
+  .hz-q{flex-basis:100%}.hz-nr{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}}
+@media (max-width:560px){.hz-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hz-mini{flex-wrap:wrap}.hz-sm{flex-basis:30%}}
+/* passaggi: View Transitions (tessera → testata) o dissolvenza breve; ingresso: il salvadanaio e la clessidra si riempiono */
+::view-transition-group(hz-eroe){animation-duration:.3s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}
+main.hz-in{animation:hzIn .26s ease-out}main.hz-tab{animation:hzTab .22s ease-out}
+@keyframes hzIn{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:none}}@keyframes hzTab{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}
+.hz-anim .hz-fill,.hz-anim .hz-sand{transform-box:fill-box;transform-origin:50% 100%;animation:hzRise .6s ease-out both}@keyframes hzRise{from{transform:scaleY(0)}}
+@media (prefers-color-scheme:dark){.hz-n,.hz-art .ck{color:#0f1115}.hz-n{color:#0f1115}.hz-art .ck{stroke:#0f1115}.hz-art .g{fill:#e8ad35}}
+@media (prefers-reduced-motion:reduce){.hz-anim *,main.hz-in,main.hz-tab{animation:none!important}.hz-t,.hz-q,.sect button,.seg button,.og-p{transition:none!important}.hz-t:active,.hz-q:active{transform:none}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+
 </style>
 <script>window.APP_VERSION="dev";window.APP_BUILD="dev";</script>
 </head>
@@ -597,7 +648,6 @@ function icsText(items){const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Pian
 /* 🖼️ disegni delle sezioni (3/11/2026): una striscia sotto il titolo che fa capire il senso della sezione, stile della scheda Ikigai; testi con currentColor (chiaro e scuro) */
 const SEC_IMG=(()=>{const T=(x,y,s,t,o)=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="${(o&&o.a)||"middle"}"${o&&o.b?` font-weight="${o.b}"`:""} fill="${(o&&o.c)||"currentColor"}"${o&&o.op?` opacity="${o.op}"`:""}>${t}</text>`,E=(x,y,s,e)=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle">${e}</text>`,S=(a,b)=>`<svg viewBox="0 0 1100 150" role="img" aria-label="${a}">${b}</svg>`;
 return {
- oggi:S("La giornata dal mattino alla sera: scadenze, pensione, diario e stampa sono le tappe della pagina di oggi",`<defs><linearGradient id="siOg" x1="0" x2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs><rect x="10" y="38" width="1080" height="80" rx="40" fill="url(#siOg)" opacity=".25"/>${T(550,24,15,"tutto il giorno in una pagina: ogni riquadro è una tappa, dal mattino alla sera",{b:800})}${E(70,92,34,"🌅")}${E(1030,92,34,"🌙")}<line x1="110" y1="134" x2="985" y2="134" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6" opacity=".5"/><polygon points="985,128 997,134 985,140" fill="currentColor" opacity=".6"/>${T(70,139,13.5,"il mattino",{b:800})}${T(1042,139,13.5,"la sera",{b:800})}${[["📌","scadenze","che cosa scade","#d6342c"],["🎖️","pensione","a che punto è","#a8740a"],["📓","diario","una domanda","#8e4f9e"],["🗞️","stampa","le notizie","#64748b"]].map(([e,t,u,c],i)=>{const x=250+i*200;return `<rect x="${x-78}" y="50" width="156" height="58" rx="12" fill="${c}" fill-opacity=".2" stroke="${c}" stroke-opacity=".7" stroke-width="2"/>${E(x-50,88,24,e)}${T(x+14,76,15,t,{b:800})}${T(x+14,96,13,u)}`+(i<3?T(x+100,86,22,"›",{b:800,op:".6"}):"");}).join("")}`),
  cal:S("Un calendario di due settimane: le scadenze sono bandierine e il promemoria arriva qualche giorno prima",`${Array.from({length:14},(_,i)=>{const x=40+i*74,fl={2:["📌","appuntamento"],4:["","oggi"],8:["🔔","promemoria"],11:["🚩","scadenza"]}[i];return `<rect x="${x}" y="44" width="66" height="60" rx="9" fill="${i%7>4?"#94a3b8":"#2563eb"}" fill-opacity="${i%7>4?".18":".1"}" stroke="${i===4?"#2563eb":i===11?"#d6342c":"currentColor"}" stroke-opacity="${i===4||i===11?".9":".25"}" stroke-width="${i===4||i===11?3:1.5}"/>${T(x+10,61,13,i+1,{a:"start",op:".75"})}`+(fl?(fl[0]?E(x+33,94,24,fl[0]):"")+T(x+33,124,13.5,fl[1],{b:800,c:i===11?"#d6342c":i===8?"#b7791f":"currentColor"}):"");}).join("")}<path d="M672,44 Q778,10 878,40" stroke="#b7791f" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/><polygon points="870,33 884,45 884,30" fill="#b7791f"/>${T(778,18,13,"qualche giorno prima",{b:800,c:"#b7791f"})}${T(550,145,14,"ogni scadenza è una bandierina sul calendario: il promemoria arriva prima, così c’è tempo",{b:800})}`),
  pens:S("Il cammino dal servizio alla pensione: contratto, cessazione, TFS e fondi sono le tappe",`<path d="M30,101 L1075,64" stroke="#a8740a" stroke-width="30" stroke-linecap="round" opacity=".22"/><path d="M30,101 L1075,64" stroke="#a8740a" stroke-width="2.5" stroke-dasharray="10 8" opacity=".7"/>${T(550,20,15,"il cammino: dal servizio alla pensione, una tappa alla volta",{b:800})}${[["🎖️","servizio","gli anni di lavoro"],["📄","contratto","gli aumenti in arrivo"],["📝","cessazione","l’ultimo giorno"],["💼","TFS","la buonuscita"],["🧩","fondi","le altre somme"],["🏁","pensione","la vita nuova"]].map(([e,t,u],i)=>{const x=90+i*188,y=101-(x-30)*37/1045;return `<circle cx="${x}" cy="${y}" r="8" fill="${i===5?"#15803d":"#a8740a"}" stroke="#fff" stroke-width="2"/>${E(x,y-20,26,e)}${T(x,y+30,15,t,{b:800,c:i===5?"#16a34a":"currentColor"})}${T(x,y+47,13,u,{op:".85"})}`;}).join("")}`),
  inv:S("Tre vasi: i soldi si dividono secondo quando serviranno. Sicurezza: subito disponibili per gli imprevisti, linguetta Riserva. Progetti: spese già previste, linguetta Somme in arrivo. Lungo periodo: soldi che non servono per anni, linguette Profilo e Simulatore. Il tempo fa crescere e assorbe gli alti e bassi",`${T(410,20,15,"dividi i soldi secondo QUANDO ti serviranno: ogni vaso ha il suo scopo",{b:800})}${[["🛡️","sicurezza","subito disponibili:","imprevisti, ritardi","#0d9488",.75,"→ linguetta Riserva"],["🎯","progetti","spese già previste,","con una data","#3b82f6",.5,"→ Somme in arrivo"],["🌳","lungo periodo","soldi che non servono","per anni","#16a34a",.35,"→ Profilo, Simulatore"]].map(([e,t,a,b,c,f,g],i)=>{const x=30+i*260,h=Math.round(80*f);return `<rect x="${x}" y="48" width="84" height="92" rx="18" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-opacity=".7" stroke-width="2"/><rect x="${x+4}" y="${136-h}" width="76" height="${h}" rx="14" fill="${c}" fill-opacity=".38"/><rect x="${x+12}" y="38" width="60" height="12" rx="4" fill="${c}" opacity=".75"/>${E(x+42,104,30,e)}${T(x+100,82,15,t,{a:"start",b:800,c})}${T(x+100,100,13,a,{a:"start"})}${T(x+100,116,13,b,{a:"start"})}${T(x+100,136,13,g,{a:"start",b:700,c})}`;}).join("")}<line x1="815" y1="118" x2="1065" y2="118" stroke="currentColor" stroke-width="2.5"/><polygon points="1065,112 1078,118 1065,124" fill="currentColor"/>${E(850,110,20,"🌱")}${E(940,110,28,"🌿")}${E(1035,110,40,"🌳")}${T(945,44,14,"il tempo fa crescere",{b:800,c:"#16a34a"})}${T(945,62,13,"e assorbe gli alti e bassi",{op:".85"})}${T(940,140,13,"anni →",{op:".85"})}`),
@@ -634,11 +684,14 @@ let editId=null;
 const lateN=()=>scadOpen().filter(x=>scadState(x)==="warn").length;
 function side(){const late=lateN();
   const g=grpOf(cur);
-  $("side").innerHTML=SECT.map(([k,i,t,c])=>`<button data-s="${k}" style="--c:var(${c})" class="${k===g?"on":""}"${k===g?' aria-current="page"':""}><span class="ic">${i}</span><span class="lb">${t}</span>${k==="cal"&&late?`<span class="n" title="scadenze passate">${late}</span>`:""}${k==="soldi"&&(pensLate()+newsNew())?`<span class="n" title="scadenze passate e novità che ti riguardano">${pensLate()+newsNew()}</span>`:""}</button>`).join("");}
-function go(k){k=mapOld(k);if(k==="cal")calFixed=false;if(typeof diaFlush==="function")diaFlush();if(k==="dia"&&cur!=="dia"&&typeof diaOpen==="function")diaOpen();cur=k;try{history.replaceState(null,"","#"+k);}catch(e){}render();window.scrollTo(0,0);}
+  $("side").innerHTML=SECT.map(([k,i,t,c])=>`<button data-s="${k}" style="--c:var(${c})" class="${k===g?"on":""}"${k===g?' aria-current="page"':""}><span class="ic">${typeof ico==="function"&&SECT_ICO[k]?ico(SECT_ICO[k]):i}</span><span class="lb">${t}</span>${k==="cal"&&late?`<span class="n" title="scadenze passate">${late}</span>`:""}${k==="soldi"&&(pensLate()+newsNew())?`<span class="n" title="scadenze passate e novità che ti riguardano">${pensLate()+newsNew()}</span>`:""}</button>`).join("");}
+function go(k,push){k=mapOld(k);
+  /* tornando a Oggi dal menu dopo una tessera si torna indietro nella cronologia, senza creare una seconda voce di Oggi */
+  if(!push&&k==="oggi"&&cur!=="oggi"){try{if(history.state&&history.state.hz){history.back();return;}}catch(e){}}
+  if(k==="cal")calFixed=false;if(typeof diaFlush==="function")diaFlush();if(k==="dia"&&cur!=="dia"&&typeof diaOpen==="function")diaOpen();cur=k;try{history[push?"pushState":"replaceState"](push?{hz:1}:(history.state&&history.state.hz&&k!=="oggi"?{hz:1}:null),"","#"+k);}catch(e){}render();window.scrollTo(0,0);}  /* push: dalle tessere di Oggi, così Indietro torna a Oggi */
 /* le tendine aperte restano aperte quando la pagina si ridisegna */
 const dKey=d=>d.dataset.k?cur+"|"+d.dataset.k:cur+"|"+((d.querySelector("summary")||{}).textContent||"").replace(/[\d·,()]+/g,"").trim().slice(0,40);
-function render(){side();document.querySelectorAll(".appsw a[data-a]").forEach(a=>{const on=a.dataset.a===(cur==="st"?cur:"pian");a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});const m=$("main"),op={};m.querySelectorAll("details").forEach(d=>op[dKey(d)]=d.open);m.dataset.sec=cur;grpKeep(cur);m.innerHTML=grpHead(cur)+({oggi:vToday,piano:vPiano,cal:vCal,pens:vPens,inv:vInv,dia:vDia,cd:vCd,st:vSt,auto:vAuto,condo:vCondo,corsi:vCorsi,tl:vTl,set:vSet,bene:vBene,altro:vAltro,arch:vArch}[cur]||vCal)()+'<p class="saved" id="pnSaved"></p>';{const h1=m.querySelector("h1");if(h1&&SEC_IMG[cur]){const t=h1.parentElement===m?h1:h1.closest("main > *");t.insertAdjacentHTML("afterend",'<div class="sec-img">'+SEC_IMG[cur]+'</div>');}}foldCards(m);m.querySelectorAll("details").forEach(d=>{const k=dKey(d);if(k in op)d.open=op[k];});paintSaved();bind();pnBal(m);}
+function render(){side();document.querySelectorAll(".appsw a[data-a]").forEach(a=>{const on=a.dataset.a===(cur==="st"?cur:"pian");a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});const m=$("main"),op={};m.querySelectorAll("details").forEach(d=>op[dKey(d)]=d.open);m.dataset.sec=cur;grpKeep(cur);m.innerHTML=grpHead(cur)+({oggi:vToday,piano:vPiano,cal:vCal,pens:vPens,inv:vInv,dia:vDia,cd:vCd,st:vSt,auto:vAuto,condo:vCondo,corsi:vCorsi,tl:vTl,set:vSet,bene:vBene,altro:vAltro,arch:vArch}[cur]||vCal)()+'<p class="saved" id="pnSaved"></p>';{const h1=m.querySelector("h1");if(h1&&SEC_IMG[cur]){const t=h1.parentElement===m?h1:h1.closest("main > *");t.insertAdjacentHTML("afterend",'<div class="sec-img">'+SEC_IMG[cur]+'</div>');}}foldCards(m);m.querySelectorAll("details").forEach(d=>{const k=dKey(d);if(k in op)d.open=op[k];});paintSaved();bind();pnBal(m);if(typeof hzDopo==="function")hzDopo(m);}
 /* 21/11/2026: una scheda da sola, o molto più lunga delle altre, va a tutta larghezza (niente colonne con grandi buchi) */
 function pnBal(m){const gs=[m].concat([...m.querySelectorAll('.cols2,.grid')]);gs.forEach(g=>{if(getComputedStyle(g).display!=='grid')return;const cs=[...g.children].filter(c=>c.classList.contains('card')&&getComputedStyle(c).gridColumnStart==='auto'||c.classList.contains('pn-full'));cs.forEach(c=>c.classList.remove('pn-full'));const n=getComputedStyle(g).gridTemplateColumns.split(' ').length;if(n<2||!cs.length)return;if(cs.length===1){cs[0].classList.add('pn-full');return;}const h=cs.map(c=>c.offsetHeight),tot=h.reduce((a,b)=>a+b,0);h.forEach((x,i)=>{if(x>900&&x>1.6*(tot-x))cs[i].classList.add('pn-full');});});}
 document.addEventListener('toggle',e=>{const m=document.getElementById('main');if(m&&m.contains(e.target)){clearTimeout(pnBal.t);pnBal.t=setTimeout(()=>pnBal(m),60);}},true);
@@ -660,18 +713,14 @@ function softRender(){const a=document.activeElement;if((a&&/INPUT|SELECT|TEXTAR
 /* ☀️ Oggi (3/11/2026, proposta n. 1): apri l'app e vedi tutto il giorno in una pagina sola; è la pagina di partenza */
 function vToday(){
   const t=today();calSel=calD=t;
-  const S=licS(),L=S?licCalc(S):null,A=P.auto||{},ga=A.scad?Math.round((new Date(A.scad+"T12:00")-new Date(t+"T12:00"))/864e5):null;
   const hw=typeof window.pnHealthWarn==="function"?window.pnHealthWarn():null;
   const h=new Date().getHours(),saluto=h<12?"Buongiorno":h<18?"Buon pomeriggio":"Buonasera";
-  let o=`<h1>☀️ ${saluto}!</h1><p class="sub">${fmt(t,{weekday:"long",day:"numeric",month:"long",year:"numeric"})} · tutto il giorno in una pagina</p><div class="og-pills">`;
-  if(L&&!arLic())o+=`<a class="og-p" href="licenze.html">🎖️ <b>${Math.max(0,L.toEnd)}</b> giorni al congedo</a>`;
-  {const cx=typeof cnProssima==="function"?cnProssima():null,cg=cx?cnGiorni(cx.d):null;if(cx&&cg<=30)o+=`<button class="og-p${cg<0?" og-w":""}" data-go="condo">🏢 rata condominio ${cg<0?"<b>scaduta</b>":cg===0?"<b>oggi</b>":"tra <b>"+cg+"</b> "+(cg===1?"giorno":"giorni")}</button>`;}
-  /* 24/11/2026: dalla 🔐 Cassaforte arriva solo un conteggio, mai tipo o numero del documento */
-  {const cf=lsJ("cf-avvisi-v1");if(cf&&cf.n>0)o+=`<a class="og-p og-w" href="cassaforte.html">🔐 <b>${cf.n}</b> ${cf.n===1?"scadenza":"scadenze"} in cassaforte</a>`;}
-  if(ga!=null&&ga>=0&&ga<=45)o+=`<button class="og-p" data-go="auto">🚗 riconsegna auto ${ga===0?"<b>oggi</b>":"tra <b>"+ga+"</b> "+(ga===1?"giorno":"giorni")}</button>`;
+  /* 9/12/2026 (rinnovo grafico): in cima la casa a disegni (sezioni/casa.js) con la riga «Adesso»; i numeri che prima stavano nelle
+     etichette (giorni al congedo, Cassaforte, auto) sono nelle tessere. Restano qui il controllo dell'app e la rata del condominio. */
+  let o=`<div class="og-head"><div><h1>☀️ ${saluto}!</h1><p class="sub">${fmt(t,{weekday:"long",day:"numeric",month:"long",year:"numeric"})}</p></div><div class="og-pills">`;
+  {const cx=typeof cnProssima==="function"&&P.condo?cnProssima():null,cg=cx?cnGiorni(cx.d):null;if(cx&&cg<=30)o+=`<button class="og-p${cg<0?" og-w":""}" data-go="condo">🏢 rata condominio ${cg<0?"<b>scaduta</b>":cg===0?"<b>oggi</b>":"tra <b>"+cg+"</b> "+(cg===1?"giorno":"giorni")}</button>`;}
   o+=hw==null?`<button class="og-p" id="ogHealth">🩺 Stato dell’app</button>`:hw?`<button class="og-p og-w" id="ogHealth">🩺 <b>${hw}</b> ${hw===1?"cosa":"cose"} da controllare</button>`:`<button class="og-p" id="ogHealth">🩺 tutto a posto</button>`;
-  /* 21/11/2026 (proposta 10): in cima solo tre cose; il giorno e il resto del riepilogo sotto, chiusi, a un tocco */
-  o+=`</div>`+ogTop()+`<div class="og-q"><input id="ogQ" type="search" placeholder="🔎 Cerca in tutta l’app: scadenze, diario, corsi, Cultura digitale, Ikigai…" autocomplete="off" value="${esc(ogQv)}"><div id="ogR">${ogQv?pnCercaHtml(ogQv):""}</div></div>`;
+  o+=`</div></div>`+(()=>{try{return typeof vCasa==="function"?vCasa():"";}catch(e){try{console.error(e);}catch(_){}return "";}})()+ogTop()+`<div class="og-q"><input id="ogQ" type="search" placeholder="🔎 Cerca in tutta l’app: scadenze, diario, corsi, Cultura digitale, Ikigai…" autocomplete="off" value="${esc(ogQv)}"><div id="ogR">${ogQv?pnCercaHtml(ogQv):""}</div></div>`;
   o+=`<details class="og-more" data-k="og-giorno"><summary><b>📝 Il giorno di oggi</b><small>impegni, note, umore e sonno</small></summary>${(calDayView.noRiep=1,calDayView(t))}</details>`;calDayView.noRiep=0;
   o+=`<details class="og-more" data-k="og-riep"><summary><b>📋 Il resto del riepilogo</b><small>licenze, scadenze, corsi, pensione, diario, benessere…</small></summary>${vOggi()}</details>`;
   return o;
@@ -846,7 +895,7 @@ function bind(){
   document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>go(b.dataset.s));
   document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
   document.querySelectorAll("[data-aa]").forEach(b=>b.onclick=()=>{window.pnAa(+b.dataset.aa);render();toast("🔠 Testo: "+b.textContent.replace(/^A\s*/,"").trim());});
-  if(cur==="oggi")bindOggiPiu();
+  if(cur==="oggi"){bindOggiPiu();try{if(typeof bindCasa==="function")bindCasa();}catch(e){try{console.error(e);}catch(_){}}}
   if($("ogHealth"))$("ogHealth").onclick=()=>{if(window.pnHealth)window.pnHealth();};
   document.querySelectorAll("[data-gonews]").forEach(b=>b.onclick=()=>{pensV="news";go("pens");});
   document.querySelectorAll("[data-gocassa]").forEach(b=>b.onclick=()=>{pensV="cassa";try{sessionStorage.setItem("pn-pensv","cassa");}catch(e){}go("pens");});
@@ -880,7 +929,9 @@ async function exportIcs(all){
 /* sfumatura sulle linguette che scorrono (8/12/2026) */
 function segFade(){document.querySelectorAll(".seg, .sect").forEach(e=>{const m=e.scrollWidth-e.clientWidth;if(m<=2){e.removeAttribute("data-fade");return;}const l=e.scrollLeft>2,r=e.scrollLeft<m-2,v=l&&r?"lr":r?"r":l?"l":"";if(v)e.setAttribute("data-fade",v);else e.removeAttribute("data-fade");if(!e.__sf){e.__sf=1;e.addEventListener("scroll",segFade,{passive:true});}});}
 try{new MutationObserver(()=>{clearTimeout(segFade.t);segFade.t=setTimeout(segFade,30);}).observe(document.getElementById("main"),{childList:true,subtree:true});window.addEventListener("resize",()=>setTimeout(segFade,60));setTimeout(segFade,200);}catch(e){}
-window.addEventListener("hashchange",()=>{const k=(location.hash||"").slice(1);if(k&&k!==cur){cur=mapOld(k);render();}});
+/* 9/12/2026: anche l'indirizzo senza # (avvio dell'app installata) vale «oggi», così Indietro da una tessera torna a Oggi */
+window.addEventListener("hashchange",()=>{const k=mapOld((location.hash||"").slice(1)||"oggi");if(k!==cur){if(typeof diaFlush==="function")diaFlush();cur=k;render();window.scrollTo(0,0);}});
+window.addEventListener("pageshow",()=>{document.querySelectorAll(".hz-out").forEach(e=>e.classList.remove("hz-out"));});
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){softRender();valePull(false);newsFetch(false);schedaFetch(false);}});
 let wNarrow=window.innerWidth<640;window.addEventListener("resize",()=>{const n=window.innerWidth<640;if(n!==wNarrow){wNarrow=n;if(cur==="pens")softRender();}});
 window.addEventListener("online",()=>valePull(false));setInterval(()=>valePull(false),30*60e3);

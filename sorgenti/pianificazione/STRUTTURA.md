@@ -41,6 +41,11 @@ pian/
 ├── sezioni/pratiche.js solo il visore dei file usato dalla Pensione (l'interfaccia di 🗂️ Pratiche è stata tolta il 7/11/2026; i dati `pn-v1` → `prat` e i file `pf-…` restano nelle copie)
 │                     file allegati nel database `licenze-…`, chiavi `pf-…` (non vanno nella copia su iCloud)
 ├── sezioni/piano.js 🧭 Piano (`pn-v1` → `piano`): revisione della settimana, lista unica «Da fare» (le cose aggiunte qui si modificano ✏️ e si tolgono 🗑️), la strada fino al 2029, soldi dal congedo (riassunto della Cassa), primo anno
+├── sezioni/casa.js 🏠 casa a disegni in cima a Oggi (9/12/2026): icone a tratto `ICO` (menu SECT e linguette dei gruppi), disegni delle tessere `HZ_ART`,
+│                     dati vivi `hzDati()` (solo letture di funzioni esistenti: piItems, cassaCalc, licCalc/absBlocks, tcSessions, diaHasNota, stData, `cf-avvisi-v1` → n),
+│                     tessere `HZ_T` (grandi) e `HZ_MIN` (piccole), scorciatoie ⚡ Adesso `HZ_REGOLE`, passaggio animato `hzApri` (View Transitions o dissolvenza),
+│                     `go(k,true)` = pushState (Indietro torna a Oggi); il build lo aggiunge dopo riordino.js e mette in <head> di index, licenze, taichi e progressi
+│                     `@view-transition{navigation:auto}` (solo senza «Riduci movimento»; la Cassaforte no)
 ├── sezioni/riordino.js 🧭 menu a 7 voci: Soldi, Benessere, Imparare e Altro raccolgono le sezioni di prima come linguette (stessi dati e indirizzi); Archivio di Auto e Licenze scadute
 ├── sezioni/auto.js 🚗 Auto (`P.auto`): riconsegna del noleggio, checklist, confronto dei costi
 ├── sezioni/condominio.js 🏢 Condominio (`P.condo`): spese, rendiconto e storico da un file «pianificazione-condominio» caricato a mano (nel codice nessun dato)

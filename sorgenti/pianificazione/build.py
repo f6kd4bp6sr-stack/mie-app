@@ -23,6 +23,9 @@ for p in sorted(glob.glob(D + 'pagine/*.html')):
     assert s.count('<!--@BARRA-->') <= 1
     name = os.path.basename(p)
     app = [a for f, t, a in NAV if f == name][0]
+    # 9/12/2026: passaggio animato tra le pagine dello stesso sito (View Transitions tra documenti) da e per le tessere di Oggi;
+    # solo dove il browser lo sa fare e senza «Riduci movimento». La Cassaforte resta fuori (non si tocca).
+    vtx = '' if name == 'cassaforte.html' else '<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}</style>'
     nav = (LIC_ARCH + '<style id="tema">' + tema + '</style><script>document.body.setAttribute("data-app","%s")</script>' % app +
            '<nav class="appsw" aria-label="App">' + ''.join('<a data-a="%s"%s href="%s"%s>%s</a>' % (a, ' class="on"' if f == name else '', './' if f == 'index.html' else f, ' aria-current="page"' if f == name else '', t) for f, t, a in NAV) + '</nav>' + ('' if name == 'index.html' else SECNAV))
     assert s.count('<!--@NAV-->') == 1, name
@@ -33,7 +36,7 @@ for p in sorted(glob.glob(D + 'pagine/*.html')):
             'worker-src \'self\'; object-src \'none\'; frame-src \'none\'; base-uri \'none\'; form-action \'none\'">'
             '<meta name="referrer" content="no-referrer">' + ('' if 'name="robots"' in pages[name] else '<meta name="robots" content="noindex, nofollow">'))
     assert pages[name].count('<meta charset="utf-8">') >= 1, name
-    pages[name] = pages[name].replace('<meta charset="utf-8">', '<meta charset="utf-8">' + _csp, 1)
+    pages[name] = pages[name].replace('<meta charset="utf-8">', '<meta charset="utf-8">' + _csp + vtx, 1)  # vtx in <head>: l'adesione vale dal primo disegno
 # dati delle Licenze (festivi, valori iniziali, rientro provvisorio): un'unica fonte, la pagina Licenze
 _lic = pages['licenze.html']
 _dati = '\n'.join(re.search(r'const %s=.*?;(?=\s*(?:const|let|function|/\*|\n))' % n, _lic, re.S).group(0) for n in ('HOL', 'DEF'))
@@ -71,7 +74,7 @@ LAZY_FILES = {
 _iki = json.load(open(D + 'sezioni/metodo_dati.json', encoding='utf-8')).get('ikigai', {})
 _iki_idx = [{'t': c['tit'], 'x': ' '.join([c.get('sotto', '')] + c.get('princ', []) + c.get('regole', []) + [c.get('spiega', '')])} for c in _iki.get('capitoli', []) if c.get('pronto')]
 _dati = _dati + '\nconst IKI_IDX=' + json.dumps(_iki_idx, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';  // 🔎 Cerca: capitoli dell\'Ikigai (10/11/2026)\n'
-pages['index.html'] = pages['index.html'].replace('/*@LICENZE_DATI*/', _dati).replace('/*@CONTI*/', open(D + 'sezioni/calendario.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/pratiche.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/pensione.js', encoding='utf-8').read() + '\n' + LAZY_JS + '\n/* domande del Diario del passaggio (sezioni/diario_domande.json) */\nconst DIA_D = ' + json.dumps(json.load(open(D + 'sezioni/diario_domande.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/diario.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/cultura.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/stampa.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/auto.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/condominio.js', encoding='utf-8').read() + '\n/* corsi online (sezioni/corsi_dati.json) */\nconst CO_D = ' + json.dumps(json.load(open(D + 'sezioni/corsi_dati.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/corsi.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/tempo.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/piano.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/riordino.js', encoding='utf-8').read())
+pages['index.html'] = pages['index.html'].replace('/*@LICENZE_DATI*/', _dati).replace('/*@CONTI*/', open(D + 'sezioni/calendario.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/pratiche.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/pensione.js', encoding='utf-8').read() + '\n' + LAZY_JS + '\n/* domande del Diario del passaggio (sezioni/diario_domande.json) */\nconst DIA_D = ' + json.dumps(json.load(open(D + 'sezioni/diario_domande.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/diario.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/cultura.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/stampa.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/auto.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/condominio.js', encoding='utf-8').read() + '\n/* corsi online (sezioni/corsi_dati.json) */\nconst CO_D = ' + json.dumps(json.load(open(D + 'sezioni/corsi_dati.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/corsi.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/tempo.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/piano.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/riordino.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/casa.js', encoding='utf-8').read())  # 9/12/2026: casa a disegni in Oggi
 for f in os.listdir(D + 'statici'):
     shutil.copy(D + 'statici/' + f, OUT + f)
 for f, s in LAZY_FILES.items():

@@ -12,7 +12,7 @@ const stTrad=u=>"https://translate.google.com/translate?sl=auto&tl=it&u="+encode
 const stLette=()=>lsJ(ST_LKEY)||{};
 async function stFetch(force){const N=stData();if(stBusy||navigator.onLine===false)return;if(!force&&N.checked&&Date.now()-new Date(N.checked).getTime()<20*60e3)return;
   stBusy=true;try{const r=await fetch("stampa-oggi.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const o=await r.json();if(o.app!=="stampa-oggi"||!o.sezioni)throw 0;
-    const before=N.updated;o.checked=new Date().toISOString();try{localStorage.setItem(ST_KEY,JSON.stringify(o));}catch(e){}if(o.updated!==before&&(cur==="st"||cur==="cal"))softRender();if(force)toast(o.updated!==before?"🗞️ Edizione nuova":"Già aggiornata");}
+    const before=N.updated;o.checked=new Date().toISOString();try{localStorage.setItem(ST_KEY,JSON.stringify(o));}catch(e){}if(o.updated!==before&&(cur==="st"||cur==="cal"||cur==="oggi"))softRender();  /* 9/12/2026: anche Oggi (tessera della Stampa) */if(force)toast(o.updated!==before?"🗞️ Edizione nuova":"Già aggiornata");}
   catch(e){try{N.checked=new Date().toISOString();localStorage.setItem(ST_KEY,JSON.stringify(N));}catch(x){}if(force)toast("Non riesco a scaricare l'edizione: riprova con internet");}finally{stBusy=false;}}
 setTimeout(stFetch,1800);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)stFetch();});
