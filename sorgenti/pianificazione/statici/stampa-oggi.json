@@ -1,7 +1,7 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-09T05:09+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-09T13:07+01:00",
   "sezioni": {
     "italia": [
       {
@@ -48,18 +48,53 @@
             "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/primo-pacchetto-di-20-emendamenti-del-governo-da-scuola-a-minacce-ibride_ec5bda4c-3095-4037-8759-0096e597a1c0.html"
           }
         ]
+      },
+      {
+        "id": "it-tajani-afd",
+        "t": "Tajani sull'AfD: «Non condivido nulla, ma va rispettata la scelta degli elettori»",
+        "s": "Il ministro degli Esteri commenta l'elezione di un premier di Alternativa per la Germania in Sassonia-Anhalt: la definisce una cattiva notizia, auspica il rispetto della Costituzione tedesca, parla di una «piccola regione» e ribadisce di credere in un'Europa diversa da quella voluta dal partito.",
+        "d": "2026-12-09",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/tajani-credo-in-uneuropa-diversa-da-quella-che-vuole-lafd_c7f3acba-f0b5-466f-9b0b-139d6ed29e4a.html"
+          }
+        ]
       }
     ],
     "mondo": [
       {
+        "id": "mo-afd",
+        "t": "Germania, l'AfD guida per la prima volta un Land: Siegmund eletto premier in Sassonia-Anhalt",
+        "s": "Ulrich Siegmund (AfD) è stato eletto a Magdeburgo al secondo scrutinio segreto con 44 voti, oltre i seggi del suo partito: al primo turno ne aveva 41. Il cancelliere Merz parla di «svolta profonda». Centinaia di persone hanno manifestato davanti al Parlamento regionale.",
+        "d": "2026-12-08",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+            "l": "en"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://it.euronews.com/2026/12/08/ulrich-siegmund-della-destra-radicale-afd-vince-voto-parlamentare-per-il-premier-in-uno-st",
+            "l": "it"
+          }
+        ]
+      },
+      {
         "id": "mo-israele",
         "t": "Israele, Eisenkot verso il voto di fiducia alla Knesset giovedì; Netanyahu annuncia opposizione",
-        "s": "Il nuovo governo giurerà giovedì alle 13:30, dopo la fiducia. Tra i primi atti: commissione d'inchiesta sul 7 ottobre 2023, legge sulla leva e abrogazione della riforma giudiziaria. Netanyahu parla di mobilitazione davanti alla Knesset.",
+        "s": "Giovedì alle 14 (ora locale) la Knesset vota la fiducia al governo di Gadi Eisenkot, che ha 47 deputati su 120 e ne cerca 61 con il sostegno dei partiti arabi e forse degli ultraortodossi. Netanyahu, premier uscente, ha chiamato i sostenitori a manifestare.",
         "d": "2026-12-08",
         "fonti": [
           {
             "n": "AGI",
             "url": "https://www.agi.it/estero/news/2026-12-08/eisenkot-governo-voto-fiducia-40353881/"
+          },
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+            "l": "en"
           }
         ]
       },
@@ -76,6 +111,16 @@
           {
             "n": "Al Jazeera",
             "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+            "l": "en"
+          },
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+            "l": "en"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
             "l": "en"
           }
         ]
@@ -101,6 +146,19 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_eb3843ec-176f-41bb-b418-2161e3abd5d1.html"
+          }
+        ]
+      },
+      {
+        "id": "mo-corea",
+        "t": "Corea del Nord lancia più missili balistici a corto raggio verso il mare del Giappone",
+        "s": "Lo Stato maggiore sudcoreano segnala lanci multipli dalla zona di Pyongyang. La guardia costiera giapponese riferisce di un possibile missile già caduto in mare. Il lancio arriva pochi giorni dopo il ritorno di Kim Jong Un da una visita di Stato in Cina.",
+        "d": "2026-12-09",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
+            "l": "en"
           }
         ]
       }
@@ -162,13 +220,17 @@
     "economia": [
       {
         "id": "ec-borse",
-        "t": "Borse europee deboli alla vigilia della Fed; spread Btp-Bund a 98 punti",
-        "s": "Chiusura dell'8 dicembre in calo: Parigi -0,43%, Londra -0,23%, Francoforte -0,16%. Il differenziale tra Btp e Bund scende a 98 punti base.",
-        "d": "2026-12-08",
+        "t": "Borsa di Milano in rialzo in apertura, FTSE MIB +0,5%; spread Btp-Bund a 99 punti",
+        "s": "Piazza Affari apre in positivo in linea con l'Europa, nel giorno della Fed: bene Tenaris, Mediolanum ed Eni, in calo Technoprobe, Stm e Prysmian in attesa dei conti di Nvidia. Lo spread tra Btp e Bund apre in lieve rialzo a 99 punti base; il gas di Amsterdam cala del 3,7%.",
+        "d": "2026-12-09",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/borsa-leuropa-chiude-debole-alla-vigilia-della-fed_39527604-0b24-4d1b-8cef-0caa120679c1.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/borsa-milano-sale-con-tenaris-e-mediolanum-vendite-su-technoprobe-e-stm_e699baff-1083-4b84-88eb-0199a3072d99.html"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/lo-spread-btp-bund-apre-in-lieve-rialzo-a-99-punti-base_3829739f-6891-43b4-ae61-1d07dfbfff3c.html"
           }
         ]
       },
@@ -183,12 +245,24 @@
             "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/trump-al-board-della-fed-usa-dovrebbero-avere-i-tassi-piu-bassi_064a31e7-c112-4c3a-be0c-a614859093ce.html"
           }
         ]
+      },
+      {
+        "id": "ec-carburanti",
+        "t": "Carburanti, benzina self a 1,892 euro al litro e gasolio a 2,168 euro",
+        "s": "Secondo l'Osservatorio del Mimit, il prezzo medio self sulla rete stradale è 1,892 €/litro per la benzina e 2,168 €/litro per il gasolio. In autostrada: benzina 1,927 e gasolio 2,207 euro al litro.",
+        "d": "2026-12-09",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/mimit-prezzo-medio-self-benzina-a-1892-euro-al-litro-gasolio-scende_e8146a56-e013-419d-b2f1-117baee62ece.html"
+          }
+        ]
       }
     ],
     "torino": [
       {
         "id": "to-mirafiori",
-        "t": "Mirafiori, da gennaio un solo turno: presidi dei sindacati e call Cirio-Filosa giovedì",
+        "t": "Mirafiori, da gennaio un solo turno: giovedì la videoconferenza Cirio-Filosa",
         "s": "Non saranno confermati 330 interinali under 30 e la cassa integrazione va al 18 dicembre. Fiom è ai cancelli mercoledì alle 10; presidi a Porta 2 giovedì e venerdì. Cirio parlerà in call con l'ad Filosa giovedì.",
         "d": "2026-12-08",
         "fonti": [
@@ -1291,10 +1365,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-09T05:09+01:00",
-      "edizione": "mattina",
-      "notizie": 85,
-      "note": "Fonti lette: ANSA, AGI, Al Jazeera, Euronews. Non raggiungibili: Reuters (ricerca rifiutata), TorinoToday (lettura), The Space Cinema (lettura); MyMovies Ideal senza programmazione. Piemonte, cultura, tecnologia, eventi, cinema, teatro e concerti ripresi dall'edizione precedente (concerti: nessuno ancora passato; orari cinema da riconfermare)."
+      "at": "2026-12-09T13:07+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 89,
+      "note": "Fonti lette: ANSA, AGI, Al Jazeera, Euronews. Non raggiungibili: Reuters (ricerca rifiutata), TorinoToday (lettura). Torino, Piemonte, cultura, scienza, tecnologia, eventi, cinema, teatro e concerti ripresi dalla mattina (nessuna novità verificata né concerto già passato); orari cinema da riconfermare. Copia locale riallineata a origin/main: nessun commit locale perso."
     }
   ]
 }
