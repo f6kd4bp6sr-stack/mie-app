@@ -1,51 +1,34 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-09T13:07+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-10T05:03+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra",
-        "t": "Manovra, riprende l'esame alla Camera: condono edilizio e fondi per la sanità i nodi aperti",
-        "s": "Oggi la Commissione Bilancio torna sul testo da 26 miliardi; il governo attende la nuova proposta sul condono, con emendamenti entro il 10 dicembre. Per la sanità trovati 500 milioni in più, le Regioni ne chiedono un miliardo. Contrari al condono Italia Viva e Cisl.",
+        "id": "it-condono",
+        "t": "Manovra, vertice a Palazzo Chigi sul condono edilizio: intesa non ancora definitiva",
+        "s": "Salvini ha riunito ministri e Fazzolari. Il testo dovrebbe escludere aree inedificabili e a rischio idrogeologico, con silenzio-assenso dei Comuni. Il termine per gli emendamenti in commissione Bilancio è oggi, ma per il condono si potrebbe attendere il 15 dicembre. Le opposizioni annunciano ostruzionismo e una mozione.",
         "d": "2026-12-09",
         "fonti": [
           {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/trattativa-a-oltranza-sul-condono-il-governo-prende-tempo-_ade02969-16f2-47c6-bce1-02b05c884626.html"
+          },
+          {
             "n": "AGI",
-            "url": "https://www.agi.it/economia/news/2026-12-05/manovra-condono-sanita-40305399/"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/manovra-maggioranza-ancora-al-lavoro-sul-condono-emendamento-in-arrivo-a-meta-settimana_e8e2df79-6faf-47ba-a1dc-46dd737c8a00.html"
+            "url": "https://www.agi.it/economia/news/2026-12-09/manovra-condoni-tempi-emendamenti-governo-40365451/"
           }
         ]
       },
       {
-        "id": "it-atreju",
-        "t": "Atreju a Roma: Meloni annuncia un pacchetto da 2,5 miliardi sulle bollette elettriche",
-        "s": "Nel discorso d'apertura della festa di Fratelli d'Italia la premier ha dichiarato un intervento da circa 2,5 miliardi sul costo dell'energia, ribadendo contrarietà a MES e Green Deal. Alla manifestazione ospite anche Marine Le Pen.",
-        "d": "2026-12-07",
+        "id": "it-meloni-camere",
+        "t": "Meloni alle Camere prima del Consiglio europeo: Ucraina, bilancio Ue 2028-2034 e caro vita",
+        "s": "La premier riferisce oggi in Parlamento. Sull'Ucraina conferma il sostegno ma l'Italia è contraria a prestiti illimitati a Kiev; sul bilancio Ue chiede un miglioramento verificabile per l'Italia e nessuna scadenza vincolante. Tornerà sulla misura da circa 2,5 miliardi contro il caro vita, prevista a inizio 2027.",
+        "d": "2026-12-10",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/01/meloni-apre-atreju-poi-la-sfilata-di-ministri-e-leader-di-maggioranza-e-opposizione_358342bb-ad0d-44b5-8ca9-e2abf1063239.html"
-          },
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/07/europes-right-gathers-in-rome-as-italy-showcases-the-meloni-model",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "it-emendamenti",
-        "t": "Manovra, il governo presenta un primo pacchetto di 20 emendamenti, da scuola a minacce ibride",
-        "s": "Il testo in discussione alla Camera viene integrato da venti modifiche dell'esecutivo; la maggioranza difende il condono edilizio, mentre resta aperto il nodo sanità.",
-        "d": "2026-12-03",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/primo-pacchetto-di-20-emendamenti-del-governo-da-scuola-a-minacce-ibride_ec5bda4c-3095-4037-8759-0096e597a1c0.html"
+            "n": "AGI",
+            "url": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/"
           }
         ]
       },
@@ -63,6 +46,19 @@
       }
     ],
     "mondo": [
+      {
+        "id": "mo-putin",
+        "t": "Russia, Putin ordina di conquistare l'intera regione di Zaporizhzhia e di dare priorità al Donetsk",
+        "s": "Il presidente russo ha detto al capo di stato maggiore Gerasimov che Mosca prenderà tutta Zaporizhzhia e che il resto del Donetsk è prioritario; secondo Gerasimov l'Ucraina ne controlla circa l'8%. Un raid ucraino ha colpito Taganrog, nel sud della Russia, con morti e feriti.",
+        "d": "2026-12-09",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "mo-afd",
         "t": "Germania, l'AfD guida per la prima volta un Land: Siegmund eletto premier in Sassonia-Anhalt",
@@ -126,18 +122,6 @@
         ]
       },
       {
-        "id": "mo-onu",
-        "t": "Onu, Waltz: il prossimo segretario generale lasci da parte clima e genere",
-        "s": "L'ambasciatore Usa uscente alle Nazioni Unite dice a Fox che serve una figura concentrata su pace e sicurezza, capace di trattare con Xi, Putin e Trump. Waltz è stato indicato da Trump come portavoce della Casa Bianca.",
-        "d": "2026-12-09",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/usa-allonu-nuovo-segretario-generale-dovrebbe-dimenticare-clima-e-genere_2d5cc1ea-6f38-4ac3-9a8f-1e34e904f7f7.html"
-          }
-        ]
-      },
-      {
         "id": "mo-beirut",
         "t": "Beirut, scontri tra sostenitori di Hezbollah ed esercito nel centro della città",
         "s": "ANSA riferisce di violenti scontri nel cuore della capitale libanese tra manifestanti vicini a Hezbollah e soldati; la notizia è in aggiornamento.",
@@ -165,6 +149,19 @@
     ],
     "estero": [
       {
+        "id": "es-ue-cina",
+        "t": "Bruxelles presenta il pacchetto per riequilibrare il commercio con la Cina",
+        "s": "La Commissione propone DiversifyEU, strumento di dazi, quote e restrizioni per ridurre la dipendenza da fornitori «ad alto rischio», un meccanismo di esclusione dal mercato unico in caso di coercizione economica e regole sulle auto connesse. Il deficit commerciale Ue verso Pechino è di circa un miliardo al giorno.",
+        "d": "2026-12-09",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china",
+            "l": "en"
+          }
+        ]
+      },
+      {
         "id": "es-iran",
         "t": "Al Jazeera: nuove sanzioni Usa contro l'Iran, Bessent prevede un Pil in calo del 25%",
         "s": "Il Tesoro americano colpisce due petroliere e persone e società tra Europa, Medio Oriente e Asia accusate di aiutare Teheran a vendere petrolio aggirando il blocco navale. Bessent apre una nuova fase della campagna avviata ad agosto.",
@@ -173,19 +170,6 @@
           {
             "n": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-meloni",
-        "t": "Stampa estera: ad Atreju il «modello Meloni» per le destre europee",
-        "s": "Euronews racconta l'incontro tra Marine Le Pen e Giorgia Meloni a Roma: la leader francese cerca alleanze in Europa e guarda al modello del governo italiano.",
-        "d": "2026-12-06",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances",
             "l": "en"
           }
         ]
@@ -219,30 +203,42 @@
     ],
     "economia": [
       {
-        "id": "ec-borse",
-        "t": "Borsa di Milano in rialzo in apertura, FTSE MIB +0,5%; spread Btp-Bund a 99 punti",
-        "s": "Piazza Affari apre in positivo in linea con l'Europa, nel giorno della Fed: bene Tenaris, Mediolanum ed Eni, in calo Technoprobe, Stm e Prysmian in attesa dei conti di Nvidia. Lo spread tra Btp e Bund apre in lieve rialzo a 99 punti base; il gas di Amsterdam cala del 3,7%.",
+        "id": "ec-fed",
+        "t": "Fed, rialzo dei tassi di 0,25 punti all'unanimità; Trump attacca, Warsh: inflazione ancora elevata",
+        "s": "La banca centrale Usa porta il costo del denaro tra il 4% e il 4,25%, secondo rialzo dopo quello di settembre. Il presidente Warsh prevede almeno altri due aumenti nel 2027. Trump accusa la Fed di danneggiare l'economia e chiede tassi più bassi.",
         "d": "2026-12-09",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/borsa-milano-sale-con-tenaris-e-mediolanum-vendite-su-technoprobe-e-stm_e699baff-1083-4b84-88eb-0199a3072d99.html"
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-respinge-il-pressing-di-trump-la-fed-rialza-allunanimita-i-tassi.-il-tycoon-attacca_45b630df-d655-4ee5-840a-aca82da4e6b3.html"
           },
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/lo-spread-btp-bund-apre-in-lieve-rialzo-a-99-punti-base_3829739f-6891-43b4-ae61-1d07dfbfff3c.html"
+            "n": "AGI",
+            "url": "https://www.agi.it/vista-tv/video/2026-12-09/warsh-fed-nuovo-rialzo-tassi-dello-0-25-decisione-all-unanimita--40365899/"
           }
         ]
       },
       {
-        "id": "ec-fed",
-        "t": "Trump al board della Fed: «Usa dovrebbero avere i tassi più bassi al mondo»",
-        "s": "Titolo ANSA del 9 dicembre sull'intervento del presidente americano nel giorno in cui i mercati attendono le decisioni della banca centrale.",
+        "id": "ec-euro-digitale",
+        "t": "Euro digitale, accordo politico tra Consiglio e Parlamento europeo",
+        "s": "Il portafoglio digitale sarà gratuito per i servizi di base e usabile anche offline; la Bce fisserà un tetto alle somme detenibili. Gli esercenti avranno 18 mesi dal lancio per accettarlo e il contante resterà obbligatorio salvo eccezioni. Progetto pilota atteso nel 2027, testi da approvare formalmente.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_05177592-ccea-4551-a6bf-eb27ff6d6447.html"
+          }
+        ]
+      },
+      {
+        "id": "ec-borse",
+        "t": "Borse europee in rialzo in attesa della Fed, Milano oltre +1% nella seduta del 9 dicembre",
+        "s": "Piazza Affari ha guadagnato nel corso della giornata fino a circa +1,3%, in linea con l'Europa e con Wall Street positiva, prima della decisione della Federal Reserve sui tassi.",
         "d": "2026-12-09",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/trump-al-board-della-fed-usa-dovrebbero-avere-i-tassi-piu-bassi_064a31e7-c112-4c3a-be0c-a614859093ce.html"
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/borsa-leuropa-allunga-il-passo-con-wall-street-positiva-milano-13_14e437a5-9136-4602-877b-556266c8470a.html"
           }
         ]
       },
@@ -262,9 +258,9 @@
     "torino": [
       {
         "id": "to-mirafiori",
-        "t": "Mirafiori, da gennaio un solo turno: giovedì la videoconferenza Cirio-Filosa",
-        "s": "Non saranno confermati 330 interinali under 30 e la cassa integrazione va al 18 dicembre. Fiom è ai cancelli mercoledì alle 10; presidi a Porta 2 giovedì e venerdì. Cirio parlerà in call con l'ad Filosa giovedì.",
-        "d": "2026-12-08",
+        "t": "Mirafiori, presidio alla Porta 2 e call Cirio-Filosa: da gennaio un solo turno",
+        "s": "Stellantis prevede un solo turno da gennaio, non conferma 330 interinali under 30 e ha prorogato la cassa integrazione al 18 dicembre. Presidio dei sindacati oggi e domani; oggi il presidente Cirio incontra in videoconferenza l'ad Filosa. Il sindaco Lo Russo chiede il coinvolgimento del Governo.",
+        "d": "2026-12-10",
         "fonti": [
           {
             "n": "ANSA",
@@ -274,17 +270,23 @@
             "n": "ANSA",
             "url": "https://www.ansa.it/piemonte/notizie/2026/12/08/cirio-giovedi-un-incontro-in-call-con-lad-di-stellantis-filosa_eae96998-16df-4249-b687-6926a73fab6b.html"
           }
+        ],
+        "link": [
+          {
+            "n": "ANSA: i giovani non confermati a Mirafiori",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/09/a-mirafiori-i-giovani-non-confermati-da-stellantis-cosi-sfuma-il-nostro-sogno_3f9dc8d3-8941-4468-8d38-0cef9bcc9a3b.html"
+          }
         ]
       },
       {
-        "id": "to-lorusso",
-        "t": "Stellantis, Lo Russo: «indispensabile coinvolgere la presidenza del Consiglio»",
-        "s": "Il sindaco di Torino chiede un intervento diretto di Palazzo Chigi sul caso Mirafiori.",
-        "d": "2026-12-08",
+        "id": "to-marelli",
+        "t": "Marelli chiude il sito di Venaria Reale: circa 800 lavoratori verso Stellantis entro giugno 2028",
+        "s": "Il piano prevede il passaggio a Stellantis di circa 800 dipendenti di Marelli Lighting e della divisione sospensioni, per 823 addetti in tutto. I sindacati stimano 249 esuberi e temono più cassa integrazione. Nuova riunione al Mimit nella seconda metà di gennaio.",
+        "d": "2026-12-09",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/08/lo-russo-su-stellantis-indispensabile-coinvolgimento-presidenza-consiglio_57c130f2-d409-4bc8-bf85-edbdb4bb4539.html"
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/09/marelli-chiude-il-sito-venaria-stellantis-pronta-ad-accogliere-800-lavoratori_2a1c2028-4461-4669-a5e1-80472111dd1a.html"
           }
         ]
       },
@@ -694,7 +696,7 @@
             "url": "https://www.idealcityplex.it/ideal-cityplex"
           }
         ],
-        "quando": "Dune: 9-11 dic 21:00; Parte due: 12-14 dic 21:00; Parte tre: anteprima 15 dic 21:00",
+        "quando": "Dune: 10-11 dic 21:00; Parte due: 12-14 dic 21:00; Parte tre: anteprima 15 dic 21:00",
         "dove": "Cinema Ideal"
       },
       {
@@ -728,7 +730,7 @@
             "url": "https://www.teatrostabiletorino.it/en/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/"
           }
         ],
-        "quando": "fino al 13 dic: mer 9 20:45, gio 10 19:30, ven 11 20:45",
+        "quando": "fino al 13 dic: gio 10 19:30, ven 11 20:45 (orari sul sito)",
         "dove": "Teatro Carignano, Torino"
       },
       {
@@ -742,7 +744,7 @@
             "url": "https://www.teatrostabiletorino.it/en/cartellone/abracadabra-8-13-dic-2026/"
           }
         ],
-        "quando": "da mar 8 a dom 13 dic (orari sul sito)",
+        "quando": "fino a dom 13 dic (orari sul sito)",
         "dove": "Teatro Gobetti, Torino"
       },
       {
@@ -767,7 +769,7 @@
         "t": "Cesare Cremonini in due serate con l'«Amatour»",
         "s": "Due date torinesi del tour nei palasport del cantautore bolognese.",
         "d": "2026-11-09",
-        "quando": "mer 9 e gio 10 dic 2026, 21:00",
+        "quando": "gio 10 e sab 12 dic 2026 (orari sul sito)",
         "dove": "Inalpi Arena, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
         "fonti": [
@@ -776,6 +778,20 @@
             "url": "https://www.ticketone.it/event/cesare-cremonini-amatour-inalpi-arena-22089842/"
           }
         ]
+      },
+      {
+        "id": "co-mariotti",
+        "t": "Michele Mariotti debutta con l'Orchestra Rai: Strauss e Schubert",
+        "s": "Primo concerto da direttore principale dell'Orchestra Sinfonica Nazionale della Rai: Quattro ultimi Lieder con il soprano Miah Persson e Sinfonia n. 8 «La Grande» di Schubert. In diretta su Radio3 e Rai5 dalle 21.20.",
+        "d": "2026-12-09",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/09/mariotti-debutta-alla-guida-dellorchestra-rai-con-schubert-e-strauss_6a54d583-83a1-425b-a8d4-da777331f233.html"
+          }
+        ],
+        "quando": "gio 10 dic 2026, 20:30 (replica ven 11 dic, 20:00)",
+        "dove": "Auditorium Rai Arturo Toscanini, Torino"
       },
       {
         "id": "co-matheus-jaroussky",
@@ -1202,27 +1218,6 @@
         "quando": "mer 28 apr 2027 (orario sul sito)",
         "dove": "Teatro Regio, Torino",
         "costo": "prezzi sul sito"
-      },
-      {
-        "id": "co-radici",
-        "t": "Filarmonica TRT con Anna Tifu: Brahms e Dvořák",
-        "s": "Concerto per violino di Brahms e Sinfonia n. 8 di Dvořák, dirige Felix Mildenberger.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Teatro Regio, calendario",
-            "url": "https://www.teatroregio.torino.it/calendario/concerti"
-          }
-        ],
-        "quando": "lun 17 mag 2027 (orario sul sito)",
-        "dove": "Teatro Regio, Torino",
-        "costo": "prezzi sul sito",
-        "link": [
-          {
-            "n": "Teatro Regio, stagione concerti",
-            "url": "https://www.teatroregio.torino.it/area-stampa/comunicato-stampa/i-concerti-20262027"
-          }
-        ]
       }
     ],
     "cultura": [
@@ -1365,10 +1360,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-09T13:07+01:00",
-      "edizione": "pomeriggio",
+      "at": "2026-12-10T05:03+01:00",
+      "edizione": "mattina",
       "notizie": 89,
-      "note": "Fonti lette: ANSA, AGI, Al Jazeera, Euronews. Non raggiungibili: Reuters (ricerca rifiutata), TorinoToday (lettura). Torino, Piemonte, cultura, scienza, tecnologia, eventi, cinema, teatro e concerti ripresi dalla mattina (nessuna novità verificata né concerto già passato); orari cinema da riconfermare. Copia locale riallineata a origin/main: nessun commit locale perso."
+      "note": "Fonti lette: ANSA, AGI, Al Jazeera, Euronews. Non raggiungibili: Reuters (ricerca rifiutata), TorinoToday (lettura), The Space Cinema e Cinema Ideal (pagine senza orari; mymovies e comingsoon senza programmazione di sala). Piemonte, cultura, scienza, tecnologia, eventi, cinema e teatro ripresi dall'edizione precedente (date passate tolte, orari cinema da riconfermare); concerti ripresi (non è lunedì) con l'aggiunta del concerto Rai del 10 dicembre. Copia locale già allineata a origin/main."
     }
   ]
 }
