@@ -1,9 +1,21 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-10T05:03+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-10T13:10+01:00",
   "sezioni": {
     "italia": [
+      {
+        "id": "it-meloni-camere",
+        "t": "Meloni alle Camere prima del Consiglio europeo: Ucraina, bilancio Ue 2028-2034 e caro vita",
+        "s": "La presidente del Consiglio riferisce in Parlamento: sostegno a Kiev limitato al 2027, no a prestiti illimitati, e rifiuto di un accordo sul bilancio Ue che penalizzi l'Italia. Annunciata una misura da circa 2,5 miliardi contro caro vita e bollette dopo la manovra. Venerdì fiducia sul decreto cortei.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/"
+          }
+        ]
+      },
       {
         "id": "it-condono",
         "t": "Manovra, vertice a Palazzo Chigi sul condono edilizio: intesa non ancora definitiva",
@@ -21,18 +33,6 @@
         ]
       },
       {
-        "id": "it-meloni-camere",
-        "t": "Meloni alle Camere prima del Consiglio europeo: Ucraina, bilancio Ue 2028-2034 e caro vita",
-        "s": "La premier riferisce oggi in Parlamento. Sull'Ucraina conferma il sostegno ma l'Italia è contraria a prestiti illimitati a Kiev; sul bilancio Ue chiede un miglioramento verificabile per l'Italia e nessuna scadenza vincolante. Tornerà sulla misura da circa 2,5 miliardi contro il caro vita, prevista a inizio 2027.",
-        "d": "2026-12-10",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/"
-          }
-        ]
-      },
-      {
         "id": "it-tajani-afd",
         "t": "Tajani sull'AfD: «Non condivido nulla, ma va rispettata la scelta degli elettori»",
         "s": "Il ministro degli Esteri commenta l'elezione di un premier di Alternativa per la Germania in Sassonia-Anhalt: la definisce una cattiva notizia, auspica il rispetto della Costituzione tedesca, parla di una «piccola regione» e ribadisce di credere in un'Europa diversa da quella voluta dal partito.",
@@ -43,111 +43,148 @@
             "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/tajani-credo-in-uneuropa-diversa-da-quella-che-vuole-lafd_c7f3acba-f0b5-466f-9b0b-139d6ed29e4a.html"
           }
         ]
+      },
+      {
+        "id": "it-bus-a2",
+        "t": "Villa San Giovanni, bus ribaltato sull’A2: otto feriti gravi",
+        "s": "Un autobus si è ribaltato sull'autostrada A2 all'altezza di Villa San Giovanni, in Calabria. Secondo AGI i feriti gravi sono otto; sul posto i soccorsi.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/cronaca/news/2026-12-10/incidente-a2-bus-ribaltato-40369303/"
+          }
+        ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-putin",
-        "t": "Russia, Putin ordina di conquistare l'intera regione di Zaporizhzhia e di dare priorità al Donetsk",
-        "s": "Il presidente russo ha detto al capo di stato maggiore Gerasimov che Mosca prenderà tutta Zaporizhzhia e che il resto del Donetsk è prioritario; secondo Gerasimov l'Ucraina ne controlla circa l'8%. Un raid ucraino ha colpito Taganrog, nel sud della Russia, con morti e feriti.",
-        "d": "2026-12-09",
+        "id": "mo-putin-kaliningrad",
+        "t": "Putin: più mezzi militari a Kaliningrad, la Russia «non vuole attaccare l’Europa»",
+        "s": "Nella conferenza stampa di fine anno Putin annuncia il rafforzamento della presenza militare a Kaliningrad, dice che Mosca non ha piani di attacco all'Europa e definisce «inevitabile» la conquista del Donetsk, senza date per la fine della guerra.",
+        "d": "2026-12-10",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-afd",
-        "t": "Germania, l'AfD guida per la prima volta un Land: Siegmund eletto premier in Sassonia-Anhalt",
-        "s": "Ulrich Siegmund (AfD) è stato eletto a Magdeburgo al secondo scrutinio segreto con 44 voti, oltre i seggi del suo partito: al primo turno ne aveva 41. Il cancelliere Merz parla di «svolta profonda». Centinaia di persone hanno manifestato davanti al Parlamento regionale.",
-        "d": "2026-12-08",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+            "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin",
             "l": "en"
           },
           {
-            "n": "Euronews",
-            "url": "https://it.euronews.com/2026/12/08/ulrich-siegmund-della-destra-radicale-afd-vince-voto-parlamentare-per-il-premier-in-uno-st",
-            "l": "it"
+            "n": "AGI",
+            "url": "https://www.agi.it/estero/news/2026-12-10/putin-russia-attacchi-europa-40369717/"
           }
         ]
       },
       {
-        "id": "mo-israele",
-        "t": "Israele, Eisenkot verso il voto di fiducia alla Knesset giovedì; Netanyahu annuncia opposizione",
-        "s": "Giovedì alle 14 (ora locale) la Knesset vota la fiducia al governo di Gadi Eisenkot, che ha 47 deputati su 120 e ne cerca 61 con il sostegno dei partiti arabi e forse degli ultraortodossi. Netanyahu, premier uscente, ha chiamato i sostenitori a manifestare.",
-        "d": "2026-12-08",
+        "id": "mo-chernihiv",
+        "t": "Drone russo su un centro commerciale a Chernihiv: una donna morta, 33 feriti",
+        "s": "Un attacco con droni Shahed ha colpito la sera un centro commerciale affollato nel centro di Chernihiv, nel nord dell'Ucraina. Secondo le autorità ucraine il bilancio è di una vittima e 33 feriti; l'edificio ha preso fuoco.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/drone-russo-su-centro-commerciale-a-chernihiv-morta-una-donna_2131699e-ddbb-45e7-8ab6-06ec13ea5c71.html"
+          },
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-iran-trump",
+        "t": "Trump non esclude nuovi attacchi contro l’Iran; Rubio: pressione economica continua",
+        "s": "Alla Casa Bianca Trump non esclude altri raid sul programma nucleare iraniano, senza annunciare decisioni. Rubio conferma blocco navale e sanzioni. Al Congresso si tratta sui fondi: senza accordo scadono venerdì 11 dicembre a mezzanotte.",
+        "d": "2026-12-10",
         "fonti": [
           {
             "n": "AGI",
-            "url": "https://www.agi.it/estero/news/2026-12-08/eisenkot-governo-voto-fiducia-40353881/"
+            "url": "https://www.agi.it/estero/news/2026-12-10/trump-iran-nuovi-attacchi-40367590/"
           },
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue",
             "l": "en"
           }
         ]
       },
       {
-        "id": "mo-riad",
-        "t": "Riad, attacco degli Houthi: una torre danneggiata e 13 feriti",
-        "s": "Secondo ANSA un attacco rivendicato dagli Houthi ha colpito la capitale saudita ferendo 13 persone. Al Jazeera riferisce di un missile intercettato sopra Riad nella cronaca dell'8 dicembre sulla guerra con l'Iran.",
-        "d": "2026-12-09",
+        "id": "mo-hezbollah",
+        "t": "Libano, Hezbollah chiama alla protesta a Beirut contro il governo",
+        "s": "Hezbollah invita i sostenitori a manifestare a Beirut mentre si riunisce il governo, a cui i suoi ministri non partecipano. Proteste quotidiane dal 1° dicembre, dopo il rinvio al Consiglio giudiziario del caso di 13 sospettati di traffico di esplosivi. Nella notte scontri con l'esercito.",
+        "d": "2026-12-10",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/attacco-houthi-su-riad-danneggiata-torre-e-13-feriti_43df3c12-fdfe-47c9-ab27-7fb623c92b42.html"
-          },
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-schengen-militare",
+        "t": "Ue, accordo sulla mobilità militare: permessi entro cinque giorni, piattaforma unica entro il 2029",
+        "s": "Stati e Parlamento europeo intesi per accelerare il transito di truppe e mezzi: certi permessi andranno concessi in cinque giorni con moduli comuni, mentre oggi servono autorizzazioni di ciascuno dei 27 Paesi. Previsto un sistema unico entro il 2029.",
+        "d": "2026-12-10",
+        "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+            "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe",
             "l": "en"
           },
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-            "l": "en"
+            "n": "AGI",
+            "url": "https://www.agi.it/estero/news/2026-12-10/ue-accordo-mobilita-militare-schengen-40368064/"
           },
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-beirut",
-        "t": "Beirut, scontri tra sostenitori di Hezbollah ed esercito nel centro della città",
-        "s": "ANSA riferisce di violenti scontri nel cuore della capitale libanese tra manifestanti vicini a Hezbollah e soldati; la notizia è in aggiornamento.",
-        "d": "2026-12-08",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_eb3843ec-176f-41bb-b418-2161e3abd5d1.html"
-          }
-        ]
-      },
-      {
-        "id": "mo-corea",
-        "t": "Corea del Nord lancia più missili balistici a corto raggio verso il mare del Giappone",
-        "s": "Lo Stato maggiore sudcoreano segnala lanci multipli dalla zona di Pyongyang. La guardia costiera giapponese riferisce di un possibile missile già caduto in mare. Il lancio arriva pochi giorni dopo il ritorno di Kim Jong Un da una visita di Stato in Cina.",
-        "d": "2026-12-09",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
+            "url": "https://www.euronews.com/2026/12/10/eu-agrees-military-mobility-deal-to-speed-up-troop-movement",
             "l": "en"
           }
         ]
       }
     ],
     "estero": [
+      {
+        "id": "es-clima-2gradi",
+        "t": "Copernicus: novembre primo mese oltre i 2 °C sopra l’epoca preindustriale",
+        "s": "Secondo il servizio europeo Copernicus, riportato da Al Jazeera con AFP e Reuters, novembre è stato il novembre più caldo mai misurato e il primo mese oltre i 2 °C sopra i livelli preindustriali. Pesa El Niño, il più forte mai registrato.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-patriot",
+        "t": "Germania: via libera a 400 missili Patriot da 2,4 miliardi per Bundeswehr e Ucraina",
+        "s": "La commissione Bilancio del Bundestag approva all'ultimo momento l'ordine di circa 400 Patriot per reintegrare le scorte svuotate dalle forniture a Kiev. I produttori chiedono un anticipo di quasi 570 milioni, offerta valida fino a venerdì.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/10/germany-to-buy-400-patriot-missiles-worth-24bn-for-bundeswehr-and-ukraine",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-elettricita",
+        "t": "Cinque Paesi Ue chiedono di usare fondi inutilizzati per ridurre le bollette elettriche dell’industria",
+        "s": "Cechia, Ungheria, Polonia, Slovacchia e Bulgaria vogliono l'ok della Commissione per sostenere i costi energetici delle imprese. Euronews ricorda che a novembre la maggior parte delle acciaierie italiane ha sospeso la produzione e i prezzi elettrici hanno toccato il massimo di mercato.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/10/five-eu-countries-push-to-use-unspent-eu-funds-to-cut-industrial-electricity-bills",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "es-ue-cina",
         "t": "Bruxelles presenta il pacchetto per riequilibrare il commercio con la Cina",
@@ -157,19 +194,6 @@
           {
             "n": "Euronews",
             "url": "https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-iran",
-        "t": "Al Jazeera: nuove sanzioni Usa contro l'Iran, Bessent prevede un Pil in calo del 25%",
-        "s": "Il Tesoro americano colpisce due petroliere e persone e società tra Europa, Medio Oriente e Asia accusate di aiutare Teheran a vendere petrolio aggirando il blocco navale. Bessent apre una nuova fase della campagna avviata ad agosto.",
-        "d": "2026-12-09",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
             "l": "en"
           }
         ]
@@ -186,22 +210,50 @@
             "l": "en"
           }
         ]
-      },
-      {
-        "id": "es-arco",
-        "t": "Usa, 300 milioni dell'accordo con TikTok per un arco trionfale voluto da Trump",
-        "s": "Secondo Euronews la somma finanzierebbe a Washington un arco alto 76 metri proposto dal presidente.",
-        "d": "2026-12-08",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
-            "l": "en"
-          }
-        ]
       }
     ],
     "economia": [
+      {
+        "id": "ec-euro-digitale",
+        "t": "Euro digitale, accordo politico tra Consiglio e Parlamento europeo",
+        "s": "Intesa sul quadro giuridico: detenere e usare euro digitali sarà gratuito per i cittadini, con tetti alle commissioni e un limite di detenzione fissato dalla Bce (circa 3.000 euro secondo Euronews). Il contante resta obbligatorio. Progetto pilota nel 2027, testi da approvare formalmente.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_05177592-ccea-4551-a6bf-eb27ff6d6447.html"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/10/eu-agrees-digital-euro-in-push-to-break-reliance-on-visa-and-mastercard",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "ec-metano",
+        "t": "Ue, via libera finale al rinvio di due anni della stretta sul metano",
+        "s": "Il Consiglio Ue approva il rinvio di due anni delle restrizioni sulle importazioni previste dal regolamento sul metano: obblighi di monitoraggio per gli importatori spostati a gennaio 2029. Il testo entrerà in vigore entro fine anno; revisione della Commissione a gennaio 2028.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/via-libera-finale-ue-al-rinvio-di-due-anni-della-stretta-sul-metano_d1b6438f-a7d3-40b6-9211-58512b157143.html"
+          }
+        ]
+      },
+      {
+        "id": "ec-borse-10dic",
+        "t": "Borse europee in apertura deboli dopo la Fed: Parigi -0,08%, Francoforte -0,24%",
+        "s": "Dopo la decisione della Banca centrale americana, i listini europei aprono in lieve calo: Parigi cede lo 0,08% a 8.368 punti, Francoforte lo 0,24% a 25.913, mentre Londra guadagna lo 0,01% a 10.979.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://ansa.it/sito/notizie/topnews/2026/12/10/borsa-leuropa-apre-debole-dopo-la-fed-parigi-008_5483d199-b2dc-40d6-bcb2-69d9c0065e71.html"
+          }
+        ]
+      },
       {
         "id": "ec-fed",
         "t": "Fed, rialzo dei tassi di 0,25 punti all'unanimità; Trump attacca, Warsh: inflazione ancora elevata",
@@ -215,30 +267,6 @@
           {
             "n": "AGI",
             "url": "https://www.agi.it/vista-tv/video/2026-12-09/warsh-fed-nuovo-rialzo-tassi-dello-0-25-decisione-all-unanimita--40365899/"
-          }
-        ]
-      },
-      {
-        "id": "ec-euro-digitale",
-        "t": "Euro digitale, accordo politico tra Consiglio e Parlamento europeo",
-        "s": "Il portafoglio digitale sarà gratuito per i servizi di base e usabile anche offline; la Bce fisserà un tetto alle somme detenibili. Gli esercenti avranno 18 mesi dal lancio per accettarlo e il contante resterà obbligatorio salvo eccezioni. Progetto pilota atteso nel 2027, testi da approvare formalmente.",
-        "d": "2026-12-10",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_05177592-ccea-4551-a6bf-eb27ff6d6447.html"
-          }
-        ]
-      },
-      {
-        "id": "ec-borse",
-        "t": "Borse europee in rialzo in attesa della Fed, Milano oltre +1% nella seduta del 9 dicembre",
-        "s": "Piazza Affari ha guadagnato nel corso della giornata fino a circa +1,3%, in linea con l'Europa e con Wall Street positiva, prima della decisione della Federal Reserve sui tassi.",
-        "d": "2026-12-09",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/borsa-leuropa-allunga-il-passo-con-wall-street-positiva-milano-13_14e437a5-9136-4602-877b-556266c8470a.html"
           }
         ]
       },
@@ -291,18 +319,26 @@
         ]
       },
       {
-        "id": "to-ponte",
-        "t": "Ponte dell'Immacolata: oltre 24.700 ingressi ai Musei Reali, 14.000 alla Mole",
-        "s": "Dal 5 all'8 dicembre i Musei Reali stimano 24.714 ingressi; Museo del Cinema oltre 14.000; Mauto e Centro storico Fiat più di 9.000; la Reggia di Venaria quasi 11.000.",
-        "d": "2026-12-08",
+        "id": "to-uil-tasse",
+        "t": "Uil Torino: tasse locali e addizionali Irpef erodono gli aumenti di stipendi e pensioni",
+        "s": "Secondo il sindacato, a Torino una famiglia di tre persone con un reddito di 20.000 euro e Isee di 15.000 paga 5.158 euro l'anno (25,7%), 7.142 con una seconda casa. Tra i capoluoghi piemontesi si va dal 30,6% di Asti al 17,5% di Vercelli.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://torinoggi.it/2026/12/10/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/allarme-uil-a-torino-troppe-tasse-locali-le-addizionali-irpef-si-mangiano-gli-aumenti-e-il-reddit.html"
+          }
+        ]
+      },
+      {
+        "id": "to-arresto-58enne",
+        "t": "Torino, arrestato un 58enne: in casa droga, munizioni e 28.500 euro",
+        "s": "Gli agenti della Squadra Mobile lo hanno notato nella periferia sud mentre cedeva droga a un automobilista. In casa trovati stupefacenti, bilancini, 28.500 euro in contanti e 49 cartucce non denunciate. È ai domiciliari.",
+        "d": "2026-12-10",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_f4f6d2e6-3fea-4741-9e0d-88a051af0373.html"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/08/museo-del-cinema-di-torino-ponte-dellimmacolata-da-record_782ded4c-99f8-40ff-85c3-d7a618072558.html"
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/10/in-casa-droga-munizioni-e-28.500-euro-arrestato-un-58enne-a-torino_3c846af9-50d3-4b80-97fa-96d8486f770b.html"
           }
         ]
       },
@@ -323,44 +359,56 @@
         ]
       },
       {
-        "id": "to-raccolta",
-        "t": "Raccolta alimentare per le famiglie in difficoltà fino al 18 dicembre",
-        "s": "«Accendiamo la speranza», di U.Di.Re e Ugl, raccoglie prodotti a lunga conservazione in tre empori solidali nei giorni feriali, dalle 9 alle 17. Sabato 12 anche tre gazebo in città.",
-        "d": "2026-12-07",
+        "id": "to-ponte",
+        "t": "Ponte dell'Immacolata: oltre 24.700 ingressi ai Musei Reali, 14.000 alla Mole",
+        "s": "Dal 5 all'8 dicembre i Musei Reali stimano 24.714 ingressi; Museo del Cinema oltre 14.000; Mauto e Centro storico Fiat più di 9.000; la Reggia di Venaria quasi 11.000.",
+        "d": "2026-12-08",
         "fonti": [
           {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/07/leggi-notizia/argomenti/attualita-31/articolo/accendiamo-la-speranza-al-via-la-seconda-edizione-della-raccolta-alimentare.html"
-          }
-        ]
-      },
-      {
-        "id": "to-carcere",
-        "t": "Carcere di Torino, attivato il blocco dei telefoni cellulari",
-        "s": "Il sistema, ancora in taratura, impedisce chiamate e dati dall'interno del Lorusso e Cutugno. L'amministrazione penitenziaria assicura che non ci saranno interferenze all'esterno e intende estenderlo ad altri istituti.",
-        "d": "2026-12-07",
-        "fonti": [
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_f4f6d2e6-3fea-4741-9e0d-88a051af0373.html"
+          },
           {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/07/leggi-notizia/argomenti/attualita-31/articolo/niente-piu-telefonate-dal-carcere-di-torino-cellulari-inutili-per-contattare-lesterno.html"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/08/museo-del-cinema-di-torino-ponte-dellimmacolata-da-record_782ded4c-99f8-40ff-85c3-d7a618072558.html"
           }
         ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-monossido",
-        "t": "Novara, famiglia di cinque persone intossicata dal monossido di carbonio",
-        "s": "Due adulti e tre bambini sono stati portati in una clinica con camera iperbarica; secondo le prime informazioni nessuno è in pericolo di vita. Tra le ipotesi un guasto alla caldaia, ancora da verificare.",
-        "d": "2026-12-07",
+        "id": "pi-susa-cpi",
+        "t": "Susa, inaugurata la nuova sede del Centro per l’impiego: serve 38 Comuni",
+        "s": "La nuova sede si trova nell'ex scuola elementare di corso Trieste, su due piani, con 19 operatori. Copre dall'alta Valle di Susa alla pianura. All'inaugurazione presenti l'assessore regionale Marrone e il sindaco Genovese.",
+        "d": "2026-12-10",
         "fonti": [
           {
-            "n": "Radio Gold",
-            "url": "https://radiogold.it/news-alto-piemonte/454279-novara-5-intossicati-monossido-carbonio-bambini/"
-          },
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/10/a-susa-nuova-sede-del-centro-per-limpiego-riferimento-per-38-comuni_1bd0d62c-f6d1-4e94-8753-c0c38111a83f.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-cirie-spaccio",
+        "t": "Ciriè, cinque denunciati per una «farmacia dello spaccio» in un alloggio",
+        "s": "I carabinieri hanno trovato nel centro di Ciriè MDMA, crack, cocaina, hashish, eroina, un bilancino e 1.300 euro. Il trentanovenne affittuario risponde anche di ricettazione e detenzione abusiva di armi (due cartucce). Atti alla procura di Ivrea.",
+        "d": "2026-12-10",
+        "fonti": [
           {
-            "n": "Newsnovara",
-            "url": "https://www.newsnovara.it/2026/12/07/leggi-notizia/argomenti/cronaca-19/articolo/novara-intossicazione-da-monossido-di-carbonio-coinvolti-due-adulti-e-tre-bambini.html"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/10/farmacia-dello-spaccio-in-un-alloggio-del-torinese-cinque-denunciati_c9c5cb56-e429-49e6-a63e-0353a134818d.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-tenda",
+        "t": "Tunnel di Tenda, completati i nuovi tornanti sul versante francese",
+        "s": "I lavori sul collegamento tra Cuneo e la Francia sono stati presentati sabato. Il prossimo passo è la seconda canna della galleria storica: Anas conta di assegnare l'appalto entro il 2026 e di avviare il cantiere in primavera 2027.",
+        "d": "2026-12-05",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/liguria/notizie/2026/12/05/completati-i-nuovi-tornanti-del-tunnel-di-tenda-tra-italia-e-francia_b533afd5-69c9-44e3-88f1-aaf113d35c57.html"
           }
         ]
       },
@@ -377,30 +425,6 @@
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/06/leggi-notizia/argomenti/attualita-31/articolo/ponte-dellimmacolata-da-record-in-piemonte-saturazione-al-659-e-crescita-a-due-cifre.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-devero",
-        "t": "Alpe Devero, escursionista ferita sul ghiaccio e soccorsa",
-        "s": "È scivolata in un tratto ripido a circa 1.750 metri, nel comune di Baceno. Sono intervenuti vigili del fuoco, soccorso alpino e Guardia di Finanza.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Radio Gold",
-            "url": "https://radiogold.it/news-alto-piemonte/454308-alpe-devero-escursionista-scivola-ghiaccio-recuperata-dai-soccorritori/"
-          }
-        ]
-      },
-      {
-        "id": "pi-tenda",
-        "t": "Tunnel di Tenda, completati i nuovi tornanti sul versante francese",
-        "s": "I lavori sul collegamento tra Cuneo e la Francia sono stati presentati sabato. Il prossimo passo è la seconda canna della galleria storica: Anas conta di assegnare l'appalto entro il 2026 e di avviare il cantiere in primavera 2027.",
-        "d": "2026-12-05",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/liguria/notizie/2026/12/05/completati-i-nuovi-tornanti-del-tunnel-di-tenda-tra-italia-e-francia_b533afd5-69c9-44e3-88f1-aaf113d35c57.html"
           }
         ]
       }
@@ -570,6 +594,20 @@
         "quando": "fino al 10 gen 2027",
         "dove": "In tutta la città, Torino",
         "costo": "gratis (all'aperto)"
+      },
+      {
+        "id": "ev-gospel-rivoli",
+        "t": "Concerto gospel di Natale a Rivoli con oltre 60 giovani cantanti",
+        "s": "Concerto di Natale con più di 60 giovani voci; l'incasso va in beneficenza per il tetto della chiesa di Maria Ausiliatrice e progetti di inclusione giovanile.",
+        "d": "2026-12-10",
+        "quando": "sab 12 dic (orario sul sito)",
+        "dove": "Teatro Don Bosco, Rivoli",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/10/oltre-60-giovani-cantanti-per-il-concerto-gospel-di-natale-a-rivoli_16582d4e-26fb-49a9-95bc-83facbd5117e.html"
+          }
+        ]
       }
     ],
     "spettacoli": [
@@ -1360,10 +1398,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-10T05:03+01:00",
-      "edizione": "mattina",
-      "notizie": 89,
-      "note": "Fonti lette: ANSA, AGI, Al Jazeera, Euronews. Non raggiungibili: Reuters (ricerca rifiutata), TorinoToday (lettura), The Space Cinema e Cinema Ideal (pagine senza orari; mymovies e comingsoon senza programmazione di sala). Piemonte, cultura, scienza, tecnologia, eventi, cinema e teatro ripresi dall'edizione precedente (date passate tolte, orari cinema da riconfermare); concerti ripresi (non è lunedì) con l'aggiunta del concerto Rai del 10 dicembre. Copia locale già allineata a origin/main."
+      "at": "2026-12-10T13:10+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 92,
+      "note": "Fonti lette: ANSA, AGI, Al Jazeera, Euronews, Torino Oggi. Non raggiungibili: Reuters (ricerca rifiutata), pagina AGI su Putin (lettura), The Space Cinema (pagine senza orari; cinema e teatro ripresi dal mattino, orari da riconfermare). Cultura, scienza, tecnologia, eventi e concerti ripresi dal mattino (non è lunedì), con aggiunta del concerto gospel di Rivoli. Copia locale divergente: riallineata a origin/main."
     }
   ]
 }
