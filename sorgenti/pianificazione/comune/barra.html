@@ -55,8 +55,9 @@
     var pack=lsJ("prog-mm-v1"), link=lsJ("prog-link-v1");
     var pg=pack||link?{pack:pack,hist:lsJ("prog-mm-hist-v1")||[],link:link}:null;
     var pn=lsJ("pn-v1");if(pn&&pn.conti)delete pn.conti;
-    if(!S&&!n&&!pg&&!pn)return null;
-    var o={}; if(S)for(var x in S)o[x]=S[x]; o.taichi=tc; o.progressi=pg; if(pn)o.pianifica=pn; o.app="le-mie-app"; return o;
+    var ct=lsJ("pn-contratto-v1");   /* 🧾 Contratto 2025-2027 (10/12/2026): i dati del simulatore entrano in tutte le copie */
+    if(!S&&!n&&!pg&&!pn&&!ct)return null;
+    var o={}; if(S)for(var x in S)o[x]=S[x]; o.taichi=tc; o.progressi=pg; if(pn)o.pianifica=pn; if(ct)o.contratto=ct; o.app="le-mie-app"; return o;
   }
   function kvDb(){return new Promise(function(res,rej){try{var r=indexedDB.open("licenze-marco",1);r.onupgradeneeded=function(){if(!r.result.objectStoreNames.contains("kv"))r.result.createObjectStore("kv");};r.onsuccess=function(){res(r.result);};r.onerror=function(){rej(r.error);};}catch(e){rej(e);}});}
   function today(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
@@ -181,6 +182,7 @@
     var pn=o.pianifica;delete o.pianifica;if(pn&&typeof pn==="object")delete pn.conti;  /* 3/12/2026: i Conti sono cancellati: una copia vecchia non li riporta */
     if(pn){try{localStorage.setItem("pn-v1",JSON.stringify(pn));}catch(e){} await put("pianifica",JSON.stringify(pn));}
     var pf=o.pratFiles;delete o.pratFiles;if(pf)await pfRestore(pf);
+    var ct=o.contratto;delete o.contratto;if(ct&&typeof ct==="object"&&!Array.isArray(ct)){try{localStorage.setItem("pn-contratto-v1",JSON.stringify(ct));}catch(e){} await put("contratto",JSON.stringify(ct));}
     var dia=o.diario;delete o.diario;if(dia&&typeof dia==="object"){try{localStorage.setItem("pn-diario-v1",JSON.stringify(dia));}catch(e){} await put("diario",JSON.stringify(dia));}
     delete o.app; if(o.bal){o.savedAt=new Date().toISOString();var t=JSON.stringify(o);try{localStorage.setItem("licenze-marco-v1",t);}catch(e){} await put("stato",t);}
   }
@@ -237,7 +239,7 @@
       if(!ks.length)R.local={ok:false,why:"nessuna copia giornaliera"};
       else{var k=ks[ks.length-1];var v=await new Promise(function(res){var q=db.transaction("kv").objectStore("kv").get(k);q.onsuccess=function(){res(q.result);};q.onerror=function(){res(null);};});
         var o=null;try{o=JSON.parse(v);}catch(e){}
-        R.local=o&&o.app==="le-mie-app"&&(o.pianifica||o.taichi||o.progressi)?{ok:true,d:k.slice(5),n:Object.keys(o).length}:{ok:false,d:k.slice(5),why:"la copia non si legge"};}
+        R.local=o&&o.app==="le-mie-app"&&(o.pianifica||o.taichi||o.progressi||o.contratto)?{ok:true,d:k.slice(5),n:Object.keys(o).length}:{ok:false,d:k.slice(5),why:"la copia non si legge"};}
     }catch(e){R.local={ok:false,why:"database non disponibile"};}
     var c=cbCfg(),tok=ghTok();
     if(c&&c.gist&&c.key&&tok&&navigator.onLine!==false){

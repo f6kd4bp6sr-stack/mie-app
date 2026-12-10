@@ -1,0 +1,1192 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://api.github.com https://gist.githubusercontent.com; worker-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Pianificazione">
+<meta name="theme-color" content="#f4f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Contratto 2025-2027 · il mio cedolino</title>
+<style>
+/* 🧾 Contratto 2025-2027 · il mio cedolino (10/12/2026): stessi colori e misure di Pianificazione (pagine/index.html) */
+:root{--bg:#f4f5f9;--card:#fff;--ink:#16191f;--muted:#5f6876;--line:#e6e8ee;--seg:#eceef3;--shadow:0 1px 2px rgba(20,24,32,.05),0 4px 16px rgba(20,24,32,.05);
+  --c:var(--app-ctr,#047857);--cb:color-mix(in srgb,var(--c) 13%,var(--card));--scad:#d6342c;--scad-bg:#fdeceb;--ok:#256b4c;--ok-bg:#e1f3e9;--soon:#8a5a10;--soon-bg:#fdf1dc;--dv:#9a6412}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#1a1d23;--ink:#eef0f4;--muted:#a3acb8;--line:#2b3039;--seg:#242830;--shadow:0 1px 2px rgba(0,0,0,.4);
+  --scad:#ff6b5f;--scad-bg:#3b1a18;--ok:#4ade80;--ok-bg:#16301f;--soon:#e3b54a;--soon-bg:#33270f;--dv:#e3b54a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.42 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) calc(24px + env(safe-area-inset-bottom)) env(safe-area-inset-left)}
+[hidden]{display:none!important}
+main{max-width:1180px;margin:0 auto;padding:12px 16px 0}
+h1{font-size:28px;margin:0;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:18px;margin:0;line-height:1.25}
+h3{font-size:15px;margin:14px 0 6px;color:var(--muted)}
+p{margin:6px 0}
+a{color:color-mix(in srgb,var(--c) 80%,#000)}
+@media (prefers-color-scheme:dark){a{color:#8ab4ff}}
+.lbl,.nota{font-size:13px;color:var(--muted);line-height:1.38}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+/* testata illustrata (come sezioni/testate.js) */
+.tt{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:18px;min-height:96px;margin:6px 0 12px;padding:10px 22px 10px 10px;border-radius:24px;background:linear-gradient(100deg,color-mix(in srgb,var(--cb) 75%,var(--card)) 0,var(--card) 42%);box-shadow:var(--shadow)}
+.tt-tx{min-width:0}.tt-d{margin:4px 0 0;font-size:14px;color:var(--muted);line-height:1.38;max-width:640px}
+.tt-f{display:flex;align-items:center;justify-content:flex-end;min-width:0}
+.tt-n{display:grid;gap:2px;min-width:0;max-width:230px;text-align:right;padding:0 0 0 22px}.tt-n+.tt-n{margin-left:22px;border-left:1.5px solid var(--line)}
+.tt-n b{font-size:26px;font-weight:800;line-height:1.1;color:color-mix(in srgb,var(--c) 85%,#000);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-color-scheme:dark){.tt-n b{color:var(--c)}}
+.tt-n span{font-size:13px;color:var(--muted);line-height:1.3}
+.hz-art{position:relative;width:96px;height:96px;border-radius:26px;background:var(--cb);display:grid;place-items:center}
+.hz-art svg{width:84px;height:84px;display:block;overflow:visible}
+.hz-art .a{fill:var(--c)}.hz-art .b{fill:color-mix(in srgb,var(--c) 30%,var(--card))}.hz-art .w{fill:var(--card)}.hz-art .o{stroke:color-mix(in srgb,var(--c) 45%,transparent);stroke-width:2.5}.hz-art .k{fill:var(--ink)}
+.hz-art .g{fill:#f2b53a}.hz-art .gl{fill:none;stroke:#f2b53a;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.tt-anim .gl{stroke-dasharray:80;stroke-dashoffset:80;animation:ctFr .6s ease-out .1s forwards}.tt-anim .g{opacity:0;animation:ctAp .2s ease-out .55s forwards}
+@keyframes ctFr{to{stroke-dashoffset:0}}@keyframes ctAp{to{opacity:1}}
+@media (max-width:1000px){.tt{grid-template-columns:80px minmax(0,1fr) auto;gap:14px;padding-right:16px}.tt .hz-art{width:80px;height:80px;border-radius:22px}.tt .hz-art svg{width:70px;height:70px}.tt h1{font-size:24px}.tt-n b{font-size:22px}.tt-n{max-width:190px;padding-left:16px}.tt-n+.tt-n{margin-left:16px}}
+@media (max-width:640px){.tt{grid-template-columns:64px minmax(0,1fr)}.tt .hz-art{width:64px;height:64px}.tt .hz-art svg{width:56px;height:56px}.tt-f{grid-column:1/-1;justify-content:flex-start}.tt-n{text-align:left;padding-left:0}}
+/* avviso fisso */
+.avv{display:flex;gap:10px;align-items:center;margin:0 0 12px;padding:10px 14px;border-radius:14px;background:var(--soon-bg);color:var(--ink);font-size:14.5px;font-weight:600}
+.avv b{color:var(--soon)}
+/* due colonne in orizzontale: comandi a sinistra, cedolino a destra */
+.cols{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}
+@media (min-width:1001px){.cols{grid-template-columns:minmax(0,390px) minmax(0,1fr)}}
+/* in verticale una colonna: prima grado e livello, poi il cedolino, poi gli altri comandi */
+@media (max-width:1000px){.cols{display:flex;flex-direction:column;align-items:stretch;gap:12px}.cols>.col{display:contents}#ctL>*{order:3}#ctL>:first-child{order:1}#ctR>*{order:2}}
+.col{display:grid;gap:12px;min-width:0}
+/* riquadri richiudibili */
+details.cd{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:0;min-width:0}
+details.cd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:13px 16px;border-radius:18px}
+details.cd>summary::-webkit-details-marker{display:none}
+details.cd>summary::before{content:"▸";color:var(--c);font-size:15px;width:12px}
+details.cd[open]>summary::before{content:"▾"}
+details.cd[open]>summary{border-bottom:1px solid var(--line);border-radius:18px 18px 0 0}
+details.cd>summary h2{flex:1}
+details.cd>summary .sm{font-size:13px;color:var(--muted);font-weight:600;text-align:right}
+.cdb{padding:12px 16px 14px;min-width:0}
+.card{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:14px 16px}
+/* comandi */
+.fld{display:grid;gap:4px;margin:0 0 10px}
+.fld>span{font-size:14px;font-weight:700}
+.fld small{font-size:13px;color:var(--muted);line-height:1.35}
+input,select,textarea,button{font:inherit;color:inherit}
+input[type=text],input[type=month],select,textarea{width:100%;min-width:0;border:1px solid var(--line);background:var(--bg);border-radius:11px;padding:9px 11px;font-size:16px}
+input[aria-invalid=true]{border-color:var(--scad);box-shadow:0 0 0 2px color-mix(in srgb,var(--scad) 25%,transparent)}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid color-mix(in srgb,var(--c) 60%,transparent);outline-offset:2px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 8px}
+.eur{position:relative}.eur input{padding-right:30px;text-align:right;font-variant-numeric:tabular-nums}.eur::after{content:attr(data-u);position:absolute;right:11px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:14px;pointer-events:none}
+.sw{display:flex;align-items:center;gap:10px;margin:4px 0 10px;font-size:14.5px;cursor:pointer}
+.sw input{appearance:none;-webkit-appearance:none;flex:none;width:44px;height:26px;border-radius:13px;background:var(--seg);border:1px solid var(--line);position:relative;margin:0;cursor:pointer;transition:background .15s}
+.sw input::after{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:left .15s}
+.sw input:checked{background:var(--c)}.sw input:checked::after{left:20px}
+.tr{border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+.tr-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tr-h .sw{margin:0}
+.lvs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--seg);padding:4px;border-radius:13px}
+.lvs button{border:0;background:none;border-radius:10px;padding:9px 4px;font-weight:700;font-size:15px;cursor:pointer;color:var(--ink)}
+.lvs button.on{background:var(--card);box-shadow:var(--shadow);color:color-mix(in srgb,var(--c) 85%,#000)}
+@media (prefers-color-scheme:dark){.lvs button.on{color:var(--c)}}
+.btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:12px;padding:10px 14px;background:var(--seg);font-weight:700;font-size:15px;cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn.pri{background:var(--c);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri{color:#0f1115}}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.btn small{font-size:13px;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+/* cifre in alto */
+.hero{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px}
+.hero>div{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:14px 16px;min-width:0}
+.hero .k{font-size:14px;font-weight:700;color:var(--muted)}
+.hero .v{display:block;font-size:26px;font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums;margin-top:4px;white-space:nowrap}
+.hero .big .v{font-size:38px;color:color-mix(in srgb,var(--c) 85%,#000)}
+@media (prefers-color-scheme:dark){.hero .big .v{color:var(--c)}}
+.hero .s{font-size:13px;color:var(--muted);display:block;margin-top:2px}
+.up{color:var(--ok)}.down{color:var(--scad)}
+@media (max-width:1000px) and (min-width:641px){.hero .big .v{font-size:34px}}
+/* tabelle */
+.tb{width:100%;border-collapse:collapse;font-size:15px}
+.tb th,.tb td{padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.tb td.r,.tb th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tb th{font-size:13px;color:var(--muted);font-weight:700}
+.tb tr.sez td{padding-top:14px;font-size:13px;font-weight:800;letter-spacing:.05em;color:color-mix(in srgb,var(--c) 85%,#000);border-bottom:1.5px solid color-mix(in srgb,var(--c) 40%,transparent)}
+@media (prefers-color-scheme:dark){.tb tr.sez td{color:var(--c)}}
+.tb tr.tot td{font-weight:800;border-bottom:0}
+.tb tr.net td{font-size:18px;font-weight:800;border-top:2px solid var(--ink);border-bottom:0;padding-top:10px}
+.tb td small{display:block;font-size:13px;color:var(--muted);line-height:1.3}
+.tb tr.off td{color:var(--muted)}
+.tb.sm{font-size:14px}
+.tbw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.dv{display:inline-block;margin-left:3px;font-size:13px;font-weight:700;color:var(--dv);cursor:help;vertical-align:baseline}
+/* grafico a barre (HTML) */
+.bars{display:grid;gap:10px;margin:8px 0 4px}
+.bar{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:center;gap:10px}
+.bar>b{font-size:14px}
+.bar .tk{height:26px;display:flex;gap:2px;border-radius:0 6px 6px 0;overflow:hidden}
+.bar .tk i{display:block;height:100%}
+.bar .tk .n{background:var(--c);border-radius:0 4px 4px 0}.bar .tk .t{background:color-mix(in srgb,var(--c) 28%,var(--card));border-radius:0 4px 4px 0}
+.bar .vv{grid-column:2;font-size:13px;color:var(--muted);margin-top:-6px}.bar .vv b{color:var(--ink);font-size:14px}
+.lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+/* calendario */
+.cal{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.cal li{display:grid;grid-template-columns:118px minmax(0,1fr) auto;gap:10px;align-items:start;padding:8px 0;border-bottom:1px solid var(--line)}
+.cal li:last-child{border-bottom:0}
+.cal .q{font-weight:800;font-size:14.5px;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;font-size:13px;font-weight:800;padding:1px 9px;border-radius:999px;white-space:nowrap}
+.pill.uf{background:var(--ok-bg);color:var(--ok)}.pill.at{background:var(--soon-bg);color:var(--soon)}.pill.mio{background:var(--cb);color:color-mix(in srgb,var(--c) 85%,#000)}
+@media (prefers-color-scheme:dark){.pill.mio{color:var(--c)}}
+.cal .del{border:0;background:none;font-size:16px;cursor:pointer;padding:2px 6px}
+.vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none}label.btn{position:relative;cursor:pointer}label.btn:focus-within{outline:3px solid color-mix(in srgb,var(--c) 60%,transparent);outline-offset:2px}
+#pdfGu{width:22px;height:22px;flex:none;accent-color:var(--c)}
+.addv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
+.del{border:0;background:none;font-size:16px;cursor:pointer;padding:2px 6px}
+.chkl{width:100%;border-collapse:collapse;font-size:14.5px}.chkl td,.chkl th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.chkl th{font-size:13px;color:var(--muted)}.chkl td.r,.chkl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.chkl input[type=checkbox]{width:20px;height:20px;accent-color:var(--c)}
+.avvisi{background:var(--scad-bg);border-left:4px solid var(--scad);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:14.5px}.avvisi ul{margin:4px 0 0;padding-left:18px}
+.addr{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:8px;margin-top:10px}
+.inv{background:var(--cb);border-radius:14px;padding:12px 14px;margin:0 0 10px}
+.inv b{display:block;margin-bottom:2px}
+.warn{background:var(--scad-bg);border-radius:12px;padding:8px 12px;font-size:14px;margin:8px 0}
+.err{color:var(--scad);font-weight:700;font-size:14px;white-space:pre-line}
+.okm{color:var(--ok);font-weight:700;font-size:14px}
+.formula{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;background:var(--bg);border-radius:10px;padding:8px 10px;margin:6px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+details.sub{border-top:1px solid var(--line);padding:8px 0}details.sub>summary{cursor:pointer;font-size:15px;list-style:none}details.sub>summary::-webkit-details-marker{display:none}details.sub>summary::before{content:"▸ ";color:var(--c)}details.sub[open]>summary::before{content:"▾ "}
+.fonti{margin:6px 0 0;padding-left:20px;font-size:14px}.fonti li{margin:4px 0}
+/* finestra per incollare / copiare */
+#ctMod{position:fixed;inset:0;z-index:9000;background:rgba(10,12,16,.55);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:calc(env(safe-area-inset-top) + 40px) 14px 24px}
+#ctMod .box{background:var(--card);border-radius:20px;max-width:640px;width:100%;padding:18px 18px 16px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+#ctMod textarea{min-height:150px;font-family:ui-monospace,Menlo,monospace;font-size:14px;resize:vertical}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.tt-anim .gl{stroke-dashoffset:0}.tt-anim .g{opacity:1}}
+</style>
+</head>
+<body>
+<style id="lockCss">
+html.locked body>*:not(#lockScr){visibility:hidden!important}
+#lockScr{position:fixed;inset:0;z-index:2147483000;display:none;place-items:center;background:#f3f4f7;font:16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:#15181d;padding:24px}
+html.locked #lockScr{display:grid}
+#lockScr .lk{max-width:380px;width:100%;text-align:center;display:grid;gap:14px}
+#lockScr .lk-i{font-size:64px}
+#lockScr h1{margin:0;font-size:26px}
+#lockScr p{margin:0;color:#6b7280}
+#lockScr button{font:inherit;font-weight:800;text-transform:none;letter-spacing:0;border:0;border-radius:14px;padding:14px 18px;cursor:pointer}
+#lockScr .go{background:#1f5fae;color:#fff;font-size:18px}
+#lockScr .alt{background:#e6e8ee;color:#15181d}
+#lockScr input{font:inherit;font-size:22px;text-align:center;letter-spacing:6px;border:1px solid #e4e6eb;border-radius:12px;padding:10px;width:100%;box-sizing:border-box}
+#lockScr .err{color:#b3261e;font-weight:700;min-height:1.3em}
+@media (prefers-color-scheme:dark){#lockScr{background:#0f1216;color:#eef0f3}#lockScr .alt{background:#242a32;color:#eef0f3}#lockScr input{background:#12161b;color:#eef0f3;border-color:#2a3038}}
+</style>
+<div id="lockScr" role="dialog" aria-modal="true" aria-label="App bloccata"><div class="lk">
+  <div class="lk-i">🔒</div><h1>Pianificazione</h1><p id="lkMsg">Sblocca con Face ID per continuare.</p>
+  <button type="button" class="go" id="lkGo">Sblocca con Face ID</button>
+  <div id="lkPinBox" hidden><input id="lkPin" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="codice di riserva"><div class="err" id="lkErr"></div><button type="button" class="go" id="lkPinGo">Entra</button></div>
+  <button type="button" class="alt" id="lkAlt">Usa il codice di riserva</button>
+</div></div>
+<script>
+/* ================= BLOCCO CON FACE ID (comune a tutte le pagine di Pianificazione) =================
+   - usa una passkey del dispositivo (WebAuthn): l'iPad chiede Face ID, o il codice dell'iPad se il volto non viene riconosciuto;
+   - nessun server: la chiave pubblica resta su questo dispositivo e la firma si verifica qui;
+   - codice di riserva (4–8 cifre) se la passkey non fosse disponibile;
+   - si riblocca dopo 5 minuti fuori dall'app. I dati restano dove sono: il blocco protegge l'apertura, non cifra i dati. */
+(function(){
+  "use strict";
+  var KEY="pn-lock", SES="pn-unlocked", IDLE=5*60*1000;
+  function cfg(){try{return JSON.parse(localStorage.getItem(KEY)||"null");}catch(e){return null;}}
+  var C=cfg(), root=document.documentElement;
+  function unlocked(){try{var t=+sessionStorage.getItem(SES)||0;return t&&Date.now()-t<IDLE;}catch(e){return false;}}
+  function mark(){try{sessionStorage.setItem(SES,String(Date.now()));}catch(e){}}
+  if(C&&C.on&&!unlocked())root.classList.add("locked");
+  var b64=function(buf){var s="",a=new Uint8Array(buf);for(var i=0;i<a.length;i++)s+=String.fromCharCode(a[i]);return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");};
+  var unb64=function(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";var r=atob(s),a=new Uint8Array(r.length);for(var i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return a;};
+  function rnd(n){var a=new Uint8Array(n);crypto.getRandomValues(a);return a;}
+  async function sha(t){var h=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return b64(h);}
+  // firma ES256 (DER) → formato grezzo r|s per WebCrypto
+  function der2raw(d){var i=2;if(d[1]&0x80)i+=d[1]&0x7f;function int(){i++;var l=d[i++];var v=d.slice(i,i+l);i+=l;while(v.length>32&&v[0]===0)v=v.slice(1);var o=new Uint8Array(32);o.set(v,32-v.length);return o;}var r=int(),s=int(),out=new Uint8Array(64);out.set(r,0);out.set(s,32);return out;}
+  async function verify(pkB64,authData,clientJSON,sig){
+    try{var key=await crypto.subtle.importKey("spki",unb64(pkB64),{name:"ECDSA",namedCurve:"P-256"},false,["verify"]);
+      var ch=new Uint8Array(await crypto.subtle.digest("SHA-256",clientJSON)),ad=new Uint8Array(authData),data=new Uint8Array(ad.length+ch.length);data.set(ad,0);data.set(ch,ad.length);
+      return await crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,der2raw(new Uint8Array(sig)),data);}catch(e){return null;}
+  }
+  function done(){mark();root.classList.remove("locked");try{window.dispatchEvent(new Event("pn-unlocked"));}catch(e){}}
+  function msg(t){var e=document.getElementById("lkMsg");if(e)e.textContent=t;}
+  var busy=false;
+  async function faceId(){
+    C=cfg(); if(!C||!C.id){showPin();return;}
+    if(busy)return; busy=true; msg("Guarda l’iPad…");
+    try{
+      var chal=rnd(32);
+      var a=await navigator.credentials.get({publicKey:{challenge:chal,rpId:location.hostname,allowCredentials:[{type:"public-key",id:unb64(C.id)}],userVerification:"required",timeout:60000}});
+      var r=a.response,cj=JSON.parse(new TextDecoder().decode(r.clientDataJSON));
+      if(cj.type!=="webauthn.get"||cj.challenge!==b64(chal))throw new Error("risposta non valida");
+      var flags=new Uint8Array(r.authenticatorData)[32];if(!(flags&4))throw new Error("verifica del volto non fatta");
+      if(C.pk){var ok=await verify(C.pk,r.authenticatorData,r.clientDataJSON,r.signature);if(ok===false)throw new Error("firma non valida");}
+      done();
+    }catch(e){msg(e&&e.name==="NotAllowedError"?"Tocca «Sblocca con Face ID» per riprovare, o usa il codice di riserva.":"Non riuscito: riprova o usa il codice di riserva.");}
+    busy=false;
+  }
+  function showPin(){var b=document.getElementById("lkPinBox");if(b){b.hidden=false;var i=document.getElementById("lkPin");if(i)i.focus();}}
+  async function pin(){var v=(document.getElementById("lkPin").value||"").trim();C=cfg();
+    if(C&&C.pin&&await sha("pn-pin:"+v)===C.pin){done();document.getElementById("lkPin").value="";document.getElementById("lkErr").textContent="";}
+    else{document.getElementById("lkErr").textContent="Codice sbagliato";}}
+  function wire(){
+    var g=document.getElementById("lkGo");if(!g)return;
+    g.onclick=faceId;document.getElementById("lkAlt").onclick=showPin;document.getElementById("lkPinGo").onclick=pin;
+    document.getElementById("lkPin").onkeydown=function(e){if(e.key==="Enter")pin();};
+    if(root.classList.contains("locked"))faceId();
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",wire);else wire();
+  // si riblocca dopo 5 minuti fuori dall'app
+  document.addEventListener("visibilitychange",function(){C=cfg();if(!C||!C.on)return;
+    if(document.visibilityState==="hidden"){if(!root.classList.contains("locked"))mark();}else if(!unlocked()){root.classList.add("locked");msg("Sblocca con Face ID per continuare.");faceId();}});
+  setInterval(function(){if(!root.classList.contains("locked")&&document.visibilityState==="visible")mark();},30000);
+
+  /* ---------- attivazione (usata dalla pagina Pianificazione → 🔒 Blocco) ---------- */
+  window.__pnLock={
+    cfg:cfg,
+    available:async function(){try{return !!(window.PublicKeyCredential&&await PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable());}catch(e){return false;}},
+    enable:async function(pinCode){
+      if(!/^\d{4,8}$/.test(pinCode||""))throw new Error("Il codice di riserva deve avere da 4 a 8 cifre");
+      var c=await navigator.credentials.create({publicKey:{challenge:rnd(32),rp:{name:"Pianificazione",id:location.hostname},
+        user:{id:rnd(16),name:"pianificazione",displayName:"Pianificazione"},pubKeyCredParams:[{type:"public-key",alg:-7}],
+        authenticatorSelection:{authenticatorAttachment:"platform",userVerification:"required",residentKey:"preferred"},timeout:60000,attestation:"none"}});
+      var pk=null;try{pk=c.response.getPublicKey?b64(c.response.getPublicKey()):null;}catch(e){}
+      localStorage.setItem(KEY,JSON.stringify({on:true,id:b64(c.rawId),pk:pk,pin:await sha("pn-pin:"+pinCode),at:new Date().toISOString()}));mark();return true;
+    },
+    disable:function(){localStorage.removeItem(KEY);try{sessionStorage.removeItem(SES);}catch(e){}},
+    lockNow:function(){try{sessionStorage.removeItem(SES);}catch(e){}if(cfg())root.classList.add("locked");msg("Sblocca con Face ID per continuare.");}
+  };
+})();
+</script>
+<script>try{var _l=JSON.parse(localStorage.getItem("licenze-marco-v1")||"null"),_d=new Date(),_t=_d.getFullYear()+"-"+String(_d.getMonth()+1).padStart(2,"0")+"-"+String(_d.getDate()).padStart(2,"0");if(_l&&_l.end&&_l.end<_t)document.documentElement.classList.add("lic-arch");}catch(e){}</script><style>.lic-arch .appsw a[data-a=lic]:not(.on){display:none}</style><style id="tema">/* ===== Tema comune di Pianificazione (inserito dal build in ogni pagina, dopo lo stile della pagina) =====
+   Ogni app ha il suo colore: 🏠 Pianificazione blu · 📅 Licenze terracotta · 🧘 Tai Chi verde acqua · 📊 Progressi rosa.
+   Le sezioni dentro Pianificazione hanno i loro colori (pagine/index.html). */
+:root{--app-ctr:#047857;--app-cas:#5b3fc4;--app-pian:#2563eb;--app-lic:#c0532b;--app-tc:#0d9488;--app-prog:#d63384}
+@media (prefers-color-scheme:dark){:root{--app-ctr:#34d399;--app-cas:#a692ff;--app-pian:#5b8cff;--app-lic:#f08a5d;--app-tc:#2cc5b6;--app-prog:#ff6fae}}
+.appsw{display:flex;justify-content:flex-start;gap:6px;margin:12px auto 4px;padding:0 16px;background:none;border-radius:0;width:auto;max-width:1180px;overflow-x:auto;scrollbar-width:none;box-shadow:none}
+.appsw::-webkit-scrollbar{display:none}
+.appsw a:first-child{margin-left:auto}.appsw a:last-child{margin-right:auto}
+.appsw a{--c:var(--app-pian);display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;font-weight:700;font-size:14.5px;color:var(--c);text-decoration:none;white-space:nowrap;background:transparent;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 35%,transparent)}
+.appsw a.on{background:var(--c);color:#fff;box-shadow:0 2px 8px color-mix(in srgb,var(--c) 35%,transparent)}
+.appsw a[data-a=lic]{--c:var(--app-lic)}.appsw a[data-a=tc]{--c:var(--app-tc)}.appsw a[data-a=prog]{--c:var(--app-prog)}.appsw a[data-a=cas]{--c:var(--app-cas)}.appsw a[data-a=ctr]{--c:var(--app-ctr)}
+/* Licenze e Progressi: riquadri morbidi con la riga del colore dell'app */
+body[data-app=lic],body[data-app=prog]{background:#f4f5f9}
+body[data-app=lic] .card,body[data-app=prog] .card{border:0;border-radius:18px;box-shadow:inset 0 4px 0 var(--app),0 1px 2px rgba(20,24,32,.05),0 4px 16px rgba(20,24,32,.05)}
+body[data-app=lic]{--app:var(--app-lic)}body[data-app=prog]{--app:var(--app-prog)}
+@media (prefers-color-scheme:dark){body[data-app=lic],body[data-app=prog]{background:#0f1115}body[data-app=lic] .card,body[data-app=prog] .card{box-shadow:inset 0 4px 0 var(--app),0 1px 2px rgba(0,0,0,.4)}}
+
+/* 21/11/2026: riga delle sezioni di Pianificazione anche nelle altre pagine */
+.secsw{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:8px auto 0;max-width:calc(100% - 32px)}
+.secsw a{display:flex;align-items:center;gap:5px;padding:7px 10px;border-radius:12px;font-weight:700;font-size:14px;text-decoration:none;color:var(--ink,#1d2433);background:var(--card,var(--surface,var(--sf,#fff)));box-shadow:0 1px 3px rgba(0,0,0,.1);white-space:nowrap}
+
+/* 21/11/2026, revisione: tema scuro leggibile (link chiari, testo scuro sui colori accesi) */
+@media (prefers-color-scheme:dark){
+a:not([class]),.row>a,.grow>a,p.lbl>a,small>a,li>a{color:#8ab4ff}
+.pill.ok{color:#7ee2a8!important}a.st-tr{color:#6fd3a0!important}button.u-line>b{color:#fb923c!important}
+.btn.pri,label.btn.pri,.primary,.st-c,.sect button.on,.seg button.on,.ymg button.today,.appsw a.on,.chips .chip.on,.ksum .hi,.ksum .hi span{color:#0f1115!important}
+}
+.appsw{flex-wrap:wrap}
+</style><script>document.body.setAttribute("data-app","ctr")</script><nav class="appsw" aria-label="App"><a data-a="pian" href="./">🏠 Pianificazione</a><a data-a="st" href="index.html#st">🗞️ Stampa di oggi</a><a data-a="lic" href="licenze.html">📅 Licenze</a><a data-a="tc" href="taichi.html">🧘 Tai Chi e Ikigai</a><a data-a="prog" href="progressi.html">📊 Progressi</a><a data-a="ctr" class="on" href="contratto.html" aria-current="page">🧾 Contratto</a><a data-a="cas" href="cassaforte.html">🔐 Cassaforte</a></nav><nav class="secsw" aria-label="Sezioni di Pianificazione"><a href="./#oggi">☀️ <span>Oggi</span></a><a href="./#piano">🧭 <span>Piano</span></a><a href="./#cal">📆 <span>Calendario</span></a><a href="./#soldi">💶 <span>Soldi</span></a><a href="./#bene">🧘 <span>Benessere</span></a><a href="./#imp">📚 <span>Imparare</span></a><a href="./#altro">🧰 <span>Altro</span></a></nav>
+<main id="ct" data-sec="ctr">
+  <header class="tt" id="ctTesta"><span class="hz-art"></span><div class="tt-tx"><h1>Contratto 2025-2027</h1><p class="tt-d">il mio cedolino con il rinnovo (D.P.R. 13 ottobre 2026, n. 226)</p></div></header>
+  <p class="avv" role="note">⚠️ <span><b>È una simulazione: fa fede il cedolino NoiPA.</b> I numeri segnati <span class="dv" aria-hidden="true">⚑</span> sono da verificare (vedi «Come calcola»).</span></p>
+  <div class="cols">
+    <div class="col" id="ctL"></div>
+    <div class="col" id="ctR"></div>
+  </div>
+  <div class="col" id="ctB" style="margin-top:12px"></div>
+</main>
+<div id="ctMod" hidden role="dialog" aria-modal="true" aria-labelledby="ctModT"><div class="box"><h2 id="ctModT"></h2><div id="ctModB"></div></div></div>
+<script>
+/* ================= 🧾 CONTRATTO 2025-2027 · IL MIO CEDOLINO (10/12/2026) =================
+   Simulatore del cedolino della Guardia di Finanza con il rinnovo contrattuale (D.P.R. 226/2026).
+   - TUTTI i numeri (punto parametrale, parametri, indennità pensionabile, straordinario, aliquote, calendario, fonti) stanno in
+     sezioni/contratto_dati.json, inserito qui dal build (CT_D): ogni valore ha la fonte e il livello «ufficiale» / «da_verificare».
+   - NESSUN dato personale nel codice: ciò che si inserisce resta solo su questo iPad, in localStorage «pn-contratto-v1»
+     (copia anche nel database del dispositivo, voce «contratto»), ed entra nelle copie dell'app (comune/barra.html, pagine/licenze.html).
+   - La pagina non scrive nulla in pn-v1 né nella Cassa.
+   - Ingresso unico per riempire i campi: ctApplica(oggetto, {modo:"sostituisci"|"unisci"}) — lo usano «📋 Incolla i miei dati» e,
+     in futuro, il lettore del cedolino in PDF (che passerà un oggetto con i valori letti, modo "unisci"). */
+"use strict";
+const CT_D={"aggiornato":"2026-12-10","nota":"Tutti i numeri del simulatore «Contratto 2025-2027». Per aggiornare un valore: cambia «v» e, quando è letto sul testo ufficiale, metti «liv»: «ufficiale» e la fonte. Il codice non va toccato. Controllo: strumenti/verifica_contratto.py (parte a ogni build).","livelli":{"ufficiale":"letto sul testo ufficiale (D.P.R. 226/2026, G.U.) o su un documento ufficiale indicato nella fonte","da_verificare":"da tabelle di stampa o sindacato, o ipotesi del modello: da confrontare con le tabelle ufficiali"},"provvedimento":{"titolo":"D.P.R. 13 ottobre 2026, n. 226","testo":"Recepimento degli accordi sindacali per il triennio 2025-2027 delle Forze di polizia a ordinamento civile e militare (per la Guardia di Finanza: Titolo II, artt. 12-24)","gu":"G.U. Serie Generale n. 283 del 4 dicembre 2026, Supplemento ordinario n. 44","vigore":"2026-12-19","liv":"ufficiale","fonte":["F1","F2","F12"]},"punto":{"2024":{"v":195.5,"liv":"ufficiale","fonte":["F4","F15"],"nota":"contratto 2022-2024 (D.P.R. 53/2025), dal 1/1/2024"},"2025":{"v":200.9,"liv":"ufficiale","fonte":["F2","F3","F4","F9"]},"2026":{"v":205.4,"liv":"ufficiale","fonte":["F2","F3","F4","F9"]},"2027":{"v":207.51,"liv":"ufficiale","fonte":["F2","F3","F4","F9"]}},"formula_stipendio":{"testo":"stipendio mensile = parametro × punto parametrale ÷ 12","liv":"ufficiale","fonte":["F2"]},"effetti":[{"testo":"Gli aumenti hanno effetto su tredicesima, quiescenza normale e privilegiata, buonuscita, assegno alimentare, equo indennizzo, ritenute previdenziali (art. 14)","liv":"ufficiale","fonte":["F2","F4"]},{"testo":"Benefici integrali anche al personale cessato con diritto a pensione nel periodo di vigenza","liv":"ufficiale","fonte":["F2","F4"]},{"testo":"Per la buonuscita contano solo gli scaglionamenti maturati alla data di cessazione","liv":"ufficiale","fonte":["F2","F4"]},{"testo":"La quota di IIS conglobata non modifica la base pensionabile (art. 13 c. 4)","liv":"ufficiale","fonte":["F2","F4"]},{"testo":"Pagamento provvisorio salvo conguaglio (art. 172 L. 312/1980)","liv":"ufficiale","fonte":["F2","F4"]},{"testo":"Tavolo su previdenza dedicata entro 90 giorni dalla firma (accordo sindacale)","liv":"da_verificare","fonte":["F7"]}],"aliquote":{"pensione":{"v":8.8,"liv":"ufficiale","fonte":["F20"],"nota":"documento ufficiale Difesa/CUSI (codici di ritenuta), non il D.P.R."},"sei_scatti":{"v":15,"liv":"da_verificare","fonte":[],"nota":"maggiorazione «sei scatti» del modello del proprietario: norma e base non trovate"},"credito":{"v":0.35,"liv":"ufficiale","fonte":["F20","F19"]},"fondo_previdenza":{"v":2.24,"liv":"da_verificare","fonte":[],"nota":"aliquota del modello del proprietario: natura e base non confermate"},"buonuscita":{"v":2.5,"liv":"da_verificare","fonte":["F19"],"nota":"INPS indica 2,5% (ENPAS/TFS); la base all’80% non è confermata per i militari"},"buonuscita_base":{"v":80,"liv":"da_verificare","fonte":[]},"str_pensione":{"v":8.8,"liv":"da_verificare","fonte":[],"nota":"ipotesi: sullo straordinario solo 8,80% e 0,35%, niente Fondo di previdenza né buonuscita"},"str_credito":{"v":0.35,"liv":"da_verificare","fonte":[]},"altre_pensione":{"v":8.8,"liv":"da_verificare","fonte":[],"nota":"ipotesi: sulle altre competenze lette dal cedolino (per esempio indennità) solo 8,80% e 0,35%, come lo straordinario"},"altre_credito":{"v":0.35,"liv":"da_verificare","fonte":[]},"irpef_1":{"v":23,"liv":"da_verificare","fonte":["F17","F18"]},"irpef_lim1":{"v":28000,"liv":"da_verificare","fonte":["F17","F18"]},"irpef_2":{"v":33,"liv":"da_verificare","fonte":["F17","F18"]},"irpef_lim2":{"v":50000,"liv":"da_verificare","fonte":["F17","F18"],"nota":"per il solo 2027 il disegno di legge di bilancio, non ancora approvato, porta questo limite a 55.000 € (F22): conta solo sopra 50.000 € di reddito l'anno"},"irpef_3":{"v":43,"liv":"da_verificare","fonte":["F17","F18"],"nota":"scaglioni 2026 letti su stampa/sindacato; per il 2027 nessuna norma letta"}},"calendario":[{"d":"2026-12-04","testo":"Il D.P.R. 226/2026 è pubblicato in Gazzetta Ufficiale (n. 283, S.O. n. 44)","stato":"ufficiale","fonte":["F1"]},{"d":"2026-12-19","testo":"Il contratto entra in vigore","stato":"ufficiale","fonte":["F1","F12"]},{"d":"2026-12","testo":"Rata di dicembre e tredicesima 2026 ancora con le tabelle di prima e l’I.V.C.","stato":"attesa","fonte":["F10","F8"]},{"d":"2027-01","testo":"Primo cedolino con le tabelle 2027; finisce l’indennità di vacanza contrattuale (I.V.C.)","stato":"attesa","fonte":["F10","F8","F11"]},{"d":"2027-01","testo":"Arretrati 2025-2026, forse con un’emissione speciale tra fine gennaio e febbraio 2027","stato":"attesa","fonte":["F10","F8","F7"]},{"d":"2027-07","testo":"Tavolo di verifica sull’inflazione (accordo sindacale, non nel D.P.R.)","stato":"attesa","fonte":["F7"]}],"fonti":[{"id":"F1","titolo":"G.U. - scheda D.P.R. 13 ottobre 2026 n. 226 (solo estremi; testo in parte grafica non letto)","url":"https://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00241/sg","tipo":"ufficiale","data":"2026-12-04"},{"id":"F2","titolo":"Copia PDF del testo G.U. 4 dicembre 2026 (D.P.R. 226/2026) ospitata da SAP - articoli leggibili, tabelle in formato grafico non lette","url":"https://sap-nazionale.org/2023/wp-content/uploads/2026/12/Contratto-Polizia-Gazzetta-Ufficiale-4-dicembre.pdf","tipo":"sindacato","data":"2026-12-04"},{"id":"F3","titolo":"Infodifesa - Carabinieri e Guardia di Finanza, gli aumenti nell'ipotesi di rinnovo 2025-2027 (tabelle per grado; ipotesi di accordo, valori carabinieri/finanzieri)","url":"https://infodifesa.it/carabinieri-guardia-finanza-aumenti-2025-2027-stipendi-indennita-straordinari-fesi/","tipo":"stampa","data":"2026-07-10"},{"id":"F4","titolo":"Infodifesa - Aumenti e arretrati Sicurezza e Difesa: i decreti sono in Gazzetta","url":"https://infodifesa.it/contratto-sicurezza-difesa-gazzetta-ufficiale-aumenti-arretrati-congedi/","tipo":"stampa","data":"2026-12-05"},{"id":"F5","titolo":"SIAF - Contratto 2025-2027 della Guardia di Finanza in Gazzetta Ufficiale","url":"https://www.siafinanzieri.it/2026/12/05/contratto-2025-2027-della-guardia-di-finanza-in-gazzetta-ufficiale-cosa-cambia-per-stipendi-e-tutele/","tipo":"sindacato","data":"2026-12-05"},{"id":"F6","titolo":"SILF - Tabella aumento e arretrato 2025-2027 (importi netti IVC)","url":"https://www.silfnazionale.it/wp-content/uploads/2026/07/Tabella-aumento-e-arretrato-2025-2027.pdf","tipo":"sindacato","data":"2026-07-15"},{"id":"F7","titolo":"USIF SILF SIAF - Contratto 2025-2027, assicurati gli aumenti (comunicato congiunto)","url":"https://www.silfnazionale.it/wp-content/uploads/2026/07/CONGIUNTO-CONTRATTO-USIF-SILF-SIAF-CONTRATTO-25-27.pdf","tipo":"sindacato","data":"2026-07-15"},{"id":"F8","titolo":"QuiFinanza - Rinnovo contratto Forze dell'Ordine: importi, arretrati e date NoiPA","url":"https://quifinanza.it/lavoro/rinnovo-contratto-forze-ordine-aumenti-arretrati/1027520/","tipo":"stampa","data":"2026-12-10"},{"id":"F9","titolo":"Money.it - Forze di polizia e militari, il contratto 2025-2027 e' in Gazzetta","url":"https://www.money.it/contratto-forze-polizia-forze-armate-2025-2027-aumenti-arretrati","tipo":"stampa","data":"2026-12-07"},{"id":"F10","titolo":"Poliziapenitenziaria.it (SAPPe) - quando arrivano aumenti e arretrati (stime dell'autore)","url":"https://www.poliziapenitenziaria.it/rinnovo-contratto-comparto-sicurezza-2025-2027-quando-arrivano-aumenti-e-arretrati-a-poliziotti-penitenziari/","tipo":"sindacato","data":"2026-12-02"},{"id":"F11","titolo":"Forzearmate.org - aumenti e arretrati verso gennaio 2027","url":"https://forzearmate.org/contratto-forze-armate-e-polizia-aumenti-e-arretrati-verso-gennaio-2027-cosa-manca-per-il-pagamento/","tipo":"stampa","data":"2026-10-07"},{"id":"F12","titolo":"Portale Normativo - Rinnovo polizia, DPR 226/2026","url":"https://portalenormativo.it/notizie/2026-12-07/rinnovo-polizia-dpr-226-2026","tipo":"stampa","data":"2026-12-07"},{"id":"F13","titolo":"SILP CGIL - scheda D.P.R. 226/2026 (solo estremi)","url":"https://www.silpcgil.it/articolo/13716-decreto_del_presidente_della_repubblica_13_ottobre_2026,_n._226_recepimento_degli_accordi_sindacali_relativi_al_triennio_2025-2027_per_il_personale_delle_forze_di_polizia_ad_ordinamento_civile_e_militare._","tipo":"sindacato","data":"2026-12"},{"id":"F14","titolo":"Normattiva - D.P.R. 24 marzo 2025 n. 53 (scheda; Titolo GdF non riportato)","url":"https://www.normattiva.it/eli/id/2025/04/18/25G00046/ORIGINAL","tipo":"ufficiale","data":"2025-04-18"},{"id":"F15","titolo":"Funzione Pubblica - D.P.R. 24 marzo 2025 n. 53, testo G.U. (tabelle numeriche illeggibili nel testo)","url":"https://funzionepubblica.gov.it/media/n42l02pb/gu-dpr-24-marzo-2025-n-53-forze-polizia-ad-ordinamento-civile-e-militare.pdf","tipo":"ufficiale","data":"2025-04-18"},{"id":"F16","titolo":"Leggioggi - cedolino NoiPA giugno 2025 con aumenti e arretrati (DPR 52 e 53/2025)","url":"https://www.leggioggi.it/stipendio-noipa-giugno-25-forze-armate-di-polizia/","tipo":"stampa","data":"2025-06"},{"id":"F17","titolo":"Informazionefiscale - IRPEF 2026 scaglioni e aliquote","url":"https://www.informazionefiscale.it/IRPEF-scaglioni-aliquote-calcolo","tipo":"stampa","data":"2026-09-26"},{"id":"F18","titolo":"CGIL Lazio - Novita IRPEF 2026","url":"https://lazio.cgil.it/2026/01/novita-irpef-2026-aliquote-scaglioni-detrazioni/","tipo":"sindacato","data":"2026-01-15"},{"id":"F19","titolo":"INPS - I contributi dei dipendenti pubblici (aliquote a carico del lavoratore)","url":"https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.49902.i-contributi-dei-dipendenti-pubblici.html","tipo":"ufficiale","data":"2025-08-01"},{"id":"F20","titolo":"Difesa/CUSI - news conguaglio redditi 2024 e scheda codici conguaglio (codici ritenuta e aliquote)","url":"https://www.difesa.it/assets/allegati/65734/news_conguaglio_redditi_2024_e_scheda_codici_conguaglio.pdf","tipo":"ufficiale","data":"2025"},{"id":"F21","titolo":"Orizzontescuola - Tassazione separata, scheda NoiPA","url":"https://www.orizzontescuola.it/tassazione-separata-quando-e-obbligatoria-come-si-calcola-scheda-noipa/","tipo":"stampa","data":"2025-01-20"},{"id":"F22","titolo":"Altroconsumo - IRPEF 2027: secondo scaglione fino a 55.000 euro nel disegno di legge di bilancio","url":"https://www.altroconsumo.it/soldi/imposte-e-tasse/news/irpef-2027","tipo":"stampa","data":"2026-11-06"}],"gradi":[{"id":"capitano","nome":"Capitano","ruolo":"Ufficiali","parametro":{"v":150.5,"liv":"da_verificare","fonte":["F3","F9","F8"]},"indennita_pensionabile":{"2026":{"v":1008.19,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":1058.88,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":14.9,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":65.59,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":17.68,"notturno_o_festivo":20.0,"notturno_festivo":23.07,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":18.07,"notturno_o_festivo":20.44,"notturno_festivo":23.58,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":18.26,"notturno_o_festivo":20.65,"notturno_festivo":23.82,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"tenente","nome":"Tenente","ruolo":"Ufficiali","parametro":{"v":148.0,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":997.87,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":1048.04,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":14.75,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":64.92,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":17.39,"notturno_o_festivo":19.67,"notturno_festivo":22.7,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":17.77,"notturno_o_festivo":20.1,"notturno_festivo":23.19,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":17.95,"notturno_o_festivo":20.3,"notturno_festivo":23.42,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"sottotenente","nome":"Sottotenente","ruolo":"Ufficiali","parametro":{"v":136.75,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":958.6,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":1006.79,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":14.17,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":62.36,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":16.06,"notturno_o_festivo":18.17,"notturno_festivo":20.96,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":16.42,"notturno_o_festivo":18.57,"notturno_festivo":21.42,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":16.59,"notturno_o_festivo":18.76,"notturno_festivo":21.65,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"luogotenente-carica-speciale","nome":"Luogotenente carica speciale","ruolo":"Ispettori","parametro":{"v":148.0,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":987.07,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":1036.69,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":14.59,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":64.21,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":17.39,"notturno_o_festivo":19.67,"notturno_festivo":22.7,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":17.77,"notturno_o_festivo":20.1,"notturno_festivo":23.19,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":17.95,"notturno_o_festivo":20.3,"notturno_festivo":23.42,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"luogotenente","nome":"Luogotenente","ruolo":"Ispettori","parametro":{"v":143.5,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":987.07,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":1036.69,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":14.59,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":64.21,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":16.85,"notturno_o_festivo":19.06,"notturno_festivo":21.99,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":17.24,"notturno_o_festivo":19.5,"notturno_festivo":22.5,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":17.41,"notturno_o_festivo":19.69,"notturno_festivo":22.71,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"maresciallo-maggiore-maresciallo-aiutante-con-8-anni-nel-grado","nome":"Maresciallo Maggiore/Maresciallo Aiutante con 8 anni nel grado","ruolo":"Ispettori","parametro":{"v":140.0,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":975.58,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":1024.63,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":14.42,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":63.47,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":16.45,"notturno_o_festivo":18.61,"notturno_festivo":21.47,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":16.81,"notturno_o_festivo":19.01,"notturno_festivo":21.93,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":16.98,"notturno_o_festivo":19.21,"notturno_festivo":22.16,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"maresciallo-maggiore-maresciallo-aiutante","nome":"Maresciallo Maggiore/Maresciallo Aiutante","ruolo":"Ispettori","parametro":{"v":137.5,"liv":"da_verificare","fonte":["F3","F9","F8"]},"indennita_pensionabile":{"2026":{"v":975.58,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":1024.63,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":14.42,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":63.47,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":16.15,"notturno_o_festivo":18.27,"notturno_festivo":21.08,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":16.51,"notturno_o_festivo":18.67,"notturno_festivo":21.54,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":16.68,"notturno_o_festivo":18.87,"notturno_festivo":21.77,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"maresciallo-capo","nome":"Maresciallo capo","ruolo":"Ispettori","parametro":{"v":133.5,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":933.75,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":980.69,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":13.8,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":60.74,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":15.68,"notturno_o_festivo":17.74,"notturno_festivo":20.46,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":16.03,"notturno_o_festivo":18.13,"notturno_festivo":20.91,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":16.2,"notturno_o_festivo":18.32,"notturno_festivo":21.14,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"maresciallo-ordinario","nome":"Maresciallo ordinario","ruolo":"Ispettori","parametro":{"v":131.0,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":904.75,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":950.24,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":13.37,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":58.86,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":15.39,"notturno_o_festivo":17.41,"notturno_festivo":20.09,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":15.73,"notturno_o_festivo":17.79,"notturno_festivo":20.52,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":15.89,"notturno_o_festivo":17.97,"notturno_festivo":20.73,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"maresciallo","nome":"Maresciallo","ruolo":"Ispettori","parametro":{"v":124.75,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":876.37,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":920.43,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":12.95,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":57.01,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":14.65,"notturno_o_festivo":16.57,"notturno_festivo":19.11,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":14.98,"notturno_o_festivo":16.94,"notturno_festivo":19.55,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":15.13,"notturno_o_festivo":17.11,"notturno_festivo":19.74,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"brigadiere-capo-qualifica-speciale","nome":"Brigadiere capo qualifica speciale","ruolo":"Sovrintendenti","parametro":{"v":131.0,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":900.54,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":945.81,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":13.31,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":58.58,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":15.39,"notturno_o_festivo":17.41,"notturno_festivo":20.09,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":15.73,"notturno_o_festivo":17.79,"notturno_festivo":20.52,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":15.89,"notturno_o_festivo":17.97,"notturno_festivo":20.73,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"brigadiere-capo-con-4-anni-nel-grado","nome":"Brigadiere capo con 4 anni nel grado","ruolo":"Sovrintendenti","parametro":{"v":125.75,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":900.54,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":945.81,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":13.31,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":58.58,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":14.77,"notturno_o_festivo":16.71,"notturno_festivo":19.28,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":15.1,"notturno_o_festivo":17.09,"notturno_festivo":19.71,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":15.26,"notturno_o_festivo":17.26,"notturno_festivo":19.91,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"brigadiere-capo","nome":"Brigadiere capo","ruolo":"Sovrintendenti","parametro":{"v":124.25,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":900.54,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":945.81,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":13.31,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":58.58,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":14.6,"notturno_o_festivo":16.51,"notturno_festivo":19.05,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":14.92,"notturno_o_festivo":16.88,"notturno_festivo":19.47,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":15.07,"notturno_o_festivo":17.05,"notturno_festivo":19.67,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"brigadiere","nome":"Brigadiere","ruolo":"Sovrintendenti","parametro":{"v":121.5,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":849.87,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":892.6,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":12.56,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":55.29,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":14.28,"notturno_o_festivo":16.15,"notturno_festivo":18.63,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":14.59,"notturno_o_festivo":16.5,"notturno_festivo":19.04,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":14.74,"notturno_o_festivo":16.67,"notturno_festivo":19.23,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"vice-brigadiere","nome":"Vice Brigadiere","ruolo":"Sovrintendenti","parametro":{"v":116.75,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":845.89,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":888.42,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":12.5,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":55.03,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":13.71,"notturno_o_festivo":15.51,"notturno_festivo":17.9,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":14.02,"notturno_o_festivo":15.86,"notturno_festivo":18.3,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":14.17,"notturno_o_festivo":16.03,"notturno_festivo":18.5,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"appuntato-scelto-qualifica-speciale","nome":"Appuntato scelto qualifica speciale","ruolo":"Appuntati e Finanzieri","parametro":{"v":121.5,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":769.87,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":808.57,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":11.38,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":50.08,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":14.28,"notturno_o_festivo":16.15,"notturno_festivo":18.63,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":14.59,"notturno_o_festivo":16.5,"notturno_festivo":19.04,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":14.74,"notturno_o_festivo":16.67,"notturno_festivo":19.23,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"appuntato-scelto-con-5-anni-nel-grado","nome":"Appuntato scelto con 5 anni nel grado","ruolo":"Appuntati e Finanzieri","parametro":{"v":117.0,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":769.87,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":808.57,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":11.38,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":50.08,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":13.74,"notturno_o_festivo":15.54,"notturno_festivo":17.93,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":14.05,"notturno_o_festivo":15.89,"notturno_festivo":18.33,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":14.2,"notturno_o_festivo":16.06,"notturno_festivo":18.53,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"appuntato-scelto","nome":"Appuntato scelto","ruolo":"Appuntati e Finanzieri","parametro":{"v":116.5,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":769.87,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":808.57,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":11.38,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":50.08,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":13.68,"notturno_o_festivo":15.47,"notturno_festivo":17.85,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":13.99,"notturno_o_festivo":15.83,"notturno_festivo":18.26,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":14.13,"notturno_o_festivo":15.98,"notturno_festivo":18.44,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"appuntato","nome":"Appuntato","ruolo":"Appuntati e Finanzieri","parametro":{"v":112.0,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":704.47,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":739.89,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":10.41,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":45.83,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":13.16,"notturno_o_festivo":14.89,"notturno_festivo":17.18,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":13.45,"notturno_o_festivo":15.21,"notturno_festivo":17.55,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":13.59,"notturno_o_festivo":15.37,"notturno_festivo":17.73,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"finanziere-scelto","nome":"Finanziere scelto","ruolo":"Appuntati e Finanzieri","parametro":{"v":108.5,"liv":"da_verificare","fonte":["F3"]},"indennita_pensionabile":{"2026":{"v":654.38,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":687.28,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":9.67,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":42.57,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":12.74,"notturno_o_festivo":14.41,"notturno_festivo":16.62,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":13.03,"notturno_o_festivo":14.75,"notturno_festivo":17.01,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":13.17,"notturno_o_festivo":14.9,"notturno_festivo":17.19,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"finanziere","nome":"Finanziere","ruolo":"Appuntati e Finanzieri","parametro":{"v":105.25,"liv":"da_verificare","fonte":["F3","F5","F9","F8"]},"indennita_pensionabile":{"2026":{"v":617.52,"liv":"da_verificare","fonte":["F3"]},"2027":{"v":648.56,"liv":"da_verificare","fonte":["F3"]},"incremento_2026":{"v":9.13,"liv":"da_verificare","fonte":["F3"]},"incremento_2027":{"v":40.17,"liv":"da_verificare","fonte":["F3"]},"prima":{"v":null,"liv":"da_verificare","fonte":[],"nota":"non letta: si ricava come importo 2026 - incremento 2026"}},"straordinario":{"2025":{"feriale":12.37,"notturno_o_festivo":13.99,"notturno_festivo":16.14,"liv":"da_verificare","fonte":["F3"]},"2026":{"feriale":12.64,"notturno_o_festivo":14.3,"notturno_festivo":16.5,"liv":"da_verificare","fonte":["F3"]},"2027":{"feriale":12.77,"notturno_o_festivo":14.45,"notturno_festivo":16.67,"liv":"da_verificare","fonte":["F3"]},"2024":null}},{"id":"maresciallo-capo-con-10-anni-nel-grado","nome":"Maresciallo capo con 10 anni nel grado","ruolo":"Ispettori","parametro":{"v":null,"liv":"da_verificare","fonte":["F6"],"nota":"Solo nella tabella SILF (F6), con gli stessi importi del Maresciallo aiutante: parametro non pubblicato nelle fonti lette."}}]};
+const CT_KEY="pn-contratto-v1",CT_UI="pn-contratto-ui",LIVELLI=["2024","2025","2026","2027"];
+const $=id=>document.getElementById(id);
+const esc=t=>String(t==null?"":t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MESI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+const pad=n=>String(n).padStart(2,"0");
+/* arrotondamento al centesimo «per eccesso dal mezzo» (come il cedolino) */
+const r2=x=>{if(typeof x!=="number"||!isFinite(x))return NaN;const v=Math.round(Number((Math.abs(x)*100).toFixed(6)));return (x<0?-v:v)/100;};
+/* formato italiano sempre con il punto delle migliaia (Intl non lo mette con 4 cifre: «1647,23») */
+const n2=x=>{if(typeof x!=="number"||!isFinite(x))return "";const s=Math.abs(r2(x)).toFixed(2).split(".");return (x<0&&r2(x)!==0?"−":"")+s[0].replace(/\B(?=(\d{3})+(?!\d))/g,".")+","+s[1];};
+const n0=x=>n2(x).replace(/,(\d*?)0+$/,(m,a)=>a?","+a:"");
+const NF={format:n2},NF0={format:n0};
+const eur=x=>typeof x==="number"&&isFinite(x)?n2(x)+" €":"—";
+const eurS=x=>typeof x==="number"&&isFinite(x)?(x>0?"+":"")+eur(x):"—";
+const pct=x=>typeof x==="number"&&isFinite(x)?NF0.format(x)+"%":"—";
+const num0=x=>typeof x==="number"&&isFinite(x)?NF0.format(x):"";
+const ymLab=ym=>{const m=/^(\d{4})-(\d{2})/.exec(ym||"");return m?MESI[+m[2]-1]+" "+m[1]:"";};
+const dLab=d=>{const m=/^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(d||"");if(!m)return "";return m[3]?(+m[3])+" "+MESI[+m[2]-1].slice(0,3)+" "+m[1]:MESI[+m[2]-1]+" "+m[1];};
+const lvLab=L=>L==="2027"?"dal 2027":L;
+const DVM='<span class="dv" title="da verificare" aria-label="da verificare">⚑</span>';
+const dvm=b=>b?DVM:"";
+function tryR(f,d){try{const v=f();return v==null?d:v;}catch(e){console.warn("contratto:",e);return d;}}
+
+/* ---------- i dati (sezioni/contratto_dati.json) ---------- */
+const GRADI=tryR(()=>CT_D.gradi,[]);
+const G=id=>GRADI.find(g=>g.id===id)||null;
+const gOk=g=>!!(g&&g.parametro&&typeof g.parametro.v==="number");
+const RUOLI=[...new Set(GRADI.map(g=>g.ruolo))];
+const ALQ=tryR(()=>CT_D.aliquote,{});
+const PUNTO=L=>CT_D.punto[L].v;
+const isDV=x=>!x||x.liv!=="ufficiale";
+
+/* ---------- i dati personali: SOLO su questo iPad. Le chiavi sono anche il formato di «Incolla / Copia i miei dati» (STRUTTURA.md) ---------- */
+const CT_VUOTO=()=>({formato:"contratto-v1",grado:"",grado2:"",grado2_dal:"",livello:"2027",mese:1,
+  assegno_funzionale:null,assegno_personale:null,ip_prima:null,ivc_2025:null,ivc_2026:null,detrazione:null,
+  riscatto:null,riscatto_on:true,riscatto_deducibile:true,prestito:null,prestito_on:true,prestito_fine:"",
+  sindacato:null,sindacato_on:true,add_regionale:null,add_regionale_on:true,add_comunale:null,add_comunale_on:true,
+  str_on:false,ore_feriali:null,ore_notturne_o_festive:null,ore_notturne_festive:null,
+  tariffe_2024:{feriale:null,notturno_o_festivo:null,notturno_festivo:null},
+  arr_aliquota_media:null,arr_ip_tredicesima:true,arr_ivc_tredicesima:true,
+  aliquote:{},righe:[],
+  /* 10/12/2026 (lettore del PDF), campi facoltativi: voci in più lette dal cedolino, scadenza delle addizionali, totali dell'ultimo cedolino letto */
+  altre_trattenute:[],altre_competenze:[],add_fine:"",ultimo_cedolino:null});
+const SOLDI=["assegno_funzionale","assegno_personale","ip_prima","ivc_2025","ivc_2026","detrazione","riscatto","prestito","sindacato","add_regionale","add_comunale"];
+const ORE=["ore_feriali","ore_notturne_o_festive","ore_notturne_festive"];
+const BOOL=["riscatto_on","riscatto_deducibile","prestito_on","sindacato_on","add_regionale_on","add_comunale_on","str_on","arr_ip_tredicesima","arr_ivc_tredicesima"];
+const MESEK=["grado2_dal","prestito_fine","add_fine"];
+const pulisci=(t,max)=>typeof t==="string"?t.replace(/[\u0000-\u001f\u007f]/g," ").replace(/\s+/g," ").trim().slice(0,max):"";
+const TAR=["feriale","notturno_o_festivo","notturno_festivo"];
+let S=CT_VUOTO();
+
+/* numeri scritti all'italiana o con il punto: «1.234,56», «98,10», «98.10» */
+function leggiNum(v){if(v==null)return null;if(typeof v==="number")return isFinite(v)?v:NaN;let s=String(v).trim().replace(/\s|€|%/g,"");if(s==="")return null;
+  if(s.includes(","))s=s.replace(/\./g,"").replace(",",".");else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,"");
+  if(!/^-?\d+(\.\d+)?$/.test(s))return NaN;return Number(s);}
+
+/* ---------- convalida rigorosa (nessun eval): restituisce {o: dati puliti, e: [errori]} ---------- */
+function ctConvalida(x,modo){const E=[],V=CT_VUOTO(),o=modo==="unisci"?JSON.parse(JSON.stringify(S)):CT_VUOTO();
+  if(!x||typeof x!=="object"||Array.isArray(x))return {o:null,e:["Il testo non contiene un elenco di dati tra parentesi graffe { }."]};
+  const soldi=(k,v,max)=>{const n=leggiNum(v);if(n===null)return null;if(!isFinite(n)||n<0||n>(max||99999.99)){E.push("«"+k+"»: importo non valido ("+String(v).slice(0,20)+")");return undefined;}return r2(n);};
+  const gr=(k,v)=>{if(v===""||v==null)return "";if(typeof v!=="string"){E.push("«"+k+"»: deve essere un testo");return undefined;}
+    const t=v.trim().toLowerCase(),g=GRADI.find(y=>y.id===t||y.nome.toLowerCase()===t);if(!g){E.push("«"+k+"»: grado sconosciuto ("+v.slice(0,40)+")");return undefined;}
+    if(!gOk(g)){E.push("«"+k+"»: per «"+g.nome+"» il parametro non è pubblicato");return undefined;}return g.id;};
+  const mese=(k,v)=>{if(v===""||v==null)return "";if(typeof v!=="string"||!/^(20[2-4]\d)-(0[1-9]|1[0-2])$/.test(v)){E.push("«"+k+"»: scrivi anno e mese così: 2027-05");return undefined;}return v;};
+  for(const k of Object.keys(x)){const v=x[k];let r;
+    if(!Object.prototype.hasOwnProperty.call(V,k)){E.push("«"+k+"»: campo sconosciuto");continue;}
+    if(k==="formato"){if(v!=="contratto-v1")E.push("«formato»: deve essere \"contratto-v1\"");continue;}
+    if(k==="grado"||k==="grado2")r=gr(k,v);
+    else if(k==="livello"){r=String(v);if(!LIVELLI.includes(r)){E.push("«livello»: uno tra 2024, 2025, 2026, 2027");r=undefined;}}
+    else if(k==="mese"){r=Number(v);if(!Number.isInteger(r)||r<1||r>12){E.push("«mese»: un numero da 1 a 12");r=undefined;}}
+    else if(SOLDI.includes(k))r=soldi(k,v);
+    else if(ORE.includes(k)){const n=leggiNum(v);if(n===null)r=null;else if(!isFinite(n)||n<0||n>300){E.push("«"+k+"»: ore da 0 a 300");r=undefined;}else r=r2(n);}
+    else if(BOOL.includes(k)){if(typeof v!=="boolean"){E.push("«"+k+"»: true oppure false");r=undefined;}else r=v;}
+    else if(MESEK.includes(k))r=mese(k,v);
+    else if(k==="arr_aliquota_media"){const n=leggiNum(v);if(n===null)r=null;else if(!isFinite(n)||n<0||n>50){E.push("«arr_aliquota_media»: una percentuale da 0 a 50");r=undefined;}else r=r2(n);}
+    else if(k==="tariffe_2024"){if(!v||typeof v!=="object"||Array.isArray(v)){E.push("«tariffe_2024»: { \"feriale\": …, \"notturno_o_festivo\": …, \"notturno_festivo\": … }");continue;}
+      r={feriale:null,notturno_o_festivo:null,notturno_festivo:null};for(const t of Object.keys(v)){if(!TAR.includes(t)){E.push("«tariffe_2024."+t+"»: campo sconosciuto");continue;}const n=soldi("tariffe_2024."+t,v[t],999);if(n!==undefined)r[t]=n;}}
+    else if(k==="aliquote"){if(!v||typeof v!=="object"||Array.isArray(v)){E.push("«aliquote»: { \"pensione\": 8.8, … }");continue;}
+      r={};for(const a of Object.keys(v)){if(!Object.prototype.hasOwnProperty.call(ALQ,a)){E.push("«aliquote."+a+"»: aliquota sconosciuta");continue;}const n=leggiNum(v[a]);if(n===null)continue;
+        if(!isFinite(n)||n<0||n>(/lim/.test(a)?10000000:100)){E.push("«aliquote."+a+"»: valore non valido");continue;}r[a]=n;}}
+    else if(k==="righe"){if(!Array.isArray(v)||v.length>60){E.push("«righe»: un elenco (al massimo 60) di { \"mese\": \"2027-05\", \"testo\": \"…\" }");continue;}
+      r=[];v.forEach((y,i)=>{if(!y||typeof y!=="object"||Array.isArray(y)){E.push("«righe» n. "+(i+1)+": non valida");return;}
+        const ks=Object.keys(y).filter(z=>z!=="mese"&&z!=="testo");if(ks.length){E.push("«righe» n. "+(i+1)+": campo sconosciuto «"+ks[0]+"»");return;}
+        const m=mese("righe n. "+(i+1)+" mese",y.mese);const t=typeof y.testo==="string"?y.testo.replace(/[\u0000-\u001f\u007f]/g," ").trim():"";
+        if(!m||!t||t.length>120){if(m!==undefined)E.push("«righe» n. "+(i+1)+": serve il mese e un testo da 1 a 120 caratteri");return;}r.push({mese:m,testo:t});});}
+    else if(k==="altre_trattenute"||k==="altre_competenze"){const tr=k==="altre_trattenute",ks=tr?["testo","importo","fine","attiva"]:["testo","importo","attiva"];
+      if(!Array.isArray(v)||v.length>20){E.push("«"+k+"»: un elenco (al massimo 20) di { \"testo\", \"importo\""+(tr?", \"fine\"":"")+", \"attiva\" }");continue;}
+      r=[];v.forEach((y,i)=>{const n="«"+k+"» n. "+(i+1);if(!y||typeof y!=="object"||Array.isArray(y)){E.push(n+": non valida");return;}
+        const u=Object.keys(y).find(z=>!ks.includes(z));if(u){E.push(n+": campo sconosciuto «"+u+"»");return;}
+        const t=pulisci(y.testo,60);if(!t){E.push(n+": serve un testo");return;}
+        const im=soldi(n+" importo",y.importo);if(im===undefined)return;if(im===null){E.push(n+": serve l'importo");return;}
+        if(y.attiva!==undefined&&typeof y.attiva!=="boolean"){E.push(n+": «attiva» è true oppure false");return;}
+        const x={testo:t,importo:im};if(tr){const f=mese(n+" fine",y.fine);if(f===undefined)return;x.fine=f;}x.attiva=y.attiva!==false;r.push(x);});}
+    else if(k==="ultimo_cedolino"){if(v===null){r=null;}else if(!v||typeof v!=="object"||Array.isArray(v)){E.push("«ultimo_cedolino»: { \"rata\", \"lordo\", \"prev\", \"irpef\", \"netto\" } oppure null");continue;}
+      else{const u=Object.keys(v).find(z=>!["rata","lordo","prev","irpef","netto"].includes(z));if(u){E.push("«ultimo_cedolino»: campo sconosciuto «"+u+"»");continue;}
+        const ra=mese("ultimo_cedolino.rata",v.rata);r={rata:ra||""};for(const z of ["lordo","prev","irpef","netto"]){const n=soldi("ultimo_cedolino."+z,v[z]);r[z]=n===undefined?null:n;}
+        if(ra===undefined||!ra){if(ra!==undefined)E.push("«ultimo_cedolino»: serve la rata (AAAA-MM)");r=undefined;}}}
+    if(r!==undefined)o[k]=r;}
+  if(o.grado2&&!o.grado){E.push("«grado2» senza «grado»");}
+  if(o.grado2&&!o.grado2_dal)E.push("«grado2_dal»: serve il mese del cambio di grado");
+  return {o:E.length?null:o,e:E};}
+
+/* l'ingresso unico: Incolla i miei dati (modo "sostituisci") e, in futuro, il lettore del PDF (modo "unisci") */
+function ctApplica(x,opz){const modo=(opz&&opz.modo)||"sostituisci",R=ctConvalida(x,modo);if(!R.o)return {ok:false,errori:R.e};
+  S=R.o;salva();renderTutto();return {ok:true,errori:[]};}
+window.ctApplica=ctApplica;
+/* «Copia i miei dati»: stessa forma, chiavi sempre nello stesso ordine (andata e ritorno identici) */
+function ctEsporta(){const V=CT_VUOTO(),o={};for(const k of Object.keys(V))o[k]=k==="tariffe_2024"?Object.fromEntries(TAR.map(t=>[t,S.tariffe_2024[t]??null])):k==="aliquote"?Object.fromEntries(Object.keys(ALQ).filter(a=>S.aliquote[a]!=null).map(a=>[a,S.aliquote[a]])):S[k]===undefined?V[k]:S[k];
+  return JSON.stringify(o);}
+window.ctEsporta=ctEsporta;
+
+/* ---------- salvataggio: localStorage + copia nel database del dispositivo (come le altre pagine) ---------- */
+function kvDb(){return new Promise((res,rej)=>{try{const r=indexedDB.open("licenze-marco",1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains("kv"))r.result.createObjectStore("kv");};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);}catch(e){rej(e);}});}
+function kv(mode,k,v){return kvDb().then(db=>new Promise((res,rej)=>{const tx=db.transaction("kv",mode),st=tx.objectStore("kv"),q=mode==="readonly"?st.get(k):st.put(v,k);let out;q.onsuccess=()=>{out=q.result;};tx.oncomplete=()=>res(out);tx.onerror=()=>rej(tx.error);}));}
+let saveT=null;
+function salva(){const t=ctEsporta();try{localStorage.setItem(CT_KEY,t);}catch(e){}clearTimeout(saveT);saveT=setTimeout(()=>{kv("readwrite","contratto",t).catch(()=>{});},400);}
+window.__flush=()=>{try{localStorage.setItem(CT_KEY,ctEsporta());}catch(e){}};
+function carica(){let x=null;try{x=JSON.parse(localStorage.getItem(CT_KEY)||"null");}catch(e){}
+  if(x){const R=ctConvalida(x,"sostituisci");if(R.o)S=R.o;else{console.warn("contratto: dati salvati non validi",R.e);}}
+  return !!x;}
+/* stato dei riquadri (aperto/chiuso): solo interfaccia, non entra nelle copie */
+let UI={};try{UI=JSON.parse(localStorage.getItem(CT_UI)||"{}")||{};}catch(e){UI={};}
+const aperto=(k,def)=>k in UI?!!UI[k]:def;
+function cd(k,titolo,corpo,def,sm){return `<details class="cd" data-k="${k}"${aperto(k,def)?" open":""}><summary><h2>${titolo}</h2>${sm?`<span class="sm">${sm}</span>`:""}</summary><div class="cdb">${corpo}</div></details>`;}
+
+/* ================= IL CALCOLO ================= */
+const A=k=>S.aliquote[k]!=null?S.aliquote[k]:ALQ[k].v;
+const Adv=k=>S.aliquote[k]==null&&isDV(ALQ[k]);
+const nv=v=>typeof v==="number"&&isFinite(v)?v:0;
+function gradoA(ym){return S.grado2&&S.grado2_dal&&ym>=S.grado2_dal?S.grado2:S.grado;}
+function apA(ym){return (!S.grado2||!S.grado2_dal||ym>=S.grado2_dal)?nv(S.assegno_personale):0;}
+const refYM=L=>(L==="2024"?"2026":L)+"-"+pad(S.mese||1);  /* il livello 2024 è il cedolino con le tabelle di prima, come pagato fino a dicembre 2026 */
+const stip=(g,L)=>r2(g.parametro.v*PUNTO(L)/12);
+const stipDV=(g,L)=>isDV(g.parametro)||isDV(CT_D.punto[L]);
+/* indennità pensionabile: 2026 e 2027 dai dati; prima = importo 2026 − incremento 2026 (o il valore del proprio cedolino, solo per il primo grado) */
+function ipInfo(gid,L){const g=G(gid),I=g&&g.indennita_pensionabile,mia=gid===S.grado&&S.ip_prima!=null;
+  if(L==="2024"||L==="2025"){if(mia)return {v:S.ip_prima,dv:false,mia:1};if(I&&I["2026"]&&I.incremento_2026)return {v:r2(I["2026"].v-I.incremento_2026.v),dv:true,der:1};return {v:null,dv:false,manca:1};}
+  if(!I)return mia?{v:S.ip_prima,dv:false,mia:1}:{v:null,manca:1};
+  if(mia)return {v:r2(S.ip_prima+I["incremento_"+L].v),dv:isDV(I["incremento_"+L]),mia:1};
+  return {v:I[L].v,dv:isDV(I[L])};}
+function irpefAnno(x){if(!(x>0))return 0;const l1=A("irpef_lim1"),l2=A("irpef_lim2");
+  return Math.min(x,l1)*A("irpef_1")/100+Math.max(0,Math.min(x,l2)-l1)*A("irpef_2")/100+Math.max(0,x-l2)*A("irpef_3")/100;}
+const irpefDV=()=>["irpef_1","irpef_2","irpef_3","irpef_lim1","irpef_lim2"].some(Adv);
+/* straordinario del mese con le tariffe dell'anno (2024: solo se le tariffe le scrive l'utente) */
+const ORE_T={feriale:"ore_feriali",notturno_o_festivo:"ore_notturne_o_festive",notturno_festivo:"ore_notturne_festive"};
+function tariffe(gid,L){if(L==="2024"){const t=S.tariffe_2024,ok=TAR.every(k=>t[k]!=null||!(nv(S[ORE_T[k]])>0))&&TAR.some(k=>t[k]!=null);return ok?{t:Object.fromEntries(TAR.map(k=>[k,t[k]==null?0:t[k]])),dv:false}:null;}const g=G(gid),x=g&&g.straordinario&&g.straordinario[L];return x?{t:x,dv:isDV(x)}:null;}
+function oreTot(){return nv(S.ore_feriali)+nv(S.ore_notturne_o_festive)+nv(S.ore_notturne_festive);}
+function straord(gid,L){const T=tariffe(gid,L);if(!T)return null;const t=T.t;return {v:r2(nv(S.ore_feriali)*t.feriale+nv(S.ore_notturne_o_festive)*t.notturno_o_festivo+nv(S.ore_notturne_festive)*t.notturno_festivo),dv:T.dv,t};}
+const pronto=()=>!!(S.grado&&S.assegno_funzionale!=null&&S.detrazione!=null);
+
+/* il cedolino di un livello: righe con importo e segno «da verificare» (dv: anche uno solo dei valori usati non è ufficiale) */
+function cedolino(L,ymO){const ym=ymO||refYM(L),gid=gradoA(ym),g=G(gid);if(!gOk(g))return null;
+  const iy=S["ivc_"+ym.slice(0,4)],st=stip(g,L),sdv=stipDV(g,L),ivc=L==="2024"?nv(iy!=null?iy:S.ivc_2026!=null?S.ivc_2026:S.ivc_2025):0,ap=apA(ym),IP=ipInfo(gid,L),ip=nv(IP.v),af=nv(S.assegno_funzionale);
+  const fisso=r2(st+ivc+ap+ip+af),fdv=sdv||!!IP.dv;
+  let SX=null;if(S.str_on&&oreTot()>0)SX=straord(gid,L);const sx=SX?SX.v:0;
+  const AC=(S.altre_competenze||[]).filter(x=>x.attiva),ac=r2(AC.reduce((a,x)=>a+x.importo,0));
+  const lordo=r2(fisso+sx+ac),ldv=fdv||!!(SX&&SX.dv);
+  const b6=r2(st+ivc+ap),bP=r2(fisso+A("sei_scatti")/100*b6),bF=r2(st+ivc+ap+af);
+  const pens=r2(A("pensione")/100*bP),cred=r2(A("credito")/100*bP),fp=r2(A("fondo_previdenza")/100*bF),bu=r2(A("buonuscita")/100*A("buonuscita_base")/100*bF);
+  const sP=r2(A("str_pensione")/100*sx),sC=r2(A("str_credito")/100*sx),aP=r2(A("altre_pensione")/100*ac),aC=r2(A("altre_credito")/100*ac),adv=Adv("altre_pensione")||Adv("altre_credito");
+  const pdv=fdv||Adv("pensione")||Adv("sei_scatti"),cdv=fdv||Adv("credito")||Adv("sei_scatti"),fpdv=sdv||Adv("fondo_previdenza"),budv=sdv||Adv("buonuscita")||Adv("buonuscita_base"),sdv2=!!(SX&&SX.dv)||Adv("str_pensione")||Adv("str_credito");
+  const contr=r2(pens+cred+fp+bu+sP+sC+aP+aC),cndv=pdv||cdv||fpdv||budv||(sx>0&&sdv2)||(ac>0&&adv);
+  const risc=S.riscatto_on?nv(S.riscatto):0,ded=S.riscatto_deducibile?risc:0;
+  const imp=r2(lordo-contr-ded),ann=r2(imp*12),irL=r2(irpefAnno(ann)/12),detr=nv(S.detrazione),irpef=Math.max(0,r2(irL-detr)),idv=cndv||ldv||irpefDV();
+  const prest=S.prestito_on&&(!S.prestito_fine||ym<=S.prestito_fine)?nv(S.prestito):0,addOk=!S.add_fine||ym<=S.add_fine,addN=S.add_fine?(addOk?"fino a "+ymLab(S.add_fine):"finita a "+ymLab(S.add_fine)):"";
+  const alt=[["Riscatto buonuscita",risc,S.riscatto_on,S.riscatto,S.riscatto_deducibile?"deducibile: tolto dall'imponibile":"non deducibile"],
+    ["Prestito",prest,S.prestito_on,S.prestito,S.prestito_fine?(ym<=S.prestito_fine?"fino a "+ymLab(S.prestito_fine):"finito a "+ymLab(S.prestito_fine)):""],
+    ["Quota sindacale",S.sindacato_on?nv(S.sindacato):0,S.sindacato_on,S.sindacato,""],
+    ["Addizionale regionale",S.add_regionale_on&&addOk?nv(S.add_regionale):0,S.add_regionale_on,S.add_regionale,addN],
+    ["Addizionale comunale",S.add_comunale_on&&addOk?nv(S.add_comunale):0,S.add_comunale_on,S.add_comunale,addN]]
+    .concat((S.altre_trattenute||[]).map(x=>{const v=!x.fine||ym<=x.fine;return [esc(x.testo),x.attiva&&v?x.importo:0,x.attiva,x.importo,x.fine?(v?"fino a "+ymLab(x.fine):"finita a "+ymLab(x.fine)):"letta dal cedolino"];}));
+  const altT=r2(alt.reduce((a,x)=>a+x[1],0));
+  const netto=r2(lordo-contr-irpef-altT);
+  return {L,ym,gid,g,st,sdv,ivc,ap,IP,ip,af,fisso,SX,sx,AC,ac,aP,aC,adv,lordo,ldv,b6,bP,bF,pens,cred,fp,bu,sP,sC,pdv,cdv,fpdv,budv,sdv2,contr,cndv,risc,ded,imp,ann,irL,detr,irpef,idv,alt,altT,netto,ndv:idv};}
+
+/* aumenti lordi del grado (senza dati personali): stipendio + indennità pensionabile rispetto al 2024 */
+function aumento(L,gid){const g=G(gid);if(!gOk(g))return null;const s=stip(g,L)-stip(g,"2024"),a=ipInfo(gid,L),b=ipInfo(gid,"2024");
+  return {st:r2(s),ip:r2(nv(a.v)-nv(b.v)),tot:r2(s+nv(a.v)-nv(b.v)),dv:stipDV(g,L)||isDV(g.parametro)||!!a.dv||!!b.dv,s:stip(g,L),i:a.v,idv:!!a.dv};}
+
+/* arretrati 2025-2026, mese per mese, con il grado di ciascun mese; più le due tredicesime */
+function arretrati(){if(!gOk(G(S.grado)))return null;const out={anni:[],dv:false};
+  for(const Y of ["2025","2026"]){const righe=[];let sS=0,sI=0,sV=0,dv=false;const ivc=nv(S["ivc_"+Y]);
+    for(let m=1;m<=12;m++){const ym=Y+"-"+pad(m),gid=gradoA(ym),g=G(gid);if(!gOk(g))return null;
+      const dS=r2(stip(g,Y)-stip(g,"2024")),a=ipInfo(gid,Y),b=ipInfo(gid,"2024"),dI=Y==="2026"?r2(nv(a.v)-nv(b.v)):0;
+      dv=dv||stipDV(g,Y)||(Y==="2026"&&(!!a.dv||!!b.dv));
+      righe.push({ym,gid,dS,dI,ivc,tot:r2(dS+dI-ivc)});sS+=dS;sI+=dI;sV+=ivc;}
+    const t13={ym:Y+"-13",dS:r2(sS/12),dI:S.arr_ip_tredicesima?r2(sI/12):0,ivc:S.arr_ivc_tredicesima?ivc:0};t13.tot=r2(t13.dS+t13.dI-t13.ivc);righe.push(t13);
+    const base=r2(righe.reduce((a,x)=>a+x.dS-x.ivc,0)),ipT=r2(righe.reduce((a,x)=>a+x.dI,0)),lordo=r2(base+ipT);
+    const bP=r2(lordo+A("sei_scatti")/100*base);
+    const c={pens:r2(A("pensione")/100*bP),cred:r2(A("credito")/100*bP),fp:r2(A("fondo_previdenza")/100*base),bu:r2(A("buonuscita")/100*A("buonuscita_base")/100*base)};
+    const contr=r2(c.pens+c.cred+c.fp+c.bu),imp=r2(lordo-contr),al=S.arr_aliquota_media,irpef=al!=null?r2(al/100*imp):null,netto=irpef!=null?r2(imp-irpef):null;
+    out.anni.push({Y,righe,base,ipT,lordo,c,contr,imp,irpef,netto,dv:dv||["pensione","sei_scatti","credito","fondo_previdenza","buonuscita","buonuscita_base"].some(Adv)});out.dv=out.dv||dv;}
+  const sum=k=>out.anni.every(a=>a[k]!=null)?r2(out.anni.reduce((s,a)=>s+a[k],0)):null;
+  out.lordo=sum("lordo");out.contr=sum("contr");out.irpef=sum("irpef");out.netto=sum("netto");return out;}
+
+/* ================= L'INTERFACCIA ================= */
+function campo(k,lab,opz){opz=opz||{};const v=k.includes(".")?k.split(".").reduce((o,p)=>o&&o[p],S):S[k];
+  const val=opz.ali?(S.aliquote[opz.ali]!=null?num0(S.aliquote[opz.ali]):num0(ALQ[opz.ali].v)):v==null?"":opz.ore?num0(v):NF.format(v);
+  return `<label class="fld"><span>${lab}${opz.dv?DVM:""}</span><span class="eur" data-u="${opz.u||"€"}"><input type="text" inputmode="decimal" autocomplete="off" data-f="${k}"${opz.ali?` data-ali="${opz.ali}"`:""} value="${esc(val)}" placeholder="${esc(opz.ph||"")}"></span>${opz.h?`<small>${opz.h}</small>`:""}</label>`;}
+const inter=(k,lab)=>`<label class="sw"><input type="checkbox" data-b="${k}"${S[k]?" checked":""}><span>${lab}</span></label>`;
+function selGrado(k,vuoto){return `<select data-s="${k}" aria-label="${k==="grado2"?"Nuovo grado":"Grado"}"><option value="">${vuoto}</option>${RUOLI.map(r=>`<optgroup label="${esc(r)}">${GRADI.filter(g=>g.ruolo===r).map(g=>`<option value="${g.id}"${S[k]===g.id?" selected":""}${gOk(g)?"":" disabled"}>${esc(g.nome)}${gOk(g)?" · "+NF.format(g.parametro.v):" — parametro non pubblicato"}</option>`).join("")}</optgroup>`).join("")}</select>`;}
+
+function vSinistra(){
+  const gr=cd("gr","🎖️ Grado e livello",
+    `<label class="fld"><span>Il mio grado</span>${selGrado("grado","— scegli il grado —")}<small>Il numero dopo il nome è il parametro${DVM}</small></label>
+     <div class="fld"><span>Livello stipendiale</span><div class="lvs" role="group" aria-label="Livello stipendiale">${LIVELLI.map(L=>`<button type="button" data-lv="${L}" class="${S.livello===L?"on":""}" aria-pressed="${S.livello===L}">${lvLab(L)}</button>`).join("")}</div>
+       <small>2024 = tabelle di prima (punto ${NF.format(PUNTO("2024"))}), come nel cedolino fino a dicembre 2026; poi punto ${NF.format(PUNTO("2025"))}, ${NF.format(PUNTO("2026"))}, ${NF.format(PUNTO("2027"))}.</small></div>
+     <label class="fld"><span>Mese del cedolino</span><select data-s="mese">${MESI.map((m,i)=>`<option value="${i+1}"${S.mese===i+1?" selected":""}>${m}</option>`).join("")}</select><small>Conta per il cambio di grado e per la fine del prestito.</small></label>
+     <div class="tr"><b style="font-size:15px">Cambio di grado</b><label class="fld" style="margin-top:6px"><span>Nuovo grado (facoltativo)</span>${selGrado("grado2","nessun cambio")}</label>
+     <label class="fld"><span>Dal mese</span><input type="month" data-m="grado2_dal" value="${esc(S.grado2_dal)}" min="2024-01" max="2049-12"></label></div>`,true);
+  const io=cd("io","👤 I miei dati",
+    `<p class="nota" style="margin-top:0">Dal tuo cedolino. Restano solo su questo iPad e nelle copie dell'app.</p>
+     ${campo("assegno_funzionale","Assegno funzionale",{h:"il contratto non lo cambia"})}
+     ${campo("detrazione","Detrazione IRPEF del mese",{h:"quella del cedolino (lavoro dipendente e familiari)"})}
+     <div class="g2">${campo("ivc_2025","I.V.C. mensile 2025")}${campo("ivc_2026","I.V.C. mensile 2026")}</div>
+     <p class="nota" style="margin-top:-4px">Indennità di vacanza contrattuale percepita: si toglie dagli arretrati e finisce con le tabelle nuove.</p>
+     ${campo("assegno_personale","Assegno personale mensile",{h:"serve se il nuovo grado ha un parametro più basso; vale dal mese del cambio di grado (senza cambio, sempre)"})}
+     ${campo("ip_prima","Indennità pensionabile prima del contratto",{h:"facoltativa: se la scrivi vale per il primo grado e si aggiungono gli incrementi 2026 e 2027; vuota = importo 2026 − incremento 2026 dalle tabelle"})}`,!pronto());
+  const tr=cd("tr","➖ Altre trattenute",
+    `<div class="tr" style="border:0;margin:0;padding:0"><div class="tr-h">${inter("riscatto_on","Riscatto buonuscita")}</div>${campo("riscatto","Importo mensile")}${inter("riscatto_deducibile","deducibile (si toglie dall'imponibile)")}</div>
+     <div class="tr"><div class="tr-h">${inter("prestito_on","Prestito")}</div><div class="g2">${campo("prestito","Rata mensile")}<label class="fld"><span>Ultimo mese</span><input type="month" data-m="prestito_fine" value="${esc(S.prestito_fine)}"></label></div></div>
+     <div class="tr"><div class="tr-h">${inter("sindacato_on","Quota sindacale")}</div>${campo("sindacato","Importo mensile")}</div>
+     <div class="tr"><div class="tr-h">${inter("add_regionale_on","Addizionale regionale")}</div>${campo("add_regionale","Importo mensile")}</div>
+     <div class="tr"><div class="tr-h">${inter("add_comunale_on","Addizionale comunale")}</div>${campo("add_comunale","Importo mensile")}
+     <label class="fld"><span>Ultimo mese delle addizionali</span><input type="month" data-m="add_fine" value="${esc(S.add_fine)}"><small>dopo questo mese non si applicano</small></label></div>
+     ${(S.altre_trattenute||[]).map((x,i)=>`<div class="tr"><div class="tr-h"><label class="sw"><input type="checkbox" data-arr="altre_trattenute" data-i="${i}" data-p="attiva"${x.attiva?" checked":""}><span>${esc(x.testo)}</span></label><button type="button" class="del" data-arrdel="altre_trattenute" data-i="${i}" aria-label="Togli la voce">🗑️</button></div><div class="g2"><label class="fld"><span>Importo mensile</span><span class="eur" data-u="€"><input type="text" inputmode="decimal" autocomplete="off" data-arr="altre_trattenute" data-i="${i}" data-p="importo" value="${esc(NF.format(x.importo))}"></span></label><label class="fld"><span>Ultimo mese</span><input type="month" data-arr="altre_trattenute" data-i="${i}" data-p="fine" value="${esc(x.fine)}"></label></div></div>`).join("")}
+     <div class="tr addv"><input type="text" id="ctNt" maxlength="60" placeholder="altra trattenuta (per esempio un recupero)" aria-label="Nome della trattenuta"><button type="button" class="btn" id="ctNtA">➕</button></div>`,false);
+  const ac=cd("ac","➕ Altre competenze",`<p class="nota" style="margin-top:0">Voci fisse in più del cedolino (per esempio un'indennità). Entrano nel lordo; contributi ${pct(A("altre_pensione"))} e ${pct(A("altre_credito"))} e IRPEF come lo straordinario (ipotesi, in «Aliquote usate»).</p>
+     ${(S.altre_competenze||[]).map((x,i)=>`<div class="tr"><div class="tr-h"><label class="sw"><input type="checkbox" data-arr="altre_competenze" data-i="${i}" data-p="attiva"${x.attiva?" checked":""}><span>${esc(x.testo)}</span></label><button type="button" class="del" data-arrdel="altre_competenze" data-i="${i}" aria-label="Togli la voce">🗑️</button></div><label class="fld"><span>Importo mensile</span><span class="eur" data-u="€"><input type="text" inputmode="decimal" autocomplete="off" data-arr="altre_competenze" data-i="${i}" data-p="importo" value="${esc(NF.format(x.importo))}"></span></label></div>`).join("")||'<p class="nota">nessuna</p>'}
+     <div class="tr addv"><input type="text" id="ctNc" maxlength="60" placeholder="nome della voce" aria-label="Nome della competenza"><button type="button" class="btn" id="ctNcA">➕</button></div>`,false,(S.altre_competenze||[]).length?String(S.altre_competenze.filter(x=>x.attiva).length)+" attive":"");
+  const sx=cd("sx","⏱️ Straordinario",
+    `<p class="nota" style="margin-top:0">Ore tipiche di un mese, per fascia. Le tariffe del grado sono in «Straordinario: quanto vale».</p>
+     <div class="g3">${campo("ore_feriali","Feriale",{u:"h",ore:1})}${campo("ore_notturne_o_festive","Notturno o festivo",{u:"h",ore:1})}${campo("ore_notturne_festive","Notturno festivo",{u:"h",ore:1})}</div>
+     ${inter("str_on","includi lo straordinario nel lordo e nel netto")}
+     <b style="font-size:14px">Tariffe orarie 2024 (facoltative)</b><p class="nota">Non sono nei dati: se le copi dal cedolino si vede l'aumento rispetto al 2024.</p>
+     <div class="g3">${campo("tariffe_2024.feriale","Feriale",{u:"€/h"})}${campo("tariffe_2024.notturno_o_festivo","Nott. o fest.",{u:"€/h"})}${campo("tariffe_2024.notturno_festivo","Nott. festivo",{u:"€/h"})}</div>`,false);
+  const AL=[["pensione","Pensione"],["sei_scatti","«Sei scatti»: maggiorazione della base"],["credito","Fondo credito"],["fondo_previdenza","Fondo di previdenza"],["buonuscita","Buonuscita"],["buonuscita_base","Buonuscita: parte della base"],["str_pensione","Straordinario: pensione"],["str_credito","Straordinario: fondo credito"],["altre_pensione","Altre competenze: pensione"],["altre_credito","Altre competenze: credito"],["irpef_1","IRPEF 1° scaglione"],["irpef_lim1","fino a",1],["irpef_2","IRPEF 2° scaglione"],["irpef_lim2","fino a",1],["irpef_3","IRPEF oltre"]];
+  const al=cd("al","％ Aliquote usate",`<p class="nota" style="margin-top:0">Valori predefiniti dal file dei dati; puoi correggerli (restano su questo iPad).</p><div class="g2">${AL.map(([k,l,e])=>campo("aliquote."+k,l,{ali:k,u:e?"€":"%",dv:isDV(ALQ[k])&&S.aliquote[k]==null,h:ALQ[k].nota?esc(ALQ[k].nota):""})).join("")}</div>
+     <button type="button" class="btn" id="ctRip">↺ Ripristina le aliquote</button>`,false,Object.keys(S.aliquote).length?"corrette da te":"");
+  const im=`<div class="card"><div class="btns"><button type="button" class="btn pri" id="ctInc">📋 Incolla i miei dati</button><button type="button" class="btn" id="ctCop">📤 Copia i miei dati</button>
+     <label class="btn" id="ctPdf" for="ctPdfIn">📄 Carica il cedolino in PDF<input type="file" id="ctPdfIn" class="vh" accept="application/pdf,.pdf"></label></div>
+     <p class="nota" style="margin-bottom:0">Il PDF si legge qui sull'iPad: non viene conservato né inviato. Prima di salvare vedi che cosa ho letto.</p></div>`;
+  return gr+im+io+tr+ac+sx+al;}
+
+function vDestra(){
+  if(!S.grado||!gOk(G(S.grado)))return `<div class="card inv" style="margin:0"><b>Scegli il tuo grado</b>Poi la pagina mostra gli aumenti lordi; con «I miei dati» anche trattenute, netto e arretrati.</div>`+vStraord();
+  const L=S.livello,ok=pronto();let o="";
+  if(!ok){const a=aumento(L,gradoA(refYM(L)));
+    o+=`<div class="hero"><div class="big"><span class="k">Aumento lordo al mese ${L==="2024"?"":"("+lvLab(L)+")"}</span><span class="v">${L==="2024"?"—":eurS(a.tot)}${dvm(a.dv&&L!=="2024")}</span><span class="s">stipendio e indennità pensionabile rispetto al 2024</span></div>
+      <div><span class="k">Stipendio ${lvLab(L)}</span><span class="v">${eur(a.s)}${dvm(stipDV(G(gradoA(refYM(L))),L))}</span><span class="s">parametro × punto ÷ 12</span></div>
+      <div><span class="k">Indennità pensionabile</span><span class="v">${eur(a.i)}${dvm(a.idv)}</span><span class="s">${L<"2026"?"misura prima del contratto":"dal 1° gennaio "+L}</span></div></div>`;
+    o+=`<div class="card inv" style="margin:0"><b>Completa «I miei dati»</b>Con l'assegno funzionale e la detrazione IRPEF del tuo cedolino la pagina calcola ritenute, IRPEF e netto. Oppure usa «📋 Incolla i miei dati».</div>`;
+    o+=cd("au","📈 Aumenti lordi del grado",vAumenti(),true);}
+  else{const C=cedolino(L),B=cedolino("2024");
+    const dif=L==="2024"?null:r2(C.netto-B.netto);
+    o+=`<div class="hero"><div class="big"><span class="k">Netto in busta</span><span class="v" id="ctNetto">${eur(C.netto)}${dvm(C.ndv)}</span><span class="s">${esc(C.g.nome)} · ${ymLab(C.ym)}${L==="2024"?" (tabelle di prima)":""}</span></div>
+      <div><span class="k">Lordo del mese</span><span class="v">${eur(C.lordo)}${dvm(C.ldv)}</span><span class="s">${C.sx?"con lo straordinario":"voci fisse"}</span></div>
+      <div><span class="k">Rispetto al cedolino 2024</span><span class="v ${dif>0?"up":dif<0?"down":""}">${dif==null?"—":eurS(dif)}${dif==null?"":dvm(C.ndv||B.ndv)}</span><span class="s">${dif==null?"è il cedolino di riferimento":"netto in più al mese"}</span></div></div>`;
+    o+=cd("vc","🧾 Voci del cedolino · "+lvLab(L),vVoci(C),true);
+    o+=cd("cf","📊 I quattro livelli a confronto",vConfronto(),true);}
+  o+=tryR(vConfrontoPdf,"");
+  o+=vStraord();
+  const RA=tryR(arretrati,null);o+=cd("ar","💶 Arretrati 2025-2026 (stima)",vArretrati(),ok,RA&&RA.lordo!=null?eur(RA.lordo)+" lordi":"");
+  return o;}
+
+function riga(l,sub,v,dv,cls){return `<tr${cls?` class="${cls}"`:""}><td>${l}${sub?`<small>${sub}</small>`:""}</td><td class="r">${eur(v)}${dvm(dv)}</td></tr>`;}
+function vVoci(C){const p=A("pensione"),s6=A("sei_scatti");let o=`<div class="tbw"><table class="tb"><tbody>`;
+  o+=`<tr class="sez"><td colspan="2">COMPETENZE</td></tr>`;
+  o+=riga("Stipendio (con I.I.S. conglobata)","parametro "+NF.format(C.g.parametro.v)+" × punto "+NF.format(PUNTO(C.L))+" ÷ 12",C.st,C.sdv);
+  if(C.ivc)o+=riga("Indennità di vacanza contrattuale","I.V.C. inserita da te",C.ivc,false);
+  if(C.ap)o+=riga("Assegno personale","inserito da te",C.ap,false);
+  o+=riga("Indennità pensionabile",C.IP.mia?"dal tuo cedolino"+(C.L>="2026"?" + incremento "+C.L:""):C.IP.der?"importo 2026 − incremento 2026":C.IP.manca?"manca: scrivila in «I miei dati»":"tabella "+C.L,C.ip,C.IP.dv);
+  o+=riga("Assegno funzionale","inserito da te",C.af,false);
+  if(C.SX)o+=riga("Straordinario",num0(oreTot())+" ore · tariffe "+C.L,C.sx,C.SX.dv);
+  else if(S.str_on&&oreTot()>0)o+=`<tr class="off"><td colspan="2">Straordinario non incluso: mancano le tariffe ${C.L}</td></tr>`;
+  C.AC.forEach(x=>{o+=riga(esc(x.testo),"altra competenza (inserita o letta dal cedolino)",x.importo,false);});
+  o+=riga("Lordo","",C.lordo,C.ldv,"tot");
+  o+=`<tr class="sez"><td colspan="2">RITENUTE PREVIDENZIALI</td></tr>`;
+  o+=riga("Pensione "+pct(p),"su "+eur(C.fisso)+" + "+pct(s6)+" di "+eur(C.b6)+" = "+eur(C.bP),C.pens,C.pdv);
+  o+=riga("Fondo credito "+pct(A("credito")),"stessa base",C.cred,C.cdv);
+  o+=riga("Fondo di previdenza "+pct(A("fondo_previdenza")),"su stipendio, I.V.C., assegno personale e funzionale: "+eur(C.bF),C.fp,C.fpdv);
+  o+=riga("Buonuscita "+pct(A("buonuscita")),"sull'"+pct(A("buonuscita_base"))+" di "+eur(C.bF),C.bu,C.budv);
+  if(C.sx)o+=riga("Straordinario: pensione "+pct(A("str_pensione"))+" e credito "+pct(A("str_credito")),"ipotesi: niente Fondo di previdenza né buonuscita",r2(C.sP+C.sC),C.sdv2);
+  if(C.ac)o+=riga("Altre competenze: pensione "+pct(A("altre_pensione"))+" e credito "+pct(A("altre_credito")),"ipotesi, come lo straordinario: niente Fondo di previdenza né buonuscita",r2(C.aP+C.aC),C.adv);
+  o+=riga("Totale ritenute","",C.contr,C.cndv,"tot");
+  o+=`<tr class="sez"><td colspan="2">FISCO</td></tr>`;
+  o+=riga("Imponibile del mese","lordo − ritenute"+(C.ded?" − riscatto deducibile":"")+" · su un anno "+eur(C.ann),C.imp,C.ldv||C.cndv);
+  o+=riga("IRPEF lorda del mese",pct(A("irpef_1"))+" fino a "+num0(A("irpef_lim1"))+" €, "+pct(A("irpef_2"))+" fino a "+num0(A("irpef_lim2"))+" €, "+pct(A("irpef_3"))+" oltre; ÷ 12",C.irL,C.idv);
+  o+=riga("− Detrazione del mese","inserita da te",C.detr,false);
+  o+=riga("IRPEF","",C.irpef,C.idv,"tot");
+  o+=`<tr class="sez"><td colspan="2">ALTRE TRATTENUTE</td></tr>`;
+  const al=C.alt.filter(x=>x[2]&&x[3]!=null);
+  if(!al.length)o+=`<tr class="off"><td colspan="2">nessuna (si aggiungono in «Altre trattenute»)</td></tr>`;
+  al.forEach(x=>{o+=riga(x[0],x[4],x[1],false,x[1]?"":"off");});
+  o+=riga("NETTO","",C.netto,C.ndv,"net");
+  return o+`</tbody></table></div>`;}
+
+function vConfronto(){const R=LIVELLI.map(L=>cedolino(L));if(R.some(x=>!x))return "";
+  let o=`<div class="tbw"><table class="tb sm"><thead><tr><th></th>${LIVELLI.map(L=>`<th class="r">${lvLab(L)}</th>`).join("")}</tr></thead><tbody>`;
+  const rr=(l,k,dvk,b)=>`<tr${b?' class="tot"':""}><td>${l}</td>${R.map(x=>`<td class="r">${eur(x[k])}${dvm(x[dvk])}</td>`).join("")}</tr>`;
+  o+=rr("Lordo","lordo","ldv")+rr("Ritenute","contr","cndv")+rr("IRPEF","irpef","idv")+rr("Altre trattenute","altT","")+rr("Netto","netto","ndv",1);
+  o+=`<tr><td>Netto rispetto al 2024</td>${R.map((x,i)=>`<td class="r">${i?eurS(r2(x.netto-R[0].netto)):"—"}</td>`).join("")}</tr></tbody></table></div>`;
+  const mx=Math.max(...R.map(x=>x.lordo),1);
+  o+=`<h3>Lordo e netto del mese per livello</h3><div class="lg" aria-hidden="true"><span><i style="background:var(--c)"></i>netto</span><span><i style="background:color-mix(in srgb,var(--c) 28%,var(--card))"></i>ritenute, IRPEF e trattenute</span></div>`;
+  o+=`<div class="bars" role="img" aria-label="Lordo e netto per livello: ${R.map(x=>lvLab(x.L)+" netto "+eur(x.netto)+", lordo "+eur(x.lordo)).join("; ")}">${R.map(x=>{const n=Math.max(0,x.netto)/mx*100,t=Math.max(0,x.lordo-Math.max(0,x.netto))/mx*100;
+    return `<div class="bar" title="${lvLab(x.L)}: netto ${eur(x.netto)}, lordo ${eur(x.lordo)}"><b>${lvLab(x.L)}</b><div class="tk"><i class="n" style="width:${n.toFixed(2)}%"></i><i class="t" style="width:${t.toFixed(2)}%"></i></div><div class="vv">netto <b>${eur(x.netto)}</b> · lordo ${eur(x.lordo)}</div></div>`;}).join("")}</div>`;
+  o+=`<p class="nota">Ogni livello usa il grado valido nel mese scelto (${MESI[(S.mese||1)-1]}; per il 2024 dell'anno 2026). Le I.V.C. contano solo nel 2024.</p>`;
+  return o;}
+
+function vAumenti(){const gid=S.grado;let o=`<div class="tbw"><table class="tb sm"><thead><tr><th></th>${LIVELLI.map(L=>`<th class="r">${lvLab(L)}</th>`).join("")}</tr></thead><tbody>`;
+  const A4=LIVELLI.map(L=>aumento(L,gradoA(refYM(L))));
+  o+=`<tr><td>Stipendio</td>${A4.map((a,i)=>`<td class="r">${eur(a.s)}${dvm(stipDV(G(gradoA(refYM(LIVELLI[i]))),LIVELLI[i]))}</td>`).join("")}</tr>`;
+  o+=`<tr><td>Indennità pensionabile</td>${A4.map(a=>`<td class="r">${eur(a.i)}${dvm(a.idv)}</td>`).join("")}</tr>`;
+  o+=`<tr class="tot"><td>In più rispetto al 2024</td>${A4.map((a,i)=>`<td class="r">${i?eurS(a.tot)+dvm(a.dv):"—"}</td>`).join("")}</tr></tbody></table></div>`;
+  const mx=Math.max(...A4.map(a=>a.tot),1);
+  o+=`<h3>Aumento lordo al mese rispetto al 2024</h3><div class="bars" role="img" aria-label="${A4.slice(1).map((a,i)=>lvLab(LIVELLI[i+1])+" "+eurS(a.tot)).join("; ")}">${A4.slice(1).map((a,i)=>`<div class="bar" title="${lvLab(LIVELLI[i+1])}: ${eurS(a.tot)}"><b>${lvLab(LIVELLI[i+1])}</b><div class="tk"><i class="n" style="width:${(Math.max(0,a.tot)/mx*100).toFixed(2)}%"></i></div><div class="vv"><b>${eurS(a.tot)}</b> al mese</div></div>`).join("")}</div>`;
+  return o;}
+
+function vStraord(){const gid=S.grado;if(!gOk(G(gid)))return "";
+  const anni=LIVELLI.map(L=>{const g=gradoA(refYM(L)),x=straord(g,L);return {L,x};});
+  const h=oreTot(),b=anni[0].x;
+  let o=`<div class="tbw"><table class="tb sm"><thead><tr><th>Tariffe orarie</th><th class="r">feriale</th><th class="r">nott. o fest.</th><th class="r">nott. festivo</th><th class="r">al mese${h?" ("+num0(h)+" h)":""}</th>${b?'<th class="r">rispetto al 2024</th>':""}</tr></thead><tbody>`;
+  anni.forEach(({L,x})=>{if(!x){o+=`<tr class="off"><td>${L}</td><td colspan="${b?5:4}">tariffe 2024 non nei dati: scrivile in «Straordinario» per vedere l'aumento</td></tr>`;return;}
+    o+=`<tr><td>${lvLab(L)}${dvm(x.dv)}</td>${TAR.map(k=>`<td class="r">${eur(x.t[k])}</td>`).join("")}<td class="r">${h?eur(x.v):"—"}</td>${b?`<td class="r">${L==="2024"?"—":h?eurS(r2(x.v-b.v)):"—"}</td>`:""}</tr>`;});
+  o+=`</tbody></table></div><p class="nota">Compenso lordo del mese con le ore scritte in «Straordinario»${S.grado2?"; grado valido nel mese scelto":""}. ${S.str_on?"È incluso nel lordo e nel netto (pensione "+pct(A("str_pensione"))+" e credito "+pct(A("str_credito"))+", IRPEF; ipotesi modificabile in «Aliquote usate»).":"Non è incluso nel netto: attiva «includi lo straordinario»."}</p>`;
+  return cd("sq","⏱️ Straordinario: quanto vale",o,false,h?num0(h)+" h al mese":"");}
+
+function vArretrati(){const R=tryR(arretrati,null);if(!R)return "";let o="";
+  if(S.ivc_2025==null||S.ivc_2026==null)o+=`<p class="warn">Manca l'I.V.C. ${S.ivc_2025==null&&S.ivc_2026==null?"2025 e 2026":S.ivc_2025==null?"2025":"2026"} in «I miei dati»: senza, gli arretrati risultano più alti del vero.</p>`;
+  o+=`<div class="g2" style="align-items:end">${campo("arr_aliquota_media","Aliquota media IRPEF",{u:"%",h:"tassazione separata: NoiPA usa l'aliquota media del biennio precedente (acconto; il saldo lo calcola l'Agenzia delle Entrate)"})}<div>${inter("arr_ip_tredicesima","indennità pensionabile anche sulla tredicesima")}${inter("arr_ivc_tredicesima","I.V.C. anche sulla tredicesima")}<p class="nota">ipotesi da verificare</p></div></div>`;
+  const cambio=!!S.grado2;
+  R.anni.forEach(a=>{o+=`<details class="sub" data-k="arr${a.Y}"${aperto("arr"+a.Y,false)?" open":""}><summary>${a.Y}: <b>${eur(a.lordo)}</b> lordi${dvm(a.dv)} <span class="nota">· mese per mese</span></summary><div class="tbw"><table class="tb sm"><thead><tr><th>Mese</th>${cambio?"<th>Grado</th>":""}<th class="r">stipendio</th><th class="r">ind. pens.</th><th class="r">− I.V.C.</th><th class="r">totale</th></tr></thead><tbody>`+
+    a.righe.map(x=>`<tr${x.ym.endsWith("-13")?' class="tot"':""}><td>${x.ym.endsWith("-13")?"tredicesima":MESI[+x.ym.slice(5)-1]}</td>${cambio?`<td>${x.gid?esc(G(x.gid).nome):"media dell'anno"}</td>`:""}<td class="r">${eur(x.dS)}</td><td class="r">${eur(x.dI)}</td><td class="r">${eur(x.ivc)}</td><td class="r">${eur(x.tot)}</td></tr>`).join("")+`</tbody></table></div></details>`;});
+  o+=`<h3>Totale stimato</h3><div class="tbw"><table class="tb"><thead><tr><th></th>${R.anni.map(a=>`<th class="r">${a.Y}</th>`).join("")}<th class="r">totale</th></tr></thead><tbody>`;
+  const rr=(l,f,cls)=>`<tr${cls?` class="${cls}"`:""}><td>${l}</td>${R.anni.map(a=>`<td class="r">${eur(f(a))}</td>`).join("")}<td class="r">${eur(f(R))}</td></tr>`;
+  o+=rr("Lordo"+dvm(R.dv),a=>a.lordo,"tot")+rr("Ritenute (stesse aliquote)",a=>a.contr)+rr("IRPEF "+(S.arr_aliquota_media!=null?pct(S.arr_aliquota_media):"(scrivi l'aliquota media)"),a=>a.irpef)+rr("Netto atteso",a=>a.netto,"net");
+  o+=`</tbody></table></div><p class="nota">Stima: per ogni mese (stipendio nuovo − stipendio 2024) + (indennità pensionabile 2026 − misura di prima, solo dal 2026) − I.V.C. percepita, con il grado di quel mese; tredicesima = media dei 12 mesi. Lo straordinario arretrato non è compreso.</p>`;
+  return o;}
+
+function vSotto(){const righe=tryR(()=>CT_D.calendario,[]).map(r=>({d:r.d,t:r.testo,st:r.stato})).concat(S.righe.map((r,i)=>({d:r.mese,t:r.testo,st:"mio",i})));
+  righe.sort((a,b)=>a.d.slice(0,7)<b.d.slice(0,7)?-1:a.d.slice(0,7)>b.d.slice(0,7)?1:(a.st==="mio")-(b.st==="mio"));
+  const cal=`<ul class="cal">${righe.map(r=>`<li><span class="q">${dLab(r.d)}</span><span>${esc(r.t)}</span><span>${r.st==="mio"?`<span class="pill mio">mia</span><button type="button" class="del" data-del="${r.i}" aria-label="Togli la riga">🗑️</button>`:r.st==="ufficiale"?'<span class="pill uf">ufficiale</span>':'<span class="pill at">attesa</span>'}</span></li>`).join("")}</ul>
+    <p class="nota">«attesa» = data indicata da stampa e sindacati, non da NoiPA. Le righe «mia» restano su questo iPad.</p>
+    <div class="addr"><input type="month" id="ctRm" aria-label="Mese"><input type="text" id="ctRt" maxlength="120" placeholder="per esempio: ultima rata del prestito" aria-label="Che cosa succede"><button type="button" class="btn" id="ctRa">➕ Aggiungi</button></div><p class="err" id="ctRe" role="alert"></p>`;
+  const F=tryR(()=>CT_D.fonti,[]),P=CT_D.provvedimento;
+  const come=`<p><b>${esc(P.titolo)}</b> — ${esc(P.testo)}. ${esc(P.gu)}; in vigore dal ${dLab(P.vigore)}.</p>
+    <div class="formula">stipendio mensile = parametro × punto parametrale ÷ 12   (punto: 2024 ${NF.format(PUNTO("2024"))} · 2025 ${NF.format(PUNTO("2025"))} · 2026 ${NF.format(PUNTO("2026"))} · 2027 ${NF.format(PUNTO("2027"))})
+lordo = stipendio + I.V.C. + assegno personale + indennità pensionabile + assegno funzionale (+ straordinario)
+pensione ${pct(A("pensione"))} e fondo credito ${pct(A("credito"))} su: lordo fisso + ${pct(A("sei_scatti"))} di (stipendio + I.V.C. + assegno personale)
+fondo di previdenza ${pct(A("fondo_previdenza"))} su: stipendio + I.V.C. + assegno personale + assegno funzionale
+buonuscita ${pct(A("buonuscita"))} sull'${pct(A("buonuscita_base"))} della stessa base
+imponibile = lordo − ritenute − riscatti deducibili
+IRPEF = scaglioni sull'imponibile × 12, ÷ 12, − detrazione del mese
+netto = lordo − ritenute − IRPEF − altre trattenute
+arretrati = Σ mesi 2025-2026 [(stipendio nuovo − 2024) + (indennità 2026 − prima) − I.V.C.] + tredicesime</div>
+    <p class="nota">Ogni riga è arrotondata al centesimo. Il livello «2024» è il cedolino con le tabelle di prima e l'I.V.C. 2026. Gli effetti del contratto (art. 14): tredicesima, pensione, buonuscita; benefici anche a chi è cessato con diritto a pensione nel triennio. Limite: dopo un cambio di grado l'assegno personale resta fisso, non viene ridotto dagli aumenti successivi.</p>
+    <h3>Legenda</h3><p><span class="dv">⚑</span> <b>da verificare</b>: ${esc(CT_D.livelli.da_verificare)}. Un totale ha il segno se ne ha anche una sola delle sue voci. Senza segno: ${esc(CT_D.livelli.ufficiale)}, oppure un valore scritto da te.</p>
+    <p class="nota">Dati aggiornati al ${dLab(CT_D.aggiornato)}. Le tabelle ufficiali del D.P.R. (parametri, indennità pensionabile, straordinario) sono in formato grafico e non sono ancora state lette: i valori per grado vengono da tabelle di stampa e sindacato.</p>
+    <h3>Per confronto</h3><p><a href="https://www.usmia.it/cedolino-noipa-guardia-di-finanza-%C2%B7-simulazione-rinnovo-contrattuale-2025-2027/" target="_blank" rel="noopener noreferrer">Calcolatore USMIA del cedolino NoiPA ›</a> <span class="nota">per confronto: i suoi importi non sono usati.</span></p>
+    <h3>Fonti</h3><ol class="fonti">${F.map(f=>`<li><b>${esc(f.id)}</b> <a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titolo)}</a> <span class="nota">(${esc(f.tipo)}, ${esc(f.data)})</span></li>`).join("")}</ol>`;
+  return cd("qc","📅 Quando cambia il cedolino",cal,true)+cd("cc","🧮 Come calcola",come,false);}
+
+/* testata: disegno di un cedolino con una freccia che sale; cifre solo se il grado è scelto */
+const CT_ART=`<rect class="w o" x="16" y="12" width="52" height="74" rx="8"/><path class="a" d="M16 20a8 8 0 0 1 8-8h36a8 8 0 0 1 8 8v6H16z"/><rect class="b" x="24" y="34" width="36" height="5" rx="2.5"/><rect class="b" x="24" y="46" width="28" height="5" rx="2.5"/><rect class="b" x="24" y="58" width="32" height="5" rx="2.5"/><rect class="k" x="24" y="72" width="20" height="5" rx="2.5" opacity=".35"/><path class="gl" d="M42 84L58 66l9 8 19-24"/><path class="g" d="M93 41l-3 17-14-11z"/>`;
+let ttPrimo=true;
+function vTesta(){const t=$("ctTesta");if(!t)return;let f="";
+  if(S.grado&&gOk(G(S.grado))){const a=aumento("2027",gradoA("2027-01")),R=tryR(arretrati,null);
+    f=`<div class="tt-f"><div class="tt-n"><b>${eurS(a.tot)}</b><span>lordi al mese dal 2027</span></div>${R&&R.lordo!=null?`<div class="tt-n"><b>${eur(R.lordo)}</b><span>arretrati lordi stimati</span></div>`:""}</div>`;}
+  const an=ttPrimo&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);ttPrimo=false;
+  t.className="tt"+(an?" tt-anim":"");
+  t.innerHTML=`<span class="hz-art"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">${CT_ART}</svg></span><div class="tt-tx"><h1>Contratto 2025-2027</h1><p class="tt-d">il mio cedolino con il rinnovo (D.P.R. 13 ottobre 2026, n. 226, in vigore dal 19 dicembre 2026)</p></div>${f}`;}
+
+/* ridisegno: i comandi a sinistra solo quando serve (non si perde il punto in cui si scrive) */
+function renderRis(){const r=$("ctR"),b=$("ctB");
+  r.innerHTML=tryR(vDestra,`<div class="card warn">Qualcosa non torna nel calcolo: controlla i dati inseriti.</div>`);
+  b.innerHTML=tryR(vSotto,"");tryR(vTesta,null);bindRis();}
+function renderTutto(){$("ctL").innerHTML=tryR(vSinistra,`<div class="card warn">Non riesco a mostrare i comandi: ricarica la pagina. I tuoi dati non sono stati toccati.</div>`);renderRis();bindFold($("ctL"));}
+
+function setPath(k,v){if(k.startsWith("tariffe_2024.")){S.tariffe_2024[k.slice(13)]=v;return;}S[k]=v;}
+function bindFold(root){root.querySelectorAll("details.cd,details.sub").forEach(d=>d.addEventListener("toggle",()=>{UI[d.dataset.k]=d.open;try{localStorage.setItem(CT_UI,JSON.stringify(UI));}catch(e){}}));}
+function numInput(e){const i=e.target;if(!i.dataset||!i.dataset.f)return;const n=leggiNum(i.value);
+  const max=i.dataset.ali?(/lim/.test(i.dataset.ali)?1e7:100):ORE.includes(i.dataset.f)?300:i.dataset.f==="arr_aliquota_media"?50:99999.99;
+  const bad=n!==null&&(!isFinite(n)||n<0||n>max);i.setAttribute("aria-invalid",bad?"true":"false");if(bad)return;
+  if(i.dataset.ali){if(n===null)delete S.aliquote[i.dataset.ali];else S.aliquote[i.dataset.ali]=n;}else setPath(i.dataset.f,n===null?null:r2(n));
+  salva();renderRis();}
+function bindSx(){const L=$("ctL");  /* una volta sola: ascolto delegato sul contenitore */
+  L.addEventListener("input",e=>tryR(()=>{const i=e.target;
+    if(i.dataset&&i.dataset.arr&&i.dataset.p==="importo"){const n=leggiNum(i.value),bad=n===null||!isFinite(n)||n<0||n>99999.99;i.setAttribute("aria-invalid",bad?"true":"false");if(bad)return;
+      const x=(S[i.dataset.arr]||[])[+i.dataset.i];if(x){x.importo=r2(n);salva();renderRis();}return;}
+    numInput(e);}));
+  L.addEventListener("change",e=>tryR(()=>{const t=e.target;
+    if(t.dataset.f&&t.getAttribute("aria-invalid")!=="true"&&t.value.trim()!==""){const n=leggiNum(t.value);if(isFinite(n))t.value=t.dataset.ali||ORE.includes(t.dataset.f)?num0(n):NF.format(n);}
+    if(t.dataset.b){S[t.dataset.b]=t.checked;salva();renderRis();}
+    if(t.dataset.arr){const x=(S[t.dataset.arr]||[])[+t.dataset.i];if(!x)return;
+      if(t.dataset.p==="attiva")x.attiva=t.checked;else if(t.dataset.p==="fine")x.fine=/^\d{4}-\d{2}$/.test(t.value)?t.value:"";else if(t.dataset.p==="importo"&&t.getAttribute("aria-invalid")!=="true"){t.value=NF.format(x.importo);return;}else return;
+      salva();renderRis();}
+    if(t.id==="ctPdfIn"){const f=t.files&&t.files[0];t.value="";if(f)pdfLeggi(f);}
+    if(t.dataset.m){const v=t.value;S[t.dataset.m]=/^\d{4}-\d{2}$/.test(v)?v:"";salva();renderRis();}
+    if(t.dataset.s){if(t.dataset.s==="mese")S.mese=+t.value||1;else{S[t.dataset.s]=t.value;if(t.dataset.s==="grado2"&&!t.value)S.grado2_dal="";}salva();renderTutto();}}));
+  L.addEventListener("click",e=>tryR(()=>{const b=e.target.closest("button");if(!b)return;
+    if(b.dataset.lv){S.livello=b.dataset.lv;salva();L.querySelectorAll("[data-lv]").forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on);});renderRis();}
+    else if(b.id==="ctRip"){S.aliquote={};salva();renderTutto();}
+    else if(b.id==="ctInc")modIncolla();else if(b.id==="ctCop")modCopia();
+    else if(b.dataset.arrdel){(S[b.dataset.arrdel]||[]).splice(+b.dataset.i,1);salva();renderTutto();}
+    else if(b.id==="ctNtA"||b.id==="ctNcA"){const tr=b.id==="ctNtA",t=pulisci(($(tr?"ctNt":"ctNc")||{}).value,60);if(!t){const i=$(tr?"ctNt":"ctNc");if(i)i.focus();return;}
+      const k=tr?"altre_trattenute":"altre_competenze";S[k]=S[k]||[];if(S[k].length>=20)return;S[k].push(tr?{testo:t,importo:0,fine:"",attiva:true}:{testo:t,importo:0,attiva:true});salva();renderTutto();}}));}
+function bindRis(){bindFold($("ctR"));bindFold($("ctB"));
+  const r=$("ctR");r.querySelectorAll("input[data-f]").forEach(i=>{i.addEventListener("input",e=>tryR(()=>{const n=leggiNum(i.value),bad=n!==null&&(!isFinite(n)||n<0||n>50);i.setAttribute("aria-invalid",bad?"true":"false");if(bad)return;S[i.dataset.f]=n===null?null:r2(n);salva();
+    const f=document.activeElement===i,pos=i.selectionStart;renderRis();if(f){const j=$("ctR").querySelector(`input[data-f="${i.dataset.f}"]`);if(j){j.focus();try{j.setSelectionRange(pos,pos);}catch(x){}}}}));});
+  const vx=$("ctVsX");if(vx)vx.onclick=()=>tryR(()=>{S.ultimo_cedolino=null;salva();renderRis();});
+  r.querySelectorAll("input[data-b]").forEach(i=>i.addEventListener("change",()=>tryR(()=>{S[i.dataset.b]=i.checked;salva();renderRis();})));
+  const a=$("ctRa");if(a)a.onclick=()=>tryR(()=>{const m=$("ctRm").value,t=($("ctRt").value||"").replace(/[\u0000-\u001f\u007f]/g," ").trim();
+    if(!/^\d{4}-\d{2}$/.test(m)||!t){$("ctRe").textContent="Scegli il mese e scrivi che cosa succede.";return;}if(S.righe.length>=60){$("ctRe").textContent="Al massimo 60 righe.";return;}
+    S.righe.push({mese:m,testo:t.slice(0,120)});salva();renderRis();});
+  $("ctB").querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>tryR(()=>{S.righe.splice(+b.dataset.del,1);salva();renderRis();}));}
+
+/* ---------- 📋 Incolla / 📤 Copia i miei dati ---------- */
+function modApri(t,html){$("ctModT").textContent=t;$("ctModB").innerHTML=html;$("ctMod").hidden=false;}
+function modChiudi(){$("ctMod").hidden=true;$("ctModB").innerHTML="";}
+$("ctMod").addEventListener("click",e=>{if(e.target.id==="ctMod")modChiudi();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("ctMod").hidden)modChiudi();});
+function modIncolla(){modApri("📋 Incolla i miei dati",`<p class="nota">Incolla la riga di testo preparata con «Copia i miei dati» (anche da un altro iPad). Riempie tutti i campi in un colpo; quelli che mancano restano vuoti.</p>
+  <textarea id="ctTx" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Testo dei dati" placeholder='{"formato":"contratto-v1","grado":"…", …}'></textarea><p class="err" id="ctTe" role="alert"></p>
+  <div class="btns"><button type="button" class="btn pri" id="ctTa">Usa questi dati</button><button type="button" class="btn" id="ctTc">Annulla</button></div>`);
+  $("ctTc").onclick=modChiudi;
+  $("ctTa").onclick=()=>{const tx=($("ctTx").value||"").trim(),E=$("ctTe");
+    if(!tx){E.textContent="Il riquadro è vuoto.";return;}if(tx.length>20000){E.textContent="Il testo è troppo lungo (al massimo 20.000 caratteri).";return;}
+    let x;try{x=JSON.parse(tx);}catch(err){E.textContent="Il testo non è nel formato giusto (JSON): controlla di averlo copiato tutto, dalle { alle }.";return;}
+    const R=ctApplica(x,{modo:"sostituisci"});if(!R.ok){E.textContent="Non ho usato i dati:\n• "+R.errori.slice(0,6).join("\n• ")+(R.errori.length>6?"\n… e altri "+(R.errori.length-6):"");return;}
+    modChiudi();};
+  setTimeout(()=>{const t=$("ctTx");if(t)t.focus();},50);}
+function modCopia(){const t=ctEsporta();modApri("📤 Copia i miei dati",`<p class="nota">È tutto quello che hai inserito qui, in una riga. Serve per portarlo su un altro iPad o per tenerne nota: contiene i tuoi importi, conservala con cura.</p>
+  <textarea id="ctTx" readonly spellcheck="false" aria-label="I miei dati">${esc(t)}</textarea><p class="okm" id="ctTe" role="status"></p>
+  <div class="btns"><button type="button" class="btn pri" id="ctTk">Copia</button><button type="button" class="btn" id="ctTc">Chiudi</button><button type="button" class="btn" id="ctTv">🗑️ Svuota i miei dati</button></div>`);
+  $("ctTc").onclick=modChiudi;
+  $("ctTk").onclick=async()=>{const a=$("ctTx");try{await navigator.clipboard.writeText(t);$("ctTe").textContent="✓ Copiato";}catch(e){a.focus();a.select();try{document.execCommand("copy");$("ctTe").textContent="✓ Copiato";}catch(x){$("ctTe").textContent="Seleziona il testo e copialo a mano.";}}};
+  $("ctTv").onclick=()=>{const b=$("ctTv");if(b.dataset.ok!=="1"){b.dataset.ok="1";b.textContent="Tocca ancora per svuotare tutto";return;}S=CT_VUOTO();salva();modChiudi();renderTutto();};}
+
+/* ---------- 📄 Carica il cedolino in PDF (10/12/2026) ----------
+   Il lettore (sezioni/cedolino_pdf.js) si carica solo al primo uso, come file a parte in cache per l'uso senza rete: la pagina resta leggera.
+   Il PDF si legge in memoria su questo iPad: non viene conservato né inviato. Dei dati letti si mostrano e si salvano SOLO le voci
+   del simulatore (nessun dato anagrafico o bancario), e solo dopo il controllo dell'utente (ctApplica, modo "unisci"). */
+let pdfScr=null;
+function pdfLettore(){if(typeof cedPdfLeggiFile==="function")return Promise.resolve();if(pdfScr)return pdfScr;
+  pdfScr=new Promise((res,rej)=>{const sc=document.createElement("script");sc.src="cedolino_pdf.js";sc.onload=()=>typeof cedPdfLeggiFile==="function"?res():rej(new Error("lettore non disponibile"));sc.onerror=()=>{pdfScr=null;sc.remove();rej(new Error("Non riesco ad aprire il lettore del PDF: collegati a internet una volta e riprova."));};document.head.appendChild(sc);});return pdfScr;}
+const LV_RATA=r=>r&&r>"2026-12"?(r.slice(0,4)>="2027"?"2027":"2024"):"2024";  /* fino a dicembre 2026 il cedolino usa le tabelle di prima */
+/* dal dato letto al formato contratto-v1: cedPdfPerSimulatore + le voci che il lettore non passa ancora (altre trattenute e competenze, scadenza delle addizionali, tariffe 2024, totali per il confronto) */
+function ctDaPdf(d){const o=cedPdfPerSimulatore(d,{gradi:GRADI,aliquote:Object.keys(ALQ)});
+  const ok=x=>typeof x==="number"&&isFinite(x)&&x>=0;
+  if(o.altre_trattenute===undefined){const t=(d.altreRitenute||[]).filter(x=>(x.tipo==="recupero"||x.tipo==="altro")&&ok(x.importo)&&x.importo>0).slice(0,20).map(x=>({testo:pulisci(x.descr,60)||"Altra trattenuta",importo:r2(x.importo),fine:/^20[2-4]\d-(0[1-9]|1[0-2])$/.test(x.scad||"")?x.scad:"",attiva:true}));if(t.length)o.altre_trattenute=t;}
+  if(o.altre_competenze===undefined){const c=(d.altreCompetenze||[]).filter(x=>(x.tipo==="indennita"||x.tipo==="altro")&&ok(x.importo)&&x.importo>0).slice(0,20).map(x=>({testo:pulisci(x.descr,60).toLowerCase().replace(/^./,m=>m.toUpperCase())||"Altra competenza",importo:r2(x.importo),attiva:true}));if(c.length)o.altre_competenze=c;}
+  if(o.add_fine===undefined){const f=(d.addizionali||[]).map(x=>x.scad).filter(x=>/^20[2-4]\d-(0[1-9]|1[0-2])$/.test(x||"")).sort().pop();if(f)o.add_fine=f;}
+  if(o.tariffe_2024===undefined&&d.rata&&d.rata<="2026-12"){const t={};(d.altreCompetenze||[]).filter(x=>x.tipo==="straordinario"&&x.ore>0&&ok(x.importo)).forEach(x=>{const K=String(x.descr||"").toUpperCase(),k=/NOTT.*FEST|FEST.*NOTT/.test(K)?"notturno_festivo":/NOTT|FEST/.test(K)?"notturno_o_festivo":"feriale";if(t[k]==null)t[k]=r2(x.importo/x.ore);});
+    if(Object.keys(t).length)o.tariffe_2024=Object.assign({feriale:null,notturno_o_festivo:null,notturno_festivo:null},t);}
+  if(d.rata&&[d.lordo,d.totPrevidenziali,d.irpefNetta,d.netto].every(ok))o.ultimo_cedolino={rata:d.rata,lordo:r2(d.lordo),prev:r2(d.totPrevidenziali),irpef:r2(d.irpefNetta),netto:r2(d.netto)};
+  return o;}
+const PDF_NOMI={grado:"Grado",mese:"Mese del cedolino",assegno_funzionale:"Assegno funzionale",assegno_personale:"Assegno personale",ip_prima:"Indennità pensionabile prima del contratto",ivc_2025:"I.V.C. mensile 2025",ivc_2026:"I.V.C. mensile 2026",detrazione:"Detrazione IRPEF del mese",
+  riscatto:"Riscatto buonuscita",prestito:"Prestito (rata)",prestito_fine:"Prestito: ultimo mese",sindacato:"Quota sindacale",add_regionale:"Addizionale regionale",add_comunale:"Addizionale comunale",add_fine:"Addizionali: ultimo mese",
+  str_on:"Includi lo straordinario",ore_feriali:"Ore feriali",ore_notturne_o_festive:"Ore notturne o festive",ore_notturne_festive:"Ore notturne festive",tariffe_2024:"Tariffe straordinario 2024",arr_aliquota_media:"Aliquota media IRPEF (arretrati)",
+  altre_trattenute:"Altre trattenute",altre_competenze:"Altre competenze",ultimo_cedolino:"Totali del cedolino (per il confronto)"};
+const ALQ_NOMI={pensione:"Aliquota pensione",sei_scatti:"Maggiorazione «sei scatti»",credito:"Aliquota fondo credito",fondo_previdenza:"Aliquota fondo di previdenza",buonuscita:"Aliquota buonuscita",buonuscita_base:"Buonuscita: parte della base"};
+function pdfVal(k,v){if(v==null||v==="")return "—";
+  if(k==="grado")return esc((G(v)||{}).nome||v);if(k==="mese")return MESI[v-1]||"—";if(k==="str_on")return v?"sì":"no";
+  if(/fine$/.test(k))return ymLab(v)||"—";if(/^ore_/.test(k))return num0(v)+" h";if(k==="arr_aliquota_media"||k.startsWith("aliquote."))return /buonuscita_base/.test(k)?pct(v):pct(v);
+  if(k==="tariffe_2024")return TAR.filter(t=>v[t]!=null).map(t=>eur(v[t])+"/h").join(" · ")||"—";
+  if(k==="altre_trattenute"||k==="altre_competenze")return (v||[]).length?v.map(x=>esc(x.testo)+" "+eur(x.importo)+(x.fine?" fino a "+ymLab(x.fine):"")).join("<br>"):"nessuna";
+  if(k==="ultimo_cedolino")return v?"rata "+ymLab(v.rata)+": lordo "+eur(v.lordo)+", netto "+eur(v.netto):"—";
+  return typeof v==="number"?eur(v):esc(String(v));}
+async function pdfLeggi(file){
+  modApri("📄 Leggo il cedolino…",`<p class="nota" role="status">Un attimo: il PDF si legge qui sull'iPad.</p>`);
+  let d;
+  try{await pdfLettore();if(file.size>(typeof CED_PDF_LIMITI!=="undefined"?CED_PDF_LIMITI.file:5242880)+1024)throw new Error("Il file è troppo grande (più di 5 MB): un cedolino NoiPA pesa molto meno. Controlla di aver scelto il file giusto.");
+    d=await cedPdfLeggiFile(await file.arrayBuffer());}
+  catch(e){modApri("📄 Carica il cedolino in PDF",`<p class="err" role="alert">${esc(e&&e.message?e.message:"Non riesco a leggere il file.")}</p><div class="btns"><button type="button" class="btn pri" id="ctTc">Chiudi</button></div>`);$("ctTc").onclick=modChiudi;return;}
+  let o;try{o=ctDaPdf(d);}catch(e){console.warn(e);modApri("📄 Carica il cedolino in PDF",`<p class="err" role="alert">Ho letto il PDF ma non riesco a preparare i valori per il simulatore.</p><div class="btns"><button type="button" class="btn pri" id="ctTc">Chiudi</button></div>`);$("ctTc").onclick=modChiudi;return;}
+  pdfControllo(d,o);}
+/* il riquadro di CONTROLLO: rata, grado, voce → valore letto → valore attuale, con una spunta per voce; avvisi in evidenza */
+function pdfControllo(d,o){
+  const voci=[];for(const k of Object.keys(o)){if(k==="formato"||k==="grado")continue;if(k==="aliquote"){for(const a of Object.keys(o.aliquote))voci.push({k:"aliquote."+a,n:ALQ_NOMI[a]||a,v:o.aliquote[a],cur:S.aliquote[a]!=null?S.aliquote[a]:null});continue;}voci.push({k,n:PDF_NOMI[k]||k,v:o[k],cur:S[k]});}
+  const avv=(d.avvisi||[]).filter(Boolean);
+  const gid=o.grado||"";
+  const html=`<p style="margin-top:0"><b>Rata letta:</b> ${esc(ymLab(d.rata)||"non trovata")}${d.tredicesima?" · con la tredicesima":""}</p>
+    ${avv.length?`<div class="avvisi" role="alert"><b>⚠️ Controlli di coerenza da guardare</b><ul>${avv.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>`:`<p class="okm">✓ Tutti i controlli di coerenza del cedolino sono superati.</p>`}
+    <label class="fld"><span>Grado ${gid?"riconosciuto":"non riconosciuto: scegli tu"}${typeof d.parametro==="number"?" (parametro letto "+NF.format(d.parametro)+")":""}</span>
+      ${gid&&typeof d.parametro==="number"&&G(gid)&&gOk(G(gid))&&Math.abs(G(gid).parametro.v-d.parametro)>0.001?`<small class="dv" style="cursor:default">⚑ Il parametro letto (${NF.format(d.parametro)}) è diverso da quello dei dati per questo grado (${NF.format(G(gid).parametro.v)}): controlla il grado.</small>`:""}
+      <span style="display:flex;gap:10px;align-items:center"><input type="checkbox" id="pdfGu" aria-label="Usa il grado"${gid?" checked":""}>${selGrado("pdfG",gid?"":"— scegli tu —").replace('data-s="pdfG"','id="pdfG"').replace(/ selected/g,"").replace(`value="${gid}"`,`value="${gid}" selected`)}</span></label>
+    <div class="tbw"><table class="chkl"><thead><tr><th></th><th>Voce</th><th class="r">letto</th><th class="r">ora nella pagina</th></tr></thead><tbody>
+    ${voci.map((x,i)=>`<tr><td><input type="checkbox" data-pv="${i}" checked aria-label="${esc(x.n)}"></td><td>${esc(x.n)}</td><td class="r">${pdfVal(x.k,x.v)}</td><td class="r">${pdfVal(x.k,x.cur)}</td></tr>`).join("")}</tbody></table></div>
+    <p class="nota">Non conservo né mostro nomi, codice fiscale, indirizzo, IBAN o banca. Il PDF non resta sull'iPad.</p><p class="err" id="ctTe" role="alert"></p>
+    <div class="btns"><button type="button" class="btn pri" id="pdfOk">Usa questi valori</button><button type="button" class="btn" id="ctTc">Annulla</button></div>`;
+  modApri("📄 Controlla i valori letti",html);
+  const sg=$("pdfG");if(sg)sg.onchange=()=>{$("pdfGu").checked=!!sg.value;};
+  $("ctTc").onclick=modChiudi;
+  $("pdfOk").onclick=()=>{const x={formato:"contratto-v1"};
+    if($("pdfGu").checked&&$("pdfG").value)x.grado=$("pdfG").value;
+    voci.forEach((v,i)=>{if(!document.querySelector(`[data-pv="${i}"]`).checked)return;if(v.k.startsWith("aliquote.")){x.aliquote=x.aliquote||Object.assign({},S.aliquote);x.aliquote[v.k.slice(9)]=v.v;}else x[v.k]=v.v;});
+    const R=ctApplica(x,{modo:"unisci"});if(!R.ok){$("ctTe").textContent="Non ho usato i valori:\n• "+R.errori.slice(0,6).join("\n• ");return;}
+    modChiudi();UI.vs=true;const c=document.querySelector('details[data-k="vs"]');if(c){c.open=true;c.scrollIntoView({block:"start",behavior:"auto"});}};}
+
+/* ---------- 🔍 confronto con il cedolino letto: stesse formule, stesso mese e livello della rata ---------- */
+function vConfrontoPdf(){const U=S.ultimo_cedolino;if(!U||!U.rata)return "";const L=LV_RATA(U.rata),C=tryR(()=>cedolino(L,U.rata),null);
+  if(!C)return cd("vs","🔍 Confronta con il cedolino letto",`<p>Scegli il grado per confrontare la simulazione con il cedolino di ${esc(ymLab(U.rata))}.</p>`,true);
+  const R=[["Lordo",C.lordo,U.lordo],["Ritenute previdenziali",C.contr,U.prev],["IRPEF netta",C.irpef,U.irpef],["Netto",C.netto,U.netto]];
+  const o=`<p class="nota" style="margin-top:0">Cedolino di <b>${esc(ymLab(U.rata))}</b> simulato con le formule della pagina (livello ${lvLab(L)}, ${esc(C.g.nome)}) accanto ai totali letti dal PDF.</p>
+    <div class="tbw"><table class="tb"><thead><tr><th></th><th class="r">simulazione</th><th class="r">cedolino</th><th class="r">scarto</th></tr></thead><tbody>
+    ${R.map(([n,a,b])=>{const z=b==null?null:r2(a-b);return `<tr><td>${n}</td><td class="r">${eur(a)}</td><td class="r">${eur(b)}</td><td class="r">${z==null?"—":(z===0?"✓ 0":eurS(z))+(z?"<small>"+(Math.round(Math.abs(z)*100))+" centesimi</small>":"")}</td></tr>`;}).join("")}</tbody></table></div>
+    <p class="nota">Gli scarti vengono da voci che la simulazione non conosce (conguagli, arretrati, tredicesima, voci variabili) e dalle ipotesi segnate ⚑. I totali letti restano solo su questo iPad.</p>
+    <button type="button" class="btn" id="ctVsX">Togli i totali letti</button>`;
+  return cd("vs","🔍 Confronta con il cedolino letto",o,true,"rata "+esc(ymLab(U.rata)));}
+
+/* ---------- avvio ---------- */
+(function(){try{if(!CT_D||!GRADI.length)throw new Error("dati mancanti");
+  const c=carica();renderTutto();bindSx();
+  if(!c)kv("readonly","contratto").then(t=>{if(!t)return;let x=null;try{x=JSON.parse(t);}catch(e){}if(x){const R=ctConvalida(x,"sostituisci");if(R.o){S=R.o;try{localStorage.setItem(CT_KEY,ctEsporta());}catch(e){}renderTutto();}}}).catch(()=>{});
+  window.addEventListener("storage",e=>{if(e.key===CT_KEY){carica();renderTutto();}});
+}catch(e){console.warn(e);$("ctR").innerHTML=`<div class="card warn">Non riesco ad aprire il simulatore: i dati del contratto mancano. Riprova dopo un aggiornamento.</div>`;}})();
+</script>
+<script>window.APP_VERSION="554c436079";window.APP_BUILD="2026-12-10T14:12+02:00";</script>
+<script>
+/* 🔠 Testo più grande (10/11/2026): tre misure, valide in tutte le pagine; scelta in ⚙️ Impostazioni, salvata in «pn-aa» */
+(function(){var Z=[1,1.1,1.2];function ap(){var v=0;try{v=+localStorage.getItem("pn-aa")||0;}catch(e){}document.documentElement.style.zoom=Z[v]||1;return v;}
+  ap();window.pnAa=function(v){if(v==null)return ap();try{localStorage.setItem("pn-aa",String(v));}catch(e){}return ap();};
+  window.addEventListener("storage",function(e){if(e.key==="pn-aa")ap();});})();
+/* ===== Aggiornamento automatico e controllo versione (uguale in tutte le sezioni di Pianificazione: costruita da comune/barra.html) =====
+   - all'apertura, al ritorno sull'app e ogni 30 minuti legge version.json saltando ogni copia vecchia (anche quella del server di GitHub);
+   - se c'è una versione nuova salva i dati e ricarica, ma mai mentre si sta compilando qualcosa o durante una seduta;
+   - in fondo a ogni sezione una riga sola (dati salvati, copia, versione); toccandola si aprono i dettagli:
+     copie, «Salva copia su File / iCloud», «☁️ Copia automatica», versione e «Cerca aggiornamenti». */
+(function(){
+  "use strict";
+  var V=window.APP_VERSION||"", BUILT=window.APP_BUILD||"";
+  var st={state:"idle",last:null,remote:null,pending:false};
+  function visible(id){var e=document.getElementById(id);if(!e||e.hidden)return false;if(e.classList&&e.classList.contains("hide"))return false;return getComputedStyle(e).display!=="none";}
+  function busy(){var a=document.activeElement;return visible("sheet")||visible("modal")||visible("player")||!!(a&&/INPUT|SELECT|TEXTAREA/.test(a.tagName)&&a.type!=="file");}
+  function fmtBuilt(){if(!BUILT)return "";try{return new Date(BUILT).toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});}catch(e){return "";}}
+  var TXT={idle:"",checking:"controllo in corso…",ok:"è l’ultima versione",new:"nuova versione trovata: aggiorno…",wait:"nuova versione pronta: si installa appena chiudi la finestra aperta",offline:"senza internet: controllo al prossimo collegamento"};
+  function paint(){
+    var bars=document.querySelectorAll(".updbar");
+    for(var i=0;i<bars.length;i++){var b=bars[i];
+      var sv=b.querySelector(".u-sv"); if(sv)sv.innerHTML=svTxt();
+      var ln=b.querySelector(".u-line"); if(ln)ln.innerHTML=lineTxt();
+      b.querySelector(".u-st").textContent=TXT[st.state]+(st.last&&st.state==="ok"?" (verificato alle "+st.last.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"})+")":"");
+      b.dataset.st=st.state;}
+    var ss=document.getElementById("setSv"); if(ss)ss.innerHTML=svTxt();   // ⚙️ Impostazioni di Pianificazione
+  }
+  function bar(){
+    if(document.querySelector(".updbar"))return;
+    var css=document.createElement("style");
+    css.textContent=".updbar{max-width:1180px;margin:22px auto 10px;padding:0 16px;font-size:13px;color:#5d6572;text-align:center}"+
+      ".updbar .u-line{font:inherit;border:0;background:none;color:inherit;cursor:pointer;padding:8px 14px;border-radius:999px;max-width:100%}"+
+      ".updbar .u-line:hover,.updbar.open .u-line{background:rgba(127,127,127,.13)}"+
+      ".updbar .u-more{display:none;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:center;margin-top:6px}.updbar.open .u-more{display:flex}"+
+      ".updbar b{font-variant-numeric:tabular-nums}.updbar .u-more button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:6px 12px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer}"+
+      ".updbar[data-st=ok] .u-st{color:#1f7a4a}.updbar[data-st=new] .u-st,.updbar[data-st=wait] .u-st{color:#c2410c;font-weight:700}"+
+      ".u-bad{color:#c2410c}@media (prefers-color-scheme:dark){.updbar{color:#9aa3af}.updbar[data-st=ok] .u-st{color:#5fd596}.u-bad,.updbar[data-st=new] .u-st,.updbar[data-st=wait] .u-st{color:#ff9a6b}}";
+    document.head.appendChild(css);
+    var d=document.createElement("div");d.className="updbar";
+    d.innerHTML="<button type=\"button\" class=\"u-line\" aria-expanded=\"false\"></button><div class=\"u-more\"><span class=\"u-sv\" style=\"flex-basis:100%\"></span><button type=\"button\" class=\"u-bk\">💾 Salva copia su File / iCloud</button><button type=\"button\" class=\"u-cb\">☁️ Copia automatica</button><span>Versione <b>"+V+"</b>"+(BUILT?" del "+fmtBuilt():"")+"</span><span class=\"u-st\"></span><button type=\"button\" class=\"u-up\">Cerca aggiornamenti</button></div>";
+    d.querySelector(".u-line").addEventListener("click",function(){var o=d.classList.toggle("open");this.setAttribute("aria-expanded",String(o));});
+    d.querySelector(".u-bk").addEventListener("click",exportAll);d.querySelector(".u-cb").addEventListener("click",cbPanel);
+    d.querySelector(".u-up").addEventListener("click",function(){check(true);});
+    // nelle sezioni con più pagine la barra va in fondo al documento, sopra la barra delle schede
+    document.body.insertBefore(d,document.querySelector("nav.tabs")||null);
+    paint();
+  }
+  /* ---------- salvataggio automatico comune a tutte le sezioni ----------
+     Ogni sezione salva subito le proprie modifiche sul dispositivo. Qui, da qualsiasi sezione:
+     copia giornaliera completa (Pianificazione + Licenze + Tai Chi + Progressi) negli ultimi 30 giorni e copia su File / iCloud. */
+  function lsJ(k){try{return JSON.parse(localStorage.getItem(k)||"null");}catch(e){return null;}}
+  function dumpAll(){
+    var S=lsJ("licenze-marco-v1"), tc={}, n=0;
+    try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf("tc_")===0){tc[k]=localStorage.getItem(k);n++;}}}catch(e){}
+    var pack=lsJ("prog-mm-v1"), link=lsJ("prog-link-v1");
+    var pg=pack||link?{pack:pack,hist:lsJ("prog-mm-hist-v1")||[],link:link}:null;
+    var pn=lsJ("pn-v1");if(pn&&pn.conti)delete pn.conti;
+    var ct=lsJ("pn-contratto-v1");   /* 🧾 Contratto 2025-2027 (10/12/2026): i dati del simulatore entrano in tutte le copie */
+    if(!S&&!n&&!pg&&!pn&&!ct)return null;
+    var o={}; if(S)for(var x in S)o[x]=S[x]; o.taichi=tc; o.progressi=pg; if(pn)o.pianifica=pn; if(ct)o.contratto=ct; o.app="le-mie-app"; return o;
+  }
+  function kvDb(){return new Promise(function(res,rej){try{var r=indexedDB.open("licenze-marco",1);r.onupgradeneeded=function(){if(!r.result.objectStoreNames.contains("kv"))r.result.createObjectStore("kv");};r.onsuccess=function(){res(r.result);};r.onerror=function(){rej(r.error);};}catch(e){rej(e);}});}
+  function today(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
+  var snapBusy=false;
+  function snapAll(){
+    if(snapBusy)return; var o=dumpAll(); if(!o)return; snapBusy=true;
+    kvDb().then(function(db){return new Promise(function(res){
+      var tx=db.transaction("kv","readwrite"),st=tx.objectStore("kv"),k="snap-"+today();
+      st.put(JSON.stringify(o),k);
+      var q=st.getAllKeys(); q.onsuccess=function(){var ks=q.result.map(String).filter(function(x){return x.indexOf("snap-")===0&&x.indexOf("~")<0;});if(ks.indexOf(k)<0)ks.push(k);ks.sort();ks.slice(0,Math.max(0,ks.length-30)).forEach(function(old){st.delete(old);});};
+      tx.oncomplete=function(){try{localStorage.setItem("pn-lastSnap",new Date().toISOString());}catch(e){}res();paint();};tx.onerror=function(){res();};
+    });}).catch(function(){}).then(function(){snapBusy=false;});
+  }
+  function exportAll(){
+    var b=document.getElementById("bExport"); if(b){b.click();setTimeout(paint,1500);return;}   // in Licenze usa il pulsante della pagina
+    var o=dumpAll(); if(!o){alertBar("Ancora nessun dato da salvare");return;}
+    /* la copia su file non porta mai la chiave del collegamento con «Il mio mondo» */
+    if(o.progressi)o.progressi.link=null;
+    delete o.diario; /* il diario non va mai nella copia su file, che non è cifrata */
+    if(window.__pfCache)o.pratFiles=window.__pfCache;
+    var data=JSON.stringify(o,null,1), fn="pianificazione-copia-"+today()+".json";
+    var done=function(){var t=new Date().toISOString();try{localStorage.setItem("pn-lastBackup",t);localStorage.setItem("tc_lastBackup",JSON.stringify(t));}catch(e){}paint();};
+    try{var f=new File([data],fn,{type:"application/json"});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:"Copia Pianificazione"}).then(done,function(){});return;}}catch(e){}
+    try{var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download=fn;document.body.appendChild(a);a.click();a.remove();done();}catch(e){}
+  }
+  function alertBar(t){var e=document.querySelector(".updbar .u-sv");if(e)e.textContent=t;}
+  function when(t){if(!t)return "mai";var d=new Date(t),o=new Date();return d.toDateString()===o.toDateString()?"oggi "+d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"}):d.toLocaleDateString("it-IT",{day:"numeric",month:"short"});}
+  function lastBk(){var bk=null;try{bk=localStorage.getItem("pn-lastBackup");var S=lsJ("licenze-marco-v1");if(S&&S.lastBackup&&(!bk||S.lastBackup>bk))bk=S.lastBackup;}catch(e){}return bk;}
+  /* la riga sola in fondo: ✓ se i dati hanno una copia recente (automatica o su File/iCloud negli ultimi 7 giorni) */
+  function lineTxt(){var c=lsJ(CB),bk=lastBk(),old=!bk||(Date.now()-new Date(bk).getTime())>7*864e5,cloud=c&&c.gist&&!c.err&&c.last;
+    var warn=c&&c.gist&&c.err?"⚠️ Copia automatica: "+c.err:(!cloud&&old?"⚠️ Fai una copia su File / iCloud (o attiva ☁️ la copia automatica)":"");
+    var up=st.state==="new"||st.state==="wait"?" · <b class=\"u-bad\">"+TXT[st.state]+"</b>":"";
+    return (warn?"<b class=\"u-bad\">"+esc(warn)+"</b>":"✓ Dati salvati"+(cloud?" · ☁️ copia "+when(c.last):" · copia "+when(bk)))+up+" · versione "+esc(V.slice(0,6))+" ›";}
+  function svTxt(){var sn=null,bk=lastBk();try{sn=localStorage.getItem("pn-lastSnap");}catch(e){}
+    var old=!bk||(Date.now()-new Date(bk).getTime())>7*864e5;
+    var c=lsJ(CB),cb=c&&c.gist?(c.err?"<span class=\"u-bad\" style=\"font-weight:700\">⚠️ "+esc(c.err)+"</span>":when(c.last)):"<span class=\"u-bad\">non attiva</span>";
+    return "💾 Salvataggio automatico attivo · copia del giorno: "+when(sn)+" · copia su File/iCloud: <span"+(old&&!(c&&c.last&&!c.err)?" class=\"u-bad\" style=\"font-weight:700\"":"")+">"+when(bk)+"</span> · ☁️ copia automatica: "+cb;}
+  function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[ch];});}
+
+
+  /* ---------- 📎 file delle pratiche: entrano nelle copie (letti in anticipo, così il salvataggio parte subito al tocco) ---------- */
+  function pfIds(){var pn=lsJ("pn-v1"),out=[];((pn&&pn.prat)||[]).concat(pn&&pn.pens?[pn.pens]:[]).forEach(function(x){(x.files||[]).forEach(function(f){out.push(f.id);});});return out;}   // file di Pratiche e Pensione
+  function b64Blob(b){return new Promise(function(res){var r=new FileReader();r.onload=function(){res(String(r.result).split(",")[1]||"");};r.onerror=function(){res("");};r.readAsDataURL(b);});}
+  async function pfDump(){var ids=pfIds();if(!ids.length)return null;var db=await kvDb(),out={};
+    for(var i=0;i<ids.length;i++){var id=ids[i];var blob=await new Promise(function(res){try{var q=db.transaction("kv").objectStore("kv").get("pf-"+id);q.onsuccess=function(){res(q.result);};q.onerror=function(){res(null);};}catch(e){res(null);}});
+      if(blob&&blob.size!=null)out[id]={type:blob.type||"",b64:await b64Blob(blob)};}
+    return Object.keys(out).length?out:null;}
+  async function pfRestore(m){if(!m||typeof m!=="object")return 0;var db=await kvDb(),n=0;
+    await new Promise(function(res){var tx=db.transaction("kv","readwrite"),st=tx.objectStore("kv");Object.keys(m).forEach(function(id){var x=m[id];try{var bin=atob(x.b64),a=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);st.put(new Blob([a],{type:x.type||""}),"pf-"+id);n++;}catch(e){}});tx.oncomplete=res;tx.onerror=res;});return n;}
+  function pfRefresh(){pfDump().then(function(m){window.__pfCache=m;}).catch(function(){});}
+  window.__pfRefresh=pfRefresh; window.__pratFilesRestore=pfRestore;
+  setTimeout(pfRefresh,1200);
+
+  /* ---------- ☁️ copia automatica cifrata su GitHub (gist privato, con la chiave GitHub già usata per i Progressi) ----------
+     Una volta al giorno (e dopo le modifiche, al massimo ogni 3 ore) tutta Pianificazione — Licenze, Tai Chi, Progressi,
+     Calendario, Scadenze, Pratiche con i loro file, Benessere — viene cifrata qui sull'iPad con la «parola della copia»
+     e salvata su GitHub. Senza la parola nessuno la può leggere. Su un iPad nuovo: ☁️ Copia automatica → Ripristina. */
+  var CB="pn-copia-cloud", API="https://api.github.com", DESC="Pianificazione · copia cifrata (non modificare)", PART=900000;
+  function cbCfg(){return lsJ(CB);} function cbSet(c){try{if(c)localStorage.setItem(CB,JSON.stringify(c));else localStorage.removeItem(CB);}catch(e){}}
+  function ghTok(){var g=lsJ("prog-gh-v1");return (g&&g.token)||"";}
+  function u8b64(a){var s="";for(var i=0;i<a.length;i+=32768)s+=String.fromCharCode.apply(null,a.subarray(i,i+32768));return btoa(s);}
+  function b64u8(s){var b=atob(s),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a;}
+  async function derive(pass,saltB64){var base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pass),"PBKDF2",false,["deriveBits"]);
+    var bits=await crypto.subtle.deriveBits({name:"PBKDF2",salt:b64u8(saltB64),iterations:310000,hash:"SHA-256"},base,256);return u8b64(new Uint8Array(bits));}
+  async function encTxt(keyB64,txt){var k=await crypto.subtle.importKey("raw",b64u8(keyB64),"AES-GCM",false,["encrypt"]),iv=crypto.getRandomValues(new Uint8Array(12));
+    var ct=await crypto.subtle.encrypt({name:"AES-GCM",iv:iv},k,new TextEncoder().encode(txt));return {iv:u8b64(iv),ct:u8b64(new Uint8Array(ct))};}
+  async function decTxt(keyB64,ivB64,ctB64){var k=await crypto.subtle.importKey("raw",b64u8(keyB64),"AES-GCM",false,["decrypt"]);
+    return new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64u8(ivB64)},k,b64u8(ctB64)));}
+  function hdr(tok){return {"Authorization":"Bearer "+tok,"Accept":"application/vnd.github+json","Content-Type":"application/json"};}
+  function hsh(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return String(h)+":"+s.length;}
+  var cbBusy=false;
+  async function cbPush(force){
+    var c=cbCfg(),tok=ghTok(); if(!c||!c.gist||!c.key||cbBusy)return false; if(!tok){c.err="manca la chiave GitHub";cbSet(c);paint();return false;}
+    if(navigator.onLine===false)return false;
+    var o=dumpAll(); if(!o)return false; var files=window.__pfCache||null; if(files)o.pratFiles=files;
+    /* 📓 il Diario del passaggio va solo in questa copia cifrata (non nella copia su File/iCloud) */
+    var dia=lsJ("pn-diario-v1"); if(dia)o.diario=dia;
+    var js=JSON.stringify(o),h=hsh(js),age=Date.now()-new Date(c.last||0).getTime();
+    if(!force&&((c.h===h&&age<20*36e5)||(c.h!==h&&age<3*36e5&&c.last)))return true;
+    cbBusy=true;
+    try{
+      var nofiles=false; if(js.length>8.5e6&&o.pratFiles){delete o.pratFiles;js=JSON.stringify(o);nofiles=true;}
+      var e=await encTxt(c.key,js),n=Math.max(1,Math.ceil(e.ct.length/PART)),F={};
+      for(var i=0;i<n;i++)F["copia-"+(i+1)+".part"]={content:e.ct.slice(i*PART,(i+1)*PART)};
+      for(var j=n+1;j<=(c.parts||0);j++)F["copia-"+j+".part"]=null;
+      var saved=new Date().toISOString();
+      F["copia.json"]={content:JSON.stringify({app:"pianificazione-copia",v:1,saved:saved,salt:c.salt,iv:e.iv,parts:n})};
+      var r=await fetch(API+"/gists/"+c.gist,{method:"PATCH",headers:hdr(tok),body:JSON.stringify({files:F}),cache:"no-store"});
+      c=cbCfg()||c;
+      if(!r.ok){c.err=r.status===401?"la chiave GitHub non è valida o è scaduta":r.status===404?"spazio della copia non trovato":"errore "+r.status;cbSet(c);paint();return false;}
+      c.last=saved;c.h=h;c.parts=n;c.size=e.ct.length;c.nofiles=nofiles;c.err="";cbSet(c);paint();return true;
+    }catch(err){c=cbCfg()||c;c.err="copia non riuscita";cbSet(c);paint();return false;}
+    finally{cbBusy=false;}
+  }
+  async function cbEnable(tok,pass){
+    var salt=u8b64(crypto.getRandomValues(new Uint8Array(16))),key=await derive(pass,salt);
+    var r=await fetch(API+"/gists",{method:"POST",headers:hdr(tok),body:JSON.stringify({description:DESC,public:false,files:{"copia.json":{content:JSON.stringify({app:"pianificazione-copia",v:1,wait:1,salt:salt})}}})});
+    if(!r.ok)throw new Error(r.status===401?"la chiave GitHub non è valida":r.status===403||r.status===404?"la chiave GitHub non ha il permesso «gist»":"errore "+r.status);
+    var g=await r.json(); cbSet({gist:g.id,key:key,salt:salt,on:1});
+    var gh=lsJ("prog-gh-v1")||{}; if(!gh.token){gh.token=tok;gh.ok=true;gh.checked=new Date().toISOString();try{localStorage.setItem("prog-gh-v1",JSON.stringify(gh));}catch(e){}}
+    await new Promise(function(res){pfDump().then(function(m){window.__pfCache=m;res();},res);});
+    return cbPush(true);
+  }
+  async function cbFind(tok){
+    for(var page=1;page<=5;page++){var r=await fetch(API+"/gists?per_page=100&page="+page,{headers:hdr(tok),cache:"no-store"});if(!r.ok)throw new Error(r.status===401?"la chiave GitHub non è valida":"errore "+r.status);
+      var L=await r.json();var g=L.find(function(x){return x.description===DESC;});if(g)return g.id;if(L.length<100)break;}
+    return null;}
+  async function cbRead(tok,gist,pass,keyKnown){
+    var r=await fetch(API+"/gists/"+gist,{headers:hdr(tok),cache:"no-store"});if(!r.ok)throw new Error("copia non trovata ("+r.status+")");
+    var g=await r.json(),f=g.files||{},txt=async function(x){if(!x)return "";if(x.truncated&&x.raw_url)return await (await fetch(x.raw_url,{cache:"no-store"})).text();return x.content;};
+    var H=JSON.parse(await txt(f["copia.json"])); if(H.wait||!H.parts)throw new Error("la copia è ancora vuota");
+    var key=keyKnown||await derive(pass,H.salt),ct="";for(var i=1;i<=H.parts;i++)ct+=await txt(f["copia-"+i+".part"]);
+    var js; try{js=await decTxt(key,H.iv,ct);}catch(e){throw new Error("la parola della copia non è giusta");}
+    return {o:JSON.parse(js),saved:H.saved,key:key,salt:H.salt};}
+  async function cbRestoreAll(o){
+    // prima una copia di sicurezza della situazione attuale (si ritrova in Licenze → copie giornaliere)
+    try{var cur=dumpAll();if(cur){var db0=await kvDb();var n=new Date();await new Promise(function(res){var tx=db0.transaction("kv","readwrite");tx.objectStore("kv").put(JSON.stringify(cur),"snap-"+today()+"~prima-del-ripristino-"+("0"+n.getHours()).slice(-2)+("0"+n.getMinutes()).slice(-2));tx.oncomplete=res;tx.onerror=res;});}}catch(e){}
+    var db=await kvDb(),put=function(k,v){return new Promise(function(res){var tx=db.transaction("kv","readwrite");tx.objectStore("kv").put(v,k);tx.oncomplete=res;tx.onerror=res;});};
+    var tc=o.taichi;delete o.taichi;if(tc&&typeof tc==="object"){for(var k in tc)if(k.indexOf("tc_")===0)try{localStorage.setItem(k,tc[k]);}catch(e){} await put("taichi",JSON.stringify({savedAt:new Date().toISOString(),keys:tc}));}
+    var pg=o.progressi;delete o.progressi;if(pg){if(pg.link&&pg.link.gist){try{localStorage.setItem("prog-link-v1",JSON.stringify(pg.link));}catch(e){} await put("progressi-link",JSON.stringify(pg.link));}
+      if(pg.pack){try{localStorage.setItem("prog-mm-v1",JSON.stringify(pg.pack));localStorage.setItem("prog-mm-hist-v1",JSON.stringify(pg.hist||[]));}catch(e){} await put("progressi",JSON.stringify({pack:pg.pack,hist:pg.hist||[]}));}}
+    var pn=o.pianifica;delete o.pianifica;if(pn&&typeof pn==="object")delete pn.conti;  /* 3/12/2026: i Conti sono cancellati: una copia vecchia non li riporta */
+    if(pn){try{localStorage.setItem("pn-v1",JSON.stringify(pn));}catch(e){} await put("pianifica",JSON.stringify(pn));}
+    var pf=o.pratFiles;delete o.pratFiles;if(pf)await pfRestore(pf);
+    var ct=o.contratto;delete o.contratto;if(ct&&typeof ct==="object"&&!Array.isArray(ct)){try{localStorage.setItem("pn-contratto-v1",JSON.stringify(ct));}catch(e){} await put("contratto",JSON.stringify(ct));}
+    var dia=o.diario;delete o.diario;if(dia&&typeof dia==="object"){try{localStorage.setItem("pn-diario-v1",JSON.stringify(dia));}catch(e){} await put("diario",JSON.stringify(dia));}
+    delete o.app; if(o.bal){o.savedAt=new Date().toISOString();var t=JSON.stringify(o);try{localStorage.setItem("licenze-marco-v1",t);}catch(e){} await put("stato",t);}
+  }
+  function cbPanel(){
+    var old=document.getElementById("cbPanel");if(old)old.remove();
+    var c=cbCfg(),tok=ghTok(),ov=document.createElement("div");ov.id="cbPanel";
+    ov.style.cssText="position:fixed;inset:0;z-index:9999;background:rgba(10,12,16,.55);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:calc(env(safe-area-inset-top) + 24px) 14px 24px";
+    var box="background:#fff;color:#15181d;max-width:560px;width:100%;border-radius:18px;padding:18px 18px 14px;font:16px/1.45 -apple-system,system-ui,sans-serif;box-shadow:0 20px 50px rgba(0,0,0,.3)";
+    var inp="width:100%;box-sizing:border-box;font:inherit;padding:10px 12px;border:1px solid #d5d9e0;border-radius:10px;margin:4px 0 8px";
+    var btn="font:inherit;font-weight:700;border:0;border-radius:12px;padding:10px 14px;cursor:pointer;margin:4px 6px 0 0";
+    var pri=btn+";background:#1f5fae;color:#fff",sec=btn+";background:#e6e8ee;color:#15181d",dang=btn+";background:#fdecea;color:#b3261e";
+    var h="<div style=\""+box+"\"><div style=\"display:flex;align-items:center\"><b style=\"font-size:20px;flex:1\">☁️ Copia automatica</b><button id=\"cbX\" style=\""+sec+"\">Chiudi</button></div>";
+    if(c&&c.gist){
+      h+="<p style=\"margin:8px 0\">"+(c.err?"⚠️ <b>"+esc(c.err)+"</b><br>":"✅ <b>Attiva.</b> ")+"Ultima copia: <b>"+when(c.last)+"</b>"+(c.size?" · "+Math.max(1,Math.round(c.size*0.75/1024))+" KB":"")+(c.nofiles?"<br>I file delle pratiche sono troppi per la copia automatica: restano nella copia su File/iCloud.":"")+"</p>"+
+        "<p style=\"margin:0 0 8px;color:#6b7280;font-size:14px\">Contiene tutto: Licenze, Calendario, Scadenze, Pensione con i suoi file (e le vecchie Pratiche), 📓 Diario, Benessere, Tai Chi e Progressi. È cifrata con la tua parola della copia: senza, nessuno la legge (nemmeno GitHub).</p>"+
+        "<button id=\"cbNow\" style=\""+pri+"\">Fai la copia adesso</button><button id=\"cbRes\" style=\""+sec+"\">Ripristina da questa copia</button><button id=\"cbOff\" style=\""+dang+"\">Disattiva</button>";
+    }else{
+      h+="<p style=\"margin:8px 0\">Ogni giorno, da sola, una copia completa e <b>cifrata</b> va su GitHub (in uno spazio privato), con la chiave GitHub che usi già per i Progressi. Se l’iPad si rompe o lo cambi, ritrovi tutto.</p>"+
+        "<label style=\"font-weight:700;font-size:14px\">Chiave GitHub"+(tok?" (già salvata)":"")+"</label><input id=\"cbTok\" type=\"password\" placeholder=\""+(tok?"già salvata: lascia vuoto":"inizia con ghp_")+"\" autocomplete=\"off\" style=\""+inp+"\">"+
+        "<label style=\"font-weight:700;font-size:14px\">Parola della copia (almeno 12 caratteri)</label><input id=\"cbP1\" type=\"password\" autocomplete=\"new-password\" style=\""+inp+"\">"+
+        "<label style=\"font-weight:700;font-size:14px\">Ripeti la parola</label><input id=\"cbP2\" type=\"password\" autocomplete=\"new-password\" style=\""+inp+"\">"+
+        "<p style=\"margin:0 0 6px;color:#b3261e;font-size:14px\"><b>Scrivila in un posto sicuro:</b> serve per ripristinare. Se la perdi, la copia non si può più aprire.</p>"+
+        "<button id=\"cbOn\" style=\""+pri+"\">Attiva la copia automatica</button><button id=\"cbRes\" style=\""+sec+"\">Ho già una copia: ripristina</button>";
+    }
+    h+="<div id=\"cbMsg\" style=\"margin-top:10px;font-weight:700\"></div></div>";
+    ov.innerHTML=h;document.body.appendChild(ov);
+    var msg=function(t,bad){var m=document.getElementById("cbMsg");m.textContent=t;m.style.color=bad?"#b3261e":"#2e7d5b";};
+    document.getElementById("cbX").onclick=function(){ov.remove();paint();};
+    var bOn=document.getElementById("cbOn");if(bOn)bOn.onclick=async function(){var t=document.getElementById("cbTok").value.trim()||tok,p1=document.getElementById("cbP1").value,p2=document.getElementById("cbP2").value;
+      if(!/^(ghp_|github_pat_)/.test(t))return msg("Serve la chiave GitHub (inizia con ghp_)",1);if(p1.length<12)return msg("La parola deve avere almeno 12 caratteri",1);if(p1!==p2)return msg("Le due parole non coincidono",1);
+      msg("Preparo la copia…");try{var ok=await cbEnable(t,p1);msg(ok?"✅ Copia automatica attiva: prima copia fatta.":"Attivata, ma la prima copia non è riuscita: riprovo da sola.",!ok);setTimeout(cbPanel,1600);}catch(e){msg("Non riuscito: "+e.message,1);}};
+    var bNow=document.getElementById("cbNow");if(bNow)bNow.onclick=async function(){msg("Copia in corso…");pfRefresh();setTimeout(async function(){var ok=await cbPush(true);msg(ok?"✅ Copia fatta":"Non riuscita: "+((cbCfg()||{}).err||""),!ok);},600);};
+    var bOff=document.getElementById("cbOff");if(bOff)bOff.onclick=function(){if(!confirm("Disattivare la copia automatica su questo iPad? La copia già salvata resta su GitHub."))return;cbSet({off:1});cbPanel();};
+    document.getElementById("cbRes").onclick=async function(){
+      var cc=cbCfg(),t=(document.getElementById("cbTok")&&document.getElementById("cbTok").value.trim())||ghTok();
+      if(!t){t=prompt("Chiave GitHub (inizia con ghp_):")||"";t=t.trim();}if(!t)return;
+      var pass="";if(!(cc&&cc.key)){pass=(document.getElementById("cbP1")&&document.getElementById("cbP1").value)||prompt("Parola della copia:")||"";if(!pass)return;}
+      msg("Cerco la copia…");
+      try{var gist=cc&&cc.gist||await cbFind(t);if(!gist)return msg("Su questo account GitHub non c’è una copia di Pianificazione",1);
+        var R=await cbRead(t,gist,pass,cc&&cc.key);
+        if(!confirm("Ripristinare la copia del "+new Date(R.saved).toLocaleString("it-IT",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})+"? I dati di questo iPad vengono sostituiti (prima ne salvo una copia tra le copie giornaliere)."))return msg("");
+        msg("Ripristino…");await cbRestoreAll(R.o);
+        var gh=lsJ("prog-gh-v1")||{};if(!gh.token){gh.token=t;try{localStorage.setItem("prog-gh-v1",JSON.stringify(gh));}catch(e){}}
+        cbSet({gist:gist,key:R.key,salt:R.salt,on:1,last:R.saved});msg("✅ Ripristinato: ricarico…");setTimeout(function(){location.reload();},900);
+      }catch(e){msg("Non riuscito: "+e.message,1);}};
+  }
+  window.__cbPush=cbPush; window.__cbPanel=cbPanel; window.__svTxt=svTxt;
+  /* 🔁 prova di ripristino (3/11/2026, proposta n. 5): una volta al mese apre davvero l'ultima copia giornaliera e la copia automatica
+     cifrata, controlla che si leggano e che contengano i dati principali. Non cambia niente: il risultato va in pn-restore-test. */
+  async function restoreTest(manual){
+    var R={at:new Date().toISOString(),local:null,cloud:null};
+    try{var db=await kvDb();var keys=await new Promise(function(res){var q=db.transaction("kv").objectStore("kv").getAllKeys();q.onsuccess=function(){res(q.result.map(String));};q.onerror=function(){res([]);};});
+      var ks=keys.filter(function(x){return x.indexOf("snap-")===0&&x.indexOf("~")<0;}).sort();
+      if(!ks.length)R.local={ok:false,why:"nessuna copia giornaliera"};
+      else{var k=ks[ks.length-1];var v=await new Promise(function(res){var q=db.transaction("kv").objectStore("kv").get(k);q.onsuccess=function(){res(q.result);};q.onerror=function(){res(null);};});
+        var o=null;try{o=JSON.parse(v);}catch(e){}
+        R.local=o&&o.app==="le-mie-app"&&(o.pianifica||o.taichi||o.progressi||o.contratto)?{ok:true,d:k.slice(5),n:Object.keys(o).length}:{ok:false,d:k.slice(5),why:"la copia non si legge"};}
+    }catch(e){R.local={ok:false,why:"database non disponibile"};}
+    var c=cbCfg(),tok=ghTok();
+    if(c&&c.gist&&c.key&&tok&&navigator.onLine!==false){
+      try{var r=await cbRead(tok,c.gist,null,c.key);R.cloud=r&&r.o&&r.o.app==="le-mie-app"?{ok:true,saved:r.saved}:{ok:false,why:"contenuto non riconosciuto"};}
+      catch(e){R.cloud={ok:false,why:String(e.message||e)};}
+    }
+    try{localStorage.setItem("pn-restore-test",JSON.stringify(R));}catch(e){}
+    if(manual)alertBar((R.local&&R.local.ok?"✅ Copia giornaliera leggibile":"⚠️ Copia giornaliera: "+((R.local&&R.local.why)||"?"))+(R.cloud?(R.cloud.ok?" · ✅ copia automatica leggibile":" · ⚠️ copia automatica: "+R.cloud.why):""));
+    return R;
+  }
+  window.__restoreTest=restoreTest;
+  setTimeout(function(){try{var t=lsJ("pn-restore-test");if(!t||Date.now()-new Date(t.at).getTime()>30*864e5)restoreTest(false);}catch(e){}},20000);
+  /* ☁️ copia automatica senza richieste (3/11/2026, richiesta del proprietario: «Risolvi copia automatica su cloud senza richieste»):
+     - se non è attiva e su questo iPad c'è la chiave GitHub (quella di Progressi), si attiva da sola con una «parola della copia»
+       casuale e lunga, salvata su questo iPad (serve solo per ripristinare su un altro iPad: si legge in ⚙️ Impostazioni / 🩺 Stato dell'app);
+     - se lo spazio su GitHub è sparito (404) se ne crea uno nuovo; se mancava la chiave GitHub e ora c'è, riparte da sola. */
+  function cbWord(){var A="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",b=crypto.getRandomValues(new Uint8Array(20)),w="";for(var i=0;i<20;i++){w+=A[b[i]%A.length];if(i%5===4&&i<19)w+="-";}return w;}
+  var cbAutoBusy=false;
+  async function cbAuto(){
+    if(cbAutoBusy||navigator.onLine===false)return; var tok=ghTok(); if(!tok)return; cbAutoBusy=true;
+    try{
+      var c=cbCfg();
+      if(c&&c.gist&&c.key){
+        if(/spazio della copia non trovato/.test(c.err||"")){var pw=c.pw||cbWord();await cbEnable(tok,pw);var n=cbCfg();if(n){n.pw=pw;n.auto=1;cbSet(n);}}
+        else await cbPush(!!c.err);
+      }else if(!c||!c.off){
+        var pw2=cbWord();await cbEnable(tok,pw2);var n2=cbCfg();if(n2){n2.pw=pw2;n2.auto=1;n2.since=new Date().toISOString();cbSet(n2);}
+      }
+    }catch(e){var c3=cbCfg();if(c3){c3.err=String(e.message||e);cbSet(c3);}}
+    finally{cbAutoBusy=false;paint();}
+  }
+  window.__cbWord=function(){var c=cbCfg();return c&&c.pw||"";};
+  setTimeout(cbAuto,6000);
+  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")setTimeout(cbAuto,4000);});
+
+  function apply(v){
+    try{if(typeof window.__flush==="function")window.__flush();}catch(e){}
+    setTimeout(function(){location.replace(location.pathname+"?v="+encodeURIComponent(v));},350);
+  }
+  function check(manual){
+    if(!/^https?:/.test(location.protocol))return;
+    st.state="checking";paint();
+    if(window.__swreg)window.__swreg.update().catch(function(){});
+    fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(v){
+      st.last=new Date();st.remote=v&&v.v;
+      if(st.remote&&st.remote!==V){
+        if(manual||!busy()){st.state="new";paint();apply(st.remote);}
+        else{st.state="wait";st.pending=true;paint();}
+      }else{st.state="ok";paint();}
+    }).catch(function(){st.state="offline";paint();});
+  }
+  setInterval(function(){if(st.pending&&!busy()){st.pending=false;st.state="new";paint();apply(st.remote);}},5000);
+  if(location.search.indexOf("v=")>=0&&history.replaceState){try{history.replaceState(null,"",location.pathname+location.hash);}catch(e){}}
+  setTimeout(snapAll,3000);
+  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")snapAll();else paint();});
+  window.addEventListener("pagehide",snapAll);
+  setInterval(snapAll,15*60*1000);
+  window.__snapAll=snapAll;
+  window.__exportAll=exportAll;
+  if(window.claude||window.top!==window){ // dentro Claude: niente aggiornamento automatico, solo la versione
+    if(document.readyState!=="loading")bar();else document.addEventListener("DOMContentLoaded",bar);
+    return;
+  }
+  if(document.readyState!=="loading")bar();else document.addEventListener("DOMContentLoaded",bar);
+  if("serviceWorker" in navigator&&/^https?:/.test(location.protocol)){
+    navigator.serviceWorker.register("sw.js").then(function(reg){window.__swreg=reg;}).catch(function(){});
+  }
+  check(false);
+  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check(false);});
+  window.addEventListener("pageshow",function(e){if(e.persisted)check(false);});
+  setInterval(function(){check(false);},30*60*1000);
+})();
+
+/* ===== 🩺 Stato dell'app (3/11/2026, proposta n. 4): un controllo unico di copie, notizie, collegamento e chiave GitHub.
+   Se qualcosa non va compare un avviso in basso a sinistra (✕ lo nasconde per la giornata); il dettaglio si apre dalla riga in fondo. ===== */
+(function(){
+  function J(k){try{return JSON.parse(localStorage.getItem(k)||"null");}catch(e){return null;}}
+  function S(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+  function ore(t){return t?(Date.now()-new Date(t).getTime())/36e5:null;}
+  function quando(t){if(!t)return "mai";var d=new Date(t);return d.toDateString()===new Date().toDateString()?"oggi alle "+d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"}):d.toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short"});}
+  function checks(){
+    var R=[],bk=S("pn-lastBackup"),sn=S("pn-lastSnap"),cb=J("pn-copia-cloud"),st=J("pn-stampa"),nw=J("pn-news"),lk=J("prog-link-v1"),gh=J("prog-gh-v1");
+    if(typeof bk==="string"&&bk.charAt(0)==='"')bk=J("pn-lastBackup");
+    var hb=ore(bk);R.push({k:hb==null||hb>7*24?"w":"ok",ic:"💾",t:"Copia su File / iCloud",x:"ultima "+quando(bk)+(hb==null||hb>7*24?" · tocca «💾 Salva copia su File / iCloud» qui in fondo":"")});
+    var hs=ore(sn);R.push({k:hs!=null&&hs>48?"w":"ok",ic:"🗂️",t:"Copia giornaliera sull’iPad",x:"ultima "+quando(sn)});
+    if(!cb||!cb.gist)R.push({k:J("prog-gh-v1")&&J("prog-gh-v1").token?"i":"w",ic:"☁️",t:"Copia automatica",x:J("prog-gh-v1")&&J("prog-gh-v1").token?"si sta attivando da sola…":"serve la chiave GitHub: si prepara una volta in Progressi (📲 Collega con un QR), poi la copia si attiva da sola"});
+    else{var hc=ore(cb.last);R.push({k:cb.err||hc==null||hc>48?"w":"ok",ic:"☁️",t:"Copia automatica",x:(cb.err?String(cb.err):"ultima "+quando(cb.last))+(cb.pw?" · parola per ripristinare su un altro iPad: "+cb.pw+" (scrivila in un posto sicuro)":"")});}
+    if(st&&st.updated){var a=ore(st.updated),c=ore(st.checked);R.push({k:a>30&&c!=null&&c<3?"w":"ok",ic:"🗞️",t:"Stampa di oggi",x:"edizione di "+quando(st.updated)+(a>30&&c!=null&&c<3?" · la nuova edizione non è arrivata":"")});}
+    if(nw&&nw.updated){var a2=ore(nw.updated),c2=ore(nw.checked);R.push({k:a2>36&&c2!=null&&c2<3?"w":"ok",ic:"🎖️",t:"Novità su contratto e pensione",x:"aggiornate "+quando(nw.updated)+(a2>36&&c2!=null&&c2<3?" · il giro di oggi non è arrivato":"")});}
+    /* 21/11/2026: l'ultimo giorno di servizio può essere scritto in tre posti (Licenze, Pensione, Diario): se non coincidono, avvisa */
+    try{var _L=(J("licenze-marco-v1")||{}).end||"",_P=(((J("pn-v1")||{}).pens||{}).dati||{}).cess||"",_D=(J("pn-diario-v1")||{}).cess||"",_v=[["Licenze",_L],["Pensione",_P],["Diario",_D]].filter(function(x){return x[1];});
+      if(_v.length>1&&_v.some(function(x){return x[1]!==_v[0][1];}))R.push({k:"w",ic:"📅",t:"Ultimo giorno di servizio diverso",x:_v.map(function(x){return x[0]+" "+x[1].split("-").reverse().join("/");}).join(" · ")+" · mettili uguali (nel Diario puoi anche svuotare la data: prende quella di Pensione o Licenze)"});}catch(e){}
+    /* 10/11/2026: ora nel futuro o file fermo da troppo, e ultima tappa dei corsi */
+    [[st,"🗞️","Stampa di oggi",48],[nw,"🎖️","Novità su contratto e pensione",72]].forEach(function(q){var f=q[0];if(!f||!f.updated)return;var h=ore(f.updated);
+      if(h!=null&&h<-0.25)R.push({k:"w",ic:q[1],t:q[2]+": ora nel futuro",x:"il file dice "+new Date(f.updated).toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+" · il giro automatico ha scritto un’ora sbagliata"});
+      else if(h!=null&&h>q[3])R.push({k:"w",ic:q[1],t:q[2]+": ferme da "+Math.floor(h/24)+" giorni",x:"il giro automatico non sta pubblicando"});});
+    try{if(typeof CO_D!=="undefined"&&CO_D&&CO_D.updated){var hc2=ore(CO_D.updated+"T12:00"),gg=Math.max(0,Math.floor(hc2/24));R.push({k:"i",ic:"🎓",t:"Corsi online",x:"ultima tappa "+(gg===0?"oggi":gg===1?"ieri":gg+" giorni fa")+(gg>30?" · puoi chiedere una tappa nuova":"")});}}catch(e){}
+    if(!lk||!lk.gist)R.push({k:"i",ic:"📊",t:"Progressi di «Il mio mondo»",x:"non collegato (Progressi → 📲 Collega con un QR)"});
+    else{var hl=ore(lk.sent);R.push({k:lk.err||hl==null||hl>36?"w":"ok",ic:"📊",t:"Progressi di «Il mio mondo»",x:(lk.err?String(lk.err)+" · ":"")+"ultimo invio "+quando(lk.sent)+(hl!=null&&hl>36?" · apri «Il mio mondo» sull’iPad della bimba con internet":"")});}
+    var rt=J("pn-restore-test");
+    if(!rt)R.push({k:"i",ic:"🔁",t:"Prova di ripristino",x:"non ancora fatta: parte da sola (una volta al mese)"});
+    else{var bad=(rt.local&&!rt.local.ok)||(rt.cloud&&!rt.cloud.ok),old=ore(rt.at)>40*24;R.push({k:bad||old?"w":"ok",ic:"🔁",t:"Prova di ripristino",x:"fatta "+quando(rt.at)+" · copia giornaliera "+(rt.local&&rt.local.ok?"✅ leggibile":"⚠️ "+((rt.local&&rt.local.why)||"?"))+(rt.cloud?" · copia automatica "+(rt.cloud.ok?"✅ leggibile":"⚠️ "+rt.cloud.why):"")});}
+    if(gh&&gh.token){var dd=gh.exp?Math.floor((new Date(gh.exp)-Date.now())/864e5):null;
+      R.push({k:gh.ok===false||(dd!=null&&dd<30)?"w":"ok",ic:"🔑",t:"Chiave GitHub del collegamento",x:gh.ok===false?(gh.why||"non funziona")+" · prepara una chiave nuova in Progressi":dd==null?"senza scadenza":"scade tra "+Math.max(0,dd)+" giorni"+(dd<30?" · prepara una chiave nuova in Progressi":"")});}
+    return R;
+  }
+  function panel(){
+    var R=checks(),ov=document.createElement("div");ov.id="pn-health";
+    ov.style.cssText="position:fixed;inset:0;z-index:9500;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;padding:16px";
+    ov.innerHTML='<div style="background:var(--card,#fff);color:inherit;max-width:560px;width:100%;border-radius:20px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.25);font:inherit"><h2 style="margin:0 0 10px">🩺 Stato dell’app</h2>'+
+      R.map(function(r){return '<div style="display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start;padding:8px 0;border-top:1px solid rgba(127,127,127,.2)"><span style="font-size:20px">'+r.ic+'</span><div><b>'+r.t+'</b><div style="font-size:14px;opacity:.8">'+String(r.x).replace(/[<>&]/g,"")+'</div></div><span style="font-size:20px">'+(r.k==="w"?"⚠️":r.k==="i"?"ℹ️":"✅")+'</span></div>';}).join("")+
+      '<div style="text-align:right;margin-top:10px"><button type="button" id="pn-h-rt" style="font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer;margin-right:8px">🔁 Prova il ripristino adesso</button><button type="button" id="pn-h-x" style="font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer">Chiudi</button></div></div>';
+    document.body.appendChild(ov);ov.onclick=function(e){if(e.target===ov||e.target.id==="pn-h-x")ov.remove();if(e.target.id==="pn-h-rt"&&window.__restoreTest){e.target.textContent="⏳ Controllo…";window.__restoreTest(true).then(function(){ov.remove();panel();});}};
+  }
+  function addBtn(){var m=document.querySelector(".updbar .u-more");if(m&&!m.querySelector(".u-hl")){var x=document.createElement("button");x.type="button";x.className="u-hl";x.textContent="🩺 Stato dell’app";x.onclick=panel;m.insertBefore(x,m.querySelector(".u-bk"));}}
+  window.pnHealth=panel;
+  window.pnHealthWarn=function(){return checks().filter(function(r){return r.k==="w";}).length;};
+  setTimeout(addBtn,4000);
+})();
+</script>
+</body>
+</html>

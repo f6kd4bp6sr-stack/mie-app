@@ -1,0 +1,2096 @@
+{
+ "aggiornato": "2026-12-10",
+ "nota": "Tutti i numeri del simulatore «Contratto 2025-2027». Per aggiornare un valore: cambia «v» e, quando è letto sul testo ufficiale, metti «liv»: «ufficiale» e la fonte. Il codice non va toccato. Controllo: strumenti/verifica_contratto.py (parte a ogni build).",
+ "livelli": {
+  "ufficiale": "letto sul testo ufficiale (D.P.R. 226/2026, G.U.) o su un documento ufficiale indicato nella fonte",
+  "da_verificare": "da tabelle di stampa o sindacato, o ipotesi del modello: da confrontare con le tabelle ufficiali"
+ },
+ "provvedimento": {
+  "titolo": "D.P.R. 13 ottobre 2026, n. 226",
+  "testo": "Recepimento degli accordi sindacali per il triennio 2025-2027 delle Forze di polizia a ordinamento civile e militare (per la Guardia di Finanza: Titolo II, artt. 12-24)",
+  "gu": "G.U. Serie Generale n. 283 del 4 dicembre 2026, Supplemento ordinario n. 44",
+  "vigore": "2026-12-19",
+  "liv": "ufficiale",
+  "fonte": [
+   "F1",
+   "F2",
+   "F12"
+  ]
+ },
+ "punto": {
+  "2024": {
+   "v": 195.5,
+   "liv": "ufficiale",
+   "fonte": [
+    "F4",
+    "F15"
+   ],
+   "nota": "contratto 2022-2024 (D.P.R. 53/2025), dal 1/1/2024"
+  },
+  "2025": {
+   "v": 200.9,
+   "liv": "ufficiale",
+   "fonte": [
+    "F2",
+    "F3",
+    "F4",
+    "F9"
+   ]
+  },
+  "2026": {
+   "v": 205.4,
+   "liv": "ufficiale",
+   "fonte": [
+    "F2",
+    "F3",
+    "F4",
+    "F9"
+   ]
+  },
+  "2027": {
+   "v": 207.51,
+   "liv": "ufficiale",
+   "fonte": [
+    "F2",
+    "F3",
+    "F4",
+    "F9"
+   ]
+  }
+ },
+ "formula_stipendio": {
+  "testo": "stipendio mensile = parametro × punto parametrale ÷ 12",
+  "liv": "ufficiale",
+  "fonte": [
+   "F2"
+  ]
+ },
+ "effetti": [
+  {
+   "testo": "Gli aumenti hanno effetto su tredicesima, quiescenza normale e privilegiata, buonuscita, assegno alimentare, equo indennizzo, ritenute previdenziali (art. 14)",
+   "liv": "ufficiale",
+   "fonte": [
+    "F2",
+    "F4"
+   ]
+  },
+  {
+   "testo": "Benefici integrali anche al personale cessato con diritto a pensione nel periodo di vigenza",
+   "liv": "ufficiale",
+   "fonte": [
+    "F2",
+    "F4"
+   ]
+  },
+  {
+   "testo": "Per la buonuscita contano solo gli scaglionamenti maturati alla data di cessazione",
+   "liv": "ufficiale",
+   "fonte": [
+    "F2",
+    "F4"
+   ]
+  },
+  {
+   "testo": "La quota di IIS conglobata non modifica la base pensionabile (art. 13 c. 4)",
+   "liv": "ufficiale",
+   "fonte": [
+    "F2",
+    "F4"
+   ]
+  },
+  {
+   "testo": "Pagamento provvisorio salvo conguaglio (art. 172 L. 312/1980)",
+   "liv": "ufficiale",
+   "fonte": [
+    "F2",
+    "F4"
+   ]
+  },
+  {
+   "testo": "Tavolo su previdenza dedicata entro 90 giorni dalla firma (accordo sindacale)",
+   "liv": "da_verificare",
+   "fonte": [
+    "F7"
+   ]
+  }
+ ],
+ "aliquote": {
+  "pensione": {
+   "v": 8.8,
+   "liv": "ufficiale",
+   "fonte": [
+    "F20"
+   ],
+   "nota": "documento ufficiale Difesa/CUSI (codici di ritenuta), non il D.P.R."
+  },
+  "sei_scatti": {
+   "v": 15,
+   "liv": "da_verificare",
+   "fonte": [],
+   "nota": "maggiorazione «sei scatti» del modello del proprietario: norma e base non trovate"
+  },
+  "credito": {
+   "v": 0.35,
+   "liv": "ufficiale",
+   "fonte": [
+    "F20",
+    "F19"
+   ]
+  },
+  "fondo_previdenza": {
+   "v": 2.24,
+   "liv": "da_verificare",
+   "fonte": [],
+   "nota": "aliquota del modello del proprietario: natura e base non confermate"
+  },
+  "buonuscita": {
+   "v": 2.5,
+   "liv": "da_verificare",
+   "fonte": [
+    "F19"
+   ],
+   "nota": "INPS indica 2,5% (ENPAS/TFS); la base all’80% non è confermata per i militari"
+  },
+  "buonuscita_base": {
+   "v": 80,
+   "liv": "da_verificare",
+   "fonte": []
+  },
+  "str_pensione": {
+   "v": 8.8,
+   "liv": "da_verificare",
+   "fonte": [],
+   "nota": "ipotesi: sullo straordinario solo 8,80% e 0,35%, niente Fondo di previdenza né buonuscita"
+  },
+  "str_credito": {
+   "v": 0.35,
+   "liv": "da_verificare",
+   "fonte": []
+  },
+  "altre_pensione": {
+   "v": 8.8,
+   "liv": "da_verificare",
+   "fonte": [],
+   "nota": "ipotesi: sulle altre competenze lette dal cedolino (per esempio indennità) solo 8,80% e 0,35%, come lo straordinario"
+  },
+  "altre_credito": {
+   "v": 0.35,
+   "liv": "da_verificare",
+   "fonte": []
+  },
+  "irpef_1": {
+   "v": 23,
+   "liv": "da_verificare",
+   "fonte": [
+    "F17",
+    "F18"
+   ]
+  },
+  "irpef_lim1": {
+   "v": 28000,
+   "liv": "da_verificare",
+   "fonte": [
+    "F17",
+    "F18"
+   ]
+  },
+  "irpef_2": {
+   "v": 33,
+   "liv": "da_verificare",
+   "fonte": [
+    "F17",
+    "F18"
+   ]
+  },
+  "irpef_lim2": {
+   "v": 50000,
+   "liv": "da_verificare",
+   "fonte": [
+    "F17",
+    "F18"
+   ],
+   "nota": "per il solo 2027 il disegno di legge di bilancio, non ancora approvato, porta questo limite a 55.000 € (F22): conta solo sopra 50.000 € di reddito l'anno"
+  },
+  "irpef_3": {
+   "v": 43,
+   "liv": "da_verificare",
+   "fonte": [
+    "F17",
+    "F18"
+   ],
+   "nota": "scaglioni 2026 letti su stampa/sindacato; per il 2027 nessuna norma letta"
+  }
+ },
+ "calendario": [
+  {
+   "d": "2026-12-04",
+   "testo": "Il D.P.R. 226/2026 è pubblicato in Gazzetta Ufficiale (n. 283, S.O. n. 44)",
+   "stato": "ufficiale",
+   "fonte": [
+    "F1"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "testo": "Il contratto entra in vigore",
+   "stato": "ufficiale",
+   "fonte": [
+    "F1",
+    "F12"
+   ]
+  },
+  {
+   "d": "2026-12",
+   "testo": "Rata di dicembre e tredicesima 2026 ancora con le tabelle di prima e l’I.V.C.",
+   "stato": "attesa",
+   "fonte": [
+    "F10",
+    "F8"
+   ]
+  },
+  {
+   "d": "2027-01",
+   "testo": "Primo cedolino con le tabelle 2027; finisce l’indennità di vacanza contrattuale (I.V.C.)",
+   "stato": "attesa",
+   "fonte": [
+    "F10",
+    "F8",
+    "F11"
+   ]
+  },
+  {
+   "d": "2027-01",
+   "testo": "Arretrati 2025-2026, forse con un’emissione speciale tra fine gennaio e febbraio 2027",
+   "stato": "attesa",
+   "fonte": [
+    "F10",
+    "F8",
+    "F7"
+   ]
+  },
+  {
+   "d": "2027-07",
+   "testo": "Tavolo di verifica sull’inflazione (accordo sindacale, non nel D.P.R.)",
+   "stato": "attesa",
+   "fonte": [
+    "F7"
+   ]
+  }
+ ],
+ "fonti": [
+  {
+   "id": "F1",
+   "titolo": "G.U. - scheda D.P.R. 13 ottobre 2026 n. 226 (solo estremi; testo in parte grafica non letto)",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00241/sg",
+   "tipo": "ufficiale",
+   "data": "2026-12-04"
+  },
+  {
+   "id": "F2",
+   "titolo": "Copia PDF del testo G.U. 4 dicembre 2026 (D.P.R. 226/2026) ospitata da SAP - articoli leggibili, tabelle in formato grafico non lette",
+   "url": "https://sap-nazionale.org/2023/wp-content/uploads/2026/12/Contratto-Polizia-Gazzetta-Ufficiale-4-dicembre.pdf",
+   "tipo": "sindacato",
+   "data": "2026-12-04"
+  },
+  {
+   "id": "F3",
+   "titolo": "Infodifesa - Carabinieri e Guardia di Finanza, gli aumenti nell'ipotesi di rinnovo 2025-2027 (tabelle per grado; ipotesi di accordo, valori carabinieri/finanzieri)",
+   "url": "https://infodifesa.it/carabinieri-guardia-finanza-aumenti-2025-2027-stipendi-indennita-straordinari-fesi/",
+   "tipo": "stampa",
+   "data": "2026-07-10"
+  },
+  {
+   "id": "F4",
+   "titolo": "Infodifesa - Aumenti e arretrati Sicurezza e Difesa: i decreti sono in Gazzetta",
+   "url": "https://infodifesa.it/contratto-sicurezza-difesa-gazzetta-ufficiale-aumenti-arretrati-congedi/",
+   "tipo": "stampa",
+   "data": "2026-12-05"
+  },
+  {
+   "id": "F5",
+   "titolo": "SIAF - Contratto 2025-2027 della Guardia di Finanza in Gazzetta Ufficiale",
+   "url": "https://www.siafinanzieri.it/2026/12/05/contratto-2025-2027-della-guardia-di-finanza-in-gazzetta-ufficiale-cosa-cambia-per-stipendi-e-tutele/",
+   "tipo": "sindacato",
+   "data": "2026-12-05"
+  },
+  {
+   "id": "F6",
+   "titolo": "SILF - Tabella aumento e arretrato 2025-2027 (importi netti IVC)",
+   "url": "https://www.silfnazionale.it/wp-content/uploads/2026/07/Tabella-aumento-e-arretrato-2025-2027.pdf",
+   "tipo": "sindacato",
+   "data": "2026-07-15"
+  },
+  {
+   "id": "F7",
+   "titolo": "USIF SILF SIAF - Contratto 2025-2027, assicurati gli aumenti (comunicato congiunto)",
+   "url": "https://www.silfnazionale.it/wp-content/uploads/2026/07/CONGIUNTO-CONTRATTO-USIF-SILF-SIAF-CONTRATTO-25-27.pdf",
+   "tipo": "sindacato",
+   "data": "2026-07-15"
+  },
+  {
+   "id": "F8",
+   "titolo": "QuiFinanza - Rinnovo contratto Forze dell'Ordine: importi, arretrati e date NoiPA",
+   "url": "https://quifinanza.it/lavoro/rinnovo-contratto-forze-ordine-aumenti-arretrati/1027520/",
+   "tipo": "stampa",
+   "data": "2026-12-10"
+  },
+  {
+   "id": "F9",
+   "titolo": "Money.it - Forze di polizia e militari, il contratto 2025-2027 e' in Gazzetta",
+   "url": "https://www.money.it/contratto-forze-polizia-forze-armate-2025-2027-aumenti-arretrati",
+   "tipo": "stampa",
+   "data": "2026-12-07"
+  },
+  {
+   "id": "F10",
+   "titolo": "Poliziapenitenziaria.it (SAPPe) - quando arrivano aumenti e arretrati (stime dell'autore)",
+   "url": "https://www.poliziapenitenziaria.it/rinnovo-contratto-comparto-sicurezza-2025-2027-quando-arrivano-aumenti-e-arretrati-a-poliziotti-penitenziari/",
+   "tipo": "sindacato",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "F11",
+   "titolo": "Forzearmate.org - aumenti e arretrati verso gennaio 2027",
+   "url": "https://forzearmate.org/contratto-forze-armate-e-polizia-aumenti-e-arretrati-verso-gennaio-2027-cosa-manca-per-il-pagamento/",
+   "tipo": "stampa",
+   "data": "2026-10-07"
+  },
+  {
+   "id": "F12",
+   "titolo": "Portale Normativo - Rinnovo polizia, DPR 226/2026",
+   "url": "https://portalenormativo.it/notizie/2026-12-07/rinnovo-polizia-dpr-226-2026",
+   "tipo": "stampa",
+   "data": "2026-12-07"
+  },
+  {
+   "id": "F13",
+   "titolo": "SILP CGIL - scheda D.P.R. 226/2026 (solo estremi)",
+   "url": "https://www.silpcgil.it/articolo/13716-decreto_del_presidente_della_repubblica_13_ottobre_2026,_n._226_recepimento_degli_accordi_sindacali_relativi_al_triennio_2025-2027_per_il_personale_delle_forze_di_polizia_ad_ordinamento_civile_e_militare._",
+   "tipo": "sindacato",
+   "data": "2026-12"
+  },
+  {
+   "id": "F14",
+   "titolo": "Normattiva - D.P.R. 24 marzo 2025 n. 53 (scheda; Titolo GdF non riportato)",
+   "url": "https://www.normattiva.it/eli/id/2025/04/18/25G00046/ORIGINAL",
+   "tipo": "ufficiale",
+   "data": "2025-04-18"
+  },
+  {
+   "id": "F15",
+   "titolo": "Funzione Pubblica - D.P.R. 24 marzo 2025 n. 53, testo G.U. (tabelle numeriche illeggibili nel testo)",
+   "url": "https://funzionepubblica.gov.it/media/n42l02pb/gu-dpr-24-marzo-2025-n-53-forze-polizia-ad-ordinamento-civile-e-militare.pdf",
+   "tipo": "ufficiale",
+   "data": "2025-04-18"
+  },
+  {
+   "id": "F16",
+   "titolo": "Leggioggi - cedolino NoiPA giugno 2025 con aumenti e arretrati (DPR 52 e 53/2025)",
+   "url": "https://www.leggioggi.it/stipendio-noipa-giugno-25-forze-armate-di-polizia/",
+   "tipo": "stampa",
+   "data": "2025-06"
+  },
+  {
+   "id": "F17",
+   "titolo": "Informazionefiscale - IRPEF 2026 scaglioni e aliquote",
+   "url": "https://www.informazionefiscale.it/IRPEF-scaglioni-aliquote-calcolo",
+   "tipo": "stampa",
+   "data": "2026-09-26"
+  },
+  {
+   "id": "F18",
+   "titolo": "CGIL Lazio - Novita IRPEF 2026",
+   "url": "https://lazio.cgil.it/2026/01/novita-irpef-2026-aliquote-scaglioni-detrazioni/",
+   "tipo": "sindacato",
+   "data": "2026-01-15"
+  },
+  {
+   "id": "F19",
+   "titolo": "INPS - I contributi dei dipendenti pubblici (aliquote a carico del lavoratore)",
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.49902.i-contributi-dei-dipendenti-pubblici.html",
+   "tipo": "ufficiale",
+   "data": "2025-08-01"
+  },
+  {
+   "id": "F20",
+   "titolo": "Difesa/CUSI - news conguaglio redditi 2024 e scheda codici conguaglio (codici ritenuta e aliquote)",
+   "url": "https://www.difesa.it/assets/allegati/65734/news_conguaglio_redditi_2024_e_scheda_codici_conguaglio.pdf",
+   "tipo": "ufficiale",
+   "data": "2025"
+  },
+  {
+   "id": "F21",
+   "titolo": "Orizzontescuola - Tassazione separata, scheda NoiPA",
+   "url": "https://www.orizzontescuola.it/tassazione-separata-quando-e-obbligatoria-come-si-calcola-scheda-noipa/",
+   "tipo": "stampa",
+   "data": "2025-01-20"
+  },
+  {
+   "id": "F22",
+   "titolo": "Altroconsumo - IRPEF 2027: secondo scaglione fino a 55.000 euro nel disegno di legge di bilancio",
+   "url": "https://www.altroconsumo.it/soldi/imposte-e-tasse/news/irpef-2027",
+   "tipo": "stampa",
+   "data": "2026-11-06"
+  }
+ ],
+ "gradi": [
+  {
+   "id": "capitano",
+   "nome": "Capitano",
+   "ruolo": "Ufficiali",
+   "parametro": {
+    "v": 150.5,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3",
+     "F9",
+     "F8"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 1008.19,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 1058.88,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 14.9,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 65.59,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 17.68,
+     "notturno_o_festivo": 20.0,
+     "notturno_festivo": 23.07,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 18.07,
+     "notturno_o_festivo": 20.44,
+     "notturno_festivo": 23.58,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 18.26,
+     "notturno_o_festivo": 20.65,
+     "notturno_festivo": 23.82,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "tenente",
+   "nome": "Tenente",
+   "ruolo": "Ufficiali",
+   "parametro": {
+    "v": 148.0,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 997.87,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 1048.04,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 14.75,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 64.92,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 17.39,
+     "notturno_o_festivo": 19.67,
+     "notturno_festivo": 22.7,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 17.77,
+     "notturno_o_festivo": 20.1,
+     "notturno_festivo": 23.19,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 17.95,
+     "notturno_o_festivo": 20.3,
+     "notturno_festivo": 23.42,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "sottotenente",
+   "nome": "Sottotenente",
+   "ruolo": "Ufficiali",
+   "parametro": {
+    "v": 136.75,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 958.6,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 1006.79,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 14.17,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 62.36,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 16.06,
+     "notturno_o_festivo": 18.17,
+     "notturno_festivo": 20.96,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 16.42,
+     "notturno_o_festivo": 18.57,
+     "notturno_festivo": 21.42,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 16.59,
+     "notturno_o_festivo": 18.76,
+     "notturno_festivo": 21.65,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "luogotenente-carica-speciale",
+   "nome": "Luogotenente carica speciale",
+   "ruolo": "Ispettori",
+   "parametro": {
+    "v": 148.0,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 987.07,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 1036.69,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 14.59,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 64.21,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 17.39,
+     "notturno_o_festivo": 19.67,
+     "notturno_festivo": 22.7,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 17.77,
+     "notturno_o_festivo": 20.1,
+     "notturno_festivo": 23.19,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 17.95,
+     "notturno_o_festivo": 20.3,
+     "notturno_festivo": 23.42,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "luogotenente",
+   "nome": "Luogotenente",
+   "ruolo": "Ispettori",
+   "parametro": {
+    "v": 143.5,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 987.07,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 1036.69,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 14.59,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 64.21,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 16.85,
+     "notturno_o_festivo": 19.06,
+     "notturno_festivo": 21.99,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 17.24,
+     "notturno_o_festivo": 19.5,
+     "notturno_festivo": 22.5,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 17.41,
+     "notturno_o_festivo": 19.69,
+     "notturno_festivo": 22.71,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "maresciallo-maggiore-maresciallo-aiutante-con-8-anni-nel-grado",
+   "nome": "Maresciallo Maggiore/Maresciallo Aiutante con 8 anni nel grado",
+   "ruolo": "Ispettori",
+   "parametro": {
+    "v": 140.0,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 975.58,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 1024.63,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 14.42,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 63.47,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 16.45,
+     "notturno_o_festivo": 18.61,
+     "notturno_festivo": 21.47,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 16.81,
+     "notturno_o_festivo": 19.01,
+     "notturno_festivo": 21.93,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 16.98,
+     "notturno_o_festivo": 19.21,
+     "notturno_festivo": 22.16,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "maresciallo-maggiore-maresciallo-aiutante",
+   "nome": "Maresciallo Maggiore/Maresciallo Aiutante",
+   "ruolo": "Ispettori",
+   "parametro": {
+    "v": 137.5,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3",
+     "F9",
+     "F8"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 975.58,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 1024.63,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 14.42,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 63.47,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 16.15,
+     "notturno_o_festivo": 18.27,
+     "notturno_festivo": 21.08,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 16.51,
+     "notturno_o_festivo": 18.67,
+     "notturno_festivo": 21.54,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 16.68,
+     "notturno_o_festivo": 18.87,
+     "notturno_festivo": 21.77,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "maresciallo-capo",
+   "nome": "Maresciallo capo",
+   "ruolo": "Ispettori",
+   "parametro": {
+    "v": 133.5,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 933.75,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 980.69,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 13.8,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 60.74,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 15.68,
+     "notturno_o_festivo": 17.74,
+     "notturno_festivo": 20.46,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 16.03,
+     "notturno_o_festivo": 18.13,
+     "notturno_festivo": 20.91,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 16.2,
+     "notturno_o_festivo": 18.32,
+     "notturno_festivo": 21.14,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "maresciallo-ordinario",
+   "nome": "Maresciallo ordinario",
+   "ruolo": "Ispettori",
+   "parametro": {
+    "v": 131.0,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 904.75,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 950.24,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 13.37,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 58.86,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 15.39,
+     "notturno_o_festivo": 17.41,
+     "notturno_festivo": 20.09,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 15.73,
+     "notturno_o_festivo": 17.79,
+     "notturno_festivo": 20.52,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 15.89,
+     "notturno_o_festivo": 17.97,
+     "notturno_festivo": 20.73,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "maresciallo",
+   "nome": "Maresciallo",
+   "ruolo": "Ispettori",
+   "parametro": {
+    "v": 124.75,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 876.37,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 920.43,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 12.95,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 57.01,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 14.65,
+     "notturno_o_festivo": 16.57,
+     "notturno_festivo": 19.11,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 14.98,
+     "notturno_o_festivo": 16.94,
+     "notturno_festivo": 19.55,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 15.13,
+     "notturno_o_festivo": 17.11,
+     "notturno_festivo": 19.74,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "brigadiere-capo-qualifica-speciale",
+   "nome": "Brigadiere capo qualifica speciale",
+   "ruolo": "Sovrintendenti",
+   "parametro": {
+    "v": 131.0,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 900.54,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 945.81,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 13.31,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 58.58,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 15.39,
+     "notturno_o_festivo": 17.41,
+     "notturno_festivo": 20.09,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 15.73,
+     "notturno_o_festivo": 17.79,
+     "notturno_festivo": 20.52,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 15.89,
+     "notturno_o_festivo": 17.97,
+     "notturno_festivo": 20.73,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "brigadiere-capo-con-4-anni-nel-grado",
+   "nome": "Brigadiere capo con 4 anni nel grado",
+   "ruolo": "Sovrintendenti",
+   "parametro": {
+    "v": 125.75,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 900.54,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 945.81,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 13.31,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 58.58,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 14.77,
+     "notturno_o_festivo": 16.71,
+     "notturno_festivo": 19.28,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 15.1,
+     "notturno_o_festivo": 17.09,
+     "notturno_festivo": 19.71,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 15.26,
+     "notturno_o_festivo": 17.26,
+     "notturno_festivo": 19.91,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "brigadiere-capo",
+   "nome": "Brigadiere capo",
+   "ruolo": "Sovrintendenti",
+   "parametro": {
+    "v": 124.25,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 900.54,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 945.81,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 13.31,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 58.58,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 14.6,
+     "notturno_o_festivo": 16.51,
+     "notturno_festivo": 19.05,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 14.92,
+     "notturno_o_festivo": 16.88,
+     "notturno_festivo": 19.47,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 15.07,
+     "notturno_o_festivo": 17.05,
+     "notturno_festivo": 19.67,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "brigadiere",
+   "nome": "Brigadiere",
+   "ruolo": "Sovrintendenti",
+   "parametro": {
+    "v": 121.5,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 849.87,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 892.6,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 12.56,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 55.29,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 14.28,
+     "notturno_o_festivo": 16.15,
+     "notturno_festivo": 18.63,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 14.59,
+     "notturno_o_festivo": 16.5,
+     "notturno_festivo": 19.04,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 14.74,
+     "notturno_o_festivo": 16.67,
+     "notturno_festivo": 19.23,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "vice-brigadiere",
+   "nome": "Vice Brigadiere",
+   "ruolo": "Sovrintendenti",
+   "parametro": {
+    "v": 116.75,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 845.89,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 888.42,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 12.5,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 55.03,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 13.71,
+     "notturno_o_festivo": 15.51,
+     "notturno_festivo": 17.9,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 14.02,
+     "notturno_o_festivo": 15.86,
+     "notturno_festivo": 18.3,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 14.17,
+     "notturno_o_festivo": 16.03,
+     "notturno_festivo": 18.5,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "appuntato-scelto-qualifica-speciale",
+   "nome": "Appuntato scelto qualifica speciale",
+   "ruolo": "Appuntati e Finanzieri",
+   "parametro": {
+    "v": 121.5,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 769.87,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 808.57,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 11.38,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 50.08,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 14.28,
+     "notturno_o_festivo": 16.15,
+     "notturno_festivo": 18.63,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 14.59,
+     "notturno_o_festivo": 16.5,
+     "notturno_festivo": 19.04,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 14.74,
+     "notturno_o_festivo": 16.67,
+     "notturno_festivo": 19.23,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "appuntato-scelto-con-5-anni-nel-grado",
+   "nome": "Appuntato scelto con 5 anni nel grado",
+   "ruolo": "Appuntati e Finanzieri",
+   "parametro": {
+    "v": 117.0,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 769.87,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 808.57,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 11.38,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 50.08,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 13.74,
+     "notturno_o_festivo": 15.54,
+     "notturno_festivo": 17.93,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 14.05,
+     "notturno_o_festivo": 15.89,
+     "notturno_festivo": 18.33,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 14.2,
+     "notturno_o_festivo": 16.06,
+     "notturno_festivo": 18.53,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "appuntato-scelto",
+   "nome": "Appuntato scelto",
+   "ruolo": "Appuntati e Finanzieri",
+   "parametro": {
+    "v": 116.5,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 769.87,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 808.57,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 11.38,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 50.08,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 13.68,
+     "notturno_o_festivo": 15.47,
+     "notturno_festivo": 17.85,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 13.99,
+     "notturno_o_festivo": 15.83,
+     "notturno_festivo": 18.26,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 14.13,
+     "notturno_o_festivo": 15.98,
+     "notturno_festivo": 18.44,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "appuntato",
+   "nome": "Appuntato",
+   "ruolo": "Appuntati e Finanzieri",
+   "parametro": {
+    "v": 112.0,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 704.47,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 739.89,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 10.41,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 45.83,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 13.16,
+     "notturno_o_festivo": 14.89,
+     "notturno_festivo": 17.18,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 13.45,
+     "notturno_o_festivo": 15.21,
+     "notturno_festivo": 17.55,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 13.59,
+     "notturno_o_festivo": 15.37,
+     "notturno_festivo": 17.73,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "finanziere-scelto",
+   "nome": "Finanziere scelto",
+   "ruolo": "Appuntati e Finanzieri",
+   "parametro": {
+    "v": 108.5,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 654.38,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 687.28,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 9.67,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 42.57,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 12.74,
+     "notturno_o_festivo": 14.41,
+     "notturno_festivo": 16.62,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 13.03,
+     "notturno_o_festivo": 14.75,
+     "notturno_festivo": 17.01,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 13.17,
+     "notturno_o_festivo": 14.9,
+     "notturno_festivo": 17.19,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "finanziere",
+   "nome": "Finanziere",
+   "ruolo": "Appuntati e Finanzieri",
+   "parametro": {
+    "v": 105.25,
+    "liv": "da_verificare",
+    "fonte": [
+     "F3",
+     "F5",
+     "F9",
+     "F8"
+    ]
+   },
+   "indennita_pensionabile": {
+    "2026": {
+     "v": 617.52,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "v": 648.56,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2026": {
+     "v": 9.13,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "incremento_2027": {
+     "v": 40.17,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "prima": {
+     "v": null,
+     "liv": "da_verificare",
+     "fonte": [],
+     "nota": "non letta: si ricava come importo 2026 - incremento 2026"
+    }
+   },
+   "straordinario": {
+    "2025": {
+     "feriale": 12.37,
+     "notturno_o_festivo": 13.99,
+     "notturno_festivo": 16.14,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2026": {
+     "feriale": 12.64,
+     "notturno_o_festivo": 14.3,
+     "notturno_festivo": 16.5,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2027": {
+     "feriale": 12.77,
+     "notturno_o_festivo": 14.45,
+     "notturno_festivo": 16.67,
+     "liv": "da_verificare",
+     "fonte": [
+      "F3"
+     ]
+    },
+    "2024": null
+   }
+  },
+  {
+   "id": "maresciallo-capo-con-10-anni-nel-grado",
+   "nome": "Maresciallo capo con 10 anni nel grado",
+   "ruolo": "Ispettori",
+   "parametro": {
+    "v": null,
+    "liv": "da_verificare",
+    "fonte": [
+     "F6"
+    ],
+    "nota": "Solo nella tabella SILF (F6), con gli stessi importi del Maresciallo aiutante: parametro non pubblicato nelle fonti lette."
+   }
+  }
+ ]
+}

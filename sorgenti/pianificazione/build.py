@@ -10,7 +10,7 @@ for _f in os.listdir(OUT): os.remove(OUT + _f)
 barra = open(D + 'comune/barra.html', encoding='utf-8').read()
 blocco = open(D + 'comune/blocco.html', encoding='utf-8').read()
 tema = open(D + 'comune/tema.css', encoding='utf-8').read()
-NAV = [('index.html', '🏠 Pianificazione', 'pian'), ('index.html#st', '🗞️ Stampa di oggi', 'st'), ('licenze.html', '📅 Licenze', 'lic'), ('taichi.html', '🧘 Tai Chi e Ikigai', 'tc'), ('progressi.html', '📊 Progressi', 'prog'), ('cassaforte.html', '🔐 Cassaforte', 'cas')]
+NAV = [('index.html', '🏠 Pianificazione', 'pian'), ('index.html#st', '🗞️ Stampa di oggi', 'st'), ('licenze.html', '📅 Licenze', 'lic'), ('taichi.html', '🧘 Tai Chi e Ikigai', 'tc'), ('progressi.html', '📊 Progressi', 'prog'), ('contratto.html', '🧾 Contratto', 'ctr'), ('cassaforte.html', '🔐 Cassaforte', 'cas')]
 # 21/11/2026: nelle pagine Licenze, Tai Chi e Progressi compare anche la riga delle sezioni di Pianificazione (link a index.html#sezione)
 import re as _re
 _sect = _re.findall(r'\["(\w+)","([^"]+)","([^"]+)","--\w+"\]', _re.search(r'const SECT=\[(.*?)\];', open(D + 'pagine/index.html', encoding='utf-8').read()).group(1))
@@ -60,6 +60,15 @@ if _ei: sys.exit('Ikigai, contenuti da sistemare:\n- ' + '\n- '.join(_ei))
 # 🌸 Ikigai nel Tai Chi (21/11/2026): capitoli da metodo_dati.json e codice da sezioni/ikigai_tc.js
 assert pages['taichi.html'].count('/*@IKIGAI*/') == 1
 pages['taichi.html'] = pages['taichi.html'].replace('/*@IKIGAI*/', 'const IKI_MD=' + json.dumps(json.load(open(D + 'sezioni/metodo_dati.json', encoding='utf-8')).get('ikigai', {}), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/ikigai_tc.js', encoding='utf-8').read())
+# 🧾 Contratto 2025-2027 (10/12/2026): tutti i numeri in sezioni/contratto_dati.json (controllato da strumenti/verifica_contratto.py), inseriti nella pagina;
+# in Oggi la tessera legge solo parametro e incremento 2027 dell'indennità pensionabile per grado (CTR_MINI)
+import verifica_contratto
+_ect = verifica_contratto.controlla(D + 'sezioni/contratto_dati.json')
+if _ect: sys.exit('Contratto, dati da sistemare:\n- ' + '\n- '.join(_ect))
+_ctd = json.load(open(D + 'sezioni/contratto_dati.json', encoding='utf-8'))
+assert pages['contratto.html'].count('/*@CONTRATTO_DATI*/null') == 1
+pages['contratto.html'] = pages['contratto.html'].replace('/*@CONTRATTO_DATI*/null', json.dumps(_ctd, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+CTR_MINI = '/* 🧾 Contratto: per la tessera di Oggi (da sezioni/contratto_dati.json) */\nconst CTR_MINI=' + json.dumps({'p0': _ctd['punto']['2024']['v'], 'p27': _ctd['punto']['2027']['v'], 'g': {g['id']: [g['parametro']['v'], ((g.get('indennita_pensionabile') or {}).get('incremento_2027') or {}).get('v') or 0] for g in _ctd['gradi'] if g['parametro']['v'] is not None}}, separators=(',', ':')) + ';\n'
 # ⚡ apertura più veloce (4/11/2026): i dati di Cultura digitale e il codice di Investimenti stanno in file a parte, caricati solo quando servono
 LAZY_JS = ('/* ⚡ caricati solo quando servono: cultura-dati.js (schede di Cultura digitale) e investimenti.js */\n'
     'let CD_D=null;const LAZY={};\n'
@@ -70,11 +79,12 @@ LAZY_JS = ('/* ⚡ caricati solo quando servono: cultura-dati.js (schede di Cult
 LAZY_FILES = {
     'cultura-dati.js': '/* schede di Cultura digitale (sezioni/cultura_dati.json) */\nCD_D=' + json.dumps(json.load(open(D + 'sezioni/cultura_dati.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')) + ';\n' + open(D + 'sezioni/cultura_img.js', encoding='utf-8').read(),  # 8/11/2026: con i dati arrivano anche i disegni delle schede
     'investimenti.js': open(D + 'sezioni/investimenti.js', encoding='utf-8').read(),
+    'cedolino_pdf.js': open(D + 'sezioni/cedolino_pdf.js', encoding='utf-8').read(),  # 10/12/2026: lettore del cedolino in PDF, caricato dalla pagina Contratto solo al primo uso
 }
 _iki = json.load(open(D + 'sezioni/metodo_dati.json', encoding='utf-8')).get('ikigai', {})
 _iki_idx = [{'t': c['tit'], 'x': ' '.join([c.get('sotto', '')] + c.get('princ', []) + c.get('regole', []) + [c.get('spiega', '')])} for c in _iki.get('capitoli', []) if c.get('pronto')]
 _dati = _dati + '\nconst IKI_IDX=' + json.dumps(_iki_idx, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';  // 🔎 Cerca: capitoli dell\'Ikigai (10/11/2026)\n'
-pages['index.html'] = pages['index.html'].replace('/*@LICENZE_DATI*/', _dati).replace('/*@CONTI*/', open(D + 'sezioni/calendario.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/pratiche.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/pensione.js', encoding='utf-8').read() + '\n' + LAZY_JS + '\n/* domande del Diario del passaggio (sezioni/diario_domande.json) */\nconst DIA_D = ' + json.dumps(json.load(open(D + 'sezioni/diario_domande.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/diario.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/cultura.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/stampa.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/auto.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/condominio.js', encoding='utf-8').read() + '\n/* corsi online (sezioni/corsi_dati.json) */\nconst CO_D = ' + json.dumps(json.load(open(D + 'sezioni/corsi_dati.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/corsi.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/tempo.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/piano.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/riordino.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/casa.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/testate.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/mappa.js', encoding='utf-8').read())  # 9/12/2026: casa a disegni in Oggi; fase 2: testate illustrate e mappa del percorso
+pages['index.html'] = pages['index.html'].replace('/*@LICENZE_DATI*/', _dati).replace('/*@CONTI*/', open(D + 'sezioni/calendario.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/pratiche.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/pensione.js', encoding='utf-8').read() + '\n' + LAZY_JS + '\n/* domande del Diario del passaggio (sezioni/diario_domande.json) */\nconst DIA_D = ' + json.dumps(json.load(open(D + 'sezioni/diario_domande.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/diario.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/cultura.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/stampa.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/auto.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/condominio.js', encoding='utf-8').read() + '\n/* corsi online (sezioni/corsi_dati.json) */\nconst CO_D = ' + json.dumps(json.load(open(D + 'sezioni/corsi_dati.json', encoding='utf-8')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + open(D + 'sezioni/corsi.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/tempo.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/piano.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/riordino.js', encoding='utf-8').read() + '\n' + CTR_MINI + open(D + 'sezioni/casa.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/testate.js', encoding='utf-8').read() + '\n' + open(D + 'sezioni/mappa.js', encoding='utf-8').read())  # 9/12/2026: casa a disegni in Oggi; fase 2: testate illustrate e mappa del percorso
 for f in os.listdir(D + 'statici'):
     shutil.copy(D + 'statici/' + f, OUT + f)
 for f, s in LAZY_FILES.items():

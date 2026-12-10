@@ -456,7 +456,7 @@ async function idbKV(mode,key,val){ const db=await idbOpen(); return new Promise
   q.onsuccess=()=>{out=q.result}; tx.oncomplete=()=>res(out); tx.onerror=()=>rej(tx.error); }); }
 async function dailySnapshot(text){ // copia giornaliera: ultima situazione di ogni giorno, ultimi 30 giorni
   try{ const k="snap-"+today(); const keys=(await idbKV("readonly",null))||[];
-    try{ text=JSON.stringify(Object.assign(JSON.parse(text),{taichi:tcDump(),progressi:progDump(),pianifica:pnDump()})); }catch(e){}
+    try{ text=JSON.stringify(Object.assign(JSON.parse(text),{taichi:tcDump(),progressi:progDump(),pianifica:pnDump(),contratto:ctDump()})); }catch(e){}
     await idbKV("readwrite",k,text); try{ localStorage.setItem("pn-lastSnap",new Date().toISOString()); }catch(e){}
     const snaps=keys.filter(x=>String(x).startsWith("snap-")&&!String(x).includes("~")).concat(keys.includes(k)?[]:[k]).sort();
     for(const old of snaps.slice(0,Math.max(0,snaps.length-30))) await idbKV("readwrite",old);
@@ -967,6 +967,9 @@ function tcRestore(tc){ if(!tc||typeof tc!=="object") return; try{ for(const k i
 /* ---------- dati di Pianificazione (Oggi, Scadenze, Famiglia, Benessere): inclusi nelle copie ---------- */
 function pnDump(){ try{ const o=JSON.parse(localStorage.getItem("pn-v1")||"null"); if(o&&o.conti)delete o.conti; return o; }catch(e){ return null; } }
 function pnRestore(pn){ if(!pn||typeof pn!=="object") return; delete pn.conti; /* 3/12/2026: i Conti sono cancellati, nemmeno da una copia vecchia */ try{ localStorage.setItem("pn-v1",JSON.stringify(pn)); }catch(e){} idbKV("readwrite","pianifica",JSON.stringify(pn)).catch(()=>{}); }
+/* 🧾 Contratto 2025-2027 (10/12/2026): dati del simulatore, inclusi nelle copie come gli altri */
+function ctDump(){ try{ return JSON.parse(localStorage.getItem("pn-contratto-v1")||"null"); }catch(e){ return null; } }
+function ctRestore(ct){ if(!ct||typeof ct!=="object"||Array.isArray(ct)) return; try{ localStorage.setItem("pn-contratto-v1",JSON.stringify(ct)); }catch(e){} idbKV("readwrite","contratto",JSON.stringify(ct)).catch(()=>{}); }
 function progDump(){ try{ const pack=JSON.parse(localStorage.getItem("prog-mm-v1")||"null"), link=JSON.parse(localStorage.getItem("prog-link-v1")||"null"); return pack||link?{pack,hist:JSON.parse(localStorage.getItem("prog-mm-hist-v1")||"[]"),link}:null; }catch(e){ return null; } }
 function progRestore(pg){ if(!pg) return; if(pg.link&&pg.link.gist){ try{ localStorage.setItem("prog-link-v1",JSON.stringify(pg.link)); }catch(e){} idbKV("readwrite","progressi-link",JSON.stringify(pg.link)).catch(()=>{}); }
   if(!pg.pack) return; try{ localStorage.setItem("prog-mm-v1",JSON.stringify(pg.pack)); localStorage.setItem("prog-mm-hist-v1",JSON.stringify(pg.hist||[])); }catch(e){}
@@ -1017,7 +1020,7 @@ $("defOut").onchange=e=>{S.defOut=e.target.value;save();};
 
 $("bExport").onclick=async()=>{
   const pgD=progDump(); if(pgD) pgD.link=null;  /* niente chiave del collegamento nella copia su file */
-  const data=JSON.stringify(Object.assign({},S,{taichi:tcDump(),progressi:pgD,pianifica:pnDump()},window.__pfCache?{pratFiles:window.__pfCache}:{}),null,1), filename="pianificazione-copia-"+today()+".json";
+  const data=JSON.stringify(Object.assign({},S,{taichi:tcDump(),progressi:pgD,pianifica:pnDump(),contratto:ctDump()},window.__pfCache?{pratFiles:window.__pfCache}:{}),null,1), filename="pianificazione-copia-"+today()+".json";
   let dl=null; try{ if(window.claude&&window.claude.use) dl=await window.claude.use("downloads"); }catch(e){}
   if(dl){ try{ await dl.save({filename,data}); markBk(); toast("Copia esportata"); }catch(e){ if(!(e&&e.code==="cancelled")) toast("Esportazione non riuscita"); } return; }
   try{
@@ -1035,8 +1038,8 @@ $("bExport").onclick=async()=>{
 $("bImport").onchange=e=>{
   const f=e.target.files[0]; if(!f)return;
   const rd=new FileReader(); rd.onload=()=>{
-    let o; try{o=JSON.parse(rd.result); if(!o||!(o.bal||o.taichi||o.progressi||o.pianifica))throw 0;}catch(_){toast("File non valido");return;}
-    const tc=o.taichi; delete o.taichi; tcRestore(tc); const pg=o.progressi; delete o.progressi; progRestore(pg); const pn=o.pianifica; delete o.pianifica; pnRestore(pn); const pf=o.pratFiles; delete o.pratFiles; if(pf&&window.__pratFilesRestore) window.__pratFilesRestore(pf);
+    let o; try{o=JSON.parse(rd.result); if(!o||!(o.bal||o.taichi||o.progressi||o.pianifica||o.contratto))throw 0;}catch(_){toast("File non valido");return;}
+    const tc=o.taichi; delete o.taichi; tcRestore(tc); const pg=o.progressi; delete o.progressi; progRestore(pg); const pn=o.pianifica; delete o.pianifica; pnRestore(pn); const ct=o.contratto; delete o.contratto; ctRestore(ct); const pf=o.pratFiles; delete o.pratFiles; if(pf&&window.__pratFilesRestore) window.__pratFilesRestore(pf);
     if(!o.bal){ toast("Copia ripristinata (Pianificazione, Tai Chi e Progressi)"); return; }
     S=normalize(o); S.ver=o.ver; migrateV2(); save(); calMonth=selDay=weekStart=null; renderP2(); toast(tc||pg?"Copia ripristinata (tutte le sezioni)":"Copia ripristinata");
   }; rd.readAsText(f); e.target.value="";
@@ -1049,7 +1052,7 @@ $("bUndo").onclick=()=>{ undoLast(); renderP2(); };
 document.addEventListener("click",async e=>{ const b=e.target.closest("button[data-snap]"); if(!b) return;
   if(!await askConfirm("Ripristinare i dati di questa copia ("+fmt(b.dataset.snap.slice(5,15),{weekday:"long",day:"numeric",month:"long"})+")? La situazione attuale viene conservata tra le copie.")) return;
   try{ const t=await idbKV("readonly",b.dataset.snap);
-    const n=new Date(); await idbKV("readwrite","snap-"+today()+"~"+pad(n.getHours())+"-"+pad(n.getMinutes()),JSON.stringify(S)); const o=JSON.parse(t); if(o.pianifica&&typeof o.pianifica==="object")delete o.pianifica.conti; const tc=o.taichi, pg=o.progressi; delete o.taichi; delete o.progressi; if(tc&&Object.keys(tc).length) tcRestore(tc); if(pg) progRestore(pg);
+    const n=new Date(); await idbKV("readwrite","snap-"+today()+"~"+pad(n.getHours())+"-"+pad(n.getMinutes()),JSON.stringify(S)); const o=JSON.parse(t); if(o.pianifica&&typeof o.pianifica==="object")delete o.pianifica.conti; const tc=o.taichi, pg=o.progressi, ct=o.contratto; delete o.taichi; delete o.progressi; delete o.contratto; if(tc&&Object.keys(tc).length) tcRestore(tc); if(pg) progRestore(pg); if(ct) ctRestore(ct);
     S=normalize(o); S.ver=o.ver; migrateV2(); save(); calMonth=selDay=weekStart=null; renderP2(); toast(tc||pg?"Copia ripristinata (tutte le sezioni)":"Copia ripristinata"); }catch(err){ toast("Ripristino non riuscito"); }
 });
 $("bReset").onclick=async()=>{

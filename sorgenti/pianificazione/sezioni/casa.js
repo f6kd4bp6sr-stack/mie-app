@@ -81,6 +81,8 @@ const HZ_ART={
   condo:()=>`<rect class="a" x="24" y="14" width="52" height="74" rx="6"/>`+[24,38,52].map(y=>[33,46,59].map(x=>`<rect class="w" x="${x}" y="${y}" width="8" height="9" rx="2"/>`).join("")).join("")+`<rect class="g" x="43" y="70" width="14" height="18" rx="3"/>`,
   tl:()=>`<g transform="rotate(-12 50 50)"><path class="b o" d="M18 26h64v10a6 6 0 0 0 0 12v10H18V48a6 6 0 0 0 0-12z"/></g><path class="a" d="M14 44h72v10a6 6 0 0 0 0 12v10H14V66a6 6 0 0 0 0-12z"/><path class="w" d="M50 50l3.2 6.6 7.3 1-5.3 5.1 1.3 7.2L50 66.5l-6.5 3.4 1.3-7.2-5.3-5.1 7.3-1z"/>`,
   arch:()=>`<rect class="w o" x="20" y="38" width="60" height="48" rx="6"/><rect class="a" x="15" y="24" width="70" height="16" rx="5"/><rect class="a" x="40" y="50" width="20" height="7" rx="3.5"/>`,
+  /* 🧾 Contratto 2025-2027 (10/12/2026): un cedolino con una freccia che sale (stesso disegno della testata di contratto.html) */
+  ctr:()=>`<rect class="w o" x="16" y="12" width="52" height="74" rx="8"/><path class="a" d="M16 20a8 8 0 0 1 8-8h36a8 8 0 0 1 8 8v6H16z"/><rect class="b" x="24" y="34" width="36" height="5" rx="2.5"/><rect class="b" x="24" y="46" width="28" height="5" rx="2.5"/><rect class="b" x="24" y="58" width="32" height="5" rx="2.5"/><rect class="k" x="24" y="72" width="20" height="5" rx="2.5" opacity=".35"/><path d="M42 84L58 66l9 8 19-24" fill="none" stroke="#f2b53a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path class="g" d="M93 41l-3 17-14-11z"/>`,
   set:()=>`<g class="a">${[0,1,2,3,4,5,6,7].map(i=>`<rect x="44" y="16" width="12" height="18" rx="4" transform="rotate(${i*45} 50 50)"/>`).join("")}<circle cx="50" cy="50" r="24"/></g><circle class="w" cx="50" cy="50" r="10"/>`
 };
 
@@ -128,6 +130,12 @@ const HZ_D={
   tl:()=>{const t=today();return hzTry(()=>{const n=((P.tl&&P.tl.voci)||[]).filter(v=>v.st==="corso").length;return {s:n?n+" in corso":"libri, film, teatro"};},{});},
   arch:()=>{const t=today();return hzTry(()=>{const n=(arAuto()?1:0)+(arLic()?1:0);return {s:n?n+" "+(n===1?"sezione conclusa":"sezioni concluse"):"sezioni concluse"};},{});},
   set:()=>{const t=today();return {s:"blocco, copie, testo"};},
+  /* 🧾 Contratto: aumento lordo dal 2027 del grado scelto sull'iPad (pn-contratto-v1; grado valido a gennaio 2027); mai importi se il saldo in Oggi è nascosto */
+  ctr:()=>hzTry(()=>{const c=lsJ("pn-contratto-v1");if(!c||!c.grado||typeof CTR_MINI==="undefined")return {s:"aumenti, arretrati e netto"};
+    const id=c.grado2&&c.grado2_dal&&c.grado2_dal<="2027-01"?c.grado2:c.grado,g=CTR_MINI.g[id];if(!g)return {s:"aumenti, arretrati e netto"};
+    if(!hzSaldoVis())return {s:"il mio cedolino dal 2027"};
+    const r=x=>Math.round(Number((x*100).toFixed(6)))/100,n=r(r(g[0]*CTR_MINI.p27/12)-r(g[0]*CTR_MINI.p0/12)+g[1]);
+    return hzNum(n)?{s:"+"+n.toFixed(2).replace(".",",").replace(/\B(?=(\d{3})+(?!\d))/,".")+"\u00a0€ lordi al mese dal 2027"}:{s:"aumenti, arretrati e netto"};},{s:"aumenti, arretrati e netto"}),
 };
 function hzDati(){const D={};for(const k in HZ_D)D[k]=hzTry(HZ_D[k],{});return D;}
 
@@ -147,15 +155,15 @@ const HZ_T=[
   ["st","Stampa di oggi","st",{s:"st"}],
   ["cas","Cassaforte","cas",{h:"cassaforte.html"}]
 ];
-const HZ_MIN=[["tl","Tempo libero","tl",{s:"tl"}],["condo","Condominio","condo",{s:"condo"}],["auto","Auto","auto",{s:"auto"}],["arch","Archivio","set",{s:"arch"}],["set","Impostazioni","set",{s:"set"}]];
-const HZ_MIN_ICO={tl:"ticket",condo:"bldg",auto:"car",arch:"box",set:"gear"};
+const HZ_MIN=[["ctr","Contratto","ctr",{h:"contratto.html"}],["tl","Tempo libero","tl",{s:"tl"}],["condo","Condominio","condo",{s:"condo"}],["auto","Auto","auto",{s:"auto"}],["arch","Archivio","set",{s:"arch"}],["set","Impostazioni","set",{s:"set"}]];
+const HZ_MIN_ICO={ctr:"paper",tl:"ticket",condo:"bldg",auto:"car",arch:"box",set:"gear"};
 /* regole di visibilità già presenti: Licenze va in Archivio dopo l'ultimo giorno in servizio, Auto dopo la riconsegna */
 const hzVis=k=>k==="lic"?!hzTry(arLic,""):k==="auto"?!hzTry(arAuto,""):true;
 function hzTiles(){const big=HZ_T.filter(x=>hzVis(x[0])),small=HZ_MIN.filter(x=>hzVis(x[0]));
   while(big.length<12&&small.length>2)big.push(small.shift());  /* la griglia resta piena: sale la prima delle minori */
   return {big,small};}
 const hzHref=g=>g.h||"#"+g.s;
-const hzCol=c=>c==="cas"?"--c:var(--app-cas);--cb:color-mix(in srgb,var(--app-cas) 14%,var(--card))":`--c:var(--${c});--cb:var(--${c}-bg)`;
+const hzCol=c=>c==="cas"||c==="ctr"?`--c:var(--app-${c});--cb:color-mix(in srgb,var(--app-${c}) 14%,var(--card))`:`--c:var(--${c});--cb:var(--${c}-bg)`;
 /* ⚙️ Impostazioni › «Mostra il saldo nella pagina Oggi» (pn-v1 → oggiSaldo; manca = mostra): spento, la Cassa resta il solo salvadanaio con l'eventuale avviso */
 const hzSaldoVis=()=>!(typeof P==="object"&&P&&P.oggiSaldo===false);
 function hzTile(x,D,small){const [k,n,c]=x;let d=D[k]||{};if(k==="cassa"&&!hzSaldoVis())d={f:d.f,neg:d.neg,s:d.neg?"⚠️ saldo previsto sotto zero":""};const art=HZ_ART[k]?HZ_ART[k](d):"";
