@@ -1,7 +1,7 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-09T01:02:00+01:00",
+  "updated": "2026-12-10T01:08:00+01:00",
   "voci": [
     {
       "id": "n20261204-emendgoverno",
@@ -538,7 +538,7 @@
       "n": "Gazzetta Ufficiale",
       "url": "https://www.gazzettaufficiale.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-09T01:02:00+01:00",
+      "ultimo": "2026-12-10T01:08:00+01:00",
       "esito": "ok"
     },
     {
@@ -552,7 +552,7 @@
       "n": "Funzione Pubblica",
       "url": "https://www.funzionepubblica.gov.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-09T01:02:00+01:00",
+      "ultimo": "2026-12-10T01:08:00+01:00",
       "esito": "ok"
     },
     {
@@ -580,7 +580,7 @@
       "n": "INPS",
       "url": "https://www.inps.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-09T01:02:00+01:00",
+      "ultimo": "2026-12-10T01:08:00+01:00",
       "esito": "ok"
     },
     {
@@ -657,7 +657,7 @@
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-09T01:02:00+01:00",
+      "ultimo": "2026-12-10T01:08:00+01:00",
       "esito": "ok"
     },
     {
@@ -755,7 +755,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-08T01:09:00+01:00",
+      "ultimo": "2026-12-10T01:08:00+01:00",
       "esito": "ok"
     },
     {
@@ -811,7 +811,7 @@
       "n": "QuiFinanza",
       "url": "https://quifinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-08T01:09:00+01:00",
+      "ultimo": "2026-12-10T01:08:00+01:00",
       "esito": "ok"
     },
     {
@@ -957,11 +957,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-04T01:06:00+01:00",
-      "notizie": 3,
-      "note": "giro di venerdì 4/12: 3 notizie (emendamento 101.05 sulla previdenza dedicata; nuova ipotesi del Governo con mesi figurativi segnalata da SINAFI, NSC e SIAP; DPR attesi in Gazzetta il 4/12, non ancora verificati) e bozza del 18/11 aggiornata. Da ricontrollare: Gazzetta n. del 4/12. Mercati: conti deposito 12/24/36 mesi confermati; BTP senza chiusura con doppia fonte, altri invariati. Tasso 2026 e coefficienti già usciti; F.A.F. 2027 attesa nel 2028. Siti ufficiali controllati con ricerche mirate. SIM GdF: nessuna pagina trovata. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata"
-    },
-    {
       "at": "2026-12-05T01:10:00+01:00",
       "notizie": 1,
       "note": "giro di sabato 5/12: DPR 225 e 226 in Gazzetta il 4/12 (SILF, SIULP, Al.Si.P.Pe., ASPMI; Gazzetta non letta direttamente), parametro DPR segnato uscito; aggiornate le notizie del 2/12 e del 3/12 (SIULM). Mercati: BTP 10 anni 4,23% (4/12), conti deposito confermati; BTP 2 e 5 anni senza doppia fonte della stessa data, invariati. Tasso 2026 e coefficienti già usciti; F.A.F. 2027 attesa nel 2028. SIM GdF: nessuna pagina trovata. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata"
@@ -985,6 +980,11 @@
       "at": "2026-12-09T01:02:00+01:00",
       "notizie": 0,
       "note": "giro di mercoledì 9/12: nessuna notizia nuova verificata oltre l'8/12 su contratto e previdenza (ricerche su siti ufficiali e sindacati GdF: solo materiale già presente o precedente; Sky TG24 speciale manovra ultimo aggiornamento previdenza al 2/11). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati (nessun dato nuovo con doppia fonte; BTP 10 anni 4,22% al 7/12). Prodotti invariati. Volontariato: fatto il 7/12. Cultura digitale: già fatta il 2/12. Scheda: invariata"
+    },
+    {
+      "at": "2026-12-10T01:08:00+01:00",
+      "notizie": 0,
+      "note": "giro di giovedì 10/12: nessuna notizia nuova verificata oltre il 4/12 su contratto e previdenza (ricerche su siti ufficiali, SILF, SINAFI, USIF, Infodifesa: solo materiale già presente). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati: BTP 10 anni 4,16% al 9/12 (SoldiOnline, QuiFinanza 4,18% in apertura); BTP 2 e 5 anni senza doppia fonte, conti deposito confermati. Prodotti invariati. Volontariato: fatto il 7/12. Cultura digitale: già fatta il 2/12. Scheda: invariata"
     }
   ],
   "mercati": [
@@ -1031,12 +1031,12 @@
     {
       "id": "btp10",
       "t": "BTP a 10 anni (rendimento lordo)",
-      "valore": 4.22,
-      "d": "2026-12-07",
-      "fonte": "Trading Economics",
-      "url": "https://tradingeconomics.com/italy/government-bond-yield",
+      "valore": 4.16,
+      "d": "2026-12-09",
+      "fonte": "SoldiOnline",
+      "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-fermo-a-99-punti-cosa-dice-davvero-sui-mercati",
       "unita": "%",
-      "nota": "chiusura del 7/12 (-0,02 punti); Il Sole 24 Ore Radiocor titola la chiusura al 4,21%, spread 100 punti"
+      "nota": "chiusura del 9/12, spread 99 punti; QuiFinanza riporta 4,18% all'apertura dello stesso giorno (coincidono entro 0,05 punti)"
     },
     {
       "id": "btpv",
