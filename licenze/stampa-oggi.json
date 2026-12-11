@@ -1,7 +1,7 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-10T13:10+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-11T05:08+01:00",
   "sezioni": {
     "italia": [
       {
@@ -13,6 +13,10 @@
           {
             "n": "AGI",
             "url": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/"
+          },
+          {
+            "n": "Euronews Italia",
+            "url": "https://it.euronews.com/2026/12/10/la-posizione-di-roma-su-bilancio-ue-migranti-e-politica-estera-lintervento-di-meloni-in-pa"
           }
         ]
       },
@@ -58,6 +62,23 @@
       }
     ],
     "mondo": [
+      {
+        "id": "mo-eisenkot",
+        "t": "Israele: la Knesset dà la fiducia al governo di Gadi Eisenkot, finisce l'era Netanyahu",
+        "s": "L'ex capo di stato maggiore Gadi Eisenkot guida un esecutivo ampio, con partiti di destra, sinistra e religiosi, dopo l'ingresso dei partiti ultraortodossi. Promette di applicare il piano di Trump per Gaza e di frenare le violenze dei coloni. Trump si è congratulato; Hamas chiede il rispetto della tregua.",
+        "d": "2026-12-11",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_062032e2-a32e-4a74-b640-629423aab0a7.html"
+          },
+          {
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "mo-putin-kaliningrad",
         "t": "Putin: più mezzi militari a Kaliningrad, la Russia «non vuole attaccare l’Europa»",
@@ -147,6 +168,24 @@
     ],
     "estero": [
       {
+        "id": "es-eisenkot-reazioni",
+        "t": "Governo Eisenkot: le reazioni del mondo, da Trump a Londra, Bruxelles e Teheran",
+        "s": "La stampa internazionale registra le congratulazioni di Trump, Regno Unito e Ue, la richiesta di Hamas di rispettare la tregua e le parole dell'Iran contro Netanyahu. L'analista di Al Jazeera ritiene che Eisenkot, se necessario, proseguirà la guerra a Gaza; la coalizione è descritta come fragile.",
+        "d": "2026-12-11",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+            "l": "en"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+            "l": "en"
+          }
+        ]
+      },
+      {
         "id": "es-clima-2gradi",
         "t": "Copernicus: novembre primo mese oltre i 2 °C sopra l’epoca preindustriale",
         "s": "Secondo il servizio europeo Copernicus, riportato da Al Jazeera con AFP e Reuters, novembre è stato il novembre più caldo mai misurato e il primo mese oltre i 2 °C sopra i livelli preindustriali. Pesa El Niño, il più forte mai registrato.",
@@ -197,19 +236,6 @@
             "l": "en"
           }
         ]
-      },
-      {
-        "id": "es-uk",
-        "t": "Regno Unito, dal 26 maggio 2027 vietati i social network agli under 16",
-        "s": "Il divieto riguarda piattaforme come YouTube, Instagram, TikTok e Snapchat; esclusi messaggi, email, giochi e streaming audio. Ofcom pubblicherà l'elenco definitivo il 7 maggio; multe fino al 10% del fatturato mondiale.",
-        "d": "2026-12-08",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027",
-            "l": "en"
-          }
-        ]
       }
     ],
     "economia": [
@@ -243,14 +269,18 @@
         ]
       },
       {
-        "id": "ec-borse-10dic",
-        "t": "Borse europee in apertura deboli dopo la Fed: Parigi -0,08%, Francoforte -0,24%",
-        "s": "Dopo la decisione della Banca centrale americana, i listini europei aprono in lieve calo: Parigi cede lo 0,08% a 8.368 punti, Francoforte lo 0,24% a 25.913, mentre Londra guadagna lo 0,01% a 10.979.",
+        "id": "ec-borse-chiusura-10dic",
+        "t": "Borse europee in calo dopo i dati sull'inflazione Usa: Milano perde terreno, spread a 102 punti",
+        "s": "Il 10 dicembre Milano ha ceduto circa lo 0,3-0,6% nel corso della seduta con Wall Street in calo; lo spread Btp-Bund ha chiuso in rialzo a 102 punti base. Petrolio a circa 82,7 dollari al barile, gas a 77,4 euro al megawattora, euro a 1,082 sul dollaro.",
         "d": "2026-12-10",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://ansa.it/sito/notizie/topnews/2026/12/10/borsa-leuropa-apre-debole-dopo-la-fed-parigi-008_5483d199-b2dc-40d6-bcb2-69d9c0065e71.html"
+            "n": "ANSA (Borsa)",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-milano-fiacca-03-con-wall-street-recupera-il-dollaro_f1d7d82d-85f3-45a4-bbbb-bd1a37d94b37.html"
+          },
+          {
+            "n": "ANSA (spread)",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-102-punti-base_6648b573-95e5-426f-96bd-4778ad37e367.html"
           }
         ]
       },
@@ -309,12 +339,16 @@
       {
         "id": "to-marelli",
         "t": "Marelli chiude il sito di Venaria Reale: circa 800 lavoratori verso Stellantis entro giugno 2028",
-        "s": "Il piano prevede il passaggio a Stellantis di circa 800 dipendenti di Marelli Lighting e della divisione sospensioni, per 823 addetti in tutto. I sindacati stimano 249 esuberi e temono più cassa integrazione. Nuova riunione al Mimit nella seconda metà di gennaio.",
+        "s": "Al Mimit è partito il confronto sul piano Marelli. Secondo le indiscrezioni riportate da ANSA il polo di Venaria Reale potrebbe chiudere e circa 800 dipendenti passare a Mirafiori; sono notizie non confermate. I sindacati temono lo «spezzatino» del gruppo.",
         "d": "2026-12-09",
         "fonti": [
           {
-            "n": "ANSA",
+            "n": "ANSA Piemonte",
             "url": "https://www.ansa.it/piemonte/notizie/2026/12/09/marelli-chiude-il-sito-venaria-stellantis-pronta-ad-accogliere-800-lavoratori_2a1c2028-4461-4669-a5e1-80472111dd1a.html"
+          },
+          {
+            "n": "ANSA Economia",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/marelli-al-via-al-mimit-il-confronto-con-governo-stellantis-e-i-sindacati_3bd4c3e1-93c7-4ad5-9bf5-7ff5f58570ee.html"
           }
         ]
       },
@@ -501,7 +535,7 @@
             "url": "https://www.torinoggi.it/2026/12/07/leggi-notizia/argomenti/eventi-11/articolo/luniversita-di-torino-celebra-rita-levi-montalcini-a-40-anni-dalla-conquista-del-nobel.html"
           }
         ],
-        "quando": "gio 10 dic: convegno dalle 9, mostra dalle 18:30; mostra fino al 6 gen",
+        "quando": "mostra fino al 6 gen 2027",
         "dove": "Palazzo del Rettorato, via Verdi 8, Torino"
       },
       {
@@ -734,7 +768,7 @@
             "url": "https://www.idealcityplex.it/ideal-cityplex"
           }
         ],
-        "quando": "Dune: 10-11 dic 21:00; Parte due: 12-14 dic 21:00; Parte tre: anteprima 15 dic 21:00",
+        "quando": "Dune: ven 11 dic 21:00; Dune Parte due: 12-14 dic 21:00; Parte tre: anteprima/uscita dal 16 dic (orari da riconfermare sul sito della sala)",
         "dove": "Cinema Ideal"
       },
       {
@@ -804,10 +838,10 @@
     "concerti": [
       {
         "id": "co-cremonini",
-        "t": "Cesare Cremonini in due serate con l'«Amatour»",
+        "t": "Cesare Cremonini con l'«Amatour»: ultima serata a Torino",
         "s": "Due date torinesi del tour nei palasport del cantautore bolognese.",
         "d": "2026-11-09",
-        "quando": "gio 10 e sab 12 dic 2026 (orari sul sito)",
+        "quando": "sab 12 dic 2026 (orario sul sito)",
         "dove": "Inalpi Arena, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
         "fonti": [
@@ -828,23 +862,8 @@
             "url": "https://www.ansa.it/piemonte/notizie/2026/12/09/mariotti-debutta-alla-guida-dellorchestra-rai-con-schubert-e-strauss_6a54d583-83a1-425b-a8d4-da777331f233.html"
           }
         ],
-        "quando": "gio 10 dic 2026, 20:30 (replica ven 11 dic, 20:00)",
+        "quando": "ven 11 dic 2026, 20:00 (replica)",
         "dove": "Auditorium Rai Arturo Toscanini, Torino"
-      },
-      {
-        "id": "co-matheus-jaroussky",
-        "t": "Ensemble Matheus e Philippe Jaroussky con Spinosi: Corelli, Händel, Vivaldi",
-        "s": "Jean-Christophe Spinosi dirige l'ensemble barocco; solista il controtenore Philippe Jaroussky.",
-        "d": "2026-11-09",
-        "quando": "gio 10 dic 2026 (orario sul sito)",
-        "dove": "Auditorium Giovanni Agnelli, Torino",
-        "costo": "prezzi e disponibilità sul sito del venditore",
-        "fonti": [
-          {
-            "n": "Lingotto Musica",
-            "url": "https://lingottomusica.it/en/evento/ensemble-matheus/"
-          }
-        ]
       },
       {
         "id": "co-mcr",
@@ -1306,6 +1325,30 @@
     ],
     "scienza": [
       {
+        "id": "sc-ovaio",
+        "t": "Tumore ovarico avanzato: la chemioterapia ipertermica Hipec riduce del 30% il rischio di morte",
+        "s": "Lo studio Ovhipec-1, con dati a dieci anni presentati a Candiolo (Torino), indica che aggiungere l'Hipec alla chirurgia radicale riduce del 30% la mortalità: sopravvive a cinque anni il 36,9% delle pazienti contro il 19,7%.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "ANSA Salute",
+            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/10/tumore-dellovaio-30-di-mortalita-con-chirurgia-e-chemio-a-caldo_08808077-ab40-4fcd-89b7-b032c34c1fb8.html"
+          }
+        ]
+      },
+      {
+        "id": "sc-demenza",
+        "t": "Demenza: pochi minuti al giorno di attività intensa sono associati a un rischio più basso",
+        "s": "Uno studio su oltre 100mila persone di UK Biobank, pubblicato sul British Journal of Sports Medicine, associa circa due minuti quotidiani di attività intensa a un rischio di demenza inferiore del 28%. È un'associazione, non una prova di causa.",
+        "d": "2026-12-09",
+        "fonti": [
+          {
+            "n": "ANSA Salute",
+            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html"
+          }
+        ]
+      },
+      {
         "id": "sc-roman",
         "t": "Telescopio Roman della Nasa: le prime immagini, campo cento volte più ampio di Hubble",
         "s": "Le foto, riprese da 1,5 milioni di km dalla Terra, mostrano un campo visivo oltre 100 volte più vasto di quello di Hubble.",
@@ -1327,30 +1370,6 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/05/sla-ripristinate-in-laboratorio-le-connessioni-fra-neuroni-_440ae092-14db-4f6c-ba76-13f00893d02e.html"
-          }
-        ]
-      },
-      {
-        "id": "sc-biosfera",
-        "t": "Studio: l'impatto umano sta riducendo la vita sulla Terra a ritmo eccezionale",
-        "s": "La ricerca guidata dall'Università di Leicester confronta 31 episodi della storia del pianeta: per rapidità del declino della biosfera solo l'asteroide di 66 milioni di anni fa avrebbe fatto di peggio. È pubblicata sui Proceedings of the Royal Society B.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_scienza/notizie/terra_poli/2026/12/07/luomo-e-la-causa-secondo-declino-piu-rapido-della-vita-terrestre_89d143ff-e3e4-4c1a-b90e-09826de6c9e9.html"
-          }
-        ]
-      },
-      {
-        "id": "sc-satelliti",
-        "t": "Astronomi contro il piano di Musk per un milione di satelliti",
-        "s": "L'Unione astronomica internazionale avverte di gravi conseguenze per le osservazioni, l'alta atmosfera e la sicurezza in orbita del progetto Starmind, che prevede data center nello spazio ed è stato approvato negli Stati Uniti. Chiede consultazioni internazionali.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/07/gli-astronomi-conseguenze-catastrofiche-dalla-nuova-costellazione-di-musk-_243f81c2-fe94-4460-a0e0-a288cb871d66.html"
           }
         ]
       }
@@ -1398,10 +1417,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-10T13:10+01:00",
-      "edizione": "pomeriggio",
+      "at": "2026-12-11T05:08+01:00",
+      "edizione": "mattina",
       "notizie": 92,
-      "note": "Fonti lette: ANSA, AGI, Al Jazeera, Euronews, Torino Oggi. Non raggiungibili: Reuters (ricerca rifiutata), pagina AGI su Putin (lettura), The Space Cinema (pagine senza orari; cinema e teatro ripresi dal mattino, orari da riconfermare). Cultura, scienza, tecnologia, eventi e concerti ripresi dal mattino (non è lunedì), con aggiunta del concerto gospel di Rivoli. Copia locale divergente: riallineata a origin/main."
+      "note": "Fonti lette: ANSA, AGI, Euronews, Al Jazeera, CBS News. Non raggiungibili: Reuters (ricerca rifiutata), TorinoToday (lettura), pagina ANSA Economia (lettura), The Space e MYmovies (pagine senza orari: cinema e teatro ripresi dall'edizione precedente, orari da riconfermare), una ricerca su testate britanniche rifiutata. Eventi, concerti, cultura, tecnologia e Torino/Piemonte in parte ripresi dall'edizione precedente (non è lunedì). Copia locale riallineata a origin/main (era in HEAD staccato, 22 commit indietro)."
     }
   ]
 }
