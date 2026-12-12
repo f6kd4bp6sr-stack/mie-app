@@ -1,13 +1,13 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-11T13:04+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-12T05:04+01:00",
   "sezioni": {
     "italia": [
       {
         "id": "it-fiducia-sicurezza",
-        "t": "Camera, fiducia sul decreto sicurezza e minori: 178 sì, 121 no, passa al Senato",
-        "s": "Il voto di fiducia alla Camera ha avuto 178 favorevoli, 121 contrari e 3 astenuti. Il testo introduce nuove aggravanti per violenze e saccheggi nei cortei, il reato di violenza organizzata alle manifestazioni e la responsabilità amministrativa dei genitori per alcuni illeciti dei minori. Fissa a 15 anni l'età per un account social autonomo.",
+        "t": "Decreto sicurezza e minori: la Camera vota la fiducia, il testo passa al Senato",
+        "s": "La Camera ha approvato la fiducia con 178 sì, 121 no e 3 astenuti. Il decreto presume la capacità di intendere dei minori sopra i 14 anni fino a prova contraria e crea il reato di violenza organizzata nelle manifestazioni. Il Pd critica l'«ottavo pacchetto sicurezza»; la maggioranza difende le nuove tutele.",
         "d": "2026-12-11",
         "fonti": [
           {
@@ -17,14 +17,14 @@
         ]
       },
       {
-        "id": "it-mattarella-iila",
-        "t": "Mattarella: il rispetto della legalità internazionale è l'alternativa alle azioni predatorie",
-        "s": "Intervenendo a Roma per i sessant'anni dell'Organizzazione internazionale italo-latino americana (Iila), il presidente della Repubblica ha detto che il rispetto delle regole tra Paesi latinoamericani ed europei favorisce pace e prosperità e costruisce un ordine internazionale «ricco di speranza» per i giovani.",
+        "id": "it-manovra-superbollo",
+        "t": "Manovra, superbollo sale a 200 kW; condono senza silenzio-assenso per i condannati per mafia",
+        "s": "I relatori hanno depositato gli emendamenti in commissione Bilancio alla Camera. Per il solo 2027 la soglia del superbollo passa da 185 a 200 kW, con esenzione di fatto per molti Suv. Nel condono edilizio il silenzio-assenso non vale per chi ha condanne definitive per mafia o riciclaggio. Il ministro Schillaci cita 4 miliardi in più per la sanità.",
         "d": "2026-12-11",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/mattarella-rispetto-legalita-internazionale-alternativa-a-azioni-predatorie_5c63695f-e28f-4ed8-8f00-6841822e8bd2.html"
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html"
           }
         ]
       },
@@ -55,115 +55,108 @@
             "url": "https://it.euronews.com/2026/12/10/la-posizione-di-roma-su-bilancio-ue-migranti-e-politica-estera-lintervento-di-meloni-in-pa"
           }
         ]
+      },
+      {
+        "id": "it-mattarella-iila",
+        "t": "Mattarella: il rispetto della legalità internazionale è l'alternativa alle azioni predatorie",
+        "s": "Intervenendo a Roma per i sessant'anni dell'Organizzazione internazionale italo-latino americana (Iila), il presidente della Repubblica ha detto che il rispetto delle regole tra Paesi latinoamericani ed europei favorisce pace e prosperità e costruisce un ordine internazionale «ricco di speranza» per i giovani.",
+        "d": "2026-12-11",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/mattarella-rispetto-legalita-internazionale-alternativa-a-azioni-predatorie_5c63695f-e28f-4ed8-8f00-6841822e8bd2.html"
+          }
+        ]
       }
     ],
     "mondo": [
       {
+        "id": "mo-usa-shutdown-evitato",
+        "t": "Stati Uniti, il Congresso approva i fondi: evitato lo shutdown di Natale",
+        "s": "Il Senato ha dato l'ultimo via libera, poche ore prima della mezzanotte, alla legge che finanzia la gran parte delle agenzie federali fino al 19 marzo 2027. La Camera l'aveva già approvata in settimana; ora serve la firma del presidente Trump, che ha detto di sostenere il testo.",
+        "d": "2026-12-12",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_68aa9c7a-29bf-4652-843a-e96e0327de02.html"
+          }
+        ]
+      },
+      {
+        "id": "mo-ucraina-attacco",
+        "t": "Ucraina, raid su impianti chimici, elettrici e di semiconduttori in Russia",
+        "s": "Secondo il Kyiv Independent, citato da ANSA, nella notte droni e missili ucraini avrebbero colpito siti a Novomoskovsk, Vladimir, Velikij Novgorod e Bolkhov. Sarebbe la risposta al raid su un minibus a Zaporizhzhia con almeno 26 morti. Le informazioni non sono verificate in modo indipendente.",
+        "d": "2026-12-12",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_ba357aa2-ac72-4972-a6c3-dc6d7800be62.html"
+          }
+        ]
+      },
+      {
         "id": "mo-israele-eisenkot",
-        "t": "Israele, la Knesset vota la fiducia al governo Eisenkot: Netanyahu passa all'opposizione",
-        "s": "Il Parlamento israeliano ha dato la fiducia al nuovo esecutivo guidato dall'ex generale Gadi Eisenkot con 58 voti contro 50; i ministri sono 24. Netanyahu è ora capo dell'opposizione. A Tel Aviv centinaia di persone hanno festeggiato il giuramento.",
-        "d": "2026-12-11",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html"
-          },
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/video/2026/12/11/we-can-breathe-israelis-celebrate-in-tel-aviv-as-eisenkot-sworn-in-as-prime-minister",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-iran-guerra",
-        "t": "Guerra all'Iran: la Camera Usa vota 213 a 208 per fermarla, due petroliere esplodono a Hormuz",
-        "s": "Alla Camera Usa quattro repubblicani si sono uniti ai democratici: la risoluzione non fissa scadenze né taglia fondi. Intanto i Guardiani della Rivoluzione dicono che due petroliere sono saltate su mine nello stretto di Hormuz; in Iran scuole chiuse in cinque province per risparmiare energia.",
-        "d": "2026-12-11",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
-            "l": "en"
-          },
-          {
-            "n": "Al Jazeera (diretta)",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-kiev-esplosione",
-        "t": "Kiev, un'auto esplode in centro: quattro morti. Raid russi in dodici regioni",
-        "s": "Un'autobomba ha ucciso quattro persone nel centro della capitale e ne ha ferita una; la Procura generale ucraina indaga per attentato terroristico. Nella notte attacchi russi in dodici regioni: secondo Zelensky almeno cinque morti e undici feriti. A Zaporizhzhia cinque vittime su un minibus.",
+        "t": "Israele, il governo Eisenkot ottiene la fiducia 58 a 50: finisce l'era Netanyahu",
+        "s": "La Knesset ha votato la fiducia al nuovo esecutivo guidato dall'ex capo di stato maggiore Gadi Eisenkot, con Lapid agli Esteri e Liberman alla Difesa. Programma: commissione d'inchiesta sul 7 ottobre, detenzione amministrativa per i coloni violenti, no alla ripresa dei negoziati sui due Stati. Netanyahu invita a protestare.",
         "d": "2026-12-11",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/11/four-killed-after-car-explodes-in-kyiv-city-centre-authorities-say",
+            "url": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
             "l": "en"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/kiev-5-morti-in-raid-russo-contro-un-minibus-a-zaporizhzhia_e2c6c6eb-30b6-4e56-a06b-6ba50ca53e47.html"
           }
         ]
       }
     ],
     "estero": [
       {
-        "id": "es-usa-shutdown",
-        "t": "Stati Uniti, corsa contro il tempo per evitare lo shutdown: scade oggi il finanziamento",
-        "s": "La Camera ha approvato con 344 voti a 74 un finanziamento ponte fino al 19 marzo. Il leader della maggioranza al Senato Thune vorrebbe bilanci più ampi ma ha previsto il voto sul testo oggi. Sarebbe il terzo shutdown dell'anno; quello del 2025 durò 43 giorni.",
+        "id": "es-ucraina-tregue",
+        "t": "Ucraina, Trump annuncia due tregue per le feste e uno scambio di 1.702 prigionieri per parte",
+        "s": "Dopo una telefonata con Putin, Trump parla di cessate il fuoco dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio; ne ha chiesto uno anche per il 24-26 dicembre. Secondo l'inviato Kushner resta «molto lavoro» da fare e non ci sono impegni definitivi.",
         "d": "2026-12-11",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
+            "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-afd-sassonia",
-        "t": "Germania, per la prima volta l'ultradestra Afd guida un governo regionale: Sassonia-Anhalt",
-        "s": "Ulrich Siegmund, dell'Afd, è stato eletto ministro-presidente con 44 voti al secondo scrutinio, pur senza maggioranza propria: hanno quindi votato per lui anche parlamentari di altri gruppi. Intanto la direzione della Cdu ha votato l'espulsione di un dirigente passato all'Afd.",
+        "id": "es-atreju-modello-meloni",
+        "t": "Euronews racconta Atreju: il «modello Meloni» e l'abbraccio di Le Pen",
+        "s": "Il sito europeo descrive la festa di Fratelli d'Italia a Roma come vetrina per la destra europea. Meloni ha elencato i no al Mes e al Green Deal e promesso accordi sui rimpatri e circa 2,5 miliardi per le bollette. Marine Le Pen ha proposto un'alleanza Francia-Italia-Spagna.",
+        "d": "2026-12-07",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/07/europes-right-gathers-in-rome-as-italy-showcases-the-meloni-model",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-gaza-cisgiordania",
+        "t": "Al Jazeera: nelle prime ore del governo Eisenkot uccise almeno tre persone tra Gaza e Cisgiordania",
+        "s": "Secondo il canale del Qatar e il ministero della Salute palestinese, tra le vittime un ventiduenne vicino a Ramallah. Il politico palestinese Mustafa Barghouti parla di programma per «gestire l'occupazione, non finirla». Il governo israeliano ha appena ottenuto la fiducia.",
         "d": "2026-12-11",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next",
-            "l": "en"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/comitato-esecutivo-della-cdu-vota-lespulsione-di-dirigente-passato-con-afd_59387b60-f78c-4638-8a42-c2e1734df5fa.html"
-          }
-        ]
-      },
-      {
-        "id": "es-bilancio-ue-rinvio",
-        "t": "Bilancio Ue 2028-2034, il negoziato slitta a gennaio per lo stallo politico in Spagna",
-        "s": "Il presidente del Consiglio europeo Costa rinvia la trattativa dal vertice di dicembre alla seconda metà di gennaio: il premier spagnolo uscente Sánchez dice di non poter firmare mentre è in corso il passaggio di governo, in scontro con il Partito popolare.",
-        "d": "2026-12-11",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks",
+            "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-giappone-missili",
-        "t": "Il Giappone schiera missili a lungo raggio a Hokkaido, vicino alle Curili; protesta di Mosca",
-        "s": "Tokyo ha dispiegato missili Type-25 al campo di Kamifurano nell'ambito del potenziamento della capacità di risposta. La Russia ha protestato all'ambasciata giapponese definendo i piani inaccettabili e annunciando contromisure.",
-        "d": "2026-12-11",
+        "id": "es-ryanair-dati",
+        "t": "Ryanair conferma una violazione di dati: 500.000 clienti coinvolti",
+        "s": "L'attacco ha colpito il fornitore di pagamenti Apexx; la compagnia assicura che non sono stati diffusi dati di pagamento e avvisa i clienti. Nei giorni scorsi violazioni analoghe hanno toccato anche Wizz Air, Nestlé e Gumtree.",
+        "d": "2026-12-12",
         "fonti": [
           {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+            "n": "Al Jazeera (da Reuters)",
+            "url": "https://aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
             "l": "en"
           }
         ]
@@ -171,18 +164,18 @@
     ],
     "economia": [
       {
-        "id": "ec-borsa-tonfo",
-        "t": "Borse europee in forte calo: Milano cede fino al 3%, crolla il petrolio",
-        "s": "In mattinata il Ftse Mib è sceso del 3% a circa 48.276 punti; lo Stoxx 600 perdeva il 2% (Francoforte -2,6%, Madrid -2,1%, Parigi -1,9%, Londra -1,8%). Pesano tecnologici (-3%) ed energia (-4,2%) per il calo del greggio, con timori legati all'intelligenza artificiale.",
+        "id": "ec-borsa-spread",
+        "t": "Borse europee in calo, Milano tocca -3% in seduta; spread a 101, petrolio a 77 dollari",
+        "s": "Venerdì i listini europei hanno pagato la pressione sui titoli tecnologici e il crollo del greggio, a 77,20 dollari a New York. Lo spread Btp-Bund ha chiuso a 101 punti (102 giovedì) e il rendimento del decennale al 4,13%.",
         "d": "2026-12-11",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-milano-scivola-a-3-con-leuropa_8275c078-555c-457f-a383-c94f7d3fcda5.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/lo-spread-btp-bund-chiude-in-calo-a-101-punti-nellultima-seduta-della_e1b13356-1dcb-4c76-b9c0-ac679c28ac51.html"
           },
           {
-            "n": "Il Sole 24 Ore",
-            "url": "https://www.ilsole24ore.com/radiocor/nRC_11.12.2026_09.26_18210182"
+            "n": "ANSA (Borsa)",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-milano-scivola-a-3-con-leuropa_8275c078-555c-457f-a383-c94f7d3fcda5.html"
           }
         ]
       },
@@ -201,6 +194,18 @@
     ],
     "torino": [
       {
+        "id": "to-mirafiori-interinali",
+        "t": "Mirafiori, presidio per 330 interinali Stellantis: Lo Russo chiede di ripensarci",
+        "s": "Il sindaco ha partecipato al presidio dei sindacati dopo il mancato rinnovo di 330 contratti dal 1° gennaio. Chiede un ripensamento o una ricollocazione e ha convocato martedì un tavolo a Palazzo Civico; la Regione attiverà uno sportello dedicato.",
+        "d": "2026-12-10",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/10/sindaco-lo-russo-a-presidio-a-mirafiori-per-i-330-interinali-di-stellantis_94885bf8-276e-411f-b56d-1c468bdfbd49.html"
+          }
+        ]
+      },
+      {
         "id": "to-biblioteca",
         "t": "Torino Esposizioni, inaugurata la nuova Biblioteca Civica Centrale",
         "s": "Nello spazio riqualificato al Valentino, nel polo Vale, 20mila metri quadrati e 150mila volumi a scaffale aperto; costo 103 milioni tra Pnrr e fondi post-Olimpiadi. Tre giorni di eventi dall'11 al 13 dicembre; il 15 gennaio è previsto un secondo taglio del nastro con Mattarella.",
@@ -209,6 +214,18 @@
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/11/leggi-notizia/argomenti/attualita-31/articolo/inaugurata-la-nuova-biblioteca-civica-centrale-a-torino-esposizioni.html"
+          }
+        ]
+      },
+      {
+        "id": "to-askatasuna-corteo",
+        "t": "Askatasuna, annunciata una «passeggiata resistente» a Vanchiglia il 18 dicembre",
+        "s": "A un anno dallo sgombero di corso Regina Margherita 47, gli autonomi invitano a ritrovarsi venerdì 18 dicembre alle 18 in piazza Santa Giulia. Il percorso non è indicato.",
+        "d": "2026-12-11",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/11/askatasuna-corteo-a-torino-a-un-anno-dallo-sgombero-del-centro-sociale_faf6f846-0a29-4705-9313-134106ed3d3f.html"
           }
         ]
       },
@@ -239,47 +256,21 @@
             "url": "https://www.torinoggi.it/2026/12/11/leggi-notizia/argomenti/cronaca-11/articolo/furti-di-collane-e-tentate-rapine-scattate-le-manette.html"
           }
         ]
-      },
-      {
-        "id": "to-mirafiori",
-        "t": "Mirafiori, presidio alla Porta 2 e call Cirio-Filosa: da gennaio un solo turno",
-        "s": "Stellantis prevede un solo turno da gennaio, non conferma 330 interinali under 30 e ha prorogato la cassa integrazione al 18 dicembre. Presidio dei sindacati oggi e domani; oggi il presidente Cirio incontra in videoconferenza l'ad Filosa. Il sindaco Lo Russo chiede il coinvolgimento del Governo.",
-        "d": "2026-12-10",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/08/cirio-giovedi-un-incontro-in-call-con-lad-di-stellantis-filosa_eae96998-16df-4249-b687-6926a73fab6b.html"
-          }
-        ],
-        "link": [
-          {
-            "n": "ANSA: i giovani non confermati a Mirafiori",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/09/a-mirafiori-i-giovani-non-confermati-da-stellantis-cosi-sfuma-il-nostro-sogno_3f9dc8d3-8941-4468-8d38-0cef9bcc9a3b.html"
-          }
-        ]
-      },
-      {
-        "id": "to-marelli",
-        "t": "Marelli chiude il sito di Venaria Reale: circa 800 lavoratori verso Stellantis entro giugno 2028",
-        "s": "Al Mimit è partito il confronto sul piano Marelli. Secondo le indiscrezioni riportate da ANSA il polo di Venaria Reale potrebbe chiudere e circa 800 dipendenti passare a Mirafiori; sono notizie non confermate. I sindacati temono lo «spezzatino» del gruppo.",
-        "d": "2026-12-09",
-        "fonti": [
-          {
-            "n": "ANSA Piemonte",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/09/marelli-chiude-il-sito-venaria-stellantis-pronta-ad-accogliere-800-lavoratori_2a1c2028-4461-4669-a5e1-80472111dd1a.html"
-          },
-          {
-            "n": "ANSA Economia",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/marelli-al-via-al-mimit-il-confronto-con-governo-stellantis-e-i-sindacati_3bd4c3e1-93c7-4ad5-9bf5-7ff5f58570ee.html"
-          }
-        ]
       }
     ],
     "piemonte": [
+      {
+        "id": "pi-acqui-terme",
+        "t": "Acqui Terme, Regione e Asl riattivano i servizi sanitari termali a Palazzo Levi",
+        "s": "Protocollo firmato col presidente Cirio: dalla primavera 2027 un ambulatorio con 20 postazioni per inalazioni. Stanziati 750 mila euro più 1,2 milioni per il servizio e 160 mila per lo studio delle fonti.",
+        "d": "2026-12-11",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/11/terme-acqui-da-regione-oltre-2-milioni-per-riattivare-servizi-sanitari_5d4f0deb-c81a-4971-add3-4eb1d29aa9ae.html"
+          }
+        ]
+      },
       {
         "id": "pi-alessandria-droga",
         "t": "Alessandria, due arresti per droga e Rivotril trovati in casa",
@@ -301,18 +292,6 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/piemonte/notizie/2026/12/10/a-susa-nuova-sede-del-centro-per-limpiego-riferimento-per-38-comuni_1bd0d62c-f6d1-4e94-8753-c0c38111a83f.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-cirie-spaccio",
-        "t": "Ciriè, cinque denunciati per una «farmacia dello spaccio» in un alloggio",
-        "s": "I carabinieri hanno trovato nel centro di Ciriè MDMA, crack, cocaina, hashish, eroina, un bilancino e 1.300 euro. Il trentanovenne affittuario risponde anche di ricettazione e detenzione abusiva di armi (due cartucce). Atti alla procura di Ivrea.",
-        "d": "2026-12-10",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/10/farmacia-dello-spaccio-in-un-alloggio-del-torinese-cinque-denunciati_c9c5cb56-e429-49e6-a63e-0353a134818d.html"
           }
         ]
       },
@@ -546,7 +525,7 @@
             "url": "https://www.comingsoon.it/film/hexe-il-regno-delle-streghe/67718/scheda/"
           }
         ],
-        "quando": "Ideal (orari letti l'8 dic): 15:00, 17:10; The Space (orari letti l'11 dic): 14:55 — da riconfermare sul sito della sala",
+        "quando": "Ideal (orari letti il 12 dic): 15:00, 17:10; The Space (orari letti l'11 dic): 14:55 — da riconfermare sul sito della sala",
         "dove": "The Space Cinema Torino, Cinema Ideal",
         "link": [
           {
@@ -566,7 +545,7 @@
             "url": "https://www.comingsoon.it/film/hunger-games-l-alba-sulla-mietitura/66957/scheda/"
           }
         ],
-        "quando": "Ideal (orari letti l'8 dic): 15:15, 18:15, 21:15; The Space (orari letti l'11 dic): 15:10, 19:20, 22:00 — da riconfermare sul sito della sala",
+        "quando": "Ideal (orari letti il 12 dic): 15:15, 18:15, 21:15; The Space (orari letti l'11 dic): 15:10, 19:20, 22:00 — da riconfermare sul sito della sala",
         "dove": "The Space Cinema Torino, Cinema Ideal",
         "link": [
           {
@@ -590,7 +569,7 @@
             "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/"
           }
         ],
-        "quando": "Ideal (orari letti l'8 dic): 15:30, 21:00 — da riconfermare sul sito della sala",
+        "quando": "Ideal (orari letti il 12 dic): 18:30 — da riconfermare sul sito della sala",
         "dove": "Cinema Ideal"
       },
       {
@@ -604,7 +583,7 @@
             "url": "https://www.mymovies.it/cinema/torino/5884/"
           }
         ],
-        "quando": "Ideal (orari letti l'8 dic): 15:40, 17:30 — da riconfermare sul sito della sala",
+        "quando": "Ideal (orari letti il 12 dic): 15:00 — da riconfermare sul sito della sala",
         "dove": "Cinema Ideal"
       },
       {
@@ -640,6 +619,26 @@
         ],
         "quando": "Dune: ven 11 dic 21:00; Dune Parte due: 12-14 dic 21:00; Parte tre: anteprima/uscita dal 16 dic (orari da riconfermare sul sito della sala)",
         "dove": "Cinema Ideal"
+      },
+      {
+        "id": "spe-cin-rocky",
+        "t": "Rocky torna in sala in 4K per i 50 anni",
+        "s": "Riedizione restaurata del film sul pugile di Filadelfia diretto da John G. Avildsen, con Sylvester Stallone.",
+        "d": "2026-12-12",
+        "fonti": [
+          {
+            "n": "The Space Torino (programmazione)",
+            "url": "https://www.thespacecinema.it/cinema/torino/al-cinema"
+          }
+        ],
+        "link": [
+          {
+            "n": "MYmovies (Cinema Ideal)",
+            "url": "https://www.mymovies.it/cinema/torino/5071/"
+          }
+        ],
+        "quando": "Ideal (orari letti il 12 dic): 18:30, 21:30; The Space: dal 7 dic, orari sul sito — da riconfermare",
+        "dove": "The Space Cinema Torino, Cinema Ideal"
       },
       {
         "id": "spe-cin-behemoth",
@@ -718,35 +717,6 @@
           {
             "n": "TicketOne",
             "url": "https://www.ticketone.it/event/cesare-cremonini-amatour-inalpi-arena-22089842/"
-          }
-        ]
-      },
-      {
-        "id": "co-mariotti",
-        "t": "Michele Mariotti debutta con l'Orchestra Rai: Strauss e Schubert",
-        "s": "Primo concerto da direttore principale dell'Orchestra Sinfonica Nazionale della Rai: Quattro ultimi Lieder con il soprano Miah Persson e Sinfonia n. 8 «La Grande» di Schubert. In diretta su Radio3 e Rai5 dalle 21.20.",
-        "d": "2026-12-09",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/09/mariotti-debutta-alla-guida-dellorchestra-rai-con-schubert-e-strauss_6a54d583-83a1-425b-a8d4-da777331f233.html"
-          }
-        ],
-        "quando": "ven 11 dic 2026, 20:00 (replica)",
-        "dove": "Auditorium Rai Arturo Toscanini, Torino"
-      },
-      {
-        "id": "co-mcr",
-        "t": "Modena City Ramblers in concerto",
-        "s": "Folk-rock italiano della storica band emiliana.",
-        "d": "2026-11-09",
-        "quando": "ven 11 dic 2026, 21:00",
-        "dove": "Hiroshima Mon Amour, Torino",
-        "costo": "20 €",
-        "fonti": [
-          {
-            "n": "Hiroshima Mon Amour",
-            "url": "https://hiroshimamonamour.org/eventi/modena-city-ramblers-5/"
           }
         ]
       },
@@ -1150,14 +1120,26 @@
     "cultura": [],
     "scienza": [
       {
-        "id": "sc-ovaio",
-        "t": "Tumore ovarico avanzato: la chemioterapia ipertermica Hipec riduce del 30% il rischio di morte",
-        "s": "Lo studio Ovhipec-1, con dati a dieci anni presentati a Candiolo (Torino), indica che aggiungere l'Hipec alla chirurgia radicale riduce del 30% la mortalità: sopravvive a cinque anni il 36,9% delle pazienti contro il 19,7%.",
+        "id": "sc-erc",
+        "t": "Ricerca Ue: 673 milioni ai Consolidator Grant, 16 progetti in Italia",
+        "s": "Il Consiglio europeo della ricerca finanzia 309 ricercatori in 26 Paesi. L'Italia è sesta per Paese ospitante con 16 vincitori; per nazionalità sono 36 gli italiani, secondi dopo i 53 tedeschi.",
         "d": "2026-12-10",
         "fonti": [
           {
+            "n": "ANSA Scienza",
+            "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/10/dallue-673-milioni-alla-ricerca-cervelli-italiani-secondi-italia-sesta_a9d66e78-a446-4d02-9bde-347d7128e8b4.html"
+          }
+        ]
+      },
+      {
+        "id": "sc-chirurgia-obesita",
+        "t": "Chirurgia bariatrica: la perdita di peso dura almeno dieci anni, studio su 879 pazienti",
+        "s": "Lo studio di Maastricht su «Obesity Surgery» indica una perdita media del 25,3% del peso; il 67,4% mantiene almeno il 20% in meno, mentre il 40,6% recupera oltre il 30% di quanto perso.",
+        "d": "2026-12-09",
+        "fonti": [
+          {
             "n": "ANSA Salute",
-            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/10/tumore-dellovaio-30-di-mortalita-con-chirurgia-e-chemio-a-caldo_08808077-ab40-4fcd-89b7-b032c34c1fb8.html"
+            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/09/obesita-dimagrire-col-bisturi-consente-di-mantenere-il-peso-per-almeno-10-anni_fabca897-e9d0-4548-b7f6-df1c98b3ff4d.html"
           }
         ]
       },
@@ -1170,19 +1152,6 @@
           {
             "n": "ANSA Salute",
             "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html"
-          }
-        ]
-      },
-      {
-        "id": "sc-roman",
-        "t": "Telescopio Roman della Nasa: le prime immagini, campo cento volte più ampio di Hubble",
-        "s": "Le foto, riprese da 1,5 milioni di km dalla Terra, mostrano un campo visivo oltre 100 volte più vasto di quello di Hubble.",
-        "d": "2026-12-08",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/08/first-photos-from-nasas-new-roman-space-telescope-reveal-the-vastness-of-the-universe",
-            "l": "en"
           }
         ]
       },
@@ -1201,6 +1170,31 @@
     ],
     "tecnologia": [
       {
+        "id": "te-ia-appalti",
+        "t": "Manovra, stretta sulla sicurezza negli acquisti pubblici di calcolo per l'IA",
+        "s": "Un emendamento dei relatori impone di passare da Consip e chiede fornitori Ue non controllati da Paesi terzi, con servizi erogati da infrastrutture in Italia e qualificazione dell'Agenzia per la cybersicurezza.",
+        "d": "2026-12-11",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/manovra-relatori-stretta-sulla-sicurezza-per-gli-acquisti-pubblici-di-ia_7a7b53ab-6a6e-4c5d-ad7c-080b53762e47.html"
+          }
+        ]
+      },
+      {
+        "id": "te-anthropic-rischi",
+        "t": "Anthropic: i rischi catastrofici dell'IA sono aumentati dalla scorsa valutazione",
+        "s": "Nel rapporto di 81 pagine l'azienda alza il rischio di disallineamento da «molto basso» a «basso» e quello della ricerca IA automatizzata a «incerto». Rinvia di almeno sei settimane l'addestramento del prossimo modello; esperti esterni esprimono preoccupazione.",
+        "d": "2026-12-11",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+            "l": "en"
+          }
+        ]
+      },
+      {
         "id": "te-cloud",
         "t": "Ue: Amazon Web Services e Microsoft Azure designati «gatekeeper» per il cloud",
         "s": "La Commissione europea applica per la prima volta il Digital Markets Act ai servizi cloud: le due società hanno sei mesi per adeguarsi. Bruxelles motiva la scelta con la difficoltà dei clienti di cambiare fornitore.",
@@ -1211,41 +1205,16 @@
             "url": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/08/scatta-la-sorveglianza-ue-sui-servizi-cloud-di-amazon-e-microsoft_cb4aac28-deaf-4544-bf04-b244902ca635.html"
           }
         ]
-      },
-      {
-        "id": "te-onu",
-        "t": "Onu, Guterres: con l'IA cresce il rischio di armi biologiche",
-        "s": "A Ginevra il segretario generale ha detto che la tecnologia corre più delle istituzioni chiamate a governarla e ha chiesto controlli più forti, a sostegno della Convenzione sulle armi biologiche.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "te-youtube",
-        "t": "YouTube: niente ricavi per i brani interamente creati dall'IA",
-        "s": "La piattaforma introdurrà un sistema per riconoscerli e permetterà agli artisti iscritti di segnalare imitazioni della propria voce e chiederne la rimozione.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://it.euronews.com/2026/12/07/youtube-taglia-i-ricavi-ai-brani-creati-dallia-e-lancia-nuovi-strumenti-per-gli-artisti"
-          }
-        ]
       }
     ],
     "sport": []
   },
   "controlli": [
     {
-      "at": "2026-12-11T13:04+01:00",
-      "edizione": "pomeriggio",
+      "at": "2026-12-12T05:04+01:00",
+      "edizione": "mattina",
       "notizie": 81,
-      "note": "Fonti lette: ANSA, AGI, Il Sole 24 Ore (solo ricerca), Torino Oggi, Euronews, Al Jazeera, The Space e ComingSoon. Non raggiungibili: Reuters/BBC/Guardian (ricerca rifiutata), TorinoToday (lettura), AGI Maldive (lettura), pagine Space con orari senza data. Cinema: orari The Space letti l'11 dic, Ideal ripresi dall'edizione del mattino (da riconfermare); teatro, eventi (con un'aggiunta) e concerti ripresi dal mattino togliendo il passato. Copia locale riallineata a origin/main (era in HEAD staccato)."
+      "note": "Fonti lette: ANSA, Euronews, Al Jazeera, The Space (pagina senza orari), ComingSoon (Ideal). Non raggiungibili: AGI (lettura), Reuters/BBC/Guardian non cercate perché bloccate in passato. Cinema: orari Ideal del 12 dic, Space ripresi dall'11 dic; teatro ripreso dal pomeriggio (spettacoli fino al 13 dic, nuovi titoli dal 15 dic da verificare); eventi ripresi con le date ancora valide; concerti ripresi togliendo i passati (aggiornamento completo il lunedì). Copia locale riallineata a origin/main (era in HEAD staccato)."
     }
   ]
 }
