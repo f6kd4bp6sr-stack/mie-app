@@ -384,7 +384,7 @@ button,a,summary,label{touch-action:manipulation}a[href*="arrivi?palina"]:not([c
  </div></details>
 
 </div>
-<p class="vers">Versione a57913b554</p>
+<p class="vers">Versione bb7cc23b4b</p>
 </main></div>
 <div class="pg" id="pg2"><main>
 <div class="dis" data-dis="muoviti"></div>
@@ -458,7 +458,7 @@ button,a,summary,label{touch-action:manipulation}a[href*="arrivi?palina"]:not([c
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=a57913b554"></script>
+<script src="avvisi.js?v=bb7cc23b4b"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -974,7 +974,7 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="a57913b554";window.FM_VER=VER;
+const VER="bb7cc23b4b";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 /* si aggiorna quando non si sta scrivendo (un campo attivo) e non c'è il popup della partenza; i campi già compilati
@@ -998,12 +998,12 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=a57913b554"></script>
-<script src="vicino.js?v=a57913b554"></script>
-<script src="percorso.js?v=a57913b554"></script>
+<script src="family-motore.js?v=bb7cc23b4b"></script>
+<script src="vicino.js?v=bb7cc23b4b"></script>
+<script src="percorso.js?v=bb7cc23b4b"></script>
 <script>if(window.mvPercorso)mvPercorso();if(window.mvSfondo)mvSfondo()</script>
-<script src="disegni.js?v=a57913b554"></script>
-<script src="festa.js?v=a57913b554"></script>
+<script src="disegni.js?v=bb7cc23b4b"></script>
+<script src="festa.js?v=bb7cc23b4b"></script>
 <script>if(window.mvDisegni)mvDisegni()</script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
@@ -1072,7 +1072,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
    (noi.includes("lista")?tile("spesa","🛒 Lista della spesa","",riass(["lista"]).join("")||"apri la lista"):"")+
    (noi.length?tile("noi",E(FM.SEZIONI.noi.i+" "+FM.nomeSezione("noi")),"",riass(noi.filter(x=>x!=="lista")).join("<br>")||"regali, agenda, note"):"")+
    (ang.length?tile("angolo",E(FM.SEZIONI.angolo.i+" "+FM.nomeSezione("angolo")),"",riass(ang).join("<br>")||"barzellette e settimana"):"")+
-   tile("checkin","📍 Check-in",ck?`<b>${E(FM.nome(ck.da))}</b>`:"<b>Nessuno</b>",ck?E(FM.ora(ck.t)):"fai sapere come stai")+
+   tile("checkin","📍 Check-in",ck?`<b>${E(FM.nome(ck.da))}</b>`:"<b>Nessuno</b>",ck?E(FM.ora(ck.t))+(FM.CK&&FM.CK[ck.k]?" · "+E(FM.CK[ck.k]):""):"fai sapere come stai")+
    tile("regia","🧭 Regia",`<span class="gr">${rq}</span>`,(rq?(rq===1?"richiesta nuova":"richieste nuove"):"nessuna richiesta")+" · "+attivi+" attivi oggi","regia")+
    (FM.puoPallino()&&!FM.badgeOk()?tile("pallino","🔴 Pallino","","attiva il numero delle novità sull'icona"):"")+`</div>`;
   el.innerHTML=h;
@@ -1215,7 +1215,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
    ${p.v==="altri"?`<p class="q" style="margin:12px 0 6px">Chi compie gli anni</p><div class="opz">${altri.map(c=>`<button type="button" data-chi="${c}" aria-pressed="${p.chi===c}">${E(FM.nome(c))}</button>`).join("")}</div>`:""}
    <button type="button" class="w" data-a="pvai" style="margin-top:12px">▶ Fai partire adesso</button></div>`;
   /* la data si salva subito; la pagina si ridisegna quando si esce dal campo (ridisegnare con la rotella aperta la chiudeva) */
-  el.onchange=e=>{const d=e.target.closest("[data-nasc]");if(d){FM.impostaCompleanno(d.dataset.nasc,d.value);if(document.activeElement===d)d.addEventListener("blur",()=>provaFesta(el),{once:true});else provaFesta(el)}};
+  el.onchange=e=>{const d=e.target.closest("[data-nasc]");if(d){FM.impostaCompleanno(d.dataset.nasc,d.value);const poi=()=>setTimeout(()=>{const x=document.activeElement;if(x&&x.dataset&&x.dataset.nasc!=null&&el.contains(x))x.addEventListener("blur",poi,{once:true});else if(el.isConnected&&el.querySelector("[data-nasc]"))provaFesta(el)},0);/* da una data all'altra: non si ridisegna sotto il dito */if(document.activeElement===d)d.addEventListener("blur",poi,{once:true});else poi()}};
   el.onclick=e=>{const v=e.target.closest("[data-v]"),c=e.target.closest("[data-chi]"),a=e.target.closest("[data-a]");
    if(v){p.v=v.dataset.v;salvaProva(p);provaFesta(el);return}if(c){p.chi=c.dataset.chi;salvaProva(p);provaFesta(el);return}if(!a)return;
    if(a.dataset.a==="pon"){p.on=!p.on;salvaProva(p);provaFesta(el);if(p.on)lanciaProva(p);return}
