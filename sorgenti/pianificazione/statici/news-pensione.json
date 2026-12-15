@@ -1,7 +1,7 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-14T01:01:00+01:00",
+  "updated": "2026-12-15T01:02:00+01:00",
   "voci": [
     {
       "id": "n20261213-nuovabozza",
@@ -687,14 +687,14 @@
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-14T01:01:00+01:00",
+      "ultimo": "2026-12-15T01:02:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-14T01:01:00+01:00",
+      "ultimo": "2026-12-15T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -792,7 +792,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-14T01:01:00+01:00",
+      "ultimo": "2026-12-15T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -848,7 +848,7 @@
       "n": "QuiFinanza",
       "url": "https://quifinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-12T01:03:00+01:00",
+      "ultimo": "2026-12-15T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -994,11 +994,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-09T01:02:00+01:00",
-      "notizie": 0,
-      "note": "giro di mercoledì 9/12: nessuna notizia nuova verificata oltre l'8/12 su contratto e previdenza (ricerche su siti ufficiali e sindacati GdF: solo materiale già presente o precedente; Sky TG24 speciale manovra ultimo aggiornamento previdenza al 2/11). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati (nessun dato nuovo con doppia fonte; BTP 10 anni 4,22% al 7/12). Prodotti invariati. Volontariato: fatto il 7/12. Cultura digitale: già fatta il 2/12. Scheda: invariata"
-    },
-    {
       "at": "2026-12-10T01:08:00+01:00",
       "notizie": 0,
       "note": "giro di giovedì 10/12: nessuna notizia nuova verificata oltre il 4/12 su contratto e previdenza (ricerche su siti ufficiali, SILF, SINAFI, USIF, Infodifesa: solo materiale già presente). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati: BTP 10 anni 4,16% al 9/12 (SoldiOnline, QuiFinanza 4,18% in apertura); BTP 2 e 5 anni senza doppia fonte, conti deposito confermati. Prodotti invariati. Volontariato: fatto il 7/12. Cultura digitale: già fatta il 2/12. Scheda: invariata"
@@ -1022,6 +1017,11 @@
       "at": "2026-12-14T01:01:00+01:00",
       "notizie": 1,
       "note": "giro di lunedì 14/12: 1 notizia nuova (nuova bozza di emendamento sulla previdenza dedicata, SINAFI 13/12 con ASPMI e TuttoLavoro24 13/12, letta due volte con domande diverse). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa); Gazzetta, Funzione Pubblica, MEF/NoiPA e GdF cercate ma senza novità. Mercati: BTP 10 anni 4,13% all'11/12 (SoldiOnline, con QuiFinanza); BTP 2 e 5 anni senza doppia fonte; inflazione definitiva di novembre attesa il 16/12; BCE invariata; conti deposito riletti su conti-deposito.net, invariati. Prodotti invariati. Volontariato: giro del lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Il tema «fondi» è stato tolto il 14/11 (NOVITA.md): non cercato. Copia locale riallineata a origin/main"
+    },
+    {
+      "at": "2026-12-15T01:02:00+01:00",
+      "notizie": 0,
+      "note": "giro di martedì 15/12: nessuna notizia nuova verificata (SILF fermo all'11/12, USIF e QuiFinanza solo materiale già presente; informazionefiscale 11/12: gli emendamenti del Governo non toccano la previdenza dedicata, prossima seduta della Commissione Bilancio il 15/12, aula alla Camera attesa dal 18/12, già nota). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12, riletto su Infodifesa; coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati: inflazione definitiva di novembre attesa il 16/12; BCE invariata; BTP 10 anni nessun dato più recente con doppia fonte (SoldiOnline 4,15% al 10/12 già superato dall'11/12); conti deposito 12/24/36 mesi riletti su conti-deposito.net, invariati (il miglior libero oggi è Trade Republic 4%, non banca italiana: resta il dato precedente). BBVA cambia a gennaio. Prodotti invariati. Fonti ufficiali non riviste una a una in questo giro (solo ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main"
     }
   ],
   "mercati": [
@@ -1099,7 +1099,7 @@
       "id": "cd12",
       "t": "Conto deposito vincolato 12 mesi, miglior tasso lordo",
       "valore": 4.0,
-      "d": "2026-12-07",
+      "d": "2026-12-15",
       "fonte": "conti-deposito.net",
       "url": "https://www.conti-deposito.net/confronto-conti-deposito.php",
       "unita": "%"
@@ -1108,7 +1108,7 @@
       "id": "cd24",
       "t": "Conto deposito vincolato 24 mesi, miglior tasso lordo",
       "valore": 4.0,
-      "d": "2026-12-07",
+      "d": "2026-12-15",
       "fonte": "conti-deposito.net",
       "url": "https://www.conti-deposito.net/confronto-conti-deposito.php",
       "unita": "%"
@@ -1117,7 +1117,7 @@
       "id": "cd36",
       "t": "Conto deposito vincolato 36 mesi, miglior tasso lordo",
       "valore": 3.75,
-      "d": "2026-12-07",
+      "d": "2026-12-15",
       "fonte": "conti-deposito.net",
       "url": "https://www.conti-deposito.net/confronto-conti-deposito.php",
       "unita": "%"
