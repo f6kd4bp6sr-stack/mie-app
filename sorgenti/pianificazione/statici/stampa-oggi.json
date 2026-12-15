@@ -1,7 +1,7 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-15T05:05+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-15T13:03+01:00",
   "sezioni": {
     "italia": [
       {
@@ -27,17 +27,17 @@
         ]
       },
       {
-        "id": "it-taxi",
-        "t": "Sciopero nazionale dei taxi: manifestazione a Roma contro il caro carburante",
-        "s": "Oggi i tassisti incrociano le braccia in tutta Italia e manifestano a Roma. Alla base della protesta, indetta già a fine ottobre, c'è l'aumento del costo dei carburanti.",
-        "d": "2026-12-15",
+        "id": "it-taxi-revocato",
+        "t": "Taxi, revocato lo sciopero nazionale del 15 dicembre dopo le intese con il ministero",
+        "s": "Le sigle del settore hanno annullato la protesta annunciata a ottobre: hanno ottenuto l'avvio dei controlli con il registro elettronico di taxi e noleggio con conducente e la pubblicazione in Gazzetta Ufficiale del decreto sul foglio di servizio elettronico. Il foglio cartaceo resta valido per sei mesi.",
+        "d": "2026-12-04",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/10/27/sciopero-nazionale-dei-tassisti-il-15-dicembre-manifestazione-a-roma_d9727416-8359-4b34-9e95-96f4c2387ede.html"
+            "n": "Adnkronos (revoca)",
+            "url": "https://www.adnkronos.com/economia/taxi-sciopero-revocato-15-dicembre-motivazioni_Y3eZMGIXWNCu3BRs4lttx"
           },
           {
-            "n": "ANSA (cronaca)",
+            "n": "ANSA (sciopero proclamato)",
             "url": "https://www.ansa.it/sito/notizie/cronaca/2026/10/27/sciopero-nazionale-dei-taxi-il-15-dicembre_0693e19f-1d49-4414-a09e-43c4a39a5777.html"
           }
         ]
@@ -70,9 +70,51 @@
             "l": "en"
           }
         ]
+      },
+      {
+        "id": "it-pioltello",
+        "t": "Disastro ferroviario di Pioltello: in appello confermate le assoluzioni dell'ex amministratore delegato di Rfi",
+        "s": "La Corte d'Appello di Milano ha confermato l'assoluzione di Maurizio Gentile, di altri due ex dirigenti e della società. Il deragliamento del 25 gennaio 2018 causò tre morti e oltre cento feriti. L'ex capo dei manutentori, unico condannato in primo grado, ha patteggiato 3 anni e 4 mesi.",
+        "d": "2026-12-15",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/disastro-ferroviario-di-pioltello-confermata-lassoluzione-dellex-ad-di-rfi_be0402bf-ca18-4814-a2d2-292098c2b283.html"
+          }
+        ]
+      },
+      {
+        "id": "it-figc-cimici",
+        "t": "Cimici negli uffici Figc: la Procura di Roma indaga per intercettazione illecita",
+        "s": "Il fascicolo, contro ignoti, riguarda le microspie trovate a settembre nell'ufficio dell'ex commissario Figc Giovanni Malagò. Lui riferisce che una nuova bonifica, giorni fa, ha portato a trovare altro materiale: i pm attendono un'integrazione della denuncia. Le dichiarazioni sono arrivate dopo l'elezione di Adriano Galliani a presidente federale.",
+        "d": "2026-12-15",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/cimici-alla-figc-la-procura-roma-indaga-per-intercettazioni-illecite_7713da87-9d8c-41e9-83f6-e314154a2781.html"
+          }
+        ]
       }
     ],
     "mondo": [
+      {
+        "id": "mo-g20-putin",
+        "t": "G20 a Miami: Putin in video nega l'«invasione» dell'Ucraina, oggi l'incontro Trump-Xi",
+        "s": "Nella prima giornata Putin, collegato dalla Russia, ha detto che la guerra non è un'invasione e ha posto condizioni per un trattato di pace. Xi ha criticato il protezionismo. Non risultano accordi formali. Oggi Trump incontra Xi a margine del vertice.",
+        "d": "2026-12-14",
+        "fonti": [
+          {
+            "n": "Al Jazeera (discorso di Putin)",
+            "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion",
+            "l": "en"
+          },
+          {
+            "n": "Al Jazeera (G20)",
+            "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "mo-libano",
         "t": "Israele colpisce la valle della Beqa in Libano: primo attacco del governo Eisenkot",
@@ -132,10 +174,15 @@
       },
       {
         "id": "mo-gansu",
-        "t": "Terremoto di magnitudo 5,8 nel Gansu, in Cina: decine di morti",
-        "s": "La scossa ha colpito la provincia nordoccidentale del Gansu; il bilancio, ancora provvisorio e riportato con cifre diverse, parla di decine di vittime. Le autorità avvertono che possono seguire repliche.",
+        "t": "Terremoto nel Gansu, in Cina: almeno 62 morti e oltre 7.000 sfollati al freddo",
+        "s": "Il sisma di lunedì 14 dicembre nella contea di Huining ha ucciso almeno 62 persone, due delle quali nel vicino Ningxia, e ne ha ferite oltre 150. Magnitudo 5,8 per i media di Stato, 5,4 per il servizio geologico statunitense. Sono attese nevicate e minime fino a -15 °C.",
         "d": "2026-12-14",
         "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
+            "l": "en"
+          },
           {
             "n": "Euronews",
             "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
@@ -145,19 +192,37 @@
       },
       {
         "id": "mo-serbia",
-        "t": "Serbia, esplosione in una fabbrica a Barič: almeno 13 morti",
-        "s": "Dopo lo scoppio nella zona industriale vicino a Barič i residenti fanno i conti con case distrutte; il bilancio è di almeno 13 vittime e molti feriti.",
-        "d": "2026-12-13",
+        "t": "Serbia, esplosione nella fabbrica di esplosivi di Barič: almeno 14 morti e oltre 1.700 feriti",
+        "s": "Il bilancio dello scoppio di sabato 12 dicembre alla Prva Iskra, alla periferia di Belgrado, sale a 14 vittime. Belgrado ha chiesto il meccanismo di protezione civile Ue. Giovedì von der Leyen e la commissaria Kos visiteranno il sito. Le cause sono in indagine.",
+        "d": "2026-12-15",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas",
+            "url": "https://www.euronews.com/2026/12/15/von-der-leyen-and-kos-to-visit-serbia-in-wake-of-devastating-factory-explosion",
             "l": "en"
           }
         ]
       }
     ],
     "estero": [
+      {
+        "id": "es-g20-europei",
+        "t": "I leader europei al G20 incalzano Putin; Trump invita al rispetto: «ci vogliono due per ballare»",
+        "s": "Secondo Euronews von der Leyen, Macron, Meloni, Merz e il premier britannico hanno chiesto a Putin di fermare la guerra. Trump aveva invitato a essere rispettosi e ha risposto che «serve essere in due». Per il giornale le posizioni di Trump e Putin non si sono spostate.",
+        "d": "2026-12-15",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/15/miami-vice-europe-calls-out-putin-on-trumps-turf",
+            "l": "en"
+          },
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "es-venezuela",
         "t": "Venezuela: Delcy Rodríguez annuncia la più ampia grazia presidenziale",
@@ -231,17 +296,29 @@
       },
       {
         "id": "ec-spread",
-        "t": "Spread Btp-Bund poco mosso a 101,6 punti all'avvio; mercati cauti tra banche centrali e inflazione",
-        "s": "Le Borse europee aprono con prudenza in attesa delle mosse delle banche centrali; il differenziale tra Btp e Bund decennali resta intorno a quota 100.",
-        "d": "2026-12-14",
+        "t": "Spread Btp-Bund a 101,8 punti all'apertura; rendimento del Btp decennale al 4,1%",
+        "s": "Alla partenza di martedì il differenziale con il Bund è appena sceso a 101,8 punti base. Il Btp decennale rende il 4,1%, il Bund il 3,09%. Lunedì lo spread aveva chiuso calmo a 102.",
+        "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://ansa.it/sito/notizie/topnews/2026/12/14/lo-spread-tra-btp-e-bund-in-avvio-e-poco-mosso-a-1016-punti-base_254c01a0-cef6-4e91-9b2b-60260e06f5d2.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/lo-spread-btp-bund-a-1018-punti_169c119a-455b-4359-9ede-141b9ef5efdf.html"
           },
           {
-            "n": "Teleborsa (ANSA)",
-            "url": "https://teleborsa.ansa.it/notiziario/finanza/mercati-europei-cauti-in-avvio-tra-banche-centrali-e-inflazione/"
+            "n": "ANSA (chiusura di lunedì)",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/lo-spread-tra-btp-e-bund-chiude-calmo-a-102-punti-base_e8a6aa5e-0e32-4006-8685-a690a1136aca.html"
+          }
+        ]
+      },
+      {
+        "id": "ec-ets",
+        "t": "Quote Ets gratuite all'industria: Parlamento europeo approva l'intesa, 121 milioni in più fino al 2030",
+        "s": "La plenaria ha confermato con 531 sì, 94 no e 27 astenuti l'aggiornamento dei parametri del sistema Ets. Le assegnazioni gratuite salgono a 121 milioni tra 2026 e 2030: 88 proposti dalla Commissione a luglio e 33 trattenuti a impianti non conformi.",
+        "d": "2026-12-15",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/il-parlamento-ue-aggiorna-i-parametri-ets-120-milioni-di-quote-gratuite-in-piu_35a1837d-a635-4fec-9f9d-c2df7edc5593.html"
           }
         ]
       }
@@ -306,9 +383,45 @@
             "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/bocciofila-occupata-a-torino-cirio-contro-chi-delinque-ce-solo-la-legge_0611b1de-80a9-436e-a1e8-ba0f1721f084.html"
           }
         ]
+      },
+      {
+        "id": "to-street-artist",
+        "t": "Street artist aggredito in Vanchiglia: arrestato un 29enne, obbligo di dimora dopo la convalida",
+        "s": "Sabato pomeriggio in via Giulia di Barolo un artista di 28 anni, che dipingeva una saracinesca con motivi natalizi, è stato colpito al volto: lesioni guaribili in cinque giorni. L'uomo, ubriaco e con un gruppo di ultras granata, è accusato di lesioni aggravate e violenza privata.",
+        "d": "2026-12-15",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/15/street-artist-preso-a-calci-e-pugni-in-centro-a-torino-giovane-arrestato_1e96c3a6-225b-41e6-a30b-039ac15ba4c2.html"
+          }
+        ]
+      },
+      {
+        "id": "to-giudice-csm",
+        "t": "Csm censura una giudice della Corte d'Appello di Torino, ma non per l'uso dell'IA nelle sentenze",
+        "s": "La sezione disciplinare ha respinto l'accusa di aver scritto con ChatGPT 27 sentenze nel 2024. La magistrata è stata però ritenuta responsabile di comportamento scorretto verso parti, difensori e colleghi negli stessi procedimenti. I provvedimenti contenevano anche riferimenti giurisprudenziali inesistenti.",
+        "d": "2026-12-14",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/sentenze-scritte-con-lia-il-csm-censura-una-giudice-di-torino_c567d37b-9cd2-4164-ad4f-c0084d0537e1.html"
+          }
+        ]
       }
     ],
     "piemonte": [
+      {
+        "id": "pi-meteo",
+        "t": "Meteo: stabile fino a domani, poi pioggia sul Nord-Ovest e prime nevicate in quota",
+        "s": "Secondo le previsioni di iLMeteo.it riportate dall'ANSA, mercoledì nebbie in Pianura Padana. Giovedì 17 piogge diffuse al Nord-Ovest e sulle Alpi con neve in quota; venerdì 18 nuova perturbazione e neve abbondante sulle Alpi.",
+        "d": "2026-12-15",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/tempo-stabile-fino-a-domani-poi-arriva-una-perturbazione-con-pioggia_4854d2ee-bdba-4f77-9f1b-c3cdb0b3d02b.html"
+          }
+        ]
+      },
       {
         "id": "pi-bra",
         "t": "Ventenne ucciso a Bra: fermati a Trieste due giovani, udienza oggi",
@@ -1141,10 +1254,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-15T05:05+01:00",
-      "edizione": "mattina",
-      "notizie": 74,
-      "note": "Fonti lette: ANSA (nazionale, Piemonte, motori, Teleborsa), Adnkronos, Al Jazeera (en), Euronews (en); sito Ideal Cityplex e The Space per il cinema; Teatro Stabile per il teatro. Reuters e altre grandi testate estere non ricercate in questo giro (si usano le fonti leggibili). Non raggiungibili: TorinoToday (pagina weekend, errore), alcune pagine ANSA (taxi, ansamed, PE auto sito/topnews). Cinema: The Space senza orari sulla pagina, orari Ideal letti il 14 dic. Concerti ripresi dall'edizione precedente (martedì). Scienza e cultura vuote: nessuna fonte recente. Nessun riallineamento forzato: git pull lineare."
+      "at": "2026-12-15T13:03+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 82,
+      "note": "Fonti lette: ANSA, Adnkronos, Al Jazeera (en), Euronews (en). TorinoToday: ricerca ok ma lettura degli articoli rifiutata. Reuters, BBC e altre grandi testate estere non ricercate in questo giro. Corretta l'edizione del mattino: lo sciopero dei taxi del 15 dicembre è stato revocato il 4 dicembre. Eventi, cinema, teatro e concerti ripresi dall'edizione del mattino (concerti già passati tolti). Esito del voto Ue sulle auto non trovato. Nessun riallineamento forzato: copia allineata a origin/main."
     }
   ]
 }
