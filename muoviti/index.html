@@ -307,6 +307,7 @@ html[data-tema=scuro] main>.note a:not([class]){color:var(--or2)}
 html[data-tema=scuro] .natale-c b{color:#ff6b5e}
 /* col tema chiaro le scritte piccole arancioni su fondo chiaro si leggevano poco (contrasto 2): un arancio più scuro, solo per il testo */
 html.mv-chiaro .palv,html.mv-chiaro .gtt,html.mv-chiaro .due10n a,html.mv-chiaro .p10 .k{color:#b8460b}html.mv-chiaro #fmMenu .pann button.on:not(.regia){color:#c2500f}
+.mtesta{display:flex;align-items:center;justify-content:space-between;gap:8px}.mtesta h2{margin:0}.mchiudi{flex:none;width:44px;height:44px;border:0;border-radius:22px;background:color-mix(in srgb,currentColor 12%,transparent);color:inherit;font-size:18px;line-height:44px;padding:0;cursor:pointer}
 </style></head><body>
 <div id="lockScr" role="dialog" aria-modal="true" aria-label="Muoviti bloccata"><div class="lk">
  <h1>Muoviti</h1><p id="lkMsg">Sblocca con Face ID per continuare.</p>
@@ -490,7 +491,7 @@ html.mv-chiaro .palv,html.mv-chiaro .gtt,html.mv-chiaro .due10n a,html.mv-chiaro
   <p class="tag"><b>Da verificare sulla palina:</b> fermate e numeri di palina del 10, del 60 e del 3 dai percorsi GTT; passaggi in tempo reale dal sito GTT (ripiego GPA di MadBob), stime solo quando il tempo reale non c'è; avvisi dalla pagina GTT «Avvisi e informazioni di servizio».</p>
  </div></details>
 </div>
-<p class="vers">Versione 447176acc6</p>
+<p class="vers">Versione 151b9b60ee</p>
 </main></div></div>
 <div id="ptr" aria-hidden="true">↓ Trascina per aggiornare</div>
 <div class="go" id="go" role="dialog" aria-modal="true" aria-label="Conto alla rovescia" hidden><div class="goin">
@@ -506,7 +507,7 @@ html.mv-chiaro .palv,html.mv-chiaro .gtt,html.mv-chiaro .due10n a,html.mv-chiaro
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=447176acc6"></script>
+<script src="avvisi.js?v=151b9b60ee"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -1048,7 +1049,7 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="447176acc6";window.FM_VER=VER;
+const VER="151b9b60ee";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 /* si aggiorna quando non si sta scrivendo (un campo attivo) e non c'è il popup della partenza; i campi già compilati
@@ -1069,15 +1070,15 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 }</script>
 <div id="fmRegia" hidden aria-label="Family"><div class="fh"><div class="in"><div class="dot" aria-hidden="true">M</div><h1 id="fmTit">Oggi</h1><button type="button" id="fmMenuBtn" aria-label="Menu" aria-expanded="false">☰<em id="fmNr" hidden></em></button></div><div id="fmChips" role="tablist"></div></div><div class="fb"><div id="fmDis" class="dis"></div><div id="fmCorpo"></div></div></div>
 <nav id="fmTab" hidden aria-label="Sezioni dell'app"><button type="button" data-t="oggi"><span>🏠</span>Oggi</button><button type="button" data-t="muoviti"><span>🚋</span>Muoviti</button><button type="button" data-t="messaggi"><span>💬</span>Messaggi<em id="fmN" hidden></em></button><button type="button" data-t="calendario"><span>🗓️</span>Calendario</button><button type="button" data-t="regia" data-k="turni" class="regia"><span>💼</span>Turni</button></nav>
-<div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><h2>Family</h2><div id="fmMenuV"></div></div></div>
+<div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><div class="mtesta"><h2>Family</h2><button type="button" class="mchiudi" aria-label="Chiudi il menu">✕</button></div><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=447176acc6"></script>
-<script src="vicino.js?v=447176acc6"></script>
-<script src="percorso.js?v=447176acc6"></script>
+<script src="family-motore.js?v=151b9b60ee"></script>
+<script src="vicino.js?v=151b9b60ee"></script>
+<script src="percorso.js?v=151b9b60ee"></script>
 <script>if(window.mvPercorso)mvPercorso();if(window.mvSfondo)mvSfondo()</script>
-<script src="disegni.js?v=447176acc6"></script>
-<script src="festa.js?v=447176acc6"></script>
+<script src="disegni.js?v=151b9b60ee"></script>
+<script src="festa.js?v=151b9b60ee"></script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
    🏠 Oggi = prossimo tram + riquadri (vista di Marco: solo ciò che lo riguarda) · 🚋 Muoviti intatto · 💬 Messaggi · 🧭 Regia vede tutto.
@@ -1271,7 +1272,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
  /* il menu ☰ anche nella pagina Muoviti: Regia e le altre pagine a un tocco */
  {const mb=document.getElementById("mvMenuBtn");if(mb){mb.hidden=false;mb.onclick=()=>M.classList.contains("aperto")?chiudiMenu():apriMenu()}}
  M.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b){chiudiMenu();const t=b.dataset.t,k=b.dataset.k,mod=b.dataset.mod;if(t!==tab)vaiTab(t);if(k&&k!==sub)vaiSub(k);
-   if(mod){FM.setVista("marco");FM.chiudiChat();FM.apriModulo(mod);disegna();R.scrollTop=0;try{FM.suoni.suona(mod)}catch(x){}}return}if(e.target.classList.contains("velo"))chiudiMenu()});
+   if(mod){FM.setVista("marco");FM.chiudiChat();FM.apriModulo(mod);disegna();R.scrollTop=0;try{FM.suoni.suona(mod)}catch(x){}}return}if(e.target.classList.contains("velo")||e.target.closest(".mchiudi"))chiudiMenu()});
  (function(){let x0=0,y0=0,ok=false;const C=$f("fmCorpo");
   C.addEventListener("touchstart",e=>{ok=!e.target.closest("input,textarea,select,.thread,.pager,.cal-g,.calp");x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
   C.addEventListener("touchend",e=>{if(!ok)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(dx<-70&&Math.abs(dy)<50)apriMenu()},{passive:true});
