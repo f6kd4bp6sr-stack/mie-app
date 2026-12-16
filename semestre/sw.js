@@ -1,5 +1,5 @@
-// Semestre filtro: funziona anche senza internet. Versione 323df4a247
-const CACHE = 'semestre-323df4a247';
+// Semestre filtro: funziona anche senza internet. Versione bf36a08245
+const CACHE = 'semestre-bf36a08245';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('semestre-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
