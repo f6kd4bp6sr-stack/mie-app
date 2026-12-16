@@ -1,281 +1,166 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-15T13:03+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-16T05:04+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra",
-        "t": "Manovra 2027: la maggioranza tratta ancora su condono e crediti, aula alla Camera dal 18 dicembre",
-        "s": "I lavori in commissione Bilancio alla Camera si chiudono mercoledì 16 dicembre e il testo approda in aula venerdì 18. Intanto la maggioranza discute le modifiche: dal condono edilizio sarebbero esclusi i casi di inedificabilità e le aree a rischio.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "Adnkronos",
-            "url": "https://www.adnkronos.com/economia/manovra-2027-condono-spalma-crediti-governo_6y7Omg0804qRHWTpEhpqIY"
-          },
-          {
-            "n": "Adnkronos (aula 18 dicembre)",
-            "url": "https://www.adnkronos.com/politica/manovra-2027-ultime-notizie-oggi_IXQVqWL5XOFx9onh57BLJ"
-          }
-        ],
-        "link": [
-          {
-            "n": "Riunione a Palazzo Chigi sul condono",
-            "url": "https://www.adnkronos.com/politica/manovra-2027-condono-ultime-notizie_4uj7C4ErLXvS1GrlPQ6HCQ"
-          }
-        ]
-      },
-      {
-        "id": "it-taxi-revocato",
-        "t": "Taxi, revocato lo sciopero nazionale del 15 dicembre dopo le intese con il ministero",
-        "s": "Le sigle del settore hanno annullato la protesta annunciata a ottobre: hanno ottenuto l'avvio dei controlli con il registro elettronico di taxi e noleggio con conducente e la pubblicazione in Gazzetta Ufficiale del decreto sul foglio di servizio elettronico. Il foglio cartaceo resta valido per sei mesi.",
-        "d": "2026-12-04",
-        "fonti": [
-          {
-            "n": "Adnkronos (revoca)",
-            "url": "https://www.adnkronos.com/economia/taxi-sciopero-revocato-15-dicembre-motivazioni_Y3eZMGIXWNCu3BRs4lttx"
-          },
-          {
-            "n": "ANSA (sciopero proclamato)",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/10/27/sciopero-nazionale-dei-taxi-il-15-dicembre_0693e19f-1d49-4414-a09e-43c4a39a5777.html"
-          }
-        ]
-      },
-      {
-        "id": "it-pe-auto",
-        "t": "Parlamento europeo al voto sulle auto: verso un taglio delle emissioni all'87,5% nel 2035",
-        "s": "Oggi a Strasburgo la plenaria vota la sua posizione sugli standard di CO2: il taglio per le auto nuove nel 2035 scenderebbe dal 100% all'87,5%, con crediti per l'acciaio a basse emissioni. Il testo, di Massimiliano Salini (Forza Italia), dovrà poi essere negoziato con gli Stati.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/14/il-pe-il-15-dicembre-al-voto-su-emissioni-auto-verso-dietrofront-su-stretta-dal-2035_4f892e03-5b00-494d-8236-46e18d3ed654.html"
-          }
-        ]
-      },
-      {
-        "id": "it-g20-meloni",
-        "t": "G20 in Florida: Zelensky ringrazia Meloni per il discorso sull'Ucraina",
-        "s": "Al vertice dei leader vicino a Miami la guerra in Ucraina domina la discussione. Zelensky ha rilanciato sui social l'intervento della presidente del Consiglio Giorgia Meloni, ringraziandola; Ursula von der Leyen ha detto che Putin ha iniziato la guerra e può farla finire.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA (ultima ora)",
-            "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/12/15/notiziario-ansamed_008be55e-4fd2-486e-afb0-9bc94c0b4349.html"
-          },
-          {
-            "n": "Al Jazeera (diretta G20)",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "it-pioltello",
-        "t": "Disastro ferroviario di Pioltello: in appello confermate le assoluzioni dell'ex amministratore delegato di Rfi",
-        "s": "La Corte d'Appello di Milano ha confermato l'assoluzione di Maurizio Gentile, di altri due ex dirigenti e della società. Il deragliamento del 25 gennaio 2018 causò tre morti e oltre cento feriti. L'ex capo dei manutentori, unico condannato in primo grado, ha patteggiato 3 anni e 4 mesi.",
+        "id": "it-manovra-fisco",
+        "t": "Manovra, il governo cambia il testo: salta l'aumento dell'Ires per banche e assicurazioni",
+        "s": "Salta l'aumento di 3 punti dell'Ires per banche e assicurazioni, ma le banche avranno il 23% di spese non deducibili. Cancellati i tagli agli organici scolastici. Entra Quota 64 (64 anni con 39 di contributi uomini, 38 donne); la card over 75 diventa un contributo di 300 euro. Aperto il nodo condono.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/disastro-ferroviario-di-pioltello-confermata-lassoluzione-dellex-ad-di-rfi_be0402bf-ca18-4814-a2d2-292098c2b283.html"
+            "url": "https://ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://ansa.it/sito/notizie/politica/2026/12/15/manovra-pacchetto-di-7-emendamenti-del-governo-da-norme-sulle-banche-al-tfr_080a3cc2-3e13-4e87-807b-033aac532b16.html"
           }
         ]
       },
       {
-        "id": "it-figc-cimici",
-        "t": "Cimici negli uffici Figc: la Procura di Roma indaga per intercettazione illecita",
-        "s": "Il fascicolo, contro ignoti, riguarda le microspie trovate a settembre nell'ufficio dell'ex commissario Figc Giovanni Malagò. Lui riferisce che una nuova bonifica, giorni fa, ha portato a trovare altro materiale: i pm attendono un'integrazione della denuncia. Le dichiarazioni sono arrivate dopo l'elezione di Adriano Galliani a presidente federale.",
+        "id": "it-asvis-territori",
+        "t": "Oggi a Roma il Rapporto ASviS sui territori: dissesto idrogeologico, PNRR e coesione",
+        "s": "Alle 10, a Villa Lubin, l'ASviS presenta il rapporto 2026 con priorità e indicatori per verificare i risultati entro il 2030: adattamento climatico, manutenzione del territorio, rigenerazione urbana e lavoro di qualità. Diretta streaming.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/eventi/2026/12/15/rapporto-asvis-sui-territori-2026_63e298de-6469-4785-be40-0455d66b06e3.html"
+          }
+        ]
+      },
+      {
+        "id": "it-milano-discord",
+        "t": "Milano, giovane ferito in un'aggressione trasmessa in diretta su Discord: fermato un 21enne",
+        "s": "Il 12 dicembre, nella zona Bicocca, un 20enne è stato ferito gravemente; secondo i sanitari i soccorsi sono stati tempestivi. La Procura chiede la convalida del fermo per tentato omicidio; si cercano gli altri presenti e chi ha ripreso la scena.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/cimici-alla-figc-la-procura-roma-indaga-per-intercettazioni-illecite_7713da87-9d8c-41e9-83f6-e314154a2781.html"
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/accoltellato-a-milano-in-diretta-social-soccorsi-tempestivi-poteva-morire_4ff35607-2f83-4c24-89c1-e4b46f633ca8.html"
           }
         ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-g20-putin",
-        "t": "G20 a Miami: Putin in video nega l'«invasione» dell'Ucraina, oggi l'incontro Trump-Xi",
-        "s": "Nella prima giornata Putin, collegato dalla Russia, ha detto che la guerra non è un'invasione e ha posto condizioni per un trattato di pace. Xi ha criticato il protezionismo. Non risultano accordi formali. Oggi Trump incontra Xi a margine del vertice.",
-        "d": "2026-12-14",
+        "id": "mo-trump-zelensky",
+        "t": "Trump: «Putin vuole un accordo, Zelensky no perché l'Europa gli dà soldi»",
+        "s": "Da Miami, il presidente americano ha detto che a suo giudizio il leader russo vuole un'intesa e quello ucraino no. Secondo i titoli ANSA, Trump avrebbe anche affermato che Zelensky dovrebbe dimettersi; Kiev si dice pronta a farsi da parte se Putin ferma la guerra.",
+        "d": "2026-12-16",
         "fonti": [
           {
-            "n": "Al Jazeera (discorso di Putin)",
-            "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion",
-            "l": "en"
+            "n": "ANSA",
+            "url": "https://ansa.it/sito/notizie/topnews/2026/12/16/trump-putin-vuole-un-accordo-zelensky-no-perche-leuropa-gli-da-soldi_9324353d-d4d8-4525-8762-6032cc6871b4.html"
           },
           {
-            "n": "Al Jazeera (G20)",
-            "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade",
-            "l": "en"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html"
           }
         ]
       },
       {
-        "id": "mo-libano",
-        "t": "Israele colpisce la valle della Beqa in Libano: primo attacco del governo Eisenkot",
-        "s": "Lunedì sera raid israeliani su infrastrutture sotterranee di Hezbollah, tra cui un sito usato per produrre missili. Non risultano al momento vittime né avvisi di evacuazione. Hezbollah rifiuta di consegnare le armi, nonostante il quadro di tregua sostenuto dagli Usa.",
+        "id": "mo-g20-lula",
+        "t": "G20, il Brasile non riconosce la dichiarazione finale della presidenza americana",
+        "s": "Il governo Lula contesta il testo: eliminati clima e transizione energetica, escluso il Sudafrica e riferimenti al lavoro forzato che, per Brasilia, legittimano le indagini Usa e i dazi (12,5% sul Brasile). Il vertice si chiude a Doral, in Florida.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/il-governo-lula-spiega-perche-non-riconosce-la-dichiarazione-finale-del-g20_760591d5-4c0e-4c00-ba7c-a5a74334839e.html"
+          }
+        ]
+      },
+      {
+        "id": "mo-israele-libano",
+        "t": "Israele colpisce infrastrutture di Hezbollah nella Valle della Beqa, in Libano",
+        "s": "Secondo l'esercito israeliano, tra i siti colpiti c'era un'ex struttura per la produzione di missili. Nessun allarme di evacuazione né bilanci immediati. Sarebbe il primo raid approvato dal nuovo governo Eisenkot; Hezbollah nega di usare infrastrutture civili.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+            "url": "https://aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
             "l": "en"
           }
         ]
       },
       {
-        "id": "mo-ucraina-tregua",
-        "t": "Ucraina e Russia concordano due tregue per le feste e uno scambio di 3.404 prigionieri",
-        "s": "Dopo le telefonate con Trump, Mosca e Kiev hanno concordato pause dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio; in valutazione una terza dal 24 al 26 dicembre. Lo scambio di prigionieri, il più grande della guerra, è previsto il 15 e 16 dicembre.",
-        "d": "2026-12-12",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-iran-hormuz",
-        "t": "Iran: otto petroliere su mine nello stretto di Hormuz, minacce di Rezaei",
-        "s": "Le forze armate iraniane dicono che otto navi sono state danneggiate da mine nello stretto; Teheran contesta la versione americana di una via d'acqua sicura. Il capo della sicurezza Mohsen Rezaei minaccia di colpire «qualsiasi luogo» usato per attacchi contro l'Iran. In Kuwait segnalate intercettazioni di droni.",
+        "id": "mo-brasile-5giorni",
+        "t": "Brasile, la Corte suprema conferma la settimana lavorativa di cinque giorni",
+        "s": "Da oggi la settimana scende da 44 a 42 ore, poi a 40 dal 16 dicembre 2027, con due giorni di riposo. I giudici hanno respinto la richiesta di rinvio delle organizzazioni imprenditoriali.",
         "d": "2026-12-15",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
-            "l": "en"
-          },
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
-            "l": "en"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/la-corte-suprema-brasiliana-conferma-lavvio-della-settimana-lavorativa-di-5-giorni_9250ae14-a3df-4e06-a9f8-8696ecdc9de7.html"
           }
         ]
       },
       {
-        "id": "mo-usa-india",
-        "t": "Usa e India firmano l'accordo commerciale al G20: acquisti indiani per 500 miliardi in cinque anni",
-        "s": "L'intesa, siglata a Doral in Florida, prevede acquisti indiani di energia, aerei, chip e altre merci per 500 miliardi di dollari in cinque anni e dazi agevolati per alcuni prodotti indiani. Entrerà in vigore dopo la firma del testo finale e le procedure interne di Nuova Delhi.",
-        "d": "2026-12-14",
+        "id": "mo-argentina-fmi",
+        "t": "Fmi: via libera alla terza revisione del programma da 20 miliardi per l'Argentina",
+        "s": "L'approvazione, con una deroga sul saldo primario di giugno, sblocca circa 900 milioni di dollari e porta le erogazioni complessive a circa 16,7 miliardi.",
+        "d": "2026-12-16",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-gansu",
-        "t": "Terremoto nel Gansu, in Cina: almeno 62 morti e oltre 7.000 sfollati al freddo",
-        "s": "Il sisma di lunedì 14 dicembre nella contea di Huining ha ucciso almeno 62 persone, due delle quali nel vicino Ningxia, e ne ha ferite oltre 150. Magnitudo 5,8 per i media di Stato, 5,4 per il servizio geologico statunitense. Sono attese nevicate e minime fino a -15 °C.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
-            "l": "en"
-          },
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-serbia",
-        "t": "Serbia, esplosione nella fabbrica di esplosivi di Barič: almeno 14 morti e oltre 1.700 feriti",
-        "s": "Il bilancio dello scoppio di sabato 12 dicembre alla Prva Iskra, alla periferia di Belgrado, sale a 14 vittime. Belgrado ha chiesto il meccanismo di protezione civile Ue. Giovedì von der Leyen e la commissaria Kos visiteranno il sito. Le cause sono in indagine.",
-        "d": "2026-12-15",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/15/von-der-leyen-and-kos-to-visit-serbia-in-wake-of-devastating-factory-explosion",
-            "l": "en"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/fmi-approva-terza-revisione-del-finanziamento-da-20-miliardi-allargentina_2ecfaa5e-255f-45c5-8914-8e75d5912bff.html"
           }
         ]
       }
     ],
     "estero": [
       {
-        "id": "es-g20-europei",
-        "t": "I leader europei al G20 incalzano Putin; Trump invita al rispetto: «ci vogliono due per ballare»",
-        "s": "Secondo Euronews von der Leyen, Macron, Meloni, Merz e il premier britannico hanno chiesto a Putin di fermare la guerra. Trump aveva invitato a essere rispettosi e ha risposto che «serve essere in due». Per il giornale le posizioni di Trump e Putin non si sono spostate.",
-        "d": "2026-12-15",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/15/miami-vice-europe-calls-out-putin-on-trumps-turf",
-            "l": "en"
-          },
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-venezuela",
-        "t": "Venezuela: Delcy Rodríguez annuncia la più ampia grazia presidenziale",
-        "s": "La presidente ad interim ha firmato un provvedimento di clemenza per circa 1.200 persone, definito dalla stampa venezuelana e internazionale il più esteso mai disposto.",
+        "id": "es-g20-trump-xi",
+        "t": "G20 in Florida: Trump e Xi, quarto incontro dell'anno su commercio e IA",
+        "s": "Secondo Al Jazeera, nell'ultima giornata del vertice a Doral i leader discutono di intelligenza artificiale ed energia, con la guerra in Ucraina tra i temi dominanti. Trump e Xi hanno in programma colloqui sul commercio e una cena riservata.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-gaza",
-        "t": "Gaza: almeno sette palestinesi uccisi in attacchi israeliani nonostante la tregua",
-        "s": "La protezione civile di Gaza riferisce di sette morti, tra cui un bambino, domenica. Il giorno dopo il capo del governo israeliano Eisenkot ha promesso di distruggere o disarmare Hamas entro 18 mesi.",
-        "d": "2026-12-14",
+        "id": "es-ets-italia",
+        "t": "Carbonio Ue: senza accordo sul mercato delle emissioni, l'Italia frena",
+        "s": "Per Euronews la presidenza irlandese ha tentato quattro mediazioni; l'Italia, con altri Paesi, chiede più quote gratuite e più tutele contro la delocalizzazione. La trattativa passa alla presidenza lituana e il voto del Parlamento europeo previsto oggi è stato rinviato.",
+        "d": "2026-12-15",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
-            "l": "en"
-          },
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/video/2026/12/14/eisenkot-vows-to-destroy-or-disarm-hamas-within-18-months-as-group-dismisses-collapse",
+            "url": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-nigeria",
-        "t": "Nigeria seconda per morti in conflitti nel 2026, dopo l'Ucraina",
-        "s": "Secondo un osservatorio citato da Euronews, la Nigeria è il secondo Paese più colpito da violenze armate nell'anno, dietro all'Ucraina.",
-        "d": "2026-12-14",
+        "id": "es-proteste-roma-berlino",
+        "t": "Proteste a Roma e Berlino: contro il governo Meloni e contro l'estrema destra tedesca",
+        "s": "Euronews racconta migliaia di manifestanti a Roma su costo della vita, spese militari e manovra, con brevi scontri vicino a Termini. A Berlino la protesta riguarda l'elezione del primo premier di estrema destra in Sassonia-Anhalt. Nessuna cifra ufficiale sulle presenze.",
+        "d": "2026-12-15",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
+            "url": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-usa-carte",
-        "t": "Washington valuta un tetto ai tassi delle carte di credito, le banche fanno pressioni",
-        "s": "Le banche statunitensi si muovono per bloccare l'ipotesi di un limite ai tassi d'interesse sulle carte di credito allo studio dell'amministrazione.",
-        "d": "2026-12-14",
+        "id": "es-lapid-ue",
+        "t": "Israele, un ministro davanti all'Ue: la violenza dei coloni va fermata",
+        "s": "Secondo Al Jazeera, il ministro degli Esteri israeliano ha detto all'Unione europea che il governo uscente non ha fatto abbastanza contro le violenze dei coloni sui palestinesi e ha condiviso alcune critiche alla guerra a Gaza.",
+        "d": "2026-12-15",
         "fonti": [
           {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown",
+            "n": "Al Jazeera",
+            "url": "https://aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped",
             "l": "en"
           }
         ]
@@ -283,194 +168,90 @@
     ],
     "economia": [
       {
-        "id": "ec-rottamazione",
-        "t": "Rottamazione di multe e Tari: oggi scade il termine per aderire",
-        "s": "Il 15 dicembre è l'ultimo giorno per presentare la domanda di adesione alla definizione agevolata di multe e Tari.",
-        "d": "2026-12-10",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/rottamazione-multe-e-tari-il-15-dicembre-scade-il-termine-per-aderire_dd69d50f-6587-4c09-aa12-c60b7816d566.html"
-          }
-        ]
-      },
-      {
-        "id": "ec-spread",
-        "t": "Spread Btp-Bund a 101,8 punti all'apertura; rendimento del Btp decennale al 4,1%",
-        "s": "Alla partenza di martedì il differenziale con il Bund è appena sceso a 101,8 punti base. Il Btp decennale rende il 4,1%, il Bund il 3,09%. Lunedì lo spread aveva chiuso calmo a 102.",
+        "id": "ec-bce",
+        "t": "Bce, giovedì attesa la riunione con un nuovo rialzo dei tassi di 25 punti base",
+        "s": "Secondo ANSA il rialzo è quasi certo, motivato da un'inflazione nell'area euro al 3,7% e da una crescita 2026 attorno al +0,2% nel quarto trimestre. Nuove proiezioni attese. Febbraio 2027: Hernández de Cos succede a Lagarde.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/lo-spread-btp-bund-a-1018-punti_169c119a-455b-4359-9ede-141b9ef5efdf.html"
-          },
-          {
-            "n": "ANSA (chiusura di lunedì)",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/lo-spread-tra-btp-e-bund-chiude-calmo-a-102-punti-base_e8a6aa5e-0e32-4006-8685-a690a1136aca.html"
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html"
           }
         ]
       },
       {
-        "id": "ec-ets",
-        "t": "Quote Ets gratuite all'industria: Parlamento europeo approva l'intesa, 121 milioni in più fino al 2030",
-        "s": "La plenaria ha confermato con 531 sì, 94 no e 27 astenuti l'aggiornamento dei parametri del sistema Ets. Le assegnazioni gratuite salgono a 121 milioni tra 2026 e 2030: 88 proposti dalla Commissione a luglio e 33 trattenuti a impianti non conformi.",
+        "id": "ec-borsa",
+        "t": "Borsa: Milano cede circa l'1% con l'Europa, spread a 101 punti",
+        "s": "Pesa l'avvio negativo di Wall Street e l'attesa della Bce. Male Stellantis, Eni e le banche; bene Leonardo e Fincantieri. Petrolio a 76,5 dollari al barile, gas a 71,4 euro al megawattora.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/il-parlamento-ue-aggiorna-i-parametri-ets-120-milioni-di-quote-gratuite-in-piu_35a1837d-a635-4fec-9f9d-c2df7edc5593.html"
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-debole-1-con-leuropa-dopo-lavvio-di-wall-street_3e9a2ada-5f6b-43c8-b522-b56ed84425c5.html"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-mirafiori",
-        "t": "Mirafiori: cassa integrazione dal 21 al 31 dicembre sulla linea della 500",
-        "s": "Stellantis ha comunicato lo stop con cassa integrazione dal 21 al 31 dicembre; il 4 e 5 gennaio si useranno permessi retribuiti e la produzione riparte il 7 gennaio su un solo turno invece di due. Il sindacato parla di situazione preoccupante.",
-        "d": "2026-12-14",
+        "id": "to-smog-meteo",
+        "t": "Torino: smog alto fino a mercoledì, poi pioggia da giovedì",
+        "s": "Per l'inversione termica le polveri sottili restano elevate fino a oggi; la qualità dell'aria dovrebbe migliorare con le piogge di giovedì e venerdì, con calo delle temperature.",
+        "d": "2026-12-15",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/a-mirafiori-cassa-integrazione-dal-21-al-31-dicembre-sulla-linea-della-500_114724e6-44d1-414a-b6b1-1977c2c9f5b7.html"
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/14/leggi-notizia/argomenti/attualita-31/articolo/meteo-tempo-stabile-fino-a-mercoledi-giovedi-peggiora-con-pioggia-e-neve.html"
           }
         ]
       },
       {
-        "id": "to-qualita-vita",
-        "t": "Qualità della vita, Torino sale di quattro posizioni ed è 53ª; Cuneo prima in Piemonte",
-        "s": "Nella classifica del Sole 24 Ore Torino guadagna quattro posti; migliora molto in ambiente e servizi (+30) ma è 102ª per giustizia e sicurezza. Tra le province piemontesi Cuneo è 23ª, ultima Asti (64ª).",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/qualita-della-vita-torino-guadagna-quattro-posizioni-e-53a_da80d90b-6ab0-40a1-87a3-171a83a9b350.html"
-          }
-        ]
-      },
-      {
-        "id": "to-droga",
-        "t": "Perdita d'acqua in via Tunisi svela un deposito di droga: sequestrati oltre 7 kg di cocaina",
-        "s": "Intervenuti per un allagamento, gli agenti hanno visto involucri sospetti in un appartamento: oltre 7 kg di cocaina, 358 g di crack, bilance e presse. Arrestato il proprietario, 33 anni.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/una-perdita-dacqua-fa-scoprire-un-deposito-di-droga-a-torino_e3bb4967-7c41-4735-a2da-2cb7f26d2dda.html"
-          }
-        ]
-      },
-      {
-        "id": "to-cpr",
-        "t": "Medici senza frontiere: al Cpr di Torino 227 richieste di visita psichiatrica nel 2025",
-        "s": "Secondo il rapporto di Msf, su 528 transiti le richieste di visita al servizio di salute mentale sono state 227. Torino è l'unico dei 11 Cpr esaminati senza alcuna richiesta di rivalutazione dell'idoneità al trattenimento.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/medici-senza-frontiere-al-cpr-di-torino-227-richieste-di-visite-psichiatriche_f89423dc-de2d-41c1-a8bb-489fbbf02c57.html"
-          }
-        ]
-      },
-      {
-        "id": "to-bocciofila",
-        "t": "Bocciofila occupata lungo il Po, Cirio: «Contro chi delinque c'è solo la legge»",
-        "s": "Il presidente della Regione Piemonte ha detto che non si dialoga con chi non rispetta i valori costituzionali e che, come per Askatasuna, sarà giusto sgomberare anche questo luogo.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/bocciofila-occupata-a-torino-cirio-contro-chi-delinque-ce-solo-la-legge_0611b1de-80a9-436e-a1e8-ba0f1721f084.html"
-          }
-        ]
-      },
-      {
-        "id": "to-street-artist",
-        "t": "Street artist aggredito in Vanchiglia: arrestato un 29enne, obbligo di dimora dopo la convalida",
-        "s": "Sabato pomeriggio in via Giulia di Barolo un artista di 28 anni, che dipingeva una saracinesca con motivi natalizi, è stato colpito al volto: lesioni guaribili in cinque giorni. L'uomo, ubriaco e con un gruppo di ultras granata, è accusato di lesioni aggravate e violenza privata.",
+        "id": "to-stellantis-presidio",
+        "t": "Automotive, presidio davanti a Palazzo Civico durante il tavolo con Comune e Regione",
+        "s": "Lavoratori in piazza per Mirafiori (330 contratti in somministrazione non rinnovati, cassa integrazione sulla 500), Magneti Marelli di Venaria (chiusura della produzione di proiettori, circa 800 addetti verso Stellantis entro il 2028) e indotto.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/15/street-artist-preso-a-calci-e-pugni-in-centro-a-torino-giovane-arrestato_1e96c3a6-225b-41e6-a30b-039ac15ba4c2.html"
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/15/la-vertenza-stellantis-a-palazzo-civico-a-torino-presidio-davanti-al-comune_d85fc967-d88e-458e-ad84-82d358b902cc.html"
           }
         ]
       },
       {
-        "id": "to-giudice-csm",
-        "t": "Csm censura una giudice della Corte d'Appello di Torino, ma non per l'uso dell'IA nelle sentenze",
-        "s": "La sezione disciplinare ha respinto l'accusa di aver scritto con ChatGPT 27 sentenze nel 2024. La magistrata è stata però ritenuta responsabile di comportamento scorretto verso parti, difensori e colleghi negli stessi procedimenti. I provvedimenti contenevano anche riferimenti giurisprudenziali inesistenti.",
-        "d": "2026-12-14",
+        "id": "to-sotto18",
+        "t": "Da oggi al 21 dicembre il Sotto18 Film Festival: 154 film tra lungometraggi e cortometraggi",
+        "s": "Ventisettesima edizione, organizzata da Aiace Torino: apertura con il «Pinocchio» muto del 1911 restaurato con musica dal vivo, 94 titoli aperti al pubblico, animazione, Notte dei corti e realtà virtuale.",
+        "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/sentenze-scritte-con-lia-il-csm-censura-una-giudice-di-torino_c567d37b-9cd2-4164-ad4f-c0084d0537e1.html"
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/15/sotto18filmfestival-a-torino-sei-giorni-di-cinema-con-i-giovani-protagonisti_b483c98e-5a8e-4de4-b022-16b6aa31d707.html"
           }
         ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-meteo",
-        "t": "Meteo: stabile fino a domani, poi pioggia sul Nord-Ovest e prime nevicate in quota",
-        "s": "Secondo le previsioni di iLMeteo.it riportate dall'ANSA, mercoledì nebbie in Pianura Padana. Giovedì 17 piogge diffuse al Nord-Ovest e sulle Alpi con neve in quota; venerdì 18 nuova perturbazione e neve abbondante sulle Alpi.",
+        "id": "pi-incidenti-2025",
+        "t": "Incidenti stradali in Piemonte: 198 morti nel 2025, il 15,8% in più",
+        "s": "Dati Istat: 10.758 incidenti e 14.668 feriti; nel resto d'Italia le vittime calano del 5,3%. Nella Città metropolitana di Torino i morti passano da 63 a 80. Costo sociale stimato: 1,2 miliardi.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/tempo-stabile-fino-a-domani-poi-arriva-una-perturbazione-con-pioggia_4854d2ee-bdba-4f77-9f1b-c3cdb0b3d02b.html"
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/15/incidenti-stradali-in-piemonte-198-morti-nel-2025-in-aumento-del-158_1ae57b46-d526-4125-9d1b-d76f1626367c.html"
           }
         ]
       },
       {
-        "id": "pi-bra",
-        "t": "Ventenne ucciso a Bra: fermati a Trieste due giovani, udienza oggi",
-        "s": "Un ventenne è stato accoltellato nella notte tra venerdì e sabato. Un 19enne albanese e un 22enne kosovaro sono stati fermati a Trieste mentre rientravano dalla Slovenia e sono accusati di omicidio in concorso; si indaga anche su un'ipotesi di rivalità tra gruppi.",
-        "d": "2026-12-14",
+        "id": "pi-qualita-vita",
+        "t": "Qualità della vita: Cuneo prima in Piemonte (23ª), Torino 53ª, Asti ultima (64ª)",
+        "s": "Nella classifica del Sole 24 Ore, su 90 indicatori, Biella sale di 17 posti (38ª), Novara è 40ª, Verbano-Cusio-Ossola 46ª, Alessandria 59ª e Vercelli 60ª. Asti perde dieci posizioni.",
+        "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/ventenne-ucciso-a-bra-i-due-arrestati-rientravano-in-italia_bec22990-78fb-4c66-a18e-05832e5376bf.html"
-          },
-          {
-            "n": "ANSA (fermo a Trieste)",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/ventenne-ucciso-a-bra-due-giovani-fermati-a-trieste_f73ca0df-f7ee-4077-b80d-f5cca7f04938.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-incendi",
-        "t": "Incendi boschivi: via libera a tre piani di prevenzione in Piemonte",
-        "s": "Approvati i piani per Valle Bormida, valli Maira e Grana e valli di Lanzo, con 147 interventi. I cinque piani regionali costano oltre 20,2 milioni in 15 anni; disponibili 4,9 milioni per partire.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/incendi-boschivi-via-libera-a-tre-piani-di-prevenzione-in-piemonte_2d9e1a17-64d5-49c1-b30e-c15d6ba13708.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-polizia-locale",
-        "t": "Polizia locale: dalla Regione due milioni per 167 enti piemontesi",
-        "s": "Su 238 domande, 229 idonee: 122 Comuni autonomi ricevono oltre 1,2 milioni e 45 enti in gestione associata 770.900 euro. Il contributo è diviso tra 2026 e 2027.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/polizia-locale-dalla-regione-piemonte-due-milioni-per-167-enti_d9e898c0-7348-4c7c-8c94-1eb1ad81a4e6.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-treno-ceres",
-        "t": "Natale in carrozza d'epoca sulla Torino-Ceres il 27 dicembre",
-        "s": "Treno storico da Torino Porta Nuova (9:20) a Ceres (13:10), ritorno alle 18:10, con tappe nelle valli di Lanzo: mercatino, musica, presepi e pranzo tipico. Promosso da Regione, Comuni e Fondazione FS.",
-        "d": "2026-12-14",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/ferrovie-natale-in-carrozza-depoca-sulla-torino-ceres_e63c3e1e-1ac9-49a9-9be1-e180f3b33bcd.html"
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/qualita-della-vita-torino-guadagna-quattro-posizioni-e-53a_da80d90b-6ab0-40a1-87a3-171a83a9b350.html"
           }
         ]
       }
@@ -641,6 +422,20 @@
         ],
         "quando": "fino a mer 6 gen 2027 (orari sul sito)",
         "dove": "Palazzo Madama, piazza Castello, Torino"
+      },
+      {
+        "id": "ev-lets-christmas",
+        "t": "Let's Christmas Show 2026",
+        "s": "Spettacolo natalizio nel programma degli eventi di Natale a Torino.",
+        "d": "2026-12-15",
+        "fonti": [
+          {
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/it/visita/eventi/eventi-di-natale-da-non-perdere-a-torino-2026-2027"
+          }
+        ],
+        "quando": "dom 20 dic 2026 (orario sul sito)",
+        "dove": "Teatro San Giuseppe, Torino"
       }
     ],
     "spettacoli": [
@@ -675,7 +470,7 @@
             "url": "https://www.comingsoon.it/film/hexe-il-regno-delle-streghe/67718/scheda/"
           }
         ],
-        "quando": "Ideal, mar 15 dic: 15:00, 17:10 (orari letti il 14 dic); The Space: orari sul sito — da riconfermare",
+        "quando": "Ideal: 15:00 e 17:10 (orari letti il 15 dic); The Space: orari sul sito — da riconfermare",
         "dove": "The Space Cinema Torino, Cinema Ideal",
         "link": [
           {
@@ -695,7 +490,7 @@
             "url": "https://www.comingsoon.it/film/hunger-games-l-alba-sulla-mietitura/66957/scheda/"
           }
         ],
-        "quando": "Ideal, mar 15 dic: 18:15, 21:15 (orari letti il 14 dic); The Space: orari sul sito — da riconfermare",
+        "quando": "Ideal: 18:15 e 21:15 (orari letti il 15 dic); The Space: orari sul sito — da riconfermare",
         "dove": "The Space Cinema Torino, Cinema Ideal",
         "link": [
           {
@@ -719,21 +514,7 @@
             "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/"
           }
         ],
-        "quando": "Ideal, mar 15 dic: 18:30 (orari letti il 14 dic) — da riconfermare",
-        "dove": "Cinema Ideal"
-      },
-      {
-        "id": "spe-cin-shrek",
-        "t": "Shrek torna in sala per i 25 anni (per tutti)",
-        "s": "Un orco solitario parte per salvare una principessa e riavere la sua palude. Animazione di Andrew Adamson e Vicky Jenson.",
-        "d": "2026-12-08",
-        "fonti": [
-          {
-            "n": "MYmovies (orari The Space)",
-            "url": "https://www.mymovies.it/cinema/torino/5884/"
-          }
-        ],
-        "quando": "Ideal, mar 15 dic: 15:00 (ultimo giorno, orario letto il 14 dic) — da riconfermare",
+        "quando": "Ideal: 18:30 (orari letti il 15 dic) — da riconfermare",
         "dove": "Cinema Ideal"
       },
       {
@@ -767,7 +548,7 @@
             "url": "https://www.idealcityplex.it/ideal-cityplex"
           }
         ],
-        "quando": "Ideal: Dune Parte Tre, anteprima Atmos mar 15 dic 21:00, poi dal 16 al 24 dic 15:30, 18:30, 21:30; The Space: Maratona Dune mar 15 dic, Dune Parte Tre dal 16 dic (orari sul sito)",
+        "quando": "Ideal: dal 16 al 24 dic 15:30, 18:30, 21:30; The Space: dal 16 dic (orari sul sito) — da riconfermare",
         "dove": "The Space Cinema Torino, Cinema Ideal"
       },
       {
@@ -787,26 +568,22 @@
             "url": "https://www.mymovies.it/cinema/torino/5071/"
           }
         ],
-        "quando": "Ideal, mar 15 dic: 18:30, 21:30 (orari letti il 14 dic); The Space: in sala dal 7 dic, orari sul sito — da riconfermare",
+        "quando": "Ideal: 18:30 e 21:30 (orari letti il 15 dic); The Space: orari sul sito — da riconfermare",
         "dove": "The Space Cinema Torino, Cinema Ideal"
       },
       {
-        "id": "spe-cin-se-domani-non-torno",
-        "t": "Se domani non torno, dramma biografico",
-        "s": "Film drammatico a carattere biografico, in programmazione al Cinema Ideal.",
-        "d": "2026-12-14",
-        "quando": "Ideal, mar 15 dic: 17:10, 19:20 (orari letti il 14 dic); The Space: orari sul sito — da riconfermare",
-        "dove": "Cinema Ideal, The Space Cinema Torino",
+        "id": "spe-cin-scrooge",
+        "t": "Scrooge e gli Spiriti del Natale (per tutti)",
+        "s": "Versione cinematografica del racconto natalizio di Dickens, in sala per le feste.",
+        "d": "2026-12-15",
         "fonti": [
           {
             "n": "MYmovies",
-            "url": "https://www.mymovies.it/cinema/torino/provincia/?f=118757"
-          },
-          {
-            "n": "The Space Cinema",
-            "url": "https://www.thespacecinema.it/cinema/torino/film/se-domani-non-torno"
+            "url": "https://www.mymovies.it/cinema/torino/5071/"
           }
-        ]
+        ],
+        "quando": "Ideal: 19:15 e 21:30 (orari letti il 15 dic) — da riconfermare",
+        "dove": "Cinema Ideal"
       },
       {
         "id": "spe-tea-buona-novella",
@@ -819,7 +596,7 @@
             "url": "https://www.teatrostabiletorino.it/en/cartellone/la-buona-novella-15-20-dic-2026/"
           }
         ],
-        "quando": "15-20 dic: mar e gio 19:30, mer e ven 20:45, sab 19:30, dom 16:00",
+        "quando": "fino a dom 20 dic: mer 16 e ven 18 20:45; gio 17 e sab 19 19:30; dom 20 16:00",
         "dove": "Teatro Gobetti, Torino"
       },
       {
@@ -833,7 +610,7 @@
             "url": "https://www.teatrostabiletorino.it/cartellone/i-miei-stupidi-intenti-15-20-dic-2026/"
           }
         ],
-        "quando": "15-20 dic: mar e gio 19:30, mer e ven 20:45, sab 19:30, dom 16:00",
+        "quando": "fino a dom 20 dic: mer 16 e ven 18 20:45; gio 17 e sab 19 19:30; dom 20 16:00",
         "dove": "Teatro Carignano, Torino"
       },
       {
@@ -852,21 +629,6 @@
       }
     ],
     "concerti": [
-      {
-        "id": "co-anna",
-        "t": "ANNA, «Million Dollar Babe Tour 2026»",
-        "s": "Tappa torinese del tour della cantante e rapper.",
-        "d": "2026-11-09",
-        "quando": "mar 15 dic 2026, 21:00",
-        "dove": "Inalpi Arena, Torino",
-        "costo": "prezzi e disponibilità sul sito del venditore",
-        "fonti": [
-          {
-            "n": "TicketOne",
-            "url": "https://www.ticketone.it/event/anna-million-dollar-babe-tour-2026-inalpi-arena-21871443/"
-          }
-        ]
-      },
       {
         "id": "co-irama",
         "t": "Irama con «A chi ci sarà sempre»",
@@ -1254,10 +1016,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-15T13:03+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 82,
-      "note": "Fonti lette: ANSA, Adnkronos, Al Jazeera (en), Euronews (en). TorinoToday: ricerca ok ma lettura degli articoli rifiutata. Reuters, BBC e altre grandi testate estere non ricercate in questo giro. Corretta l'edizione del mattino: lo sciopero dei taxi del 15 dicembre è stato revocato il 4 dicembre. Eventi, cinema, teatro e concerti ripresi dall'edizione del mattino (concerti già passati tolti). Esito del voto Ue sulle auto non trovato. Nessun riallineamento forzato: copia allineata a origin/main."
+      "at": "2026-12-16T05:04+01:00",
+      "edizione": "mattina",
+      "notizie": 67,
+      "note": "Fonti lette: ANSA, Al Jazeera (en), Euronews (en), Torino Oggi, ComingSoon. Reuters: ricerca rifiutata dal proxy. TorinoToday: ricerca ok, lettura non tentata. The Space: pagina senza orari. Eventi, cinema, teatro e concerti ripresi dall'edizione precedente con date aggiornate (concerto passato tolto). Copia locale ricreata da origin/main (HEAD staccato), nessun push forzato."
     }
   ]
 }
