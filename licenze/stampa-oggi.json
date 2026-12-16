@@ -1,7 +1,7 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-16T05:04+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-16T13:03+01:00",
   "sezioni": {
     "italia": [
       {
@@ -21,14 +21,26 @@
         ]
       },
       {
-        "id": "it-asvis-territori",
-        "t": "Oggi a Roma il Rapporto ASviS sui territori: dissesto idrogeologico, PNRR e coesione",
-        "s": "Alle 10, a Villa Lubin, l'ASviS presenta il rapporto 2026 con priorità e indicatori per verificare i risultati entro il 2030: adattamento climatico, manutenzione del territorio, rigenerazione urbana e lavoro di qualità. Diretta streaming.",
+        "id": "it-accordo-rappresentanza",
+        "t": "Imprese e sindacati firmano l'accordo su rappresentanza e contratti",
+        "s": "Cgil, Cisl e Uil hanno sottoscritto con tredici associazioni datoriali, tra cui Confindustria e Confcommercio, un accordo quadro: verifiche periodiche sul potere d'acquisto dei salari, rinnovi più rapidi e misura della rappresentanza per contrastare i contratti «pirata». Previste anche norme su sicurezza e formazione.",
         "d": "2026-12-16",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/eventi/2026/12/15/rapporto-asvis-sui-territori-2026_63e298de-6469-4785-be40-0455d66b06e3.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/imprese-e-sindacati-firmano-laccordo-su-rappresentanza-e-contratti_52b9276c-4304-4c2e-af70-f405e650a45e.html"
+          }
+        ]
+      },
+      {
+        "id": "it-ex-ilva",
+        "t": "Ex Ilva, oggi alla Camera l'attesa ufficialità della scelta: si va verso Arvedi",
+        "s": "Alle 15, al question time, il ministro Urso dovrebbe annunciare la scelta per l'acquirente dell'ex Ilva, probabilmente a favore di Arvedi. Intervengono anche Salvini e Bernini. Il sindacato Fim Cisl rifiuta lo spacchettamento degli asset.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/attesa-oggi-al-question-time-lufficialita-sulla-scelta-per-lex-ilva_e533c933-3ad5-4a13-8f91-a8bcf799045b.html"
           }
         ]
       },
@@ -46,6 +58,19 @@
       }
     ],
     "mondo": [
+      {
+        "id": "mo-ucraina-scambio",
+        "t": "Raid russi sull'Ucraina durante il più grande scambio di prigionieri: almeno 11 morti",
+        "s": "Missili russi nella notte: almeno 7 morti a Kiev, 2 tra Dnipropetrovsk e Zaporizhzhia, 2 nella regione di Kirovohrad, oltre 20 feriti. Intanto lo scambio concordato, secondo Washington, riguarda 3.404 prigionieri: circa 500 scambiati il 15 in Bielorussia, l'ultima fase oggi.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "mo-trump-zelensky",
         "t": "Trump: «Putin vuole un accordo, Zelensky no perché l'Europa gli dà soldi»",
@@ -98,21 +123,22 @@
             "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/la-corte-suprema-brasiliana-conferma-lavvio-della-settimana-lavorativa-di-5-giorni_9250ae14-a3df-4e06-a9f8-8696ecdc9de7.html"
           }
         ]
-      },
-      {
-        "id": "mo-argentina-fmi",
-        "t": "Fmi: via libera alla terza revisione del programma da 20 miliardi per l'Argentina",
-        "s": "L'approvazione, con una deroga sul saldo primario di giugno, sblocca circa 900 milioni di dollari e porta le erogazioni complessive a circa 16,7 miliardi.",
-        "d": "2026-12-16",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/fmi-approva-terza-revisione-del-finanziamento-da-20-miliardi-allargentina_2ecfaa5e-255f-45c5-8914-8e75d5912bff.html"
-          }
-        ]
       }
     ],
     "estero": [
+      {
+        "id": "es-deliveroo-inps",
+        "t": "Italia, l'Inps chiede a Deliveroo circa 700 milioni di contributi: l'azienda ricorrerà",
+        "s": "Secondo il Corriere della Sera l'Inps reclama contributi non versati dal 2020 al 2026. Deliveroo Italia conferma un accertamento senza indicare la cifra, lo giudica «irragionevole e sproporzionato» e difende il modello dei rider in vigore dal novembre 2020.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/16/deliveroo-vows-to-fight-700m-italian-social-security-bill",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "es-g20-trump-xi",
         "t": "G20 in Florida: Trump e Xi, quarto incontro dell'anno su commercio e IA",
@@ -151,22 +177,21 @@
             "l": "en"
           }
         ]
-      },
-      {
-        "id": "es-lapid-ue",
-        "t": "Israele, un ministro davanti all'Ue: la violenza dei coloni va fermata",
-        "s": "Secondo Al Jazeera, il ministro degli Esteri israeliano ha detto all'Unione europea che il governo uscente non ha fatto abbastanza contro le violenze dei coloni sui palestinesi e ha condiviso alcune critiche alla guerra a Gaza.",
-        "d": "2026-12-15",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped",
-            "l": "en"
-          }
-        ]
       }
     ],
     "economia": [
+      {
+        "id": "ec-borsa-spread",
+        "t": "Spread Btp-Bund stabile a 101 punti, Borsa di Milano in lieve rialzo all'apertura",
+        "s": "Il differenziale resta a 101 punti base e il rendimento del Btp decennale è al 4,12%. Il Ftse Mib apre a +0,1%, Londra e il resto d'Europa partono in lieve calo; il gas è debole a 71,2 euro al megawattora.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/lo-spread-tra-btp-e-bund-apre-stabile-a-101-punti-base_0f4bee66-c9f7-4e49-bbcb-7bd9fba65dce.html"
+          }
+        ]
+      },
       {
         "id": "ec-bce",
         "t": "Bce, giovedì attesa la riunione con un nuovo rialzo dei tassi di 25 punti base",
@@ -180,19 +205,32 @@
         ]
       },
       {
-        "id": "ec-borsa",
-        "t": "Borsa: Milano cede circa l'1% con l'Europa, spread a 101 punti",
-        "s": "Pesa l'avvio negativo di Wall Street e l'attesa della Bce. Male Stellantis, Eni e le banche; bene Leonardo e Fincantieri. Petrolio a 76,5 dollari al barile, gas a 71,4 euro al megawattora.",
-        "d": "2026-12-15",
+        "id": "ec-qatar-gnl",
+        "t": "Qatar riavvia quasi tutti gli impianti di gas liquefatto, ma un'altra petroliera è colpita a Hormuz",
+        "s": "Secondo i dati satellitari almeno 11 dei 12 impianti utilizzabili di Ras Laffan sono attivi; i carichi sono circa due al giorno contro i tre di prima della guerra di febbraio. La nave Al Kharsaah di Nakilat è stata danneggiata senza feriti.",
+        "d": "2026-12-16",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-debole-1-con-leuropa-dopo-lavvio-di-wall-street_3e9a2ada-5f6b-43c8-b522-b56ed84425c5.html"
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+            "l": "en"
           }
         ]
       }
     ],
     "torino": [
+      {
+        "id": "to-pinerolo-detriti",
+        "t": "Raccordo Torino-Pinerolo, materiale sull'asfalto a Volvera: danneggiate una decina di auto",
+        "s": "All'alba, in direzione Torino, una decina di veicoli ha colpito materiale lasciato sulla carreggiata da un mezzo di passaggio. Nessun ferito; Polizia Stradale sul posto e lunghe code nel traffico del mattino.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/16/leggi-notizia/argomenti/cronaca-11/articolo/traffico-in-tilt-sulla-torino-pinerolo-materiale-sullasfalto-danneggiate-una-decina-di-auto.html"
+          }
+        ]
+      },
       {
         "id": "to-smog-meteo",
         "t": "Torino: smog alto fino a mercoledì, poi pioggia da giovedì",
@@ -232,14 +270,38 @@
     ],
     "piemonte": [
       {
-        "id": "pi-incidenti-2025",
-        "t": "Incidenti stradali in Piemonte: 198 morti nel 2025, il 15,8% in più",
-        "s": "Dati Istat: 10.758 incidenti e 14.668 feriti; nel resto d'Italia le vittime calano del 5,3%. Nella Città metropolitana di Torino i morti passano da 63 a 80. Costo sociale stimato: 1,2 miliardi.",
-        "d": "2026-12-15",
+        "id": "pi-distretti-commercio",
+        "t": "Distretti del Commercio: la Regione stanzia oltre 5 milioni per il 2026-2028",
+        "s": "Fondi per micro e piccole imprese commerciali e Comuni dei Distretti, fino a 100mila euro ciascuno, contro la desertificazione commerciale e per modernizzare e mettere in sicurezza i negozi. Il bando è aperto fino al 21 dicembre.",
+        "d": "2026-12-16",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/15/incidenti-stradali-in-piemonte-198-morti-nel-2025-in-aumento-del-158_1ae57b46-d526-4125-9d1b-d76f1626367c.html"
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/16/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/distretti-del-commercio-la-regione-piemonte-stanzia-5-milioni-per-il-triennio-2026-2028.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-borse-studio",
+        "t": "Borse di studio universitarie: la Regione le garantisce al 100% degli idonei",
+        "s": "Per il 2026/2027 risorse per oltre 140,5 milioni contro un fabbisogno di 134. Graduatoria definitiva oggi, bonifici dal 21 dicembre ed entro il 31 dicembre.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "Regione Piemonte",
+            "url": "https://www.regione.piemonte.it/web/pinforma/notizie/diritto-allo-studio-borse-studio-garantite-al-100-degli-idonei"
+          }
+        ]
+      },
+      {
+        "id": "pi-crt-scuole",
+        "t": "Fondazione Crt e Regione: 16,2 milioni per scuole, università, scuolabus e sport",
+        "s": "11,1 milioni vanno agli edifici scolastici di 60 enti, 917mila euro agli scuolabus per 700 bambini in 18 comuni montani, 1,2 milioni ai posti letto universitari e 3 milioni agli impianti sportivi.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/16/leggi-notizia/argomenti/attualita-31/articolo/fondazione-crt-compagna-di-banco-della-regione-oltre-16-milioni-per-istituti-universita-scuolabu.html"
           }
         ]
       },
@@ -1016,10 +1078,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-16T05:04+01:00",
-      "edizione": "mattina",
-      "notizie": 67,
-      "note": "Fonti lette: ANSA, Al Jazeera (en), Euronews (en), Torino Oggi, ComingSoon. Reuters: ricerca rifiutata dal proxy. TorinoToday: ricerca ok, lettura non tentata. The Space: pagina senza orari. Eventi, cinema, teatro e concerti ripresi dall'edizione precedente con date aggiornate (concerto passato tolto). Copia locale ricreata da origin/main (HEAD staccato), nessun push forzato."
+      "at": "2026-12-16T13:03+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 72,
+      "note": "Fonti lette: ANSA, Al Jazeera (en), Euronews (en), Torino Oggi, Regione Piemonte, ComingSoon, Comune di Torino. TorinoToday: ricerca ok, lettura rifiutata. Reuters, BBC e altre grandi testate estere non cercate/raggiungibili via proxy. Eventi, cinema, teatro e concerti ripresi dal mattino (nessun concerto passato). Copia locale riallineata a origin/main (HEAD staccato), nessun push forzato."
     }
   ]
 }
