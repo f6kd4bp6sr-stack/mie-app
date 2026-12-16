@@ -491,7 +491,7 @@ html.mv-chiaro .palv,html.mv-chiaro .gtt,html.mv-chiaro .due10n a,html.mv-chiaro
   <p class="tag"><b>Da verificare sulla palina:</b> fermate e numeri di palina del 10, del 60 e del 3 dai percorsi GTT; passaggi in tempo reale dal sito GTT (ripiego GPA di MadBob), stime solo quando il tempo reale non c'è; avvisi dalla pagina GTT «Avvisi e informazioni di servizio».</p>
  </div></details>
 </div>
-<p class="vers">Versione 151b9b60ee</p>
+<p class="vers">Versione 4ed4318e92</p>
 </main></div></div>
 <div id="ptr" aria-hidden="true">↓ Trascina per aggiornare</div>
 <div class="go" id="go" role="dialog" aria-modal="true" aria-label="Conto alla rovescia" hidden><div class="goin">
@@ -507,7 +507,7 @@ html.mv-chiaro .palv,html.mv-chiaro .gtt,html.mv-chiaro .due10n a,html.mv-chiaro
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=151b9b60ee"></script>
+<script src="avvisi.js?v=4ed4318e92"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -1049,7 +1049,7 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="151b9b60ee";window.FM_VER=VER;
+const VER="4ed4318e92";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 /* si aggiorna quando non si sta scrivendo (un campo attivo) e non c'è il popup della partenza; i campi già compilati
@@ -1073,12 +1073,12 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><div class="mtesta"><h2>Family</h2><button type="button" class="mchiudi" aria-label="Chiudi il menu">✕</button></div><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=151b9b60ee"></script>
-<script src="vicino.js?v=151b9b60ee"></script>
-<script src="percorso.js?v=151b9b60ee"></script>
+<script src="family-motore.js?v=4ed4318e92"></script>
+<script src="vicino.js?v=4ed4318e92"></script>
+<script src="percorso.js?v=4ed4318e92"></script>
 <script>if(window.mvPercorso)mvPercorso();if(window.mvSfondo)mvSfondo()</script>
-<script src="disegni.js?v=151b9b60ee"></script>
-<script src="festa.js?v=151b9b60ee"></script>
+<script src="disegni.js?v=4ed4318e92"></script>
+<script src="festa.js?v=4ed4318e92"></script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
    🏠 Oggi = prossimo tram + riquadri (vista di Marco: solo ciò che lo riguarda) · 🚋 Muoviti intatto · 💬 Messaggi · 🧭 Regia vede tutto.
@@ -1088,7 +1088,7 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
  FM.setBaseModuli("../family/moduli/");
  FM.osservaPieghe($f("fmCorpo"));
  /* catalogo degli ampliamenti: dalla rete, con una copia dentro la pagina se la rete non risponde */
- const CAT0=[{"id": "lista", "nome": "Lista condivisa", "icona": "🛒", "descrizione": "Spesa e cose da fare, con chi scegli", "stato": "in prova", "per": ["a"], "sezione": "noi"}, {"id": "regali", "nome": "Regali", "icona": "🎁", "descrizione": "Chi regala cosa e a che punto è", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "agenda", "nome": "Agenda di coppia", "icona": "📅", "descrizione": "Appuntamenti e accompagnamenti, con chi se ne occupa", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "note", "nome": "Note e promemoria", "icona": "📝", "descrizione": "Bigliettini veloci, anche con una scadenza", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "zaino", "nome": "Zaino pronto", "icona": "🎒", "descrizione": "Cosa portare oggi e domani, da spuntare: pattinaggio, aerea, nuoto, scuola", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "solo": ["a", "b"], "nascosto": true}, {"id": "barzellette", "nome": "Libro delle barzellette", "breve": "Barzellette", "icona": "😂", "descrizione": "Colmi, indovinelli e freddure: una al giorno e le tue preferite", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "solo": ["a", "b"], "evidenza": true, "barra": true}, {"id": "settimana", "nome": "La mia settimana", "icona": "🗓️", "descrizione": "Oggi c'è… a icone grandi, con chi accompagna", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "turni", "nome": "Calendario e turni", "icona": "🗓️", "descrizione": "Turni di lavoro, ore e giorni di riposo", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"], "solo": ["d", "e"], "breve": "Turni", "evidenza": true}, {"id": "calcio", "nome": "Calcio", "icona": "⚽", "descrizione": "Serie A: la tua squadra, partite, classifica e giocatori, aggiornati quando vuoi", "stato": "nuovo", "sezione": "mio", "per": ["d", "e", "f"], "solo": ["d", "e", "f"], "evidenza": true, "barra": true}, {"id": "carte", "nome": "Carte", "breve": "Carte", "icona": "🃏", "descrizione": "Segnapunti per le partite a carte in casa: da 2 a 4 giocatori, serata, regole e regole di casa", "stato": "nuovo", "sezione": "mio", "per": ["c", "f"], "solo": ["c", "f"], "evidenza": true, "barra": true}];
+ const CAT0=[{"id": "lista", "nome": "Lista condivisa", "icona": "🛒", "descrizione": "Spesa e cose da fare, con chi scegli", "stato": "in prova", "per": ["a"], "sezione": "noi"}, {"id": "regali", "nome": "Regali", "icona": "🎁", "descrizione": "Chi regala cosa e a che punto è", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "agenda", "nome": "Agenda di coppia", "icona": "📅", "descrizione": "Appuntamenti e accompagnamenti, con chi se ne occupa", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "note", "nome": "Note e promemoria", "icona": "📝", "descrizione": "Bigliettini veloci, anche con una scadenza", "sezione": "noi", "per": ["a"], "stato": "in prova"}, {"id": "zaino", "nome": "Zaino pronto", "icona": "🎒", "descrizione": "Cosa portare oggi e domani, da spuntare: pattinaggio, aerea, nuoto, scuola", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "nascosto": true}, {"id": "barzellette", "nome": "Libro delle barzellette", "breve": "Barzellette", "icona": "😂", "descrizione": "Colmi, indovinelli e freddure: una al giorno e le tue preferite", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"], "evidenza": true, "barra": true}, {"id": "settimana", "nome": "La mia settimana", "icona": "🗓️", "descrizione": "Oggi c'è… a icone grandi, con chi accompagna", "stato": "nuovo", "sezione": "angolo", "proprietario": "b", "per": ["b", "a"]}, {"id": "turni", "nome": "Calendario e turni", "icona": "🗓️", "descrizione": "Turni di lavoro, ore e giorni di riposo", "stato": "nuovo", "sezione": "mio", "per": ["d", "e"], "breve": "Turni", "evidenza": true}, {"id": "calcio", "nome": "Calcio", "icona": "⚽", "descrizione": "Serie A: la tua squadra, partite, classifica e giocatori, aggiornati quando vuoi", "stato": "nuovo", "sezione": "mio", "per": ["d", "e", "f"], "evidenza": true, "barra": true}, {"id": "carte", "nome": "Carte", "breve": "Carte", "icona": "🃏", "descrizione": "Segnapunti per le partite a carte in casa: da 2 a 4 giocatori, serata, regole e regole di casa", "stato": "nuovo", "sezione": "mio", "per": ["c", "f"], "evidenza": true, "barra": true}];
  let catMem=null;
  const catalogo=()=>fetch("../family/moduli/catalogo.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(c=>Array.isArray(c)&&c.length?c:CAT0).catch(()=>CAT0);
  const oggiK=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
