@@ -153,7 +153,7 @@ a.tag.acc[href*="gtt.to.it"]{display:inline-block;padding:10px 14px;margin-top:4
 <script>
 "use strict";
 /* Family — ingresso di un membro. Profilo della cartella da pubblica.py; nessun dato personale nel codice. */
-const VER = "8323a133db"; window.FM_VER = VER;
+const VER = "74ceaf4041"; window.FM_VER = VER;
 const P = {"code": "e", "linee": [{"lin": "10", "pal": ["951", "387"]}, {"lin": "60", "pal": ["2719", "3463"]}], "colore": "#ff5fa2", "ruolo": "membro", "titolo": "Family", "percorsi": {}};
 /* voci tolte dal profilo (P.senza): per ora solo "checkin" — niente riquadro in Oggi, niente tasti «Parto / Arrivato», niente voce nel menu e nella guida */
 const SENZA_CK = (P.senza || []).includes("checkin");
@@ -199,12 +199,12 @@ const Lock = (function () {
     off() { localStorage.removeItem(KEY); } };
 })();
 </script>
-<script src="motore.js?v=8323a133db"></script>
-<script src="avvisi.js?v=8323a133db"></script>
-<script src="vicino.js?v=8323a133db"></script>
-<script src="percorso.js?v=8323a133db"></script>
-<script src="disegni.js?v=8323a133db"></script>
-<script src="festa.js?v=8323a133db"></script>
+<script src="motore.js?v=74ceaf4041"></script>
+<script src="avvisi.js?v=74ceaf4041"></script>
+<script src="vicino.js?v=74ceaf4041"></script>
+<script src="percorso.js?v=74ceaf4041"></script>
+<script src="disegni.js?v=74ceaf4041"></script>
+<script src="festa.js?v=74ceaf4041"></script>
 <script>
 "use strict";
 FM.ui.stile();
@@ -616,9 +616,9 @@ const PAGINE = {
 };
 const VECCHIE = { cena: "calendario", foto: "casa", moduli: "casa" }; // pagine di prima, ricordate da chi aveva già installato
 /* ---------- ampliamenti accesi da Regia: sezioni 💞 Noi due e 🧩 Altro (motore comune) ---------- */
-/* Per ora le app restano semplici: gli ampliamenti li assegna solo Regia (niente pagina «Moduli») e la sezione «Condivisi»
-   (gli ampliamenti di «Noi due» visti dagli altri) non si mostra. Per riaprirla più avanti: CONDIVISI = true. */
-const CONDIVISI = false;
+/* Gli ampliamenti li assegna solo Regia (niente pagina «Moduli» nelle app). Dal 16/12/2026 Regia può dare a chiunque anche quelli
+   di «Noi due»: chi li riceve oltre ad A li trova nella sezione «Condivisi». */
+const CONDIVISI = true;
 const sezioniAttive = () => Object.keys(FM.SEZIONI).filter(k => FM.idsSezione(k).length && (k !== "noi" || P.code === "a" || CONDIVISI));
 const vociSezioni = () => Object.fromEntries(sezioniAttive().map(k => [k, { i: FM.SEZIONI[k].i, n: k === "angolo" && FM.proprietario(k) === P.code ? "Angolo" : FM.nomeSezione(k).slice(0, 30), f: el => FM.ui.sezione(el, k, t => { $("titolo").textContent = t; }) }]));
 /* 📖 Come funziona: in alto la lettera personale (quando Regia l'ha consegnata), poi che cosa c'è nell'app, con un tocco per aprire
