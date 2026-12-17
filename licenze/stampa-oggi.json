@@ -1,22 +1,46 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-16T13:03+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-17T05:05+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra-fisco",
-        "t": "Manovra, il governo cambia il testo: salta l'aumento dell'Ires per banche e assicurazioni",
-        "s": "Salta l'aumento di 3 punti dell'Ires per banche e assicurazioni, ma le banche avranno il 23% di spese non deducibili. Cancellati i tagli agli organici scolastici. Entra Quota 64 (64 anni con 39 di contributi uomini, 38 donne); la card over 75 diventa un contributo di 300 euro. Aperto il nodo condono.",
+        "id": "it-manovra-aula",
+        "t": "Manovra alla Camera da domenica 20: fiducia lunedì, voto finale martedì 22 dicembre",
+        "s": "La legge di bilancio arriva in Aula domenica dopo la fine dei lavori in commissione sabato mattina. Lunedì 21 alle 19 il voto di fiducia, martedì 22 il voto finale; poi il testo passa al Senato.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/manovra-in-aula-alla-camera-da-domenica-voto-finale-a-montecitorio-il-22-dicembre_17ef43e6-9045-4cb8-b8dc-c094b33366cb.html"
+          }
+        ]
+      },
+      {
+        "id": "it-quota64",
+        "t": "Pensioni, con un emendamento alla manovra arriva «Quota 64» sperimentale dal maggio 2027",
+        "s": "Uscita a 64 anni con 39 anni di contributi per gli uomini e 38 per le donne, maturati entro il 31 dicembre 2026; domande entro il 30 aprile 2027. La Cgil stima una penalizzazione dell'assegno di circa il 10% per gli uomini e il 9% per le donne.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html"
-          },
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/quota-64-in-manovra-con-un-emendamento-del-governo-al-via-da-maggio-2027_2473adcc-0fcd-41c7-ae7b-43b432d52eba.html"
+          }
+        ]
+      },
+      {
+        "id": "it-ex-ilva",
+        "t": "Ex Ilva, il governo tratta in esclusiva con Arvedi: sindacati oggi a Palazzo Chigi",
+        "s": "Il ministro Urso ha spiegato alla Camera di preferire l'offerta Arvedi a quella di Jindal: 2,8 miliardi di investimenti, forno elettrico a Taranto da circa 3 milioni di tonnellate entro il 2032, oltre 5mila occupati. I sindacati respingono lo spacchettamento degli impianti.",
+        "d": "2026-12-16",
+        "fonti": [
           {
             "n": "ANSA",
-            "url": "https://ansa.it/sito/notizie/politica/2026/12/15/manovra-pacchetto-di-7-emendamenti-del-governo-da-norme-sulle-banche-al-tfr_080a3cc2-3e13-4e87-807b-033aac532b16.html"
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/urso-per-ex-ilva-trattativa-in-esclusiva-con-arvedi-progetto-solido_e533c933-3ad5-4a13-8f91-a8bcf799045b.html"
+          },
+          {
+            "n": "ANSA (sindacati a Palazzo Chigi)",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/ex-ilva-sindacati-convocati-a-palazzo-chigi-il-17-dicembre_135cddaf-91f5-4bd1-b33c-6baeb12821a1.html"
           }
         ]
       },
@@ -31,149 +55,124 @@
             "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/imprese-e-sindacati-firmano-laccordo-su-rappresentanza-e-contratti_52b9276c-4304-4c2e-af70-f405e650a45e.html"
           }
         ]
-      },
-      {
-        "id": "it-ex-ilva",
-        "t": "Ex Ilva, oggi alla Camera l'attesa ufficialità della scelta: si va verso Arvedi",
-        "s": "Alle 15, al question time, il ministro Urso dovrebbe annunciare la scelta per l'acquirente dell'ex Ilva, probabilmente a favore di Arvedi. Intervengono anche Salvini e Bernini. Il sindacato Fim Cisl rifiuta lo spacchettamento degli asset.",
-        "d": "2026-12-16",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/attesa-oggi-al-question-time-lufficialita-sulla-scelta-per-lex-ilva_e533c933-3ad5-4a13-8f91-a8bcf799045b.html"
-          }
-        ]
-      },
-      {
-        "id": "it-milano-discord",
-        "t": "Milano, giovane ferito in un'aggressione trasmessa in diretta su Discord: fermato un 21enne",
-        "s": "Il 12 dicembre, nella zona Bicocca, un 20enne è stato ferito gravemente; secondo i sanitari i soccorsi sono stati tempestivi. La Procura chiede la convalida del fermo per tentato omicidio; si cercano gli altri presenti e chi ha ripreso la scena.",
-        "d": "2026-12-15",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/accoltellato-a-milano-in-diretta-social-soccorsi-tempestivi-poteva-morire_4ff35607-2f83-4c24-89c1-e4b46f633ca8.html"
-          }
-        ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-ucraina-scambio",
-        "t": "Raid russi sull'Ucraina durante il più grande scambio di prigionieri: almeno 11 morti",
-        "s": "Missili russi nella notte: almeno 7 morti a Kiev, 2 tra Dnipropetrovsk e Zaporizhzhia, 2 nella regione di Kirovohrad, oltre 20 feriti. Intanto lo scambio concordato, secondo Washington, riguarda 3.404 prigionieri: circa 500 scambiati il 15 in Bielorussia, l'ultima fase oggi.",
-        "d": "2026-12-16",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-trump-zelensky",
-        "t": "Trump: «Putin vuole un accordo, Zelensky no perché l'Europa gli dà soldi»",
-        "s": "Da Miami, il presidente americano ha detto che a suo giudizio il leader russo vuole un'intesa e quello ucraino no. Secondo i titoli ANSA, Trump avrebbe anche affermato che Zelensky dovrebbe dimettersi; Kiev si dice pronta a farsi da parte se Putin ferma la guerra.",
-        "d": "2026-12-16",
+        "id": "mo-scambio-prigionieri",
+        "t": "Ucraina e Russia, il più grande scambio di prigionieri: 2.004 rientrati in due giorni",
+        "s": "Secondo Trump altri 1.400 prigionieri di guerra dovrebbero tornare a casa entro fine anno. La presidente della Commissione Ue von der Leyen parla di tregua natalizia e di possibile inizio di una pace duratura; l'Ue si dice pronta a dialogare con Mosca.",
+        "d": "2026-12-17",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://ansa.it/sito/notizie/topnews/2026/12/16/trump-putin-vuole-un-accordo-zelensky-no-perche-leuropa-gli-da-soldi_9324353d-d4d8-4525-8762-6032cc6871b4.html"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_459f2ffd-00f2-4cf2-9924-abb6f5b1bd29.html"
           },
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html"
+            "n": "ANSA (von der Leyen)",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/von-der-leyen-tregua-natalizia-a-kiev-sia-linizio-di-pace-duratura_dd67ce22-0a6d-48a7-acc7-e2c78e1de993.html"
           }
         ]
       },
       {
-        "id": "mo-g20-lula",
-        "t": "G20, il Brasile non riconosce la dichiarazione finale della presidenza americana",
-        "s": "Il governo Lula contesta il testo: eliminati clima e transizione energetica, escluso il Sudafrica e riferimenti al lavoro forzato che, per Brasilia, legittimano le indagini Usa e i dazi (12,5% sul Brasile). Il vertice si chiude a Doral, in Florida.",
-        "d": "2026-12-16",
+        "id": "mo-zelensky-ue",
+        "t": "Zelensky: «Trump ormai sta con Mosca»; i 27 leader Ue approvano le conclusioni su Kiev",
+        "s": "Il vertice europeo ha approvato all'unanimità le conclusioni sull'Ucraina. Kiev chiede 70 miliardi in più per il 2027 e la Commissione propone un prestito da 45 miliardi, con decisioni attese a metà gennaio; Slovacchia, Ungheria e Cechia chiedono di restarne fuori.",
+        "d": "2026-12-17",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/il-governo-lula-spiega-perche-non-riconosce-la-dichiarazione-finale-del-g20_760591d5-4c0e-4c00-ba7c-a5a74334839e.html"
-          }
-        ]
-      },
-      {
-        "id": "mo-israele-libano",
-        "t": "Israele colpisce infrastrutture di Hezbollah nella Valle della Beqa, in Libano",
-        "s": "Secondo l'esercito israeliano, tra i siti colpiti c'era un'ex struttura per la produzione di missili. Nessun allarme di evacuazione né bilanci immediati. Sarebbe il primo raid approvato dal nuovo governo Eisenkot; Hezbollah nega di usare infrastrutture civili.",
-        "d": "2026-12-15",
-        "fonti": [
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_af48814b-9c1f-42d9-92c8-c53ddc5f0f65.html"
+          },
           {
-            "n": "Al Jazeera",
-            "url": "https://aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+            "n": "ANSA (Costa al G20)",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/costa-al-g20-nessuno-ha-difeso-la-russia-nessuno_15d64217-c2d0-41e8-9b71-4d70afc1649c.html"
+          }
+        ],
+        "link": [
+          {
+            "n": "Euronews: il vertice Ue",
+            "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature",
             "l": "en"
           }
         ]
       },
       {
-        "id": "mo-brasile-5giorni",
-        "t": "Brasile, la Corte suprema conferma la settimana lavorativa di cinque giorni",
-        "s": "Da oggi la settimana scende da 44 a 42 ore, poi a 40 dal 16 dicembre 2027, con due giorni di riposo. I giudici hanno respinto la richiesta di rinvio delle organizzazioni imprenditoriali.",
-        "d": "2026-12-15",
+        "id": "mo-siria-onu",
+        "t": "Siria, colpo israeliano a una struttura Onu: uccisi quattro caschi blu nepalesi",
+        "s": "Un attacco di artiglieria israeliano ha colpito una struttura delle Nazioni Unite nel sud della Siria. Israele parla di colpo «accidentale»; il giorno prima Guterres aveva espresso cordoglio per due caschi blu uccisi da fuoco israeliano.",
+        "d": "2026-12-17",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/la-corte-suprema-brasiliana-conferma-lavvio-della-settimana-lavorativa-di-5-giorni_9250ae14-a3df-4e06-a9f8-8696ecdc9de7.html"
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-houthi-saudi",
+        "t": "Houthi colpiscono una centrale elettrica nel sud dell'Arabia Saudita: blackout limitato",
+        "s": "L'attacco alla centrale della regione di Jazan ha interrotto la corrente a un numero limitato di utenze; il ministero dell'Energia segnala nessuna vittima e ripristino in corso. Trump ha detto a Reuters che Xi vuole la fine della guerra con l'Iran.",
+        "d": "2026-12-17",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+            "l": "en"
           }
         ]
       }
     ],
     "estero": [
       {
-        "id": "es-deliveroo-inps",
-        "t": "Italia, l'Inps chiede a Deliveroo circa 700 milioni di contributi: l'azienda ricorrerà",
-        "s": "Secondo il Corriere della Sera l'Inps reclama contributi non versati dal 2020 al 2026. Deliveroo Italia conferma un accertamento senza indicare la cifra, lo giudica «irragionevole e sproporzionato» e difende il modello dei rider in vigore dal novembre 2020.",
+        "id": "es-ue-india",
+        "t": "Ue-India: firmato l'accordo di libero scambio; Hernández de Cos verso la presidenza Bce",
+        "s": "A Bruxelles, a cena con il premier indiano Modi, i leader hanno celebrato l'intesa: l'India aprirà il 96,6% delle importazioni europee entro il 2032. Il vertice, accorciato, deve anche nominare Pablo Hernández de Cos successore di Lagarde alla Bce.",
         "d": "2026-12-16",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/16/deliveroo-vows-to-fight-700m-italian-social-security-bill",
+            "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-g20-trump-xi",
-        "t": "G20 in Florida: Trump e Xi, quarto incontro dell'anno su commercio e IA",
-        "s": "Secondo Al Jazeera, nell'ultima giornata del vertice a Doral i leader discutono di intelligenza artificiale ed energia, con la guerra in Ucraina tra i temi dominanti. Trump e Xi hanno in programma colloqui sul commercio e una cena riservata.",
-        "d": "2026-12-15",
+        "id": "es-onu-segretario",
+        "t": "Onu, ancora nessun accordo sul successore di Guterres: undicesimo voto senza esito",
+        "s": "Nel sondaggio riservato del Consiglio di sicurezza Rebeca Grynspan è in testa con 10 giudizi favorevoli, ma due membri permanenti la sconsigliano. Nessuno dei sette candidati ha il via libera dei cinque permanenti; il mandato di Guterres scade il 31 dicembre.",
+        "d": "2026-12-17",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2",
+            "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-ets-italia",
-        "t": "Carbonio Ue: senza accordo sul mercato delle emissioni, l'Italia frena",
-        "s": "Per Euronews la presidenza irlandese ha tentato quattro mediazioni; l'Italia, con altri Paesi, chiede più quote gratuite e più tutele contro la delocalizzazione. La trattativa passa alla presidenza lituana e il voto del Parlamento europeo previsto oggi è stato rinviato.",
-        "d": "2026-12-15",
+        "id": "es-argentina-primarie",
+        "t": "Argentina: il Congresso sospende le primarie del 2027, favorito Milei",
+        "s": "La Camera ha approvato 139 a 113 la sospensione per un anno delle primarie presidenziali, dopo il sì del Senato (43 a 29). Il governo parla di risparmio; i critici sostengono che protegga il presidente prima delle elezioni di ottobre 2027.",
+        "d": "2026-12-17",
         "fonti": [
           {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in",
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-proteste-roma-berlino",
-        "t": "Proteste a Roma e Berlino: contro il governo Meloni e contro l'estrema destra tedesca",
-        "s": "Euronews racconta migliaia di manifestanti a Roma su costo della vita, spese militari e manovra, con brevi scontri vicino a Termini. A Berlino la protesta riguarda l'elezione del primo premier di estrema destra in Sassonia-Anhalt. Nessuna cifra ufficiale sulle presenze.",
-        "d": "2026-12-15",
+        "id": "es-usa-caricatori",
+        "t": "Stati Uniti: la Corte suprema esamina il limite di 10 colpi dei caricatori del New Jersey",
+        "s": "La Corte ha accettato il caso dopo che a luglio un tribunale d'appello federale aveva annullato la norma, ritenendola contraria al Secondo emendamento. La decisione è attesa tra fine giugno e inizio luglio.",
+        "d": "2026-12-17",
         "fonti": [
           {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test",
             "l": "en"
           }
         ]
@@ -181,65 +180,40 @@
     ],
     "economia": [
       {
-        "id": "ec-borsa-spread",
-        "t": "Spread Btp-Bund stabile a 101 punti, Borsa di Milano in lieve rialzo all'apertura",
-        "s": "Il differenziale resta a 101 punti base e il rendimento del Btp decennale è al 4,12%. Il Ftse Mib apre a +0,1%, Londra e il resto d'Europa partono in lieve calo; il gas è debole a 71,2 euro al megawattora.",
+        "id": "ec-banche-manovra",
+        "t": "Manovra, il prelievo sulle banche diventa un anticipo di liquidità recuperabile",
+        "s": "Con l'emendamento del governo la misura cambia natura e il gettito per lo Stato sale: Equita stima oltre 5 miliardi. La deducibilità scende al 23%, con recupero in sette anni.",
         "d": "2026-12-16",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/lo-spread-tra-btp-e-bund-apre-stabile-a-101-punti-base_0f4bee66-c9f7-4e49-bbcb-7bd9fba65dce.html"
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/manovra-cambia-natura-il-prelievo-sulle-banche-il-gettito-per-lo-stato-sale_39478abe-4fd0-49f3-a4aa-eedc606415b6.html"
           }
         ]
       },
       {
-        "id": "ec-bce",
-        "t": "Bce, giovedì attesa la riunione con un nuovo rialzo dei tassi di 25 punti base",
-        "s": "Secondo ANSA il rialzo è quasi certo, motivato da un'inflazione nell'area euro al 3,7% e da una crescita 2026 attorno al +0,2% nel quarto trimestre. Nuove proiezioni attese. Febbraio 2027: Hernández de Cos succede a Lagarde.",
-        "d": "2026-12-15",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html"
-          }
-        ]
-      },
-      {
-        "id": "ec-qatar-gnl",
-        "t": "Qatar riavvia quasi tutti gli impianti di gas liquefatto, ma un'altra petroliera è colpita a Hormuz",
-        "s": "Secondo i dati satellitari almeno 11 dei 12 impianti utilizzabili di Ras Laffan sono attivi; i carichi sono circa due al giorno contro i tre di prima della guerra di febbraio. La nave Al Kharsaah di Nakilat è stata danneggiata senza feriti.",
+        "id": "ec-borse-bce",
+        "t": "Borse europee in calo prima della riunione Bce di oggi; spread a circa 101 punti",
+        "s": "Ieri Parigi ha perso l'1,1%, Francoforte lo 0,9%, Londra lo 0,7%, Milano lo 0,5%. Gas in calo del 4% a 68 euro al megawattora, petrolio intorno a 76 dollari, euro a 1,071 sul dollaro.",
         "d": "2026-12-16",
         "fonti": [
           {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-            "l": "en"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-in-calo-attende-la-bce-milano-05_27ac0eb4-af71-42bf-9f14-9d9ed9aa61c7.html"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-pinerolo-detriti",
-        "t": "Raccordo Torino-Pinerolo, materiale sull'asfalto a Volvera: danneggiate una decina di auto",
-        "s": "All'alba, in direzione Torino, una decina di veicoli ha colpito materiale lasciato sulla carreggiata da un mezzo di passaggio. Nessun ferito; Polizia Stradale sul posto e lunghe code nel traffico del mattino.",
-        "d": "2026-12-16",
+        "id": "to-pellerina-tar",
+        "t": "Nuovo ospedale di Torino Nord alla Pellerina: oggi la prima udienza al Tar",
+        "s": "Il ricorso di Legambiente L'Aquilone e Generazioni Future contesta rischio alluvionale, possibile incidente alla diga del Moncenisio e taglio di circa 60 alberi; i ricorrenti indicano come alternativa l'ex Mattatoio di via Traves.",
+        "d": "2026-12-17",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/16/leggi-notizia/argomenti/cronaca-11/articolo/traffico-in-tilt-sulla-torino-pinerolo-materiale-sullasfalto-danneggiate-una-decina-di-auto.html"
-          }
-        ]
-      },
-      {
-        "id": "to-smog-meteo",
-        "t": "Torino: smog alto fino a mercoledì, poi pioggia da giovedì",
-        "s": "Per l'inversione termica le polveri sottili restano elevate fino a oggi; la qualità dell'aria dovrebbe migliorare con le piogge di giovedì e venerdì, con calo delle temperature.",
-        "d": "2026-12-15",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/14/leggi-notizia/argomenti/attualita-31/articolo/meteo-tempo-stabile-fino-a-mercoledi-giovedi-peggiora-con-pioggia-e-neve.html"
+            "url": "https://www.torinoggi.it/2026/12/14/leggi-notizia/argomenti/attualita-31/articolo/giovedi-17-la-prima-udienza-al-tar-contro-il-nuovo-ospedale-alla-pellerina.html"
           }
         ]
       },
@@ -266,18 +240,54 @@
             "url": "https://www.ansa.it/piemonte/notizie/2026/12/15/sotto18filmfestival-a-torino-sei-giorni-di-cinema-con-i-giovani-protagonisti_b483c98e-5a8e-4de4-b022-16b6aa31d707.html"
           }
         ]
-      }
-    ],
-    "piemonte": [
+      },
       {
-        "id": "pi-distretti-commercio",
-        "t": "Distretti del Commercio: la Regione stanzia oltre 5 milioni per il 2026-2028",
-        "s": "Fondi per micro e piccole imprese commerciali e Comuni dei Distretti, fino a 100mila euro ciascuno, contro la desertificazione commerciale e per modernizzare e mettere in sicurezza i negozi. Il bando è aperto fino al 21 dicembre.",
+        "id": "to-pinerolo-detriti",
+        "t": "Raccordo Torino-Pinerolo, materiale sull'asfalto a Volvera: danneggiate una decina di auto",
+        "s": "All'alba, in direzione Torino, una decina di veicoli ha colpito materiale lasciato sulla carreggiata da un mezzo di passaggio. Nessun ferito; Polizia Stradale sul posto e lunghe code nel traffico del mattino.",
         "d": "2026-12-16",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/16/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/distretti-del-commercio-la-regione-piemonte-stanzia-5-milioni-per-il-triennio-2026-2028.html"
+            "url": "https://www.torinoggi.it/2026/12/16/leggi-notizia/argomenti/cronaca-11/articolo/traffico-in-tilt-sulla-torino-pinerolo-materiale-sullasfalto-danneggiate-una-decina-di-auto.html"
+          }
+        ]
+      }
+    ],
+    "piemonte": [
+      {
+        "id": "pi-omnibus",
+        "t": "Consiglio regionale, ostruzionismo delle opposizioni sul ddl Omnibus: oltre mille emendamenti",
+        "s": "Il dibattito è partito con mozioni sospensive su sicurezza sul lavoro e settore auto. Il Pd critica anche l'articolo 78 della legge di bilancio 2027, che accentrerebbe per vent'anni la gestione dell'energia idroelettrica.",
+        "d": "2026-12-15",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/15/piemonte-parte-con-lostruzionismo-la-discussione-dellomnibus_11dffa62-9546-4f43-9954-d2ec86001d20.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-incendi-piani",
+        "t": "Incendi boschivi, la Regione approva tre piani di prevenzione con 147 interventi",
+        "s": "Riguardano Valle Bormida, valli Maira e Grana, valli di Lanzo; quello delle valli ossolane è atteso a breve. I cinque piani costano circa 20,2 milioni in 15 anni, di cui 4,9 oggi disponibili.",
+        "d": "2026-12-14",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/incendi-boschivi-via-libera-a-tre-piani-di-prevenzione-in-piemonte_2d9e1a17-64d5-49c1-b30e-c15d6ba13708.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-polizia-locale",
+        "t": "Polizia locale, dalla Regione 2 milioni di euro a 167 enti",
+        "s": "Un milione per il 2026 e uno per il 2027, a copertura delle spese di gestione: 229 domande ammesse su 238. Gli importi tengono conto di popolazione e territorio, con priorità alle gestioni associate.",
+        "d": "2026-12-14",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/polizia-locale-dalla-regione-piemonte-due-milioni-per-167-enti_d9e898c0-7348-4c7c-8c94-1eb1ad81a4e6.html"
           }
         ]
       },
@@ -292,28 +302,42 @@
             "url": "https://www.regione.piemonte.it/web/pinforma/notizie/diritto-allo-studio-borse-studio-garantite-al-100-degli-idonei"
           }
         ]
-      },
+      }
+    ],
+    "scienza": [
       {
-        "id": "pi-crt-scuole",
-        "t": "Fondazione Crt e Regione: 16,2 milioni per scuole, università, scuolabus e sport",
-        "s": "11,1 milioni vanno agli edifici scolastici di 60 enti, 917mila euro agli scuolabus per 700 bambini in 18 comuni montani, 1,2 milioni ai posti letto universitari e 3 milioni agli impianti sportivi.",
+        "id": "sc-onde-gravitazionali",
+        "t": "Onde gravitazionali: 100 nuovi segnali nel catalogo, ora 490 rilevazioni dal 2015",
+        "s": "La collaborazione Ligo-Virgo-Kagra aggiunge i dati della quarta fase osservativa (maggio 2023-novembre 2025): otto segnali indicano buchi neri di massa intermedia, nove buchi neri in rotazione. Rilevante il contributo del rivelatore italiano Virgo.",
         "d": "2026-12-16",
         "fonti": [
           {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/16/leggi-notizia/argomenti/attualita-31/articolo/fondazione-crt-compagna-di-banco-della-regione-oltre-16-milioni-per-istituti-universita-scuolabu.html"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/16/da-uno-zoo-di-buchi-neri-100-nuovi-segnali-di-onde-gravitazionali_f0660ed3-623b-447f-bbb2-e9e453753ad8.html"
           }
         ]
       },
       {
-        "id": "pi-qualita-vita",
-        "t": "Qualità della vita: Cuneo prima in Piemonte (23ª), Torino 53ª, Asti ultima (64ª)",
-        "s": "Nella classifica del Sole 24 Ore, su 90 indicatori, Biella sale di 17 posti (38ª), Novara è 40ª, Verbano-Cusio-Ossola 46ª, Alessandria 59ª e Vercelli 60ª. Asti perde dieci posizioni.",
+        "id": "sc-orforglipron",
+        "t": "Obesità e diabete: l'Ue autorizza la prima pillola giornaliera non peptidica della classe Glp-1",
+        "s": "La Commissione europea ha approvato l'orforglipron per il controllo del peso e per adulti con diabete di tipo 2 non controllato. Gli studi di fase 3 hanno coinvolto oltre 10mila adulti; la disponibilità varia da Paese a Paese.",
         "d": "2026-12-15",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/14/qualita-della-vita-torino-guadagna-quattro-posizioni-e-53a_da80d90b-6ab0-40a1-87a3-171a83a9b350.html"
+            "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html"
+          }
+        ]
+      },
+      {
+        "id": "sc-studi-anomali",
+        "t": "Segnalati circa 750 studi scientifici con dati sospetti, tra cui uno con un Nobel",
+        "s": "Due indagini indipendenti, con l'aiuto di un modello di IA, hanno trovato dati che sembrano generati da numeri casuali. Tra i lavori c'è un articolo su Nature con David Baker, che ha chiesto scusa e annuncia verifiche; le anomalie possono dipendere anche da errori o simulazioni non dichiarate.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html"
           }
         ]
       }
@@ -498,154 +522,122 @@
         ],
         "quando": "dom 20 dic 2026 (orario sul sito)",
         "dove": "Teatro San Giuseppe, Torino"
+      },
+      {
+        "id": "ev-trex",
+        "t": "T. rex vs T. rex alla Mole Antonelliana",
+        "s": "Mostra del Museo Nazionale del Cinema dedicata ai dinosauri, al via oggi.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/19/leggi-notizia/argomenti/eventi-11/articolo/cosa-fare-fino-a-domenica-20-dicembre.html"
+          }
+        ],
+        "quando": "dal 17 dic 2026 (orari sul sito del museo)",
+        "dove": "Museo Nazionale del Cinema, Mole Antonelliana, Torino"
       }
     ],
     "spettacoli": [
       {
-        "id": "spe-cin-succedera-questa-notte",
-        "t": "Succederà questa notte, il nuovo film di Nanni Moretti",
-        "s": "Da un racconto di Eshkol Nevo: due persone si ritrovano sette anni dopo il loro primo incontro. Regia di Nanni Moretti, con Louis Garrel e Jasmine Trinca.",
-        "d": "2026-12-07",
+        "id": "spe-cin-avengers",
+        "t": "Avengers: Doomsday",
+        "s": "Film d'azione e fantascienza dei fratelli Russo, 150 minuti, nuovo capitolo della saga dei supereroi Marvel.",
+        "d": "2026-12-16",
         "fonti": [
           {
-            "n": "MYmovies",
-            "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/"
+            "n": "MYmovies (Cinema Ideal)",
+            "url": "https://www.mymovies.it/cinema/torino/5071/"
           }
         ],
-        "quando": "The Space (orari letti l'11 dic): 16:00, 17:35, 19:30 — da riconfermare sul sito della sala",
-        "dove": "The Space Cinema Torino",
+        "quando": "Ideal, orari letti il 16 dic: 15:00, 18:05, 21:10 (anche 15:30, 18:30, 21:30; V.O. 20:10); The Space: orari sul sito — da riconfermare",
+        "dove": "The Space Cinema Torino e Cinema Ideal",
         "link": [
           {
-            "n": "MYmovies (orari The Space)",
-            "url": "https://www.mymovies.it/cinema/torino/5884/"
+            "n": "ComingSoon (Cinema Ideal)",
+            "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/"
+          }
+        ]
+      },
+      {
+        "id": "spe-cin-dune",
+        "t": "Dune: Parte Tre",
+        "s": "Terzo capitolo della saga fantascientifica diretta da Denis Villeneuve, con Timothée Chalamet e Zendaya; dura 151 minuti.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "The Space Cinema",
+            "url": "https://www.thespacecinema.it/cinema/torino/film/dune-parte-tre"
+          }
+        ],
+        "quando": "Ideal, orari letti il 16 dic: 15:30, 18:30, 21:30; The Space: dal 16 dic, orari sul sito — da riconfermare",
+        "dove": "The Space Cinema Torino e Cinema Ideal",
+        "link": [
+          {
+            "n": "MYmovies (Cinema Ideal)",
+            "url": "https://www.mymovies.it/cinema/torino/5071/"
+          }
+        ]
+      },
+      {
+        "id": "spe-cin-nella-gioia",
+        "t": "Nella gioia e nel dolore",
+        "s": "Film drammatico di Ferzan Ozpetek.",
+        "d": "2026-12-16",
+        "fonti": [
+          {
+            "n": "The Space Cinema (scheda)",
+            "url": "https://www.thespacecinema.it/film/nella-gioia-e-nel-dolore"
+          }
+        ],
+        "quando": "Ideal, orari letti il 16 dic: 15:40, 18:20, 21:00 — da riconfermare",
+        "dove": "Cinema Ideal",
+        "link": [
+          {
+            "n": "ComingSoon (Cinema Ideal)",
+            "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/"
           }
         ]
       },
       {
         "id": "spe-cin-hexe",
         "t": "Hexe - Il regno delle streghe (per tutti)",
-        "s": "Animazione fantasy in un regno di streghe, regia di Jason Hand e Fawn Veerasunthorn.",
-        "d": "2026-12-07",
+        "s": "Film d'animazione d'avventura e commedia fantasy di Jason Hand e Fawn Veerasunthorn, 109 minuti.",
+        "d": "2026-12-16",
         "fonti": [
           {
             "n": "ComingSoon (scheda e orari)",
             "url": "https://www.comingsoon.it/film/hexe-il-regno-delle-streghe/67718/scheda/"
           }
         ],
-        "quando": "Ideal: 15:00 e 17:10 (orari letti il 15 dic); The Space: orari sul sito — da riconfermare",
-        "dove": "The Space Cinema Torino, Cinema Ideal",
+        "quando": "Ideal, orari letti il 16 dic: 15:00 e 17:10 — da riconfermare",
+        "dove": "Cinema Ideal",
         "link": [
           {
-            "n": "MYmovies (orari The Space)",
-            "url": "https://www.mymovies.it/cinema/torino/5884/"
+            "n": "MYmovies (Cinema Ideal)",
+            "url": "https://www.mymovies.it/cinema/torino/5071/"
           }
         ]
-      },
-      {
-        "id": "spe-cin-hunger-games",
-        "t": "Hunger Games: L'alba sulla mietitura",
-        "s": "Nuovo capitolo della saga, ambientato prima delle vicende di Katniss. Regia di Francis Lawrence.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "ComingSoon (scheda e orari)",
-            "url": "https://www.comingsoon.it/film/hunger-games-l-alba-sulla-mietitura/66957/scheda/"
-          }
-        ],
-        "quando": "Ideal: 18:15 e 21:15 (orari letti il 15 dic); The Space: orari sul sito — da riconfermare",
-        "dove": "The Space Cinema Torino, Cinema Ideal",
-        "link": [
-          {
-            "n": "MYmovies (orari The Space)",
-            "url": "https://www.mymovies.it/cinema/torino/5884/"
-          }
-        ]
-      },
-      {
-        "id": "spe-cin-spiderman",
-        "t": "Spider-Man: Brand New Day",
-        "s": "Nuova avventura di Peter Parker, tornato a fare l'eroe in una New York che non si ricorda di lui. Regia di Destin Daniel Cretton, con Tom Holland.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "ComingSoon (orari The Space)",
-            "url": "https://www.comingsoon.it/cinema/torino/the-space-cinema-torino-parco-dora/2828/"
-          },
-          {
-            "n": "ComingSoon (orari Ideal)",
-            "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/"
-          }
-        ],
-        "quando": "Ideal: 18:30 (orari letti il 15 dic) — da riconfermare",
-        "dove": "Cinema Ideal"
-      },
-      {
-        "id": "spe-cin-notte-fragole",
-        "t": "La notte delle fragole, commedia con Ficarra e Picone",
-        "s": "La vita ordinata di un uomo si complica quando l'ex marito della moglie si installa in casa. Regia di Alessandro Genovesi.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "ComingSoon (scheda e orari)",
-            "url": "https://www.comingsoon.it/film/la-notte-delle-fragole/68935/scheda/"
-          }
-        ],
-        "quando": "The Space (orari letti l'11 dic): 14:35, 17:00, 21:00, 23:05 — da riconfermare sul sito della sala",
-        "dove": "The Space Cinema Torino",
-        "link": [
-          {
-            "n": "MYmovies (orari The Space)",
-            "url": "https://www.mymovies.it/cinema/torino/5884/"
-          }
-        ]
-      },
-      {
-        "id": "spe-cin-dune",
-        "t": "Dune: Parte Tre in sala dal 16 dicembre, preceduto dalla maratona dei primi due film",
-        "s": "Terzo capitolo della saga di Paul Atreides sul pianeta Arrakis, diretto da Denis Villeneuve con Timothée Chalamet; martedì 15 anteprima e maratona dei film precedenti.",
-        "d": "2026-12-07",
-        "fonti": [
-          {
-            "n": "Cinema Ideal (programmazione)",
-            "url": "https://www.idealcityplex.it/ideal-cityplex"
-          }
-        ],
-        "quando": "Ideal: dal 16 al 24 dic 15:30, 18:30, 21:30; The Space: dal 16 dic (orari sul sito) — da riconfermare",
-        "dove": "The Space Cinema Torino, Cinema Ideal"
       },
       {
         "id": "spe-cin-rocky",
-        "t": "Rocky torna in sala in 4K per i 50 anni",
-        "s": "Riedizione restaurata del film sul pugile di Filadelfia diretto da John G. Avildsen, con Sylvester Stallone.",
-        "d": "2026-12-12",
+        "t": "Rocky torna in sala per i 50 anni",
+        "s": "Il film drammatico sul pugile Rocky Balboa, ripresentato in sala per il cinquantesimo anniversario; dura 119 minuti.",
+        "d": "2026-12-16",
         "fonti": [
           {
             "n": "The Space Torino (programmazione)",
             "url": "https://www.thespacecinema.it/cinema/torino/al-cinema"
           }
         ],
+        "quando": "Ideal, orario letto il 16 dic: 21:30 — da riconfermare",
+        "dove": "Cinema Ideal",
         "link": [
           {
-            "n": "MYmovies (Cinema Ideal)",
-            "url": "https://www.mymovies.it/cinema/torino/5071/"
+            "n": "ComingSoon (Cinema Ideal)",
+            "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/"
           }
-        ],
-        "quando": "Ideal: 18:30 e 21:30 (orari letti il 15 dic); The Space: orari sul sito — da riconfermare",
-        "dove": "The Space Cinema Torino, Cinema Ideal"
-      },
-      {
-        "id": "spe-cin-scrooge",
-        "t": "Scrooge e gli Spiriti del Natale (per tutti)",
-        "s": "Versione cinematografica del racconto natalizio di Dickens, in sala per le feste.",
-        "d": "2026-12-15",
-        "fonti": [
-          {
-            "n": "MYmovies",
-            "url": "https://www.mymovies.it/cinema/torino/5071/"
-          }
-        ],
-        "quando": "Ideal: 19:15 e 21:30 (orari letti il 15 dic) — da riconfermare",
-        "dove": "Cinema Ideal"
+        ]
       },
       {
         "id": "spe-tea-buona-novella",
@@ -1072,16 +1064,14 @@
         "dove": "Teatro Regio, Torino",
         "costo": "prezzi sul sito"
       }
-    ],
-    "cultura": [],
-    "scienza": []
+    ]
   },
   "controlli": [
     {
-      "at": "2026-12-16T13:03+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 72,
-      "note": "Fonti lette: ANSA, Al Jazeera (en), Euronews (en), Torino Oggi, Regione Piemonte, ComingSoon, Comune di Torino. TorinoToday: ricerca ok, lettura rifiutata. Reuters, BBC e altre grandi testate estere non cercate/raggiungibili via proxy. Eventi, cinema, teatro e concerti ripresi dal mattino (nessun concerto passato). Copia locale riallineata a origin/main (HEAD staccato), nessun push forzato."
+      "at": "2026-12-17T05:05+01:00",
+      "edizione": "mattina",
+      "notizie": 71,
+      "note": "Fonti lette: ANSA, Al Jazeera (en), Euronews (en), Torino Oggi, Regione Piemonte, MYmovies e ComingSoon (Cinema Ideal), The Space Cinema. Reuters: ricerca rifiutata dal proxy; BBC, Guardian, Le Monde, El País, Spiegel non raggiungibili. TorinoToday: lettura non riuscita. Pagina The Space Torino senza orari; cinema Ideal da MYmovies/ComingSoon (orari del 16 dic). Concerti ripresi dall'edizione precedente (nessuno passato). Copia locale riallineata a origin/main (HEAD staccato), nessun push forzato."
     }
   ]
 }
