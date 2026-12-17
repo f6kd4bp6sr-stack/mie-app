@@ -492,7 +492,7 @@ html.mv-chiaro .palv,html.mv-chiaro .gtt,html.mv-chiaro .due10n a,html.mv-chiaro
   <p class="tag"><b>Da verificare sulla palina:</b> fermate e numeri di palina del 10, del 60 e del 3 dai percorsi GTT; passaggi in tempo reale dal sito GTT (ripiego GPA di MadBob), stime solo quando il tempo reale non c'è; avvisi dalla pagina GTT «Avvisi e informazioni di servizio».</p>
  </div></details>
 </div>
-<p class="vers">Versione 3b35674c5b</p>
+<p class="vers">Versione e130aac60a</p>
 </main></div></div>
 <div id="ptr" aria-hidden="true">↓ Trascina per aggiornare</div>
 <div class="go" id="go" role="dialog" aria-modal="true" aria-label="Conto alla rovescia" hidden><div class="goin">
@@ -508,7 +508,7 @@ html.mv-chiaro .palv,html.mv-chiaro .gtt,html.mv-chiaro .due10n a,html.mv-chiaro
   <button class="esci" id="popEsci" type="button">Esci adesso · conto alla rovescia</button>
   <div class="live"><a class="p" id="popLive" href="#">Passaggi live</a><button id="popX" type="button">Chiudi</button></div>
  </div></div>
-<script src="avvisi.js?v=3b35674c5b"></script>
+<script src="avvisi.js?v=e130aac60a"></script>
 <script>{
 // ---------- Dati della linea 10 (minuti da Statuto Cap, zona, nota) ----------
 const A=[["Statuto Cap",0,"Centro"],["XVIII Dicembre",3,"Centro"],["Questura",6,"Centro"],["Vittorio Emanuele II",9,"Crocetta"],["Stati Uniti",10,"Crocetta"],["Politecnico",11,"Crocetta"],["Einaudi",12,"Crocetta"],["Vespucci",13,"Crocetta"],["Fratelli Carle",15,"Santa Rita"],["Caserma Monte Grappa",17,"Santa Rita"],["Caprera",18,"Santa Rita"]];
@@ -1050,7 +1050,7 @@ const carica=()=>{try{autoPop()}catch(e){}const pop=!$("pop").hidden;return Prom
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadAvv(false)}); // giorno nuovo con l'app rimasta aperta
 carica();
 // ---------- Web app: copia senza internet e aggiornamento automatico (senza ricariche a ripetizione) ----------
-const VER="3b35674c5b";window.FM_VER=VER;
+const VER="e130aac60a";window.FM_VER=VER;
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 let nuova=null;
 /* si aggiorna quando non si sta scrivendo (un campo attivo) e non c'è il popup della partenza; i campi già compilati
@@ -1074,12 +1074,12 @@ window.MUOVITI_PROSSIMO=()=>{try{const n=Math.floor(nowF()),d=dir,up=prossime(d,
 <div id="fmMenu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><div class="mtesta"><h2>Family</h2><button type="button" class="mchiudi" aria-label="Chiudi il menu">✕</button></div><div id="fmMenuV"></div></div></div>
 <script src="family-qr.js"></script>
 <script>window.FM_NS="r"</script>
-<script src="family-motore.js?v=3b35674c5b"></script>
-<script src="vicino.js?v=3b35674c5b"></script>
-<script src="percorso.js?v=3b35674c5b"></script>
+<script src="family-motore.js?v=e130aac60a"></script>
+<script src="vicino.js?v=e130aac60a"></script>
+<script src="percorso.js?v=e130aac60a"></script>
 <script>if(window.mvPercorso)mvPercorso();if(window.mvSfondo)mvSfondo()</script>
-<script src="disegni.js?v=3b35674c5b"></script>
-<script src="festa.js?v=3b35674c5b"></script>
+<script src="disegni.js?v=e130aac60a"></script>
+<script src="festa.js?v=e130aac60a"></script>
 <script>
 /* Family dentro Muoviti (variante B): una sola barra in basso per tutta l'app.
    🏠 Oggi = prossimo tram + riquadri (vista di Marco: solo ciò che lo riguarda) · 🚋 Muoviti intatto · 💬 Messaggi · 🧭 Regia vede tutto.
