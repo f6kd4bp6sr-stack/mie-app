@@ -1,7 +1,7 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-17T01:03:00+01:00",
+  "updated": "2026-12-18T01:01:00+01:00",
   "voci": [
     {
       "id": "n20261216-ritiroemend",
@@ -706,14 +706,14 @@
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-15T01:02:00+01:00",
+      "ultimo": "2026-12-18T01:01:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-17T01:03:00+01:00",
+      "ultimo": "2026-12-18T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -811,7 +811,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-17T01:03:00+01:00",
+      "ultimo": "2026-12-18T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -867,7 +867,7 @@
       "n": "QuiFinanza",
       "url": "https://quifinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-17T01:03:00+01:00",
+      "ultimo": "2026-12-18T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -965,7 +965,7 @@
       "n": "BCE",
       "url": "https://www.ecb.europa.eu/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-12T01:03:00+01:00",
+      "ultimo": "2026-12-18T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -1013,11 +1013,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-12T01:03:00+01:00",
-      "notizie": 1,
-      "note": "giro di sabato 12/12: 1 notizia nuova (SILF 9/12 aggiornata 11/12: emendamenti 101.05 e 101.06 sulla previdenza dedicata, secondo SILF, due letture coincidenti, nessuna seconda fonte trovata). Infodifesa 10/12 (punto parametrale 200,90/205,40/207,51; arretrati attesi fine gennaio-febbraio) letta due volte ma senza seconda fonte: non inserita. Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni senza dato dell'11/12 con doppia fonte, inflazione definitiva di novembre attesa il 16/12. Prodotti invariati. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main"
-    },
-    {
       "at": "2026-12-13T01:02:00+01:00",
       "notizie": 0,
       "note": "giro di domenica 13/12: nessuna notizia nuova verificata (ricerche su SILF, USIF, SINAFI, Infodifesa, Camera: solo materiale già presente; QuiFinanza 10/12 su aumenti a regime e arretrati attesi gennaio-febbraio 2027 è una stima sindacale già coperta, senza nuovi fatti). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni 4,16% al 9/12 (QuiFinanza 4,17% all'apertura del 10/12, scadenza non precisata, non usato), inflazione definitiva di novembre attesa il 16/12, BCE invariata, conti deposito confermati su conti-deposito.net (fino al 4,00%). Prodotti invariati. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato)"
@@ -1041,6 +1036,11 @@
       "at": "2026-12-17T01:03:00+01:00",
       "notizie": 1,
       "note": "giro di giovedì 17/12: 1 notizia nuova (16/12: il Governo ha ritirato l'emendamento sulla previdenza dedicata dopo il tavolo del 15/12, secondo Infodifesa e USIF-SILF-SIAF; nessun comunicato ufficiale trovato). Inflazione definitiva di novembre 5,4% (ISTAT 16/12, letta due volte). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). BCE: decisione di dicembre attesa nel pomeriggio, resta il dato precedente. BTP 10 anni 4,13% anche il 14 e 16/12 (solo QuiFinanza, senza seconda fonte: resta il dato dell'11/12); conti deposito, BBVA, prodotti invariati. Fonti ufficiali viste solo con ricerche mirate (non una a una). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale allineata a origin/main"
+    },
+    {
+      "at": "2026-12-18T01:01:00+01:00",
+      "notizie": 0,
+      "note": "giro di venerdì 18/12: nessuna notizia nuova verificata (previdenza dedicata: sul sito SILF e USIF solo il comunicato del 16/12, già presente; Infodifesa senza novità dopo il ritiro dell'emendamento). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BCE sui depositi 2,75% (decisione 17/12, efficace dal 23/12; letta due volte su ecb.europa.eu, confermata da SoldiOnline); BTP 10 anni 4,2% (chiusura 17/12, SoldiOnline + QuiFinanza); conti deposito vincolati 4,0/4,0/3,75% riletti su conti-deposito.net il 18/12, invariati; il libero resta quello di prima (la home indica Conto Progetto 4% promozionale ma senza seconda fonte); BBVA cambia a gennaio (la base segue il tasso BCE); BTP 2 e 5 anni senza dato nuovo con doppia fonte. Prodotti invariati. Tema fondi non cercato (tolto il 14/11). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con fetch e reset"
     }
   ],
   "mercati": [
@@ -1057,12 +1057,12 @@
     {
       "id": "bce",
       "t": "Tasso BCE sui depositi",
-      "valore": 2.5,
-      "d": "2026-10-29",
-      "fonte": "BCE, decisione del 29 ottobre 2026",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.it.html",
+      "valore": 2.75,
+      "d": "2026-12-17",
+      "fonte": "BCE, decisione del 17 dicembre 2026",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.it.html",
       "unita": "%",
-      "nota": "invariato; operazioni di rifinanziamento principali 2,65%, rifinanziamento marginale 2,90%"
+      "nota": "rialzo di 0,25 punti dal 2,50%, efficace dal 23/12/2026; operazioni di rifinanziamento principali 2,90%, marginale 3,15% (letto in italiano e in inglese; confermato da SoldiOnline 17/12)"
     },
     {
       "id": "btp2",
@@ -1087,12 +1087,12 @@
     {
       "id": "btp10",
       "t": "BTP a 10 anni (rendimento lordo)",
-      "valore": 4.13,
-      "d": "2026-12-11",
+      "valore": 4.2,
+      "d": "2026-12-17",
       "fonte": "SoldiOnline",
-      "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-torna-a-101-punti-cosa-segnala-il-calo-di-fine-settimana",
+      "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-scende-a-1008-punti-cosa-sta-succedendo-ai-rendimenti",
       "unita": "%",
-      "nota": "chiusura dell'11/12, spread 101 punti (4,15% il giorno prima); QuiFinanza riporta 4,16% all'apertura dello stesso giorno (coincidono entro 0,05 punti)"
+      "nota": "chiusura del 17/12, spread 100,8 punti (+6,2 punti base sul giorno prima); QuiFinanza 17/12 mattina 4,17%, spread 103 (coincidono entro 0,05 punti)"
     },
     {
       "id": "btpv",
@@ -1118,7 +1118,7 @@
       "id": "cd12",
       "t": "Conto deposito vincolato 12 mesi, miglior tasso lordo",
       "valore": 4.0,
-      "d": "2026-12-15",
+      "d": "2026-12-18",
       "fonte": "conti-deposito.net",
       "url": "https://www.conti-deposito.net/confronto-conti-deposito.php",
       "unita": "%"
@@ -1127,7 +1127,7 @@
       "id": "cd24",
       "t": "Conto deposito vincolato 24 mesi, miglior tasso lordo",
       "valore": 4.0,
-      "d": "2026-12-15",
+      "d": "2026-12-18",
       "fonte": "conti-deposito.net",
       "url": "https://www.conti-deposito.net/confronto-conti-deposito.php",
       "unita": "%"
@@ -1136,7 +1136,7 @@
       "id": "cd36",
       "t": "Conto deposito vincolato 36 mesi, miglior tasso lordo",
       "valore": 3.75,
-      "d": "2026-12-15",
+      "d": "2026-12-18",
       "fonte": "conti-deposito.net",
       "url": "https://www.conti-deposito.net/confronto-conti-deposito.php",
       "unita": "%"
