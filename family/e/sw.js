@@ -1,5 +1,5 @@
-// Family: funziona anche senza internet. Cache family-e-cd0a8c245d
-const CACHE = 'family-e-cd0a8c245d';
+// Family: funziona anche senza internet. Cache family-e-e0007f6f34
+const CACHE = 'family-e-e0007f6f34';
 const PREF = CACHE.replace(/-[0-9a-f]+$/, '-');
 const FILES = ['./', './index.html', './motore.js', './vicino.js', './percorso.js', './disegni.js', './festa.js', './avvisi.js', './jsqr.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
@@ -18,7 +18,7 @@ self.addEventListener('fetch', e => {
     e.respondWith(fetch(e.request).then(r => { if (r.ok) { const cp = r.clone(); caches.open(CACHE).then(c => c.put(chiave, cp)); } return r; }).catch(() => caches.open(CACHE).then(c => c.match(chiave)).then(h => h || Response.error())));
     return; }
   if (u.origin !== self.location.origin || !u.pathname.startsWith(SCOPE)) return; // GitHub, GTT e altre app: sempre dalla rete
-  if (u.pathname.endsWith('version.json')) return; // sempre dalla rete, mai in cache
+  if (u.pathname.endsWith('version.json') || u.pathname.endsWith('/muoviti/avvisi-gtt.json')) return; // sempre dalla rete, mai in cache
   if (e.request.mode === 'navigate') { // rete con limite di 3 s, poi copia salvata
     const rete = fetch(e.request, { cache: 'no-store' }).then(r => { if (r.ok) { const cp = r.clone(); caches.open(CACHE).then(c => c.put('./index.html', cp)); } return r; });
     const limite = new Promise(ok => setTimeout(ok, 3000)).then(() => caches.open(CACHE).then(c => c.match('./index.html')));
