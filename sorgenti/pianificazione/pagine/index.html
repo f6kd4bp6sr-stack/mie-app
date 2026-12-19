@@ -124,6 +124,7 @@ details.csm2{padding:10px 0 10px 4px;border-top:1px solid var(--line)}details.cs
 details.more>summary{cursor:pointer;font-weight:700;color:var(--accent);margin:14px 2px 8px}
 .fx{border-top:1px solid var(--line);padding:10px 0}.fx:first-of-type{border-top:0}
 button,input,select,textarea{font:inherit}
+:where(main) :where(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]):not([type=color]),textarea){border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);color:var(--ink);font-size:16px}
 .btn{border:0;border-radius:12px;padding:10px 14px;font-weight:700;background:var(--seg);color:var(--ink);cursor:pointer}
 .btn.pri{background:var(--c,var(--cal));color:#fff}.btn.ok{background:var(--ok);color:#fff}.btn.danger{background:var(--warn-bg);color:var(--warn)}
 .btn.sm{padding:6px 10px;font-size:14px;border-radius:10px}
@@ -165,7 +166,7 @@ a.btn{text-decoration:none;display:inline-block}
 .seg{display:flex;flex-wrap:wrap;background:var(--card);box-shadow:var(--shadow);border-radius:12px;padding:3px;gap:2px}
 .seg button{border:0;background:none;font:inherit;font-weight:700;font-size:14px;color:var(--muted);padding:7px 12px;border-radius:9px;cursor:pointer}
 .seg button.on{background:var(--cal);color:#fff}
-.seg button[data-cv=scad].on{background:var(--scad)}main[data-sec=pens] .seg button.on{background:var(--pens)}
+.seg button[data-cv=scad].on{background:var(--scad)}main[data-sec=pens] .seg button.on{background:var(--pens)}main[data-sec=piano] .seg button.on{background:var(--piano)}main[data-sec=inv] .seg button.on{background:var(--inv)}main[data-sec=bene] .seg button.on{background:var(--ben)}main[data-sec=dia] .seg button.on{background:var(--dia)}main[data-sec=cd] .seg button.on{background:var(--cd)}main[data-sec=corsi] .seg button.on{background:var(--corsi)}main[data-sec=auto] .seg button.on{background:var(--auto)}main[data-sec=condo] .seg button.on{background:var(--condo)}main[data-sec=set] .seg button.on,main[data-sec=arch] .seg button.on{background:var(--set)}
 .seg button .n{font-size:13px;font-weight:800;background:var(--scad);color:#fff;border-radius:999px;padding:0 6px;margin-left:4px}.seg button.on .n{background:#fff;color:var(--scad)}
 .cal-nav{display:flex;gap:4px}.cal-nav .btn{min-width:40px;font-size:16px;background:var(--card);box-shadow:var(--shadow)}
 .cal-mo{display:grid;gap:14px}
@@ -767,7 +768,7 @@ function render(){side();document.querySelectorAll(".appsw a[data-a]").forEach(a
    chiuso all'inizio, aperto solo in Investimenti («Tre vasi»); lo stato resta su questo iPad (details.csb → pn-fold) */
 function secCome(m){if(typeof SEC_IMG==="undefined"||!SEC_IMG[cur])return;const svg=SEC_IMG[cur],hd=m.querySelector(":scope > .tt");let top=hd;
   if(!top){const h1=m.querySelector("h1");if(!h1)return;top=h1.parentElement===m?h1:h1.closest("main > *");const n=top.nextElementSibling;if(n&&n.tagName==="P"&&n.classList.contains("sub"))top=n;}
-  const al=((svg.match(/aria-label="([^"]*)"/)||[])[1]||"").split(/[.:]/)[0].trim(),ds=al.length>110?al.slice(0,107).replace(/\s+\S*$/,"")+"…":al;
+  const al0=((svg.match(/aria-label="([^"]*)"/)||[])[1]||""),al1=(al0.indexOf(":")>0?al0.slice(al0.indexOf(":")+1):al0).split(".")[0].trim(),al=al1.charAt(0).toUpperCase()+al1.slice(1),ds=al.length>110?al.slice(0,107).replace(/\s+\S*$/,"")+"…":al;
   top.insertAdjacentHTML("afterend",`<details class="card csb sec-cf nofold" data-k="come-${cur}"${cur==="inv"?" open":""}><summary><b class="csb-t">🖼️ Come funziona</b>${ds?`<small>${esc(ds)}</small>`:""}</summary><div class="sec-img">${svg}</div></details>`);}
 /* 21/11/2026: una scheda da sola, o molto più lunga delle altre, va a tutta larghezza (niente colonne con grandi buchi) */
 function pnBal(m){const gs=[m].concat([...m.querySelectorAll('.cols2,.grid')]);gs.forEach(g=>{if(getComputedStyle(g).display!=='grid')return;const cs=[...g.children].filter(c=>c.classList.contains('card')&&getComputedStyle(c).gridColumnStart==='auto'||c.classList.contains('pn-full'));cs.forEach(c=>c.classList.remove('pn-full'));const n=getComputedStyle(g).gridTemplateColumns.split(' ').length;if(n<2||!cs.length)return;if(cs.length===1){cs[0].classList.add('pn-full');return;}const h=cs.map(c=>c.offsetHeight),tot=h.reduce((a,b)=>a+b,0);h.forEach((x,i)=>{if(x>900&&x>1.6*(tot-x))cs[i].classList.add('pn-full');});});}
@@ -856,7 +857,7 @@ function vOggi(){
   o+=contCard()+(typeof auCard==="function"&&!arAuto()?auCard():"")+stCard()+pensCard()+diaCard()+cdCard()+(typeof tlCard==="function"?tlCard():"")+benCard()+mondoCard();
   return o+"</div>";
 }
-/* 🧘 benessere: andamento di 2 settimane e Tai Chi (si compila nel giorno, qui sopra) */
+/* 🧘 benessere: andamento di 2 settimane e Tai Chi (si compila nel giorno di Oggi) */
 function benCard(){
   const t=today(),tc=tcSessions(),days=[...Array(14)].map((_,i)=>add(t,i-13));
   const W=600,H=150,x=i=>20+i*(W-40)/13,y=(v,max)=>H-20-(v/max)*(H-40);
@@ -866,7 +867,7 @@ function benCard(){
   return `<div class="card k-ben"><h3>🧘 Benessere <a href="taichi.html">Tai Chi ›</a></h3>
     ${has?`<svg class="chart" style="height:auto" viewBox="0 0 ${W} ${H}" role="img" aria-label="Umore e sonno delle ultime due settimane"><line x1="20" x2="${W-20}" y1="${H-20}" y2="${H-20}" stroke="var(--line)"/>${line(pts("umore",5),"var(--ben)")}${line(pts("sonno",10),"var(--cal)")}
       </svg><div class="ben-ax" aria-hidden="true">${days.map((s,i)=>i%2?"":`<span style="left:${(x(i)/W*100).toFixed(2)}%">${parse(s).getDate()}</span>`).join("")}</div>
-      <div class="lbl"><span style="color:var(--ben)">●</span> umore (1–5) · <span style="color:var(--cal)">●</span> ore di sonno · ultime 2 settimane</div>`:`<p class="empty">Segna l’umore nel giorno qui sopra: qui vedrai l’andamento di 2 settimane.</p>`}
+      <div class="lbl"><span style="color:var(--ben)">●</span> umore (1–5) · <span style="color:var(--cal)">●</span> ore di sonno · ultime 2 settimane</div>`:`<p class="empty">Segna l’umore nel giorno di ☀️ Oggi: qui vedrai l’andamento di 2 settimane.</p>`}
     <div class="row"><div class="grow">Tai Chi questa settimana<small>la settimana scorsa: ${wk[0]}</small></div><b>${wk[1]}</b></div></div>`;}
 /* 📊 Il mio mondo: ultimo invio, avvisi e la settimana in breve, in un solo riquadro */
 function mondoCard(){
@@ -921,7 +922,7 @@ function vCalExport(){
   const opt=P.ics.opt||{abs:true,app:true,scad:true,pens:true,prat:true,fam:true},items=icsItems(opt),news=items.filter(i=>P.ics.sent[i.uid]!==i.sig);
   const lab={abs:"🏖️ Periodi a casa (dalle Licenze)",app:"📅 Appuntamenti delle Licenze e congedo",scad:"📌 Scadenze (con promemoria)",pens:"🎖️ Adempimenti e leve della Pensione",fam:"👨‍👧 Attività della famiglia"};lab.dia="📓 Diario: la domanda della domenica sera e le tappe";
   return `<div class="card k-ipad" id="icsBox"><h3>📤 Manda i promemoria al Calendario</h3><p class="lbl" style="margin-top:0">Un file da aggiungere al Calendario dell’iPad: i promemoria arrivano anche ad app chiusa e su tutti i dispositivi con iCloud.</p><h3 style="color:var(--ink);font-size:15px;margin-top:10px">Che cosa mettere nel Calendario</h3>${Object.keys(lab).map(k=>`<label class="row" style="cursor:pointer"><input type="checkbox" data-opt="${k}"${(k==="dia"?opt[k]!==false:opt[k])?" checked":""} style="width:22px;height:22px"><span class="grow">${lab[k]}</span></label>`).join("")}
-    <div class="kpi" style="margin-top:10px"><div><b>${items.length}</b><span>eventi in tutto</span></div><div><b>${news.length}</b><span>nuovi o cambiati dall’ultima volta</span></div></div>
+    <div class="kpi" style="margin-top:10px"><div><b>${items.length}</b><span>${items.length===1?"evento":"eventi"} in tutto</span></div><div><b>${news.length}</b><span>${news.length===1?"nuovo o cambiato":"nuovi o cambiati"} dall’ultima volta</span></div></div>
     <div class="btns"><button class="btn pri" id="icsNew"${news.length?"":" disabled"}>📆 Aggiungi le novità (${news.length})</button><button class="btn" id="icsAll">Tutto da capo (${items.length})</button></div></div>
   <details class="more"><summary>Come si fa (una volta sola)</summary><div class="card k-ipad">
     <div class="row"><span class="pill">1</span><div class="grow">Nell’app Calendario crea un calendario chiamato <b>Pianificazione</b> (Calendari → Aggiungi calendario).</div></div>

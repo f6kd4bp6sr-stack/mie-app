@@ -29,6 +29,8 @@ const eurI=n=>n==null||!isFinite(n)?"—":Math.round(n).toLocaleString("it-IT")+
 function btpRate(y){const a=mk("btp2"),b=mk("btp5"),c=mk("btp10");return y<=2?a:y<=5?a+(b-a)*(y-2)/3:y<=10?b+(c-b)*(y-5)/5:c;}
 function cdRate(y){return y<=1?mk("cd12"):y<=2?mk("cd24"):mk("cd36");}
 /* ---- 💳 Conto BBVA e altri investimenti tuoi ---- */
+/* «al» con la preposizione giusta davanti a una percentuale: allo 0,65% · all'1,25% · all'8% · al 2,25% */
+const alPct=p=>{const n=parseInt(String(p).replace(/[^\d,.].*$/,""),10);return (n===0?"allo ":n===1||n===11||/^8/.test(String(n))?"all’":"al ")+p;};
 const bbvaPos=()=>INV().pos.find(x=>x.tipo==="bbva");
 function posImp(x){if(x.imp!=null&&x.imp!=="")return +x.imp;return 0;}
 function bbvaRate(saldo,cond){return cond?mk("bbvac"):saldo>=50000?mk("bbva50"):saldo>=10000?mk("bbva10"):mk("bbva0");}
@@ -100,7 +102,7 @@ function vInv(){const v=INV(),pr=profilo();
   return o+`<p class="lbl" style="margin:14px 2px 0">I rendimenti di ETF e portafogli sono ipotesi basate sull’andamento storico, non promesse; quelli di conti deposito e titoli di Stato sono i tassi pubblicati oggi. Le tasse sono quelle in vigore (26%, titoli di Stato 12,5%; bollo 0,20% l’anno). Per una decisione concreta serve un consulente finanziario indipendente: questa sezione mette in fila i numeri, non sostituisce la consulenza.</p>`;}
 function invPan(){const K=invCassa(),pr=profilo(),S=somme(),ris=riserva(),D=debiti();let o="";
   o+=`<div class="kpi" style="margin-bottom:12px">${K&&K.oggi!=null&&!(typeof ttHa==="function"&&ttHa("liq"))?`<div><b>${eurI(K.oggi)}</b><span>liquidità di oggi (Cassa)</span></div>`:""}${(typeof ttHa==="function"&&ttHa("ris"))?"":`<div><b>${eurI(ris)}</b><span>riserva di sicurezza (${+(INV().ris.mesi||6)} mesi di spese)</span></div>`}
-    ${S.length&&!(typeof ttHa==="function"&&ttHa("som"))?`<div><b>${eurI(S.reduce((a,x)=>a+x.imp,0))}</b><span>somme in arrivo fino al ${fmt(S[S.length-1].d,{month:"short",year:"numeric"})}</span></div>`:""}${pr?`<div><b>${esc(pr.n)}</b><span>il tuo profilo</span></div>`:""}${(()=>{const b=bbvaPos();return b?`<div><b>${eurI(posImp(b))}</b><span>sul Conto BBVA al ${ipct(posRate(b))} lordo</span></div>`:"";})()}</div>`;
+    ${S.length&&!(typeof ttHa==="function"&&ttHa("som"))?`<div><b>${eurI(S.reduce((a,x)=>a+x.imp,0))}</b><span>somme in arrivo fino al ${fmt(S[S.length-1].d,{month:"short",year:"numeric"})}</span></div>`:""}${pr?`<div><b>${esc(pr.n)}</b><span>il tuo profilo</span></div>`:""}${(()=>{const b=bbvaPos();return b?`<div><b>${eurI(posImp(b))}</b><span>sul Conto BBVA ${alPct(ipct(posRate(b)))} lordo</span></div>`:"";})()}</div>`;
   if(!K)o+=`<div class="card k-inv"><h3>💧 Liquidità e riserva</h3><p class="empty">Per i calcoli su liquidità e riserva serve la Cassa: in Pensione → Cassa scrivi da dove parti.</p><div class="btns"><button class="btn sm" data-goinv="cassa">Vai alla Cassa</button></div></div>`;
   if(pr&&profVecchio())o+=`<div class="card k-inv"><h3>🧭 Rifai il profilo</h3><p class="lbl" style="margin-top:0">L’hai fatto il ${fmt(INV().prof.at,{day:"numeric",month:"long",year:"numeric"})}: dopo un anno (e con la pensione) obiettivi e orizzonte possono essere cambiati.</p><div class="btns"><button class="btn sm pri" data-iv="prof">Rifallo</button></div></div>`;
   if(!pr)o+=`<div class="card k-inv"><h3>🧭 Prima il profilo</h3><p class="lbl" style="margin-top:0">Sette domande: servono a ordinare le strategie da quelle più adatte a te.</p><div class="btns"><button class="btn sm pri" data-iv="prof">Rispondi</button></div></div>`;

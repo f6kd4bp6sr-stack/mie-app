@@ -25,4 +25,4 @@ a:not([class]),.row>a,.grow>a,p.lbl>a,small>a,li>a{color:#8ab4ff}
 .pill.ok{color:#7ee2a8!important}a.st-tr{color:#6fd3a0!important}button.u-line>b{color:#fb923c!important}
 .btn.pri,label.btn.pri,.primary,.st-c,.sect button.on,.seg button.on,.ymg button.today,.appsw a.on,.chips .chip.on,.ksum .hi,.ksum .hi span{color:#0f1115!important}
 }
-.appsw{flex-wrap:wrap}
+.appsw{flex-wrap:wrap;justify-content:center}.appsw a:first-child,.appsw a:last-child{margin-left:0;margin-right:0}
