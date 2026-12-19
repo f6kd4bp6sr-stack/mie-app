@@ -1,3 +1,3 @@
 /* prima del motore: una memoria tutta sua («fm-s-…»), separata da quella di Family anche se le due app stanno sullo stesso sito */
 window.FM_NS = "s";
-window.FM_VER = "9850b119fab9";
+window.FM_VER = "10b56aa6d4c3";
