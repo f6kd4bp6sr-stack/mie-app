@@ -1,8 +1,28 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-18T01:01:00+01:00",
+  "updated": "2026-12-19T01:03:00+01:00",
   "voci": [
+    {
+      "id": "n20261218-fondoprevded",
+      "d": "2026-12-18",
+      "titolo": "Previdenza dedicata: nuovo fondo fino a 1,086 miliardi l'anno dal 2063; i sindacati GdF chiedono una trattativa",
+      "sintesi": "Secondo Infodifesa (18/12) il Governo ha presentato il 17/12 un emendamento alla manovra 2027 che istituisce un nuovo fondo per Forze armate, Forze di polizia e Vigili del Fuoco, aggiuntivo a quello della L. 234/2021, con dotazione fino a 1.086 milioni l'anno dal 2063; non è un aumento automatico delle pensioni. Il comunicato USIF-SILF-SIAF (18/12) riporta la tabella (36 milioni nel 2030, 315 nel 2040, 644 nel 2050, 1.086 nel 2063; nessun importo 2022-2029), la definisce «insufficiente» e chiede una trattativa con tempi certi. Nessun comunicato ufficiale né voto in Commissione.",
+      "fonte": "Infodifesa",
+      "url": "https://infodifesa.it/emendamento-difesa-manovra-2027-militari-pensioni-vfi-organici/",
+      "fonti2": [
+        "https://www.silfnazionale.it/2026/12/18/previdenza-dedicata-governo-costretto-al-dietrofront-lappello-del-silf-basta-propaganda-si-avvii-presto-una-trattativa-seria/",
+        "https://www.silfnazionale.it/2026/12/18/previdenza-dedicata-usif-silf-e-siaf-bene-il-ritiro-della-proposta-e-listituzione-del-fondo-ora-una-trattativa-seria-a-carte-scoperte/"
+      ],
+      "temi": [
+        "previdenza"
+      ],
+      "tocca": [
+        "moltiplicatore",
+        "coefficienti"
+      ],
+      "effetto": "Per ora non cambia nulla per chi va in pensione: il fondo finanzia solo interventi futuri, ancora da definire al tavolo, e le risorse dei primi anni sono limitate."
+    },
     {
       "id": "n20261216-ritiroemend",
       "d": "2026-12-16",
@@ -706,14 +726,14 @@
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-18T01:01:00+01:00",
+      "ultimo": "2026-12-19T01:03:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-18T01:01:00+01:00",
+      "ultimo": "2026-12-19T01:03:00+01:00",
       "esito": "ok"
     },
     {
@@ -811,7 +831,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-18T01:01:00+01:00",
+      "ultimo": "2026-12-19T01:03:00+01:00",
       "esito": "ok"
     },
     {
@@ -867,7 +887,7 @@
       "n": "QuiFinanza",
       "url": "https://quifinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-18T01:01:00+01:00",
+      "ultimo": "2026-12-19T01:03:00+01:00",
       "esito": "ok"
     },
     {
@@ -1013,11 +1033,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-13T01:02:00+01:00",
-      "notizie": 0,
-      "note": "giro di domenica 13/12: nessuna notizia nuova verificata (ricerche su SILF, USIF, SINAFI, Infodifesa, Camera: solo materiale già presente; QuiFinanza 10/12 su aumenti a regime e arretrati attesi gennaio-febbraio 2027 è una stima sindacale già coperta, senza nuovi fatti). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni 4,16% al 9/12 (QuiFinanza 4,17% all'apertura del 10/12, scadenza non precisata, non usato), inflazione definitiva di novembre attesa il 16/12, BCE invariata, conti deposito confermati su conti-deposito.net (fino al 4,00%). Prodotti invariati. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato)"
-    },
-    {
       "at": "2026-12-14T01:01:00+01:00",
       "notizie": 1,
       "note": "giro di lunedì 14/12: 1 notizia nuova (nuova bozza di emendamento sulla previdenza dedicata, SINAFI 13/12 con ASPMI e TuttoLavoro24 13/12, letta due volte con domande diverse). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa); Gazzetta, Funzione Pubblica, MEF/NoiPA e GdF cercate ma senza novità. Mercati: BTP 10 anni 4,13% all'11/12 (SoldiOnline, con QuiFinanza); BTP 2 e 5 anni senza doppia fonte; inflazione definitiva di novembre attesa il 16/12; BCE invariata; conti deposito riletti su conti-deposito.net, invariati. Prodotti invariati. Volontariato: giro del lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Il tema «fondi» è stato tolto il 14/11 (NOVITA.md): non cercato. Copia locale riallineata a origin/main"
@@ -1041,6 +1056,11 @@
       "at": "2026-12-18T01:01:00+01:00",
       "notizie": 0,
       "note": "giro di venerdì 18/12: nessuna notizia nuova verificata (previdenza dedicata: sul sito SILF e USIF solo il comunicato del 16/12, già presente; Infodifesa senza novità dopo il ritiro dell'emendamento). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BCE sui depositi 2,75% (decisione 17/12, efficace dal 23/12; letta due volte su ecb.europa.eu, confermata da SoldiOnline); BTP 10 anni 4,2% (chiusura 17/12, SoldiOnline + QuiFinanza); conti deposito vincolati 4,0/4,0/3,75% riletti su conti-deposito.net il 18/12, invariati; il libero resta quello di prima (la home indica Conto Progetto 4% promozionale ma senza seconda fonte); BBVA cambia a gennaio (la base segue il tasso BCE); BTP 2 e 5 anni senza dato nuovo con doppia fonte. Prodotti invariati. Tema fondi non cercato (tolto il 14/11). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con fetch e reset"
+    },
+    {
+      "at": "2026-12-19T01:03:00+01:00",
+      "notizie": 1,
+      "note": "giro di sabato 19/12: 1 notizia nuova (18/12: emendamento del Governo del 17/12 che istituisce un nuovo fondo per la previdenza dedicata fino a 1.086 milioni l'anno nel 2063, secondo Infodifesa letta due volte, con i comunicati SILF e USIF-SILF-SIAF del 18/12 come seconda fonte; nessun comunicato ufficiale trovato). Parametri invariati (DPR in Gazzetta il 4/12, in vigore da oggi 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: nessun dato nuovo con doppia fonte (BTP 10 anni 4,2% al 17/12, BCE 2,75%, inflazione 5,4%, conti deposito e BBVA). Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata (dati personali non toccati). Copia locale riallineata a origin/main (HEAD staccato) con checkout"
     }
   ],
   "mercati": [
