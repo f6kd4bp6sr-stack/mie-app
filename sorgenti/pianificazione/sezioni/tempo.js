@@ -45,8 +45,8 @@ function vTl(){const V=TL().voci;
 function tlListe(){const V=TL().voci;
   return `<div class="cols2">${TL_L.map(([k,ic,t,sub])=>{const L=V.filter(v=>v.l===k),aperte=L.filter(v=>v.st!=="fatto").sort((a,b)=>((a.st==="corso"?0:1)-(b.st==="corso"?0:1))||((a.quando||"9")<(b.quando||"9")?-1:(a.quando||"9")>(b.quando||"9")?1:0)),fatte=L.filter(v=>v.st==="fatto").sort((a,b)=>(a.fatto||"")<(b.fatto||"")?1:-1);
     return `<div class="card k-tl"><h3>${ic} ${t} <span class="lbl" style="margin-left:auto">${aperte.length}</span></h3><p class="lbl" style="margin:0 0 6px">${sub}</p>
-      <div class="tl-add"><input id="tlNew-${k}" placeholder="aggiungi un titolo…" enterkeyhint="done"><button class="btn sm pri" data-tlnew="${k}">➕</button></div>
-      ${aperte.length?aperte.map(tlRow).join(""):`<p class="empty">Ancora niente: scrivi un titolo e premi ➕.</p>`}
+      <div class="tl-add"><input id="tlNew-${k}" placeholder="aggiungi un titolo…" enterkeyhint="done"><button class="btn sm pri" data-tlnew="${k}" aria-label="Aggiungi" style="font-size:20px;font-weight:800;line-height:1;min-width:40px">+</button></div>
+      ${aperte.length?aperte.map(tlRow).join(""):`<p class="empty">Ancora niente: scrivi un titolo e premi +.</p>`}
       ${fatte.length?`<button class="lnk" data-tlf="${k}">${tlFatti[k]?"▴ Nascondi":"▾ Mostra"} i ${fatte.length} già fatti</button>${tlFatti[k]?fatte.map(tlRow).join(""):""}`:""}</div>`;}).join("")}</div>`;}
 
 /* la scheda di una voce: i campi cambiano con la lista */
