@@ -1,5 +1,5 @@
 /* «Carte» da sola: funziona anche senza rete. Prima la rete (così gli aggiornamenti arrivano), poi la copia sul telefono. */
-const V = 'carte-1c640f68bc9d', FILES = ['./', './index.html', './avvio.js', './prima.js', './app.js', './motore.js', './carte.js', './carte-regole.json', './manifest.webmanifest', './icon-180.png', './icon-192.png'];
+const V = 'carte-10897d8ebac4', FILES = ['./', './index.html', './avvio.js', './prima.js', './app.js', './motore.js', './carte.js', './carte-regole.json', './manifest.webmanifest', './icon-180.png', './icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('carte-') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => { const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return;
