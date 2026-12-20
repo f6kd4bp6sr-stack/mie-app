@@ -147,7 +147,7 @@
     var cuoreGrad = function (n, a, b, c) { return '<linearGradient id="' + id + n + '" x1="0" y1="0" x2="1" y2="1">' + a + b + (c || '') + '</linearGradient>'; };
     var st = function (o, c, a) { return '<stop offset="' + o + '" stop-color="' + c + '"' + (a != null ? ' stop-opacity="' + a + '"' : '') + '/>'; };
 
-    s += '<svg><defs>';
+    s += '<div data-orl style="position:relative;overflow:hidden;border-radius:15%;contain:layout paint;isolation:isolate"><svg><defs>';
     s += '<linearGradient id="' + id + 'bx" x1="0" y1="0" x2="0" y2="1">' + st(0, '#3A3129') + st(1, '#110E0C') + '</linearGradient>';
     s += cuoreGrad('ca', st(0, '#FFFFFF'), st(0.25, '#E3E1DC'), st(0.5, '#7E7A73') + st(0.72, '#1B1917') + st(1, '#B9B5AC'));          // lunetta: luce in alto a sinistra, ombra in basso a destra
     s += cuoreGrad('cb', st(0, '#1B1916'), st(0.5, '#77716A'), st(1, '#E8E2D4'));                                // smusso interno, luce inversa
@@ -155,10 +155,7 @@
     s += '<radialGradient id="' + id + 'vl" cx=".3" cy=".24" r=".5">' + st(0, '#9A7440', 0.2) + st(1, '#9A7440', 0) + '</radialGradient>';
     s += '<radialGradient id="' + id + 'ln" cx=".5" cy=".5" r=".5">' + st(0.7, '#000', 0) + st(1, '#000', 0.5) + '</radialGradient>';
     s += '<linearGradient id="' + id + 'or" gradientUnits="userSpaceOnUse" x1=".15" y1=".1" x2=".85" y2=".9">' + st(0, '#FFF6DC') + st(0.5, '#C39B4F') + st(1, '#FFF0C4') + '</linearGradient>';
-    s += cuoreGrad('oh', st(0, '#FFFFFF'), st(0.5, '#C09A4E'), st(1, '#FFF0C4'));                               // lancetta minuti (livello alto)
-    s += cuoreGrad('o2', st(0, '#E8CF98'), st(0.5, '#7E602C'), st(1, '#C4A466'));                               // lancetta ore (livello basso)
     s += '<linearGradient id="' + id + 'rb" gradientUnits="userSpaceOnUse" x1=".2" y1=".3" x2=".8" y2=".8">' + st(0, '#FF8A6E') + st(1, '#98301F') + '</linearGradient>';
-    s += '<linearGradient id="' + id + 'rs" x1="0" y1="0" x2="1" y2="0">' + st(0, '#FF9C84') + st(0.5, '#D9503F') + st(1, '#7A2316') + '</linearGradient>';
     s += cuoreGrad('vt', st(0, '#FFFFFF', 0.8), st(0.45, '#FFFFFF', 0.3), st(1, '#FFFFFF', 0.22));
     s += '<linearGradient id="' + id + 'v2" x1="0" y1="0" x2="1" y2="1">' + st(0, '#FFFFFF', 0.1) + st(1, '#FFFFFF', 0.5) + '</linearGradient>';
     s += '<linearGradient id="' + id + 'is" x1="0" y1="0" x2="1" y2="1">' + st(0, '#000', 0.95) + st(0.45, '#000', 0.25) + st(1, '#000', 0) + '</linearGradient>';
@@ -179,11 +176,9 @@
     s += '<linearGradient id="' + id + 'c3" gradientUnits="userSpaceOnUse" x1=".92" y1=".08" x2=".08" y2=".92">' + st(0, '#FFF', 0) + st(0.22, '#FFF', 0.3) + st(0.32, '#FFF', 0) + st(0.62, '#000', 0.28) + st(0.72, '#000', 0) + st(0.9, '#FFF', 0.18) + st(1, '#FFF', 0) + '</linearGradient>';   // seconda direzione: spazzolatura circolare
     s += '<linearGradient id="' + id + 'c4" gradientUnits="userSpaceOnUse" x1=".08" y1=".08" x2=".92" y2=".92">' + st(0, '#0B0806') + st(0.45, '#2A231B') + st(0.55, '#6A5A44') + st(1, '#A8977A') + '</linearGradient>';   // rehaut inclinato
     s += '<radialGradient id="' + id + 'so" gradientUnits="userSpaceOnUse" cx=".47" cy=".47" r=".52">' + st(0, '#6A4B26', 0.34) + st(0.5, '#3A2812', 0.14) + st(1, '#000', 0) + '</radialGradient>';   // alone caldo centrale
-    s += '<radialGradient id="' + id + 'fs" cx=".5" cy=".5" r=".052" spreadMethod="repeat">' + st(0, '#1C130B') + st(0.5, '#080503') + st(1, '#1C130B') + '</radialGradient>';   // fondo dei contatori: cerchi concentrici
     s += '<linearGradient id="' + id + 'g1" gradientUnits="userSpaceOnUse" x1=".1" y1=".08" x2=".55" y2=".5">' + st(0, '#FFF', 0.92) + st(0.45, '#FFF', 0.4) + st(1, '#FFF', 0) + '</linearGradient>';   // fascia del vetro: sfuma verso il centro
     s += '<linearGradient id="' + id + 'fl" x1="0" y1="0" x2="1" y2="1">' + st(0, '#FFF', 0.95) + st(0.4, '#FFF', 0.05) + st(0.6, '#FFF', 0.05) + st(1, '#FFF', 0.7) + '</linearGradient>';
     s += '<linearGradient id="' + id + 'cm" gradientUnits="userSpaceOnUse" x1=".15" y1=".1" x2=".85" y2=".9">' + st(0, '#FFF8E2') + st(0.5, '#EBD6A4') + st(1, '#D2B77E') + '</linearGradient>';   // faccia dei numeri: crema
-    s += '<radialGradient id="' + id + 'ps" cx=".32" cy=".28" r=".8">' + st(0, '#FFFFFF') + st(0.3, '#F1D98F') + st(0.7, '#A98938') + st(1, '#4E3A12') + '</radialGradient>';
     s += '</defs>';
 
     // Riquadro scuro arrotondato: superficie convessa, smusso chiaro in alto a sinistra e scuro in basso a destra
@@ -214,7 +209,9 @@
     // Binario dei minuti: due anelli sottili e 120 tacche
     s += '<circle cx=".5" cy=".5" r=".4805" fill="none" stroke="#D9BE84" stroke-opacity=".35" stroke-width=".003"/>';
     s += '<circle cx=".5" cy=".5" r=".426" fill="none" stroke="#D9BE84" stroke-opacity=".3" stroke-width=".003"/>';
-    s += '<circle cx=".5" cy=".5" r=".452" pathLength="120" transform="rotate(-90 .5 .5)" fill="none" stroke="#D9BE84" stroke-opacity=".6" stroke-width=".03" stroke-dasharray=".16 .84" stroke-dashoffset=".08"/>';
+    var TM = '';
+    for (var k = 0; k < 120; k++) TM += 'M' + pt(k * 3, 0.437, 0.5, 0.5) + 'L' + pt(k * 3, 0.467, 0.5, 0.5);
+    s += '<path d="' + TM + '" fill="none" stroke="#D9BE84" stroke-opacity=".6" stroke-width=".0038"/>';
     // Tacche delle ore: 12 batoncini crema, più lunghi a 3, 6, 9
     var B = '', B2 = '';
     for (var i = 0; i < 12; i++) {
@@ -233,10 +230,14 @@
     var cont = function (c) {
       var x = c[0], y = c[1];
       var o = '<circle cx="' + x + '" cy="' + y + '" r=".1275" fill="none" stroke="#000" stroke-opacity=".5" stroke-width=".006" transform="translate(-.002 -.003)"/>';
-      o += '<circle cx="' + x + '" cy="' + y + '" r=".1245" fill="' + u('fs') + '"/>';
+      var cf = '';
+      for (var q = 0; q < 9; q++) { var rr = r3(0.02 + q * 0.012); cf += 'M' + r3(x + rr) + ' ' + y + 'A' + rr + ' ' + rr + ' 0 1 0 ' + r3(x - rr) + ' ' + y + 'A' + rr + ' ' + rr + ' 0 1 0 ' + r3(x + rr) + ' ' + y; }
+      o += '<circle cx="' + x + '" cy="' + y + '" r=".1245" fill="#0B0704"/><path d="' + cf + '" fill="none" stroke="#1C130B" stroke-width=".006"/>';
       o += '<circle cx="' + x + '" cy="' + y + '" r=".1215" fill="none" stroke="' + u('ic') + '" stroke-width=".0125"/>';
       o += '<circle cx="' + x + '" cy="' + y + '" r=".1135" fill="none" stroke="' + u('is') + '" stroke-opacity=".9" stroke-width=".014"/>';
-      o += '<circle cx="' + x + '" cy="' + y + '" r=".108" pathLength="30" transform="rotate(-90 ' + x + ' ' + y + ')" fill="none" stroke="#D9BE84" stroke-opacity=".5" stroke-width=".022" stroke-dasharray=".12 .88" stroke-dashoffset=".06"/>';
+      var ct = '';
+      for (var z = 0; z < 30; z++) ct += 'M' + pt(z * 12, 0.097, x, y) + 'L' + pt(z * 12, 0.119, x, y);
+      o += '<path d="' + ct + '" fill="none" stroke="#D9BE84" stroke-opacity=".5" stroke-width=".0027"/>';
       return o;
     };
     s += cont(SUBS.t) + cont(SUBS.p) + cont(SUBS.g);
@@ -248,10 +249,9 @@
       s += '<path data-r="arc' + k + '" d="" fill="none" stroke="#FFD2C2" stroke-opacity=".6" stroke-width=".0035" stroke-dasharray=".0072 .0046" transform="translate(-.0018 -.0028)"/>';
     });
     // Segno delle 24 ore (mezzogiorno in alto): piccola lancetta rubino rifinita, con ombra, che sporge dal bordo come nell'originale
-    var seg = 'M0 -.104L0 -.128';
-    s += '<g transform="translate(.5 .735)"><g data-r="m24"><path d="' + seg + '" stroke="#000" stroke-opacity=".6" stroke-width=".017" stroke-linecap="round" transform="translate(.004 .006)"/>';
-    s += '<path d="' + seg + '" stroke="#6E1F12" stroke-width=".0155" stroke-linecap="round"/><path d="' + seg + '" stroke="#D9503F" stroke-width=".0105" stroke-linecap="round"/>';
-    s += '<path d="' + seg + '" stroke="#FF9C84" stroke-opacity=".85" stroke-width=".003" stroke-linecap="round" transform="translate(-.0022 0)"/></g></g>';
+    s += '<path data-r="m24" d="" stroke="#000" stroke-opacity=".6" stroke-width=".017" stroke-linecap="round" transform="translate(.004 .006)"/>';
+    s += '<path data-r="m24" d="" stroke="#6E1F12" stroke-width=".0155" stroke-linecap="round"/><path data-r="m24" d="" stroke="#D9503F" stroke-width=".0105" stroke-linecap="round"/>';
+    s += '<path data-r="m24" d="" stroke="#FF9C84" stroke-opacity=".85" stroke-width=".003" stroke-linecap="round" transform="translate(-.0022 0)"/>';
 
     // Luna (coordinate assolute): pozzo scuro, disco in ombra con crateri tenui, parte illuminata, crateri scavati, sfera, anello d'oro in rilievo
     var LX = LC[0], LY = LC[1];
@@ -294,32 +294,44 @@
     s += '<path d="M.955 .64A.47 .47 0 0 1 .6 .955Q.76 .85 .955 .64Z" fill="' + u('v2') + '"/>';
     s += '<circle cx=".5" cy=".5" r=".4655" fill="none" stroke="' + u('fl') + '" stroke-width=".005"/>';
 
-    // Lancette, in primo piano: ore (sotto), minuti, perno, secondi (sopra)
-    s += '<g transform="translate(.5 .5) scale(.935)">';
-    // Ombre nette che ruotano con la lancetta ma restano spostate in basso a destra; più alta è la lancetta, più è staccata e morbida
-    var ombra = function (k, m, dx, dy, op, soft) {
-      return '<g transform="translate(' + dx + ' ' + dy + ')" fill="#000" stroke="#000" stroke-linejoin="round"><g data-r="' + k + '"><path d="' + m.d + '" fill-rule="evenodd" fill-opacity="' + op + '" stroke="none"/><path d="' + m.d + '" fill-rule="evenodd" fill-opacity="' + r3(op * 0.3) + '" stroke-opacity="' + r3(op * 0.3) + '" stroke-width="' + soft + '"/></g></g>';
+    s += '</g></svg>';   // fine del livello 0 (statico)
+
+    // Livelli mobili: ogni lancetta è un <svg> proprio dentro un <div> che ruota (transform CSS sul div, mai su elementi SVG).
+    // L'ombra è un div esterno fermo, spostato in basso a destra, che contiene il div che ruota con la lancetta.
+    var SV = function (defs, body) { return '<svg viewBox="0 0 1000 1000" width="100%" height="100%" aria-hidden="true" focusable="false" style="display:block"><defs>' + defs + '</defs><g transform="translate(500 500) scale(822.8)">' + body + '</g></svg>'; };
+    var LV = 'position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;';
+    var ruota = function (k, body, defs, tr) {
+      return '<div style="' + LV + (tr ? 'transform:translate(' + tr[0] + '%,' + tr[1] + '%)' : '') + '"><div data-r="' + k + '" style="' + LV + 'transform-origin:50% 50%;will-change:transform">' + SV(defs, body) + '</div></div>';
+    };
+    var T = '';                              // suffisso: ogni livello ha i suoi gradienti (id unici)
+    var dg = function (n, a, b, c) { return '<linearGradient id="' + id + T + n + '" x1="0" y1="0" x2="1" y2="1">' + st(0, a) + st(0.5, b) + st(1, c) + '</linearGradient>'; };
+    var gH = function () { return dg('h1', '#FFFFFF', '#C09A4E', '#FFF0C4'); }, gO = function () { return dg('h2', '#E8CF98', '#7E602C', '#C4A466'); };
+    var gS = function () { return '<linearGradient id="' + id + T + 'h3" x1="0" y1="0" x2="1" y2="0">' + st(0, '#FF9C84') + st(0.5, '#D9503F') + st(1, '#7A2316') + '</linearGradient>'; };
+    var f = function (n) { return 'url(#' + id + T + n + ')'; };
+    var ombra = function (m, op, soft) {
+      return '<path d="' + m.d + '" fill="#000" fill-rule="evenodd" fill-opacity="' + op + '"/><path d="' + m.d + '" fill="#000" fill-rule="evenodd" fill-opacity="' + r3(op * 0.3) + '" stroke="#000" stroke-linejoin="round" stroke-opacity="' + r3(op * 0.3) + '" stroke-width="' + soft + '"/>';
     };
     // Sezione a due falde (dauphine): metà in luce, metà in ombra lungo l'asse
-    var corpo = function (k, m, fill) {
-      return '<g data-r="' + k + '"><path d="' + m.d + '" fill-rule="evenodd" fill="' + fill + '" stroke="#3B2A10" stroke-width=".0028" stroke-linejoin="round"/><path d="' + m.f + '" fill-rule="evenodd" fill="#000" fill-opacity=".34"/><path d="' + m.l + '" fill-rule="evenodd" fill="#FFF" fill-opacity=".2"/><path d="' + m.d + '" fill="none" stroke="#FFF" stroke-opacity=".8" stroke-width=".002" stroke-linejoin="round" transform="translate(-.0016 -.0016)"/></g>';
+    var corpo = function (m, fill) {
+      return '<path d="' + m.d + '" fill-rule="evenodd" fill="' + fill + '" stroke="#3B2A10" stroke-width=".0028" stroke-linejoin="round"/><path d="' + m.f + '" fill-rule="evenodd" fill="#000" fill-opacity=".34"/><path d="' + m.l + '" fill-rule="evenodd" fill="#FFF" fill-opacity=".2"/><path d="' + m.d + '" fill="none" stroke="#FFF" stroke-opacity=".8" stroke-width=".002" stroke-linejoin="round" transform="translate(-.0016 -.0016)"/>';
     };
-    s += ombra('ore', ore, 0.006, 0.009, 0.6, 0.004) + corpo('ore', ore, u('o2'));
-    s += ombra('min', min, 0.015, 0.024, 0.5, 0.008) + corpo('min', min, u('oh'));
-    // Perno centrale a più gradini con cappuccio lucido
-    s += '<circle r=".047" cx=".009" cy=".013" fill="#000" fill-opacity=".45"/>';
-    s += '<circle r=".042" fill="' + u('o2') + '" stroke="#2A1D08" stroke-width=".003"/>';
-    s += '<circle r=".0385" fill="none" stroke="#FFF" stroke-opacity=".6" stroke-width=".0022" transform="translate(-.0012 -.0014)"/>';
-    s += '<circle r=".0335" fill="' + u('oh') + '" stroke="#3B2A10" stroke-width=".003"/>';
-    s += '<circle r=".027" fill="#1E1406"/>';
-    s += '<circle r=".0245" fill="' + u('ps') + '"/>';
-    s += '<ellipse cx="-.0075" cy="-.009" rx=".0085" ry=".005" fill="#FFF" fill-opacity=".85" transform="rotate(-38 -.0075 -.009)"/>';
-    // Secondi: sottile, lunga come i minuti, con contrappeso; ombra sfalsata
-    s += '<g transform="translate(.026 .04)" opacity=".42"><g data-r="sec"><path d="' + sec.d + '" fill="#000" stroke="#000" stroke-opacity=".3" stroke-width=".006"/><circle cy=".086" r=".017" fill="#000"/></g></g>';
-    s += '<g data-r="sec"><path d="' + sec.d + '" fill="' + u('rs') + '"/>';
-    s += '<circle cy=".086" r=".017" fill="' + u('rs') + '" stroke="#5A1A10" stroke-width=".0018"/><circle cy=".086" r=".0065" fill="#1A0C08"/>';
-    s += '<circle r=".0155" fill="' + u('rs') + '" stroke="#5A1A10" stroke-width=".002"/><circle r=".0055" fill="#E8CF98"/><circle cx="-.004" cy="-.005" r=".0032" fill="#FFF" fill-opacity=".8"/></g>';
-    s += '</g></g></svg>';
+    var pc = ' fill="#000" fill-opacity=".42"';
+    var gP = function () { return '<radialGradient id="' + id + T + 'h4" cx=".32" cy=".28" r=".8">' + st(0, '#FFFFFF') + st(0.3, '#F1D98F') + st(0.7, '#A98938') + st(1, '#4E3A12') + '</radialGradient>'; };
+    var perno = function () { return '<circle r=".047" cx=".009" cy=".013" fill="#000" fill-opacity=".45"/>'
+      + '<circle r=".042" fill="' + f('h2') + '" stroke="#2A1D08" stroke-width=".003"/>'
+      + '<circle r=".0385" fill="none" stroke="#FFF" stroke-opacity=".6" stroke-width=".0022" transform="translate(-.0012 -.0014)"/>'
+      + '<circle r=".0335" fill="' + f('h1') + '" stroke="#3B2A10" stroke-width=".003"/><circle r=".027" fill="#1E1406"/><circle r=".0245" fill="' + f('h4') + '"/>'
+      + '<ellipse cx="-.0075" cy="-.009" rx=".0085" ry=".005" fill="#FFF" fill-opacity=".85" transform="rotate(-38 -.0075 -.009)"/>'; };
+    var sHand = function () { return '<path d="' + sec.d + '" fill="' + f('h3') + '"/><circle cy=".086" r=".017" fill="' + f('h3') + '" stroke="#5A1A10" stroke-width=".0018"/><circle cy=".086" r=".0065" fill="#1A0C08"/>'
+      + '<circle r=".0155" fill="' + f('h3') + '" stroke="#5A1A10" stroke-width=".002"/><circle r=".0055" fill="#E8CF98"/><circle cx="-.004" cy="-.005" r=".0032" fill="#FFF" fill-opacity=".8"/>'; };
+    T = 'a'; s += ruota('ore', ombra(ore, 0.6, 0.004), '', [0.494, 0.74]);
+    T = 'b'; s += ruota('ore', corpo(ore, f('h2')), gO());
+    T = 'c'; s += ruota('min', ombra(min, 0.5, 0.008), '', [1.234, 1.975]);
+    T = 'd'; s += ruota('min', corpo(min, f('h1')), gH());
+    T = 'e'; s += '<div style="' + LV + '">' + SV(gO() + gH() + gP(), perno()) + '</div>';
+    T = 'f'; s += ruota('sec', '<path d="' + sec.d + '"' + pc + '/><circle cy=".086" r=".017"' + pc + '/>', '', [2.14, 3.29]);
+    T = 'g'; s += ruota('sec', sHand(), gS());
+    s += '</div>';
     return s;
   }
 
@@ -389,6 +401,10 @@
     var h24 = function (ms) { var d = new Date(ms); return (d.getHours() + d.getMinutes() / 60 - 12) * 15; };
     imposta(inst, 'arcg', 'd', v.rise == null ? '' : arco(SUBS.g, RS, h24(v.rise), h24(v.set)));
   }
+  function ruotaDiv(inst, k, deg) {
+    var l = inst.rif[k];
+    if (l) for (var i = 0; i < l.length; i++) l[i].style.transform = 'rotate(' + deg + 'deg)';
+  }
   function mostraLuna(inst, ms) {
     var blocco = Math.floor(ms / 600e3);     // la fase cambia pianissimo: ogni 10 minuti basta
     if (blocco === inst.blocco) return;
@@ -404,15 +420,14 @@
   function aggiorna(inst, d) {
     var h = d.getHours(), m = d.getMinutes(), s = d.getSeconds();
     var ore = r3(((h % 12) + m / 60 + s / 3600) * 30), min = r3((m + s / 60) * 6), g24 = r3((h + m / 60 - 12) * 15);
-    if (!inst.anims) {                       // senza Web Animations: attributo transform, una volta al secondo
-      if (ore !== inst.aOre) { inst.aOre = ore; imposta(inst, 'ore', 'transform', 'rotate(' + ore + ')'); }
-      if (min !== inst.aMin) { inst.aMin = min; imposta(inst, 'min', 'transform', 'rotate(' + min + ')'); }
-      imposta(inst, 'sec', 'transform', 'rotate(' + r3(s * 6) + ')');
+    if (!inst.anims) {                       // senza Web Animations: style.transform sui div, una volta al secondo
+      ruotaDiv(inst, 'ore', ore); ruotaDiv(inst, 'min', min); ruotaDiv(inst, 'sec', r3(s * 6));
     }
     var et = 'Orologio: ore ' + pad2(h) + ':' + pad2(m);
     if (et !== inst.et) {                    // al minuto: etichetta, segno delle 24 ore, luna
-      inst.et = et; inst.svg.setAttribute('aria-label', et);
-      imposta(inst, 'm24', 'transform', 'rotate(' + g24 + ')');
+      inst.et = et; inst.lab.setAttribute('aria-label', et);
+      var q1 = pt(g24, 0.104, 0.5, 0.735), q2 = pt(g24, 0.128, 0.5, 0.735), dm = 'M' + q1 + 'L' + q2;
+      imposta(inst, 'm24', 'd', dm);
       mostraLuna(inst, d.getTime());
     }
   }
@@ -425,12 +440,11 @@
   var PERIODI = { ore: 43200000, min: 3600000, sec: 60000 };
   function creaAnim(inst) {
     var n0 = inst.rif.sec;
-    if (!n0 || !n0[0] || typeof n0[0].animate !== 'function') { inst.anims = null; return; }
+    if (!n0 || !n0[0] || typeof n0[0].animate !== 'function') { inst.anims = null; return; }   // ripiego: style.transform al secondo
     var kf = [{ transform: 'rotate(0deg)' }, { transform: 'rotate(360deg)' }];
     inst.anims = [];
     Object.keys(PERIODI).forEach(function (k) {
       inst.rif[k].forEach(function (n) {
-        n.style.transformBox = 'view-box'; n.style.transformOrigin = '0 0';   // rotazione attorno all'origine locale, esplicita (Safari)
         var a = n.animate(kf, { duration: PERIODI[k], iterations: Infinity, easing: k === 'sec' ? easing() : 'linear' });
         a.pause(); inst.anims.push({ a: a, k: k });
       });
@@ -520,15 +534,15 @@
     spazza();
     var id = 'or' + (++uid) + '-';
     el.innerHTML = svgTesto(id);
-    var svg = el.firstChild;
+    var root = el.firstChild, svg = root.firstChild;
     svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
     svg.setAttribute('viewBox', '0 0 1000 1000');
     svg.setAttribute('role', 'img');
     svg.setAttribute('focusable', 'false');
     svg.setAttribute('style', 'display:block;width:100%;height:auto;max-width:100%');  // angoli e ombra del riquadro sono nel CSS della pagina (.og-clock)
-    var inst = { el: el, svg: svg, ora: typeof op.ora === 'function' ? op.ora : null, meteo: op.meteo !== false, vivo: true, on: false, dentro: true,
-      timer: 0, anims: null, rif: {}, visto: svg.isConnected, aOre: null, aMin: null, et: '', blocco: null, letto: 0, io: null };
-    Array.prototype.forEach.call(svg.querySelectorAll('[data-r]'), function (n) {
+    var inst = { el: el, svg: root, lab: svg, ora: typeof op.ora === 'function' ? op.ora : null, meteo: op.meteo !== false, vivo: true, on: false, dentro: true,
+      timer: 0, anims: null, rif: {}, visto: root.isConnected, aOre: null, aMin: null, et: '', blocco: null, letto: 0, io: null };
+    Array.prototype.forEach.call(root.querySelectorAll('[data-r]'), function (n) {
       var k = n.getAttribute('data-r');
       (inst.rif[k] = inst.rif[k] || []).push(n);
     });
@@ -540,8 +554,8 @@
     if (typeof IntersectionObserver === 'function') {
       inst.io = new IntersectionObserver(function (es) {
         inst.dentro = es[es.length - 1].isIntersecting;
-        if (inst.visto && !svg.isConnected) { smonta(inst); return; }
-        inst.visto = inst.visto || svg.isConnected;
+        if (inst.visto && !root.isConnected) { inst.dentro = false; valuta(inst); return; }   // staccato: in pausa; se ritorna riparte, altrimenti lo toglie spazza()
+        inst.visto = inst.visto || root.isConnected;
         valuta(inst);
       });
       inst.io.observe(el);
