@@ -1,67 +1,88 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-19T13:10+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-20T05:16+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra",
-        "t": "Manovra: la commissione Bilancio approva Quota 64 e ritira la riapertura del condono 2003",
-        "s": "La commissione Bilancio della Camera ha approvato l'uscita anticipata sperimentale Quota 64: 39 anni di contributi per gli uomini, 38 per le donne, domande entro il 30 aprile 2027. Ritirata la riapertura del condono edilizio del 2003. Il testo va in Aula domenica, con la fiducia attesa lunedì.",
-        "d": "2026-12-19",
+        "id": "it-manovra-fiducia",
+        "t": "Manovra: ok notturno in commissione, fiducia alla Camera martedì, voto finale in Senato il 30 dicembre",
+        "s": "La commissione Bilancio ha chiuso le modifiche nella notte. Tornano Quota 64 (64 anni e 39 di contributi, 38 per le donne) con assegno da maggio 2027 e il condono edilizio per circa 4,26 milioni di pratiche. Fiducia alla Camera martedì, approvazione definitiva in Senato prevista il 30 dicembre.",
+        "d": "2026-12-20",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/19/manovra-2027-novita-emendamenti-commissione-bilancio"
-          },
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/"
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/economia/manovra-novita-testo-quota-64-condono-rottamazioni_5wddVvIqqDqD9E5t9TJLj9"
           }
         ]
       },
       {
-        "id": "it-lampedusa",
-        "t": "Lampedusa, naufragio con almeno 15 morti, tra cui sette bambini: oggi arriva il ministro Piantedosi",
-        "s": "Il gommone partito dalla Libia ha urtato gli scogli a Cala Maluk: 32 persone salvate su almeno 49 a bordo. A Lampedusa è stato proclamato il lutto cittadino. Nella notte la Guardia costiera ha soccorso altre 133 persone su quattro barche.",
+        "id": "it-meteo-allerte",
+        "t": "Maltempo, allerta arancione in Emilia-Romagna, Liguria e Toscana per domenica 20 dicembre",
+        "s": "Una perturbazione atlantica porta piogge e neve in quota al Nord e in parte del Centro. Allerta arancione per rischio idrogeologico in Emilia-Romagna, nel Levante ligure e in una zona della Toscana; gialla in altre aree toscane e in Campania.",
         "d": "2026-12-19",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/19/lampedusa-naufragio-strage-migranti-ultime-news"
+            "url": "https://tg24.sky.it/cronaca/2026/12/19/meteo-previsioni-allerte-domani"
           }
         ]
       },
       {
-        "id": "it-ponza-aliscafo",
-        "t": "Aliscafo affondato a Ponza: il comandante indagato per naufragio colposo",
-        "s": "L'aliscafo Rigel, partito da Napoli, ha urtato uno scoglio vicino a Ponza mercoledì sera dopo una brusca virata. Senza passeggeri a bordo, c'erano sette membri dell'equipaggio e due feriti gravi, tra cui il comandante, ora indagato.",
-        "d": "2026-12-18",
+        "id": "it-riserva-alimentare",
+        "t": "Manovra: proposta una società pubblica per le scorte di cibo in caso di crisi",
+        "s": "Un emendamento dei relatori prevede la Riserva Alimentare Nazionale, società del ministero dell'Economia operativa dal 2027. Gestirebbe scorte e magazzini con 3 milioni iniziali più altri fondi. Il Pd ne chiede il ritiro per l'assenza di discussione in commissione Agricoltura.",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/"
+            "url": "https://ilpost.it/2026/12/19/riserva-alimentare-nazionale-legge-di-bilancio-2027"
+          }
+        ]
+      },
+      {
+        "id": "it-chiomenti-hacker",
+        "t": "Attacco informatico allo studio legale Chiomenti: sottratti file con bozze di accordi",
+        "s": "Secondo Bloomberg il gruppo «2027 Dataleaks» ha rubato documenti riservati dello studio. Chiomenti conferma una violazione tramite ingegneria sociale su un dipendente, parla di pochi file di natura commerciale senza impatto sui sistemi e dice di aver avvisato le autorità.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/19/attacco-hacker-studio-chiomenti"
           }
         ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-ucraina",
-        "t": "Ucraina: attacchi nella notte a Zaporizhzhia e droni su Rostov sul Don",
-        "s": "Un attacco russo su Zaporizhzhia ha ucciso un uomo di 44 anni e ferito tre persone; un drone ha colpito una chiesa sull'isola di Khortytsia. In Russia, a Rostov sul Don, droni ucraini hanno danneggiato tre palazzi e circa 350 residenti sono stati evacuati.",
+        "id": "mo-iran-hormuz",
+        "t": "Iran avverte gli Usa: rischi maggiori per le truppe se i combattimenti riprendono",
+        "s": "Il comandante militare iraniano Ali Abdollahi ha detto che un'eventuale ripresa della guerra esporrebbe di più i soldati americani. Le forze di sicurezza iraniane riferiscono che quattro petroliere hanno urtato mine nello Stretto di Hormuz e preso fuoco.",
+        "d": "2026-12-20",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-israele-proteste",
+        "t": "Tel Aviv, proteste contro il governo Eisenkot: bloccata l'autostrada, scontri con la polizia",
+        "s": "Manifestazioni convocate dall'ex premier Netanyahu, ora all'opposizione. Alcuni dimostranti hanno bloccato l'Ayalon e acceso un falò; la polizia ha usato granate stordenti. Le forze di sicurezza hanno evacuato il presidente della Knesset Kahana, bloccato in casa da una folla.",
         "d": "2026-12-19",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/19/guerra-ucraina-russia-ultime-notizie-diretta"
+            "url": "https://tg24.sky.it/mondo/2026/12/19/israele-proteste-contro-governo-eisenkot-netanyahu-foto"
           }
         ]
       },
       {
         "id": "mo-gaza-unifil",
-        "t": "Medio Oriente: raid a Gaza e risoluzione Onu che prolunga alcune missioni Unifil fino al 2027",
-        "s": "Secondo l'ospedale Al-Aqsa un raid israeliano sul campo di Maghazi ha ucciso una madre e la figlia. Il Consiglio di Sicurezza ha approvato una risoluzione che permette all'Unifil di proseguire alcune attività fino al 2027.",
+        "t": "Gaza e Libano: raid a Maghazi, l'Onu proroga alcune missioni Unifil fino al 2027",
+        "s": "Un raid israeliano su un'abitazione nel campo di Maghazi ha ucciso una madre e la figlia. Il Consiglio di Sicurezza ha autorizzato Unifil a proseguire alcune attività fino al 2027. Secondo Channel 12 il governo israeliano darebbe a Hamas quattro mesi per il disarmo.",
         "d": "2026-12-19",
         "fonti": [
           {
@@ -69,68 +90,13 @@
             "url": "https://tg24.sky.it/mondo/2026/12/19/guerra-iran-usa-trump-news-diretta"
           }
         ]
-      },
-      {
-        "id": "mo-francia-bilancio",
-        "t": "Francia: approvata la legge di bilancio con l'articolo 49.3, bocciate le mozioni di sfiducia",
-        "s": "Il governo Lecornu ha fatto passare il bilancio 2027 senza voto; il Rassemblement National non ha sostenuto le sfiducie. L'obiettivo è portare il deficit dal 5,4% al 5% del Pil. Sabato sono previste proteste contro il carovita.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia/"
-          }
-        ]
-      },
-      {
-        "id": "mo-germania-servizi",
-        "t": "Germania: approvata la riforma che amplia i poteri dei servizi segreti",
-        "s": "Il Bundesrat ha approvato in via definitiva la riforma: le agenzie potranno condurre operazioni informatiche e di disinformazione, e il servizio estero anche sabotaggi. Il governo la motiva con la «guerra ibrida» russa; alcuni esperti temono abusi futuri.",
-        "d": "2026-12-18",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/18/germania-riforma-servizi-segreti/"
-          }
-        ]
       }
     ],
     "estero": [
       {
-        "id": "es-armi-israele",
-        "t": "Usa, via libera a vendite di armi a Israele per quasi 7 miliardi di dollari",
-        "s": "Il Dipartimento di Stato ha notificato al Congresso, in pausa fino al 3 gennaio, tre pacchetti: 2,8 miliardi per bombe pesanti, 3,2 miliardi per munizioni guidate e circa 1 miliardo per intercettori. La senatrice democratica Shaheen ha criticato la consegna.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
-            "l": "en"
-          },
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-peru-frana",
-        "t": "Perù, frana a Huancavelica: salgono a 21 i morti, 11 dispersi",
-        "s": "Dopo giorni di piogge una frana ha colpito un distretto andino mercoledì sera: circa 40 case distrutte e 48 danneggiate, 350 persone in rifugi. Un rapporto tecnico del 2018 segnalava già un rischio molto alto. Il Paese è in emergenza per El Niño.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-cuba",
-        "t": "Cuba rafforza le difese mentre cresce la pressione militare degli Usa",
-        "s": "Un viceministro della Difesa ha detto all'Assemblea che i piani d'emergenza sono stati rivisti per possibili raid americani, dopo più voli di ricognizione Usa e oltre 1.700 esercitazioni locali. L'Avana dice che non ci sono negoziati in corso.",
+        "id": "es-cuba-difese",
+        "t": "Cuba rafforza le difese di fronte alla pressione militare americana",
+        "s": "Il vice ministro delle Forze armate Legra ha detto all'Assemblea che l'Avana ha rivisto i piani di emergenza per possibili attacchi aerei Usa e svolto oltre 1.700 esercitazioni locali. Il Parlamento chiede dialogo; il vice ministro degli Esteri esclude trattative in corso.",
         "d": "2026-12-18",
         "fonti": [
           {
@@ -139,37 +105,26 @@
             "l": "en"
           }
         ]
+      },
+      {
+        "id": "es-golan-caschi-blu",
+        "t": "Nepal e Siria chiedono un'inchiesta Onu sul colpo israeliano che ha ucciso quattro caschi blu nepalesi",
+        "s": "Il ministro degli Esteri nepalese a Damasco chiede piena responsabilità per il tiro d'artiglieria sul Golan occupato. Israele parla di colpo non intenzionale, avvia un'inchiesta e sospende i tiri di artiglieria. Il Consiglio di Sicurezza ha condannato l'attacco venerdì.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
+            "l": "en"
+          }
+        ]
       }
     ],
     "economia": [
       {
-        "id": "ec-bankitalia",
-        "t": "Bankitalia: Pil a +0,9% nel 2026, inflazione al 3,4%",
-        "s": "Le previsioni di Banca d'Italia indicano crescita dello 0,9% quest'anno e dello 0,7% nel 2027; l'inflazione sale al 3,4% nel 2026 e al 2,8% nel 2027, soprattutto per i prezzi dell'energia attesi più alti.",
-        "d": "2026-12-18",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/18/bankitalia-crescita-pil-inflazione"
-          }
-        ]
-      },
-      {
-        "id": "ec-stellantis",
-        "t": "Stellantis tocca il minimo storico in Borsa e poi chiude in rialzo del 2,4%",
-        "s": "Nella seduta di venerdì il titolo è sceso fino a circa 2,48 euro, nuovo minimo storico, per poi chiudere a 2,7 euro con una capitalizzazione di circa 7,7 miliardi.",
-        "d": "2026-12-18",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/18/stellantis-azioni-borsa-ultime-notizie"
-          }
-        ]
-      },
-      {
         "id": "ec-pensioni-gennaio",
-        "t": "Pensioni, cedolino di gennaio 2027: rivalutazione provvisoria al 3,2%",
-        "s": "La minima ordinaria passa da 611,85 a circa 631,43 euro al mese. Un emendamento alla manovra alza la rivalutazione per gli assegni tra quattro e sei volte la minima. A inizio anno possono arrivare conguagli Irpef.",
+        "t": "Pensioni, a gennaio rivalutazione provvisoria del 3,2%: minime verso 631 euro",
+        "s": "L'adeguamento provvisorio è del 3,2% e la minima passerebbe da 611,85 a circa 631,43 euro al mese. Un emendamento alla manovra, ancora da approvare, alzerebbe la quota di inflazione riconosciuta per le pensioni tra quattro e sei volte il minimo. Tornano anche le trattenute delle addizionali.",
         "d": "2026-12-19",
         "fonti": [
           {
@@ -179,14 +134,14 @@
         ]
       },
       {
-        "id": "ec-antitrust-enel",
-        "t": "Antitrust: istruttoria su Enel per due clausole sulle bollette non pagate",
-        "s": "L'Autorità contesta la possibilità di sospendere anche le forniture pagate regolarmente di chi ha più contratti con Enel. Se le clausole saranno ritenute vessatorie, potranno essere sanzionate; Enel può difendersi o modificarle.",
-        "d": "2026-12-18",
+        "id": "ec-bilancio-condono",
+        "t": "Legge di bilancio: la maggioranza rinuncia a riaprire il condono del 2003",
+        "s": "Dopo le critiche delle opposizioni la riapertura dei termini, chiesta da Fratelli d'Italia per la Campania, è stata ritirata. Salvini ha ritirato anche le modifiche leghiste sulle concessioni idroelettriche. Il testo deve passare alla Camera entro lunedì e al Senato entro fine anno.",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/"
+            "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/?homepagePosition=2.1"
           }
         ]
       }
@@ -195,7 +150,7 @@
       {
         "id": "to-metro-linea1",
         "t": "Manovra: 10 milioni per completare la linea 1 della metropolitana di Torino fino a Cascine Vica",
-        "s": "La commissione Bilancio ha approvato un emendamento che impegna il governo a trovare risorse, tramite il Fondo per il trasporto rapido di massa, per la tratta Fermi–Cascine Vica. Il cantiere è fermo da mesi per il fallimento dell'impresa.",
+        "s": "La commissione Bilancio ha approvato un emendamento di Grimaldi (Avs) che stanzia 10 milioni e impegna il governo a trovare i fondi per la tratta Fermi-Cascine Vica dal Fondo per il trasporto rapido di massa. Secondo il proponente l'opera è all'85% e il cantiere è fermo da mesi.",
         "d": "2026-12-19",
         "fonti": [
           {
@@ -207,7 +162,7 @@
       {
         "id": "to-carignano-incidente",
         "t": "Carignano, tre giovani morti in un incidente notturno in una rotonda",
-        "s": "Intorno alle 2 un'auto si è ribaltata nella rotonda tra strada Orbassano e via Virle: sono morti tre giovani tra 16 e 19 anni, un quarto è grave al Santa Croce di Cuneo. I carabinieri ricostruiscono la dinamica.",
+        "s": "Intorno alle 2 un'auto si è ribaltata nella rotonda tra strada Orbassano e via Virle: tre ragazzi tra 16 e 19 anni sono morti, un quarto occupante è grave all'ospedale di Cuneo. I carabinieri ricostruiscono la dinamica; si ipotizza una velocità eccessiva.",
         "d": "2026-12-19",
         "fonti": [
           {
@@ -217,35 +172,23 @@
         ]
       },
       {
-        "id": "to-botti-sequestro",
-        "t": "Torino: sequestrati oltre 700 chili di materiale pirotecnico in case private, un arresto",
-        "s": "La Polizia ha sequestrato i fuochi detenuti illegalmente, in parte artigianali, prima della manifestazione a Vanchiglia. Un arresto e quattro denunce; le indagini sono preliminari.",
-        "d": "2026-12-18",
+        "id": "to-sant-ambrogio",
+        "t": "Incidente a Sant'Ambrogio di Torino: quattro feriti, un 36enne in codice rosso a Rivoli",
+        "s": "Nella notte, verso le 23, più auto sono state coinvolte in uno scontro a Sant'Ambrogio. Un uomo di 36 anni è stato portato in codice rosso a Rivoli, gli altri tre feriti, meno gravi, all'ospedale San Luigi di Orbassano.",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://torinoggi.it/2026/12/18/leggi-notizia/argomenti/cronaca-11/articolo/un-arsenale-pirotecnico-in-casa-sequestrati-700-chili-di-esplosivi-prima-del-corteo-in-vanchiglia.html"
+            "url": "https://www.torinoggi.it/2026/12/19/leggi-notizia/argomenti/cronaca-11/articolo/maxi-incidente-nella-notte-a-santambrogio-un-36enne-in-codice-rosso-a-rivoli.html"
           }
         ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-scuole-montagna",
-        "t": "Cuneese, scuole di montagna: entro il 2035 i bambini di 6-13 anni potrebbero scendere a 4.795",
-        "s": "Lo studio di Uncem su sette aree della provincia di Cuneo prevede il calo senza migrazioni; con saldo migratorio positivo si arriverebbe a 5.225. In Piemonte 192 comuni montani su 473 non hanno una scuola statale.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Targatocn",
-            "url": "https://www.targatocn.it/2026/12/19/leggi-notizia/argomenti/attualita/articolo/scuole-di-montagna-il-cuneese-guarda-al-2035-i-flussi-migratori-possono-frenare-il-calo-degli-stud.html"
-          }
-        ]
-      },
-      {
         "id": "pi-sfruttamento-cuneo",
         "t": "Cuneo: controllo giudiziario su un'azienda agricola per sfruttamento del lavoro",
-        "s": "Il Gip ha disposto l'amministrazione giudiziaria e un sequestro fino a 22.392 euro. L'indagine è partita dalla morte di un lavoratore nel dormitorio aziendale. Siamo alle indagini preliminari.",
+        "s": "Dopo la morte di un lavoratore straniero nel dormitorio aziendale, il gip ha disposto il controllo giudiziario e un sequestro preventivo fino a 22.392 euro. Tra le irregolarità contestate paghe di circa 6,50 euro l'ora e alloggi senza riscaldamento. Siamo alle indagini preliminari.",
         "d": "2026-12-19",
         "fonti": [
           {
@@ -255,24 +198,91 @@
         ]
       },
       {
-        "id": "pi-maltempo",
-        "t": "Piemonte: tornano le precipitazioni, venti forti sull'Appennino e neve a 1000-1500 metri",
-        "s": "Sabato pomeriggio e sera piogge in provincia di Alessandria e sulle Alpi; la quota neve sale leggermente. Domenica i fenomeni si attenuano; lunedì possibile foehn nelle valli occidentali.",
+        "id": "pi-scuole-montagna",
+        "t": "Cuneese, scuole di montagna: entro il 2035 i bambini di 6-13 anni potrebbero scendere a 4.795",
+        "s": "Lo studio Uncem presentato a Cuneo stima il calo dagli attuali 5.641 a 4.795 senza migrazioni, o a 5.225 con flussi positivi. In Piemonte il 40,6% dei comuni totalmente montani non ha scuole statali. La Regione ha stanziato 750mila euro per il 2026-27.",
         "d": "2026-12-19",
         "fonti": [
           {
-            "n": "Radiogold",
+            "n": "Targatocn",
+            "url": "https://www.targatocn.it/2026/12/19/leggi-notizia/argomenti/attualita/articolo/scuole-di-montagna-il-cuneese-guarda-al-2035-i-flussi-migratori-possono-frenare-il-calo-degli-stud.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-maltempo",
+        "t": "Piemonte: tornano le precipitazioni, venti forti sull'Appennino e neve a 1000-1500 metri",
+        "s": "Tra il pomeriggio e la sera di sabato piogge sulle Alpi Pennine e Lepontine e sull'Appennino, con venti in intensificazione verso la Liguria. Domenica i fenomeni calano al mattino; lunedì possibile favonio nelle valli alpine occidentali.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "RadioGold",
             "url": "https://radiogold.it/news-alessandria/455330-precipitazioni-provincia-alessandria-piemonte/"
+          }
+        ]
+      },
+      {
+        "id": "pi-savigliano-treno",
+        "t": "Savigliano, uomo investito da un treno: linee per Cuneo e Savona ferme fino alle 13.30",
+        "s": "Sabato mattina la circolazione è rimasta ferma tra Cavallermaggiore e Savigliano. I treni sono ripartiti gradualmente alle 13.30; Trenitalia ha attivato bus sostitutivi tra Carmagnola e Fossano.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "Targatocn",
+            "url": "https://www.targatocn.it/2026/12/19/leggi-notizia/argomenti/attualita/articolo/savigliano-riattivata-la-circolazione-ferroviaria-dopo-linvestimento-mortale.html"
           }
         ]
       }
     ],
     "eventi": [
       {
+        "id": "ev-gran-madre",
+        "t": "«Quando a Natale scoppiò la pace»: apertura del Sacrario della Gran Madre",
+        "s": "Visite al Sacrario Militare per ricordare le tregue di Natale della Prima guerra mondiale, a cura di AssoFanti Torino.",
+        "d": "2026-12-19",
+        "quando": "dom 20 dic, 10-12 e 15-17",
+        "dove": "Piazza Gran Madre, Torino",
+        "fonti": [
+          {
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/it/visita/eventi/natale-di-capitale-2026"
+          }
+        ]
+      },
+      {
+        "id": "ev-avvento",
+        "t": "Calendario dell’Avvento in piazza Castello",
+        "s": "Ogni pomeriggio i Vigili del fuoco aprono una nuova casella del grande calendario.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/it/visita/eventi/calendario-dell-avvento-2026"
+          }
+        ],
+        "quando": "ogni giorno fino al 24 dic, 17:30",
+        "dove": "Piazza Castello, Torino"
+      },
+      {
+        "id": "ev-luci-artista",
+        "t": "Luci d'Artista: installazioni luminose in tutta la città",
+        "s": "Le opere luminose d'artista illuminano le vie e le piazze di Torino per l'inverno.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/en/visit/events/luci-dartista"
+          }
+        ],
+        "quando": "fino al 10 gen 2027 (31 installazioni)",
+        "dove": "In tutta la città, Torino",
+        "costo": "installazioni all'aperto, visibili in strada"
+      },
+      {
         "id": "ev-villaggio",
         "t": "Villaggio di Natale e pista di pattinaggio in piazza Solferino",
         "s": "Casette del mercatino e pista del ghiaccio nel centro città.",
-        "d": "2026-12-08",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Turismo Torino",
@@ -284,25 +294,38 @@
         "dove": "Piazza Solferino, Torino"
       },
       {
-        "id": "ev-avvento",
-        "t": "Calendario dell’Avvento in piazza Castello",
-        "s": "Ogni pomeriggio i Vigili del fuoco aprono una nuova casella del grande calendario.",
-        "d": "2026-12-06",
+        "id": "ev-lets-christmas",
+        "t": "Let's Christmas Show 2026",
+        "s": "Spettacolo natalizio nel programma degli eventi di Natale a Torino.",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Turismo Torino",
-            "url": "https://turismotorino.org/it/visita/eventi/calendario-dell-avvento-2026"
+            "url": "https://turismotorino.org/it/visita/eventi/eventi-di-natale-da-non-perdere-a-torino-2026-2027"
           }
         ],
-        "quando": "ogni giorno fino al 24 dic, 17:30",
-        "dove": "Piazza Castello, Torino",
-        "costo": "gratis"
+        "quando": "dom 20 dic 2026 (orario sul sito)",
+        "dove": "Teatro San Giuseppe, Torino"
+      },
+      {
+        "id": "ev-palazzo-madama-giardini",
+        "t": "Giardini. L'arte di vivere la natura nel Settecento, mostra a Palazzo Madama",
+        "s": "Esposizione dedicata ai giardini e al rapporto con la natura nel Settecento, in corso nel museo di piazza Castello.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "Eventi Città di Torino",
+            "url": "https://eventi.comune.torino.it/calendario/giardini-larte-di-vivere-la-natura-nel-settecento/"
+          }
+        ],
+        "quando": "fino a mer 6 gen 2027 (orari sul sito)",
+        "dove": "Palazzo Madama, piazza Castello, Torino"
       },
       {
         "id": "ev-tiepolo",
         "t": "I disegni dei Tiepolo, padre e figlio, ai Musei Reali",
         "s": "Mostra sull'opera grafica di Giambattista e Giandomenico Tiepolo.",
-        "d": "2026-12-08",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Turismo Torino",
@@ -315,60 +338,17 @@
         "costo": "15 €; gratis under 18"
       },
       {
-        "id": "ev-luci-artista",
-        "t": "Luci d'Artista: installazioni luminose in tutta la città",
-        "s": "Le opere luminose d'artista illuminano le vie e le piazze di Torino per l'inverno.",
-        "d": "2026-11-17",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/en/visit/events/luci-dartista"
-          }
-        ],
-        "quando": "fino al 10 gen 2027",
-        "dove": "In tutta la città, Torino",
-        "costo": "gratis (all'aperto)"
-      },
-      {
-        "id": "ev-palazzo-madama-giardini",
-        "t": "Giardini. L'arte di vivere la natura nel Settecento, mostra a Palazzo Madama",
-        "s": "Esposizione dedicata ai giardini e al rapporto con la natura nel Settecento, in corso nel museo di piazza Castello.",
-        "d": "2026-12-12",
-        "fonti": [
-          {
-            "n": "Eventi Città di Torino",
-            "url": "https://eventi.comune.torino.it/calendario/giardini-larte-di-vivere-la-natura-nel-settecento/"
-          }
-        ],
-        "quando": "fino a mer 6 gen 2027 (orari sul sito)",
-        "dove": "Palazzo Madama, piazza Castello, Torino"
-      },
-      {
-        "id": "ev-lets-christmas",
-        "t": "Let's Christmas Show 2026",
-        "s": "Spettacolo natalizio nel programma degli eventi di Natale a Torino.",
-        "d": "2026-12-15",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/it/visita/eventi/eventi-di-natale-da-non-perdere-a-torino-2026-2027"
-          }
-        ],
-        "quando": "dom 20 dic 2026 (orario sul sito)",
-        "dove": "Teatro San Giuseppe, Torino"
-      },
-      {
         "id": "ev-reggia",
         "t": "Sere di Natale alla Reggia di Venaria",
         "s": "Visite serali al Piano nobile e alla mostra «Atelier dei Moderni».",
-        "d": "2026-12-18",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Turismo Torino",
             "url": "https://turismotorino.org/it/visita/eventi/sere-di-natale-alla-reggia-2026"
           }
         ],
-        "quando": "dal 26 dic al 5 gen 2027, fino alle 21-22 (31 dic fino alle 17)",
+        "quando": "dal 26 dic al 5 gen 2027, apertura serale fino alle 21-22 (31 dic fino alle 17)",
         "dove": "Reggia di Venaria, Venaria Reale",
         "costo": "15 € (8 € solo Piano nobile)"
       }
@@ -377,8 +357,10 @@
       {
         "id": "spe-cin-avengers",
         "t": "Avengers: Doomsday",
-        "s": "Film d'azione e fantascienza dei fratelli Russo (150 min), nuovo capitolo della saga dei supereroi Marvel.",
-        "d": "2026-12-18",
+        "s": "Film d'azione e fantascienza dei fratelli Russo: eroi di più universi Marvel si alleano contro Victor Von Doom mentre il Multiverso rischia il collasso.",
+        "d": "2026-12-20",
+        "quando": "oggi dom 20 dic, orari indicativi: The Space dalle 10:00 alle 22:40; Cinema Ideal 15:00, 17:00, 18:05, 18:30, 21:10, V.O. sottotitolata 20:10",
+        "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
             "n": "MYmovies (The Space)",
@@ -388,85 +370,83 @@
             "n": "MYmovies (Cinema Ideal)",
             "url": "https://www.mymovies.it/cinema/torino/5071/"
           }
-        ],
-        "quando": "da sab 19 dic; orari indicativi al Cinema Ideal: 15:00, 17:00, 18:05, 18:30, 21:10, 21:30, V.O. sottotitolata 20:10; The Space: orari sul sito",
-        "dove": "The Space Cinema Torino e Cinema Ideal"
+        ]
       },
       {
         "id": "spe-cin-dune",
         "t": "Dune: Parte Tre",
-        "s": "Capitolo conclusivo della saga di fantascienza diretto da Denis Villeneuve (151 min), con Timothée Chalamet e Zendaya.",
-        "d": "2026-12-18",
+        "s": "Fantascienza di Denis Villeneuve: diciassette anni dopo la guerra, Irulan si unisce a una congiura contro Paul Atreides.",
+        "d": "2026-12-20",
+        "quando": "oggi dom 20 dic, orari indicativi: The Space 11:00, 14:15, 17:30, 20:45, 21:45; Cinema Ideal 15:30, 18:30, 21:30 (V.O. sottotitolata 21:30)",
+        "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
-            "n": "The Space Cinema",
+            "n": "The Space Cinema Torino",
             "url": "https://www.thespacecinema.it/cinema/torino/film/dune-parte-tre"
           }
-        ],
-        "quando": "da sab 19 dic; orari indicativi al Cinema Ideal: 18:30, 21:30; The Space: orari sul sito",
-        "dove": "The Space Cinema Torino e Cinema Ideal"
+        ]
       },
       {
         "id": "spe-cin-nella-gioia",
         "t": "Nella gioia e nel dolore",
-        "s": "Film drammatico di Ferzan Ozpetek, in sala dal 17 dicembre.",
-        "d": "2026-12-18",
+        "s": "Drammatico di Ferzan Ozpetek: un'attrice di cinquant'anni scopre un Alzheimer precoce e gli amici le restano accanto.",
+        "d": "2026-12-20",
+        "quando": "oggi dom 20 dic, orari indicativi: The Space 10:00, 14:50, 17:20, 20:30; Cinema Ideal 15:40, 18:20, 21:00",
+        "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
             "n": "ComingSoon (Cinema Ideal)",
             "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/"
           }
-        ],
-        "quando": "da sab 19 dic; orari indicativi al Cinema Ideal: 15:40, 18:20, 21:00; The Space: orari sul sito",
-        "dove": "The Space Cinema Torino e Cinema Ideal"
+        ]
       },
       {
         "id": "spe-cin-succedera",
         "t": "Succederà questa notte",
-        "s": "Film di Nanni Moretti, in programmazione a The Space Cinema Torino.",
-        "d": "2026-12-18",
+        "s": "Commedia sentimentale di Nanni Moretti: Greta e Matteo si incontrano sempre nel momento sbagliato, ma continuano a sperare.",
+        "d": "2026-12-20",
+        "quando": "oggi dom 20 dic, 19:10; altri orari sul sito della sala",
+        "dove": "The Space Cinema Torino",
         "fonti": [
           {
             "n": "MYmovies",
             "url": "https://www.mymovies.it/cinema/torino/?f=56515"
           }
-        ],
-        "quando": "da sab 19 dic: orari sul sito della sala",
-        "dove": "The Space Cinema Torino"
+        ]
       },
       {
         "id": "spe-cin-notte-fragole",
         "t": "La notte delle fragole (commedia)",
-        "s": "Commedia italiana di Alessandro Genovesi con Ficarra e Picone, Anna Foglietta e Vittoria Puccini.",
-        "d": "2026-12-18",
+        "s": "Commedia di Alessandro Genovesi: l'equilibrio di una famiglia cambia quando l'ex di una moglie chiede ospitalità.",
+        "d": "2026-12-20",
+        "quando": "oggi dom 20 dic, 23:25 e 00:25; altri orari sul sito della sala",
+        "dove": "The Space Cinema Torino",
         "fonti": [
           {
-            "n": "The Space Cinema",
+            "n": "The Space Cinema Torino",
             "url": "https://www.thespacecinema.it/cinema/torino/film/la-notte-delle-fragole"
           }
-        ],
-        "quando": "da sab 19 dic: orari sul sito della sala",
-        "dove": "The Space Cinema Torino"
+        ]
       },
       {
         "id": "spe-cin-hexe",
         "t": "Hexe - Il regno delle streghe (per tutti)",
-        "s": "Film d'animazione di Jason Hand e Fawn Veerasunthorn (109 min), adatto anche ai più piccoli.",
-        "d": "2026-12-18",
+        "s": "Animazione di Jason Hand e Fawn Veerasunthorn: la sedicenne Billie scopre di avere poteri magici e arriva nel regno incantato di Hexe.",
+        "d": "2026-12-20",
+        "quando": "oggi dom 20 dic, orari indicativi: The Space 13:05; Cinema Ideal 15:00",
+        "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
-            "n": "ComingSoon",
-            "url": "https://www.comingsoon.it/film/hexe-il-regno-delle-streghe/67718/scheda/"
+            "n": "MYmovies",
+            "url": "https://www.mymovies.it/cinema/torino/?f=54796"
           }
-        ],
-        "quando": "da sab 19 dic; orario indicativo al Cinema Ideal: 15:00 (6,50 €); The Space: orari sul sito",
-        "dove": "The Space Cinema Torino e Cinema Ideal"
+        ]
       },
       {
         "id": "spe-tea-buona-novella",
         "t": "La buona novella, teatro musicale su testi e musiche di De André",
         "s": "Spettacolo di teatro narrativo e musicale ispirato ai Vangeli apocrifi, regia di Ivana Ferri, con Bruno Maria Ferraro e Celeste Gugliandolo e musicisti dal vivo. Produzione Tangram Teatro e Teatro Stabile di Torino; dura 1 ora e 20 minuti senza intervallo.",
-        "d": "2026-12-12",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Teatro Stabile Torino",
@@ -480,7 +460,7 @@
         "id": "spe-tea-stupidi-intenti",
         "t": "I miei stupidi intenti, con Giuseppe Cederna e Arianna Scommegna",
         "s": "Regia di Michele Altamura e Gabriele Paolocà, in scena anche Leonardo Capuano e gli stessi Altamura e Paolocà. Dura 1 ora e 40 minuti senza intervallo.",
-        "d": "2026-12-12",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Teatro Stabile Torino",
@@ -494,21 +474,21 @@
         "id": "spe-tea-schiaccianoci",
         "t": "Lo Schiaccianoci con il Balletto dell'Opera di Tbilisi al Teatro Regio",
         "s": "Balletto di Nina Ananiashvili e Aleksej Fadeečev con il Balletto dell'Opera di Tbilisi, l'Orchestra e il Coro di voci bianche del Regio; direttore Levan Jagaev.",
-        "d": "2026-12-18",
+        "d": "2026-12-19",
         "fonti": [
           {
             "n": "Teatro Regio Torino",
             "url": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/nutcracker"
           }
         ],
-        "quando": "sab 19 dic 14:30 e 20:00; dom 20 15:00; lun 21, mar 22, mer 23 20:00; poi 27-29 dic",
+        "quando": "fino al 29 dic: dom 20 ore 15:00; lun 21, mar 22, mer 23 ore 20:00; poi 27-29 dic (orari sul sito)",
         "dove": "Teatro Regio, Torino"
       },
       {
         "id": "spe-tea-rosencrantz",
         "t": "Rosencrantz e Guildenstern sono morti, di Tom Stoppard, regia di Alberto Rizzi",
-        "s": "Con Francesco Pannofino e Francesco Acquaroli, la commedia dei due personaggi minori dell'«Amleto».",
-        "d": "2026-12-18",
+        "s": "Commedia di Tom Stoppard, regia di Alberto Rizzi, con Francesco Pannofino, Francesco Acquaroli e Paolo Sassanelli (1 ora e 20 minuti, senza intervallo).",
+        "d": "2026-12-19",
         "quando": "lun 21 e mar 22 dic ore 19:30; mer 23 dic ore 20:45",
         "dove": "Teatro Carignano, Torino",
         "fonti": [
@@ -904,14 +884,39 @@
     ],
     "cultura": [],
     "scienza": [],
-    "tecnologia": []
+    "tecnologia": [
+      {
+        "id": "te-anthropic-limiti",
+        "t": "Anthropic limiterà Claude sulle richieste di preaddestramento di nuove intelligenze artificiali",
+        "s": "Dal prossimo modello della serie Opus, Claude rifiuterà richieste su preaddestramento, dati di addestramento e metodi per accelerare lo sviluppo di modelli. Le richieste verranno dirottate su una versione precedente. Le restrizioni non riguardano i modelli usati nella ricerca interna dell'azienda.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/"
+          }
+        ]
+      },
+      {
+        "id": "te-nanda-dimissioni",
+        "t": "Google DeepMind, si dimette Neel Nanda: «rischio di un incidente Chernobyl dell'IA»",
+        "s": "Il responsabile del team di interpretabilità dice che il settore corre troppo e rischia di non capire più i modelli. Passa a Metr, organizzazione che valuta i rischi dell'IA. Google non ha commentato, secondo quanto riportato dal Guardian.",
+        "d": "2026-12-19",
+        "fonti": [
+          {
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/economia/ia-allarme-chernobyl-ricercatore-google_7wy0PYfVnDcByNQ5uJGJ36"
+          }
+        ]
+      }
+    ]
   },
   "controlli": [
     {
-      "at": "2026-12-19T13:10+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 62,
-      "note": "Fonti lette: Sky TG24, Il Post, Torino Oggi, Targatocn, Radiogold, Euronews (en), Al Jazeera (en). Dal 19/12 solo link di libera lettura: scartati ANSA (limite di 10 articoli per chi rifiuta i cookie), Euronews su Mar Nero e IA (marcati premium), Targatocn su Carignano (testo non leggibile), Torino Today (non raggiungibile). Reuters, BBC, Guardian e altre grandi testate estere non provate (ricerca rifiutata in passato). Tecnologia e scienza lasciate vuote: nessuna notizia fresca di libera lettura. Eventi: tolti quelli con fonte non ufficiale; spettacoli e concerti ripresi dal mattino (non è lunedì). Copia locale riallineata a origin/main: nessun push forzato."
+      "at": "2026-12-20T05:16+01:00",
+      "edizione": "mattina",
+      "notizie": 63,
+      "note": "Fonti lette: Adnkronos, Sky TG24, Il Post, Torino Oggi, Targatocn, RadioGold, Al Jazeera (en), siti ufficiali di Turismo Torino, Teatro Stabile, MYmovies. Solo link di libera lettura: scartati Euronews (articolo marcato premium) e Sky TG24 sull'IA e la crittografia (testo riservato agli abbonati). ANSA, Reuters, BBC, Guardian e altre grandi testate non provate (ricerca rifiutata in passato). Cultura e scienza vuote: nessuna notizia fresca di libera lettura. Concerti ripresi dall'edizione precedente (non è lunedì). Copia locale riallineata a origin/main: nessun push forzato."
     }
   ]
 }
