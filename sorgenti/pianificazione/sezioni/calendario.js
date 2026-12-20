@@ -76,7 +76,7 @@ function vCal(){
   if(!(calV==="giorno"&&calD===today()))o+=ghWarn(); // chiave GitHub scaduta o in scadenza: si vede in ogni vista
   o+=sc?vScad():calV==="giorno"?calDayView(calD):calV==="sett"?calWeekView():calV==="anno"?calYearView():calMonthView();
   if(!sc)o+=`<div class="cal-foot"><button class="btn sm" data-ca="run">🔄 Aggiorna dal Calendario dell’iPad</button><button class="btn sm" data-ca="paste">📥 Incolla dagli appunti</button><button class="btn sm" data-ca="fixed">👨‍👧 Attività fisse</button><button class="btn sm" data-go="set">ℹ️ Come si collega</button>
-    ${P.cal.at?`<p class="lbl">Eventi dell’iPad aggiornati ${rel(P.cal.at.slice(0,10))} alle ${new Date(P.cal.at).toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"})}</p>`:""}</div>`;
+    ${P.cal.at?`<p class="lbl">Eventi dell’iPad aggiornati ${rel(iso(new Date(P.cal.at)))} alle ${new Date(P.cal.at).toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"})}</p>`:""}</div>`;
   return o;
 }
 function cellChips(D,max){const it=D.it.filter(x=>x.k!=="hol"),n=it.length,sh=it.slice(0,max);
@@ -206,7 +206,7 @@ function calFixedView(){const L=P.fam.att.slice().sort((a,b)=>(+a.g-+b.g)||((a.o
   let o=`<div class="btns" style="margin:0 0 6px"><button class="btn sm" data-ca="fixback">‹ Torna al calendario</button></div><h1>👨‍👧 Attività fisse</h1><p class="sub">Le attività che si ripetono ogni settimana. Per aggiungerne una: nel Calendario tocca il primo giorno → «👨‍👧 Impegno» → «Si ripete».</p>`;
   if(!L.length)return o+`<div class="card k-fam"><p class="empty">Nessuna attività fissa.</p></div>`;
   o+=`<div class="card k-fam">${L.map(a=>{const ps=(a.pause||[]).filter(p=>(p.a||p.da)>=t),ended=a.fino&&a.fino<t;
-    return `<div class="fx"><div class="row" style="border:0;padding:0"><span class="pill fam">${GIORNI[a.g-1].slice(0,3)} ${esc(a.o||"")}${a.f?"–"+esc(a.f):""}</span><div class="grow"><b>${esc(a.chi?a.chi+": ":"")}${esc(a.t)}</b><small>${+a.ogni===2?"ogni 2 settimane":"ogni settimana"}${a.dal?" dal "+fmt(a.dal,{day:"numeric",month:"short"}):""}${a.fino?(ended?" · finita il ":" · fino al ")+fmt(a.fino,{day:"numeric",month:"short",year:"numeric"}):""}${a.acc?" · 🚗 "+esc(a.acc):""}</small>
+    return `<div class="fx"><div class="row" style="border:0;padding:0"><span class="pill fam">${GIORNI[a.g-1].slice(0,3)} ${esc(a.o||"")}${a.f?"–"+esc(a.f):""}</span><div class="grow"><b>${esc(a.chi?a.chi+": ":"")}${esc(a.t)}</b><small>${+a.ogni===2?"ogni 2 settimane":"ogni settimana"}${a.dal?" "+art("dal",a.dal)+fmt(a.dal,{day:"numeric",month:"short"}):""}${a.fino?(ended?" · finita il ":" · fino al ")+fmt(a.fino,{day:"numeric",month:"short",year:"numeric"}):""}${a.acc?" · 🚗 "+esc(a.acc):""}</small>
       ${ps.length?`<small>⏸️ in pausa: ${ps.map((p,i)=>`${fmt(p.da,{day:"numeric",month:"short"})}${p.a&&p.a!==p.da?" → "+fmt(p.a,{day:"numeric",month:"short"}):""} <button class="lnk" data-fxp="${a.id}:${(a.pause||[]).indexOf(p)}">togli</button>`).join(" · ")}</small>`:""}</div></div>
       <div class="form" style="margin-top:6px"><label>Pausa dal<input type="date" data-fxa="${a.id}"></label><label>al<input type="date" data-fxb="${a.id}"></label><div class="btns"><button class="btn sm" data-fx="pause:${a.id}">⏸️ Metti in pausa</button><button class="btn sm" data-fx="end:${a.id}">Finisce oggi</button><button class="btn sm danger" data-fx="del:${a.id}">Togli</button></div></div></div>`;}).join("")}</div>`;
   return o;}
@@ -222,5 +222,5 @@ function bindFixed(){
 function icsNews(){try{const opt=P.ics.opt||{abs:true,app:true,scad:true,pens:true,prat:true,fam:true};return icsItems(opt).filter(i=>P.ics.sent[i.uid]!==i.sig).length;}catch(e){return 0;}}
 function icsNag(){const n=icsNews();if(!n)return "";let snooze=0;try{snooze=+localStorage.getItem("pn-icsnag")||0;}catch(e){}if(Date.now()<snooze)return "";
   const first=!Object.keys(P.ics.sent||{}).length;
-  return `<div class="card k-cal icsnag"><h3>📆 Promemoria nel Calendario dell’iPad</h3><div class="row" style="border:0;padding:0"><span style="font-size:24px">📆</span><div class="grow"><b>${first?"Manda i promemoria al Calendario dell’iPad":n+(n===1?" promemoria nuovo o cambiato":" promemoria nuovi o cambiati")+" da mandare al Calendario dell’iPad"}</b><small>Così gli avvisi arrivano anche ad app chiusa (scadenze, pensione, pratiche, licenze, famiglia).</small></div>
+  return `<div class="card k-cal icsnag"><h3>📆 Promemoria nel Calendario dell’iPad</h3><div class="row" style="border:0;padding:0"><span style="font-size:24px">📆</span><div class="grow"><b>${first?"Manda i promemoria al Calendario dell’iPad":n+(n===1?" promemoria nuovo o cambiato":" promemoria nuovi o cambiati")+" da mandare al Calendario dell’iPad"}</b><small>Così gli avvisi arrivano anche ad app chiusa (scadenze, pensione, licenze, famiglia).</small></div>
     <button class="btn pri sm" data-ca="icsgo">Aggiungi le novità</button><button class="btn sm" data-ca="icsnot">Non ora</button></div></div>`;}

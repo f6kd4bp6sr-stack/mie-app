@@ -29,7 +29,7 @@ function ttSpec(k){const t=today();
     return {a:"pens",c:"pens",d,f:[{v:d.v,l:d.u},{v:ttData(d.cess),l:"ultimo giorno di servizio"}]};}
   if(k==="inv"){if(typeof riserva!=="function")return null;  /* il codice di Investimenti si carica a parte: la testata arriva con lui */
     const K=invCassa(),S=somme(),r=riserva(),f=[{v:eurI(r),l:"riserva di sicurezza ("+(+(INV().ris.mesi||6))+" mesi di spese)"}];ttMostra.ris=1;
-    if(S.length){f.push({v:eurI(S.reduce((a,x)=>a+x.imp,0)),l:"somme in arrivo fino al "+fmt(S[S.length-1].d,{month:"short",year:"numeric"})});ttMostra.som=1;}
+    if(S.length){f.push({v:eurI(S.reduce((a,x)=>a+x.imp,0)),l:"somme in arrivo fino "+"al "+fmt(S[S.length-1].d,{month:"short",year:"numeric"})});ttMostra.som=1;}
     else if(K&&K.oggi!=null){f.push({v:eurI(K.oggi),l:"liquidità di oggi (Cassa)"});ttMostra.liq=1;}
     return {a:"inv",c:"inv",d:{},f};}
   if(k==="dia"){const d=HZ_D.dia(),m=monday(t);let n=0;for(let i=0;i<7;i++){const x=add(m,i);if(x<=t&&diaHasNota(x))n++;}
@@ -40,7 +40,7 @@ function ttSpec(k){const t=today();
     return {a:"corsi",c:"corsi",d:{},f:[{v:String(i),l:"in corso"},{v:String(s),l:ttG(s,"scelto con ⭐","scelti con ⭐")}]};}
   if(k==="auto"){const A=auD(),g=auGiorni(A.scad);if(g==null)return {a:"auto",c:"auto",d:{},f:[]};ttMostra.auBig=1;
     return {a:"auto",c:"auto",d:{},f:[{v:g>0?String(g):g===0?"oggi":"passata",l:g>0?ttG(g,"giorno alla riconsegna","giorni alla riconsegna"):g===0?"la riconsegna":"la riconsegna, "+hzG(-g)+" fa"},
-      {v:fmt(A.scad,{day:"numeric",month:"short"}),l:[fmt(A.scad,{weekday:"long"})+" "+A.scad.slice(0,4),A.ora?"alle "+A.ora:"",A.luogo||""].filter(Boolean).join(" · ")}]};}
+      {v:fmt(A.scad,{day:"numeric",month:"short"}),l:[fmt(A.scad,{weekday:"long",day:"numeric",month:"long",year:"numeric"}),A.ora?"alle "+A.ora:"",A.luogo||""].filter(Boolean).join(" · ")}]};}
   if(k==="condo"){if(!cnHas())return {a:"condo",c:"condo",d:{},f:[]};const r=cnProssima();ttMostra.cnBig=1;
     if(!r)return {a:"condo",c:"condo",d:{},f:[{v:"✓",l:"tutte le rate caricate risultano pagate"}]};const g=cnGiorni(r.d);
     return {a:"condo",c:"condo",d:{},f:[{v:g>0?String(g):g===0?"oggi":String(-g),l:g>0?ttG(g,"giorno alla prossima rata","giorni alla prossima rata"):g===0?"scade una rata":ttG(-g,"giorno di ritardo di una rata","giorni di ritardo di una rata"),w:g<0},

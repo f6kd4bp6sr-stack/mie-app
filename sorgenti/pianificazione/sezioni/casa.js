@@ -50,40 +50,40 @@ const noEmo=s=>String(s).replace(/^[^\p{L}\p{N}]+/u,"");
            k = inchiostro · g = oro · r = rosso d'avviso · v = verde «fatto» · l = tratto del colore della sezione */
 const HZ_ART={
   piano:d=>{const n=d.n||0,late=!!d.late;return `<rect class="w o" x="22" y="16" width="56" height="72" rx="9"/><rect class="a" x="37" y="9" width="26" height="13" rx="5"/>`+
-    [34,52,70].map((y,i)=>`<circle class="${i===0&&late?"r":i<n?"a":"w o"}" cx="36" cy="${y}" r="6"/><rect class="b" x="48" y="${y-3.5}" width="${i===1?16:22}" height="7" rx="3.5"/>`).join("");},
-  cal:d=>`<rect class="w o" x="16" y="20" width="68" height="66" rx="11"/><path class="a" d="M16 31a11 11 0 0 1 11-11h46a11 11 0 0 1 11 11v8H16z"/><rect class="k" x="31" y="12" width="6" height="16" rx="3"/><rect class="k" x="63" y="12" width="6" height="16" rx="3"/>`+
-    (d.flag?`<rect class="k" x="72" y="64" width="3" height="26" rx="1.5"/><path class="${d.flag==="late"?"r":"g"}" d="M75 64h15l-4.5 5.5L90 75H75z"/>`:""),
+    [34,52,70].map((y,i)=>`<g class="m" style="--i:${i}"><circle class="t ${i===0&&late?"r":i<n?"a":"w o"}" cx="36" cy="${y}" r="6"/><rect class="b" x="48" y="${y-3.5}" width="${i===1?16:22}" height="7" rx="3.5"/></g>`).join("");},
+  cal:d=>`<rect class="w o" x="16" y="20" width="68" height="66" rx="11"/><path class="a" d="M16 31a11 11 0 0 1 11-11h46a11 11 0 0 1 11 11v8H16z"/><g class="t m dn"><rect class="k" x="31" y="12" width="6" height="16" rx="3"/><rect class="k" x="63" y="12" width="6" height="16" rx="3"/></g>`+
+    (d.flag?`<rect class="k" x="72" y="64" width="3" height="26" rx="1.5"/><path class="t2 m ${d.flag==="late"?"r":"g"}" style="--i:1" d="M75 64h15l-4.5 5.5L90 75H75z"/>`:""),
   cassa:d=>{const f=d.f==null?0:Math.max(0,Math.min(1,d.f)),h=(48*f).toFixed(1);return `<defs><clipPath id="hzPig"><ellipse cx="48" cy="57" rx="32" ry="24"/></clipPath></defs>`+
-    `<circle class="g" cx="48" cy="17" r="8"/><path class="a" d="M30 40l5-14 11 9z"/><rect class="a" x="28" y="74" width="9" height="13" rx="3"/><rect class="a" x="58" y="74" width="9" height="13" rx="3"/>`+
+    `<circle class="g t m dn" cx="48" cy="17" r="8"/><path class="a" d="M30 40l5-14 11 9z"/><rect class="a" x="28" y="74" width="9" height="13" rx="3"/><rect class="a" x="58" y="74" width="9" height="13" rx="3"/>`+
     `<ellipse class="w o" cx="48" cy="57" rx="32" ry="24"/><rect class="g hz-fill" x="14" y="${(81-48*f).toFixed(1)}" width="70" height="${h}" clip-path="url(#hzPig)" opacity=".85"/>`+
     `<rect class="b o" x="77" y="50" width="12" height="14" rx="5"/><circle class="k" cx="66" cy="49" r="2.8"/><rect class="k" x="41" y="35" width="15" height="3.4" rx="1.7"/>`+
     (d.neg?`<path class="r" d="M16 8l13 22H3z"/><rect class="w" x="14.6" y="14.5" width="2.8" height="8" rx="1.4"/><circle class="w" cx="16" cy="26" r="1.7"/>`:"");},
   pens:d=>{const r=d.rem==null?.5:Math.max(0,Math.min(1,d.rem)),e=1-r;return `<defs><clipPath id="hzHgT"><path d="M30 20C30 38 46 44 46 50H54C54 44 70 38 70 20z"/></clipPath><clipPath id="hzHgB"><path d="M46 50C46 56 30 62 30 80H70C70 62 54 56 54 50z"/></clipPath></defs>`+
-    `<path class="w o" d="M30 20C30 38 46 44 46 50S30 62 30 80H70C70 62 54 56 54 50S70 38 70 20z"/>`+
+    `<g class="t m"><path class="w o" d="M30 20C30 38 46 44 46 50S30 62 30 80H70C70 62 54 56 54 50S70 38 70 20z"/>`+
     `<rect class="g hz-sand" x="28" y="${(50-30*r).toFixed(1)}" width="44" height="${(30*r).toFixed(1)}" clip-path="url(#hzHgT)"/><rect class="g" x="28" y="${(80-30*e).toFixed(1)}" width="44" height="${(30*e).toFixed(1)}" clip-path="url(#hzHgB)"/>`+
-    (r>0&&r<1?`<rect class="g" x="49" y="49" width="2" height="${(31-30*e).toFixed(1)}"/>`:"")+`<rect class="a" x="24" y="11" width="52" height="10" rx="5"/><rect class="a" x="24" y="79" width="52" height="10" rx="5"/>`;},
+    (r>0&&r<1?`<rect class="g" x="49" y="49" width="2" height="${(31-30*e).toFixed(1)}"/>`:"")+`<rect class="a" x="24" y="11" width="52" height="10" rx="5"/><rect class="a" x="24" y="79" width="52" height="10" rx="5"/></g>`;},
   inv:()=>`<ellipse class="g" cx="50" cy="82" rx="24" ry="7"/><rect class="g" x="26" y="70" width="48" height="12" opacity=".8"/><ellipse class="g" cx="50" cy="70" rx="24" ry="7"/><ellipse class="w" cx="50" cy="70" rx="15" ry="3.6" opacity=".55"/>`+
-    `<path class="l" d="M50 66V36"/><path class="a" d="M50 48C35 48 28 40 28 28c13 0 22 7 22 20z"/><path class="a" d="M50 40c0-11 8-18 21-18 0 11-8 18-21 18z" opacity=".75"/>`,
-  lic:()=>`<circle class="g" cx="76" cy="24" r="10"/><rect class="k" x="47.5" y="46" width="4" height="38" rx="2"/><path class="a" d="M14 52a36 30 0 0 1 72 0z"/><path class="w" d="M50 22c-9 8-12 20-12 30h24c0-10-3-22-12-30z" opacity=".55"/><rect class="g" x="14" y="84" width="72" height="7" rx="3.5" opacity=".7"/>`,
+    `<g class="t m gr"><path class="l" d="M50 66V36"/><path class="a" d="M50 48C35 48 28 40 28 28c13 0 22 7 22 20z"/><path class="a" d="M50 40c0-11 8-18 21-18 0 11-8 18-21 18z" opacity=".75"/></g>`,
+  lic:()=>`<circle class="g m gr" style="--i:1" cx="76" cy="24" r="10"/><rect class="k" x="47.5" y="46" width="4" height="38" rx="2"/><g class="t m dn"><path class="a" d="M14 52a36 30 0 0 1 72 0z"/><path class="w" d="M50 22c-9 8-12 20-12 30h24c0-10-3-22-12-30z" opacity=".55"/></g><rect class="g" x="14" y="84" width="72" height="7" rx="3.5" opacity=".7"/>`,
   dia:d=>`<rect class="a" x="22" y="12" width="54" height="76" rx="9"/><rect class="w" x="30" y="18" width="44" height="64" rx="5"/><rect class="b" x="68" y="44" width="10" height="12" rx="3"/>`+
     [32,44,56,68].map((y,i)=>`<rect class="${d.ok?"a":"b"}" x="37" y="${y}" width="${[30,26,30,16][i]}" height="4" rx="2"${d.ok?' opacity=".45"':""}/>`).join("")+
-    (d.ok?`<circle class="v" cx="74" cy="78" r="12"/><path class="ck" d="M68 78l4.5 4.5 8-9"/>`:`<g transform="rotate(32 76 60)"><rect class="g" x="72" y="34" width="9" height="40" rx="2.5"/><path class="k" d="M72 74h9l-4.5 9z"/></g>`),
-  tc:d=>`<circle class="w o" cx="50" cy="40" r="27"/><path class="a" d="M50 13a27 27 0 0 1 0 54 13.5 13.5 0 0 1 0-27 13.5 13.5 0 0 0 0-27z"/><circle class="w" cx="50" cy="53.5" r="4.2"/><circle class="a" cx="50" cy="26.5" r="4.2"/>`+
-    [0,1,2,3,4,5,6].map(i=>`<circle class="${(d.wk||[])[i]?"a":"w o"}" cx="${17+i*11}" cy="85" r="4.6"/>`).join(""),
-  cd:()=>`<path class="w o" d="M16 27a11 11 0 0 1 11-11h46a11 11 0 0 1 11 11v28a11 11 0 0 1-11 11H42L28 79V66a11 11 0 0 1-12-11z"/><circle class="a" cx="39" cy="40" r="5.5"/><circle class="a" cx="61" cy="40" r="5.5"/><path class="l" d="M41 53q9 6 18 0"/><path class="g" d="M84 8l3 7.5 7.5 3-7.5 3-3 7.5-3-7.5-7.5-3 7.5-3z"/>`,
+    (d.ok?`<g class="t m gr"><circle class="v" cx="74" cy="78" r="12"/><path class="ck" d="M68 78l4.5 4.5 8-9"/></g>`:`<g class="t m sl"><g transform="rotate(32 76 60)"><rect class="g" x="72" y="34" width="9" height="40" rx="2.5"/><path class="k" d="M72 74h9l-4.5 9z"/></g></g>`),
+  tc:d=>`<g class="t m sp"><circle class="w o" cx="50" cy="40" r="27"/><path class="a" d="M50 13a27 27 0 0 1 0 54 13.5 13.5 0 0 1 0-27 13.5 13.5 0 0 0 0-27z"/><circle class="w" cx="50" cy="53.5" r="4.2"/><circle class="a" cx="50" cy="26.5" r="4.2"/></g>`+
+    [0,1,2,3,4,5,6].map(i=>`<circle class="m ${(d.wk||[])[i]?"a":"w o"}" style="--i:${i}" cx="${17+i*11}" cy="85" r="4.6"/>`).join(""),
+  cd:()=>`<path class="w o m" d="M16 27a11 11 0 0 1 11-11h46a11 11 0 0 1 11 11v28a11 11 0 0 1-11 11H42L28 79V66a11 11 0 0 1-12-11z"/><circle class="a" cx="39" cy="40" r="5.5"/><circle class="a" cx="61" cy="40" r="5.5"/><path class="l" d="M41 53q9 6 18 0"/><path class="g t m gr" style="--i:2" d="M84 8l3 7.5 7.5 3-7.5 3-3 7.5-3-7.5-7.5-3 7.5-3z"/>`,
   corsi:()=>`<rect class="g" x="20" y="76" width="60" height="10" rx="3"/><rect class="b o" x="24" y="65" width="54" height="11" rx="3"/><rect class="w o" x="18" y="54" width="58" height="11" rx="3"/>`+
-    `<path class="a" d="M24 36v10c0 7 52 7 52 0V36L50 46z"/><path class="a" d="M50 14l38 16-38 16-38-16z"/><path class="l g-s" d="M86 31v15"/><circle class="g" cx="86" cy="48" r="3.5"/>`,
-  st:d=>`<rect class="b o" x="68" y="28" width="18" height="58" rx="5"/><rect class="w o" x="14" y="20" width="62" height="66" rx="6"/><rect class="a" x="22" y="28" width="46" height="9" rx="3"/><rect class="b" x="22" y="44" width="20" height="17" rx="3"/>`+
+    `<path class="a" d="M24 36v10c0 7 52 7 52 0V36L50 46z"/><g class="t m dn"><path class="a" d="M50 14l38 16-38 16-38-16z"/><path class="l g-s" d="M86 31v15"/><circle class="g" cx="86" cy="48" r="3.5"/></g>`,
+  st:d=>`<rect class="b o t m sl" x="68" y="28" width="18" height="58" rx="5"/><rect class="w o" x="14" y="20" width="62" height="66" rx="6"/><rect class="a" x="22" y="28" width="46" height="9" rx="3"/><rect class="b" x="22" y="44" width="20" height="17" rx="3"/>`+
     [45,52,59].map(y=>`<rect class="k" x="47" y="${y}" width="21" height="3.4" rx="1.7" opacity=".3"/>`).join("")+[68,75].map(y=>`<rect class="k" x="22" y="${y}" width="${y===75?32:46}" height="3.4" rx="1.7" opacity=".3"/>`).join("")+
     (d.ok?`<circle class="v" cx="80" cy="20" r="11"/><path class="ck" d="M74.5 20l4 4 7-8"/>`:""),
-  cas:()=>`<path class="l" d="M34 46V34a16 16 0 0 1 32 0v12" style="stroke-width:8"/><rect class="a" x="22" y="44" width="56" height="44" rx="10"/><circle class="w" cx="50" cy="62" r="6"/><rect class="w" x="47.5" y="64" width="5" height="12" rx="2.5"/>`,
-  auto:()=>`<path class="a" d="M12 64c0-6 4-10 10-10l11-15c2-3 5-4 8-4h20c3 0 6 1 8 4l11 15c6 0 8 4 8 10v10H12z"/><path class="w" d="M38 40h12v14H29z"/><path class="w" d="M55 40h9l9 14H55z"/><circle class="k" cx="32" cy="75" r="10"/><circle class="w" cx="32" cy="75" r="4"/><circle class="k" cx="70" cy="75" r="10"/><circle class="w" cx="70" cy="75" r="4"/>`,
-  condo:()=>`<rect class="a" x="24" y="14" width="52" height="74" rx="6"/>`+[24,38,52].map(y=>[33,46,59].map(x=>`<rect class="w" x="${x}" y="${y}" width="8" height="9" rx="2"/>`).join("")).join("")+`<rect class="g" x="43" y="70" width="14" height="18" rx="3"/>`,
-  tl:()=>`<g transform="rotate(-12 50 50)"><path class="b o" d="M18 26h64v10a6 6 0 0 0 0 12v10H18V48a6 6 0 0 0 0-12z"/></g><path class="a" d="M14 44h72v10a6 6 0 0 0 0 12v10H14V66a6 6 0 0 0 0-12z"/><path class="w" d="M50 50l3.2 6.6 7.3 1-5.3 5.1 1.3 7.2L50 66.5l-6.5 3.4 1.3-7.2-5.3-5.1 7.3-1z"/>`,
-  arch:()=>`<rect class="w o" x="20" y="38" width="60" height="48" rx="6"/><rect class="a" x="15" y="24" width="70" height="16" rx="5"/><rect class="a" x="40" y="50" width="20" height="7" rx="3.5"/>`,
+  cas:()=>`<path class="l t m dn" d="M34 46V34a16 16 0 0 1 32 0v12" style="stroke-width:8"/><rect class="a" x="22" y="44" width="56" height="44" rx="10"/><circle class="w" cx="50" cy="62" r="6"/><rect class="w" x="47.5" y="64" width="5" height="12" rx="2.5"/>`,
+  auto:()=>`<g class="t m sl"><path class="a" d="M12 64c0-6 4-10 10-10l11-15c2-3 5-4 8-4h20c3 0 6 1 8 4l11 15c6 0 8 4 8 10v10H12z"/><path class="w" d="M38 40h12v14H29z"/><path class="w" d="M55 40h9l9 14H55z"/><circle class="k" cx="32" cy="75" r="10"/><circle class="w" cx="32" cy="75" r="4"/><circle class="k" cx="70" cy="75" r="10"/><circle class="w" cx="70" cy="75" r="4"/></g>`,
+  condo:()=>`<rect class="a" x="24" y="14" width="52" height="74" rx="6"/>`+[24,38,52].map(y=>[33,46,59].map(x=>`<rect class="w" x="${x}" y="${y}" width="8" height="9" rx="2"/>`).join("")).join("")+`<rect class="g t m up" x="43" y="70" width="14" height="18" rx="3"/>`,
+  tl:()=>`<g class="t m"><g transform="rotate(-12 50 50)"><path class="b o" d="M18 26h64v10a6 6 0 0 0 0 12v10H18V48a6 6 0 0 0 0-12z"/></g></g><g class="m" style="--i:1"><path class="a" d="M14 44h72v10a6 6 0 0 0 0 12v10H14V66a6 6 0 0 0 0-12z"/><path class="w" d="M50 50l3.2 6.6 7.3 1-5.3 5.1 1.3 7.2L50 66.5l-6.5 3.4 1.3-7.2-5.3-5.1 7.3-1z"/></g>`,
+  arch:()=>`<rect class="w o" x="20" y="38" width="60" height="48" rx="6"/><rect class="a t m dn" x="15" y="24" width="70" height="16" rx="5"/><rect class="a" x="40" y="50" width="20" height="7" rx="3.5"/>`,
   /* 🧾 Contratto 2025-2027 (10/12/2026): un cedolino con una freccia che sale (stesso disegno della testata di contratto.html) */
-  ctr:()=>`<rect class="w o" x="16" y="12" width="52" height="74" rx="8"/><path class="a" d="M16 20a8 8 0 0 1 8-8h36a8 8 0 0 1 8 8v6H16z"/><rect class="b" x="24" y="34" width="36" height="5" rx="2.5"/><rect class="b" x="24" y="46" width="28" height="5" rx="2.5"/><rect class="b" x="24" y="58" width="32" height="5" rx="2.5"/><rect class="k" x="24" y="72" width="20" height="5" rx="2.5" opacity=".35"/><path d="M42 84L58 66l9 8 19-24" fill="none" stroke="#f2b53a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path class="g" d="M93 41l-3 17-14-11z"/>`,
-  set:()=>`<g class="a">${[0,1,2,3,4,5,6,7].map(i=>`<rect x="44" y="16" width="12" height="18" rx="4" transform="rotate(${i*45} 50 50)"/>`).join("")}<circle cx="50" cy="50" r="24"/></g><circle class="w" cx="50" cy="50" r="10"/>`
+  ctr:()=>`<rect class="w o" x="16" y="12" width="52" height="74" rx="8"/><path class="a" d="M16 20a8 8 0 0 1 8-8h36a8 8 0 0 1 8 8v6H16z"/><rect class="b" x="24" y="34" width="36" height="5" rx="2.5"/><rect class="b" x="24" y="46" width="28" height="5" rx="2.5"/><rect class="b" x="24" y="58" width="32" height="5" rx="2.5"/><rect class="k" x="24" y="72" width="20" height="5" rx="2.5" opacity=".35"/><g class="t m up"><path d="M42 84L58 66l9 8 19-24" fill="none" stroke="#f2b53a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path class="g" d="M93 41l-3 17-14-11z"/></g>`,
+  set:()=>`<g class="a t m sp">${[0,1,2,3,4,5,6,7].map(i=>`<rect x="44" y="16" width="12" height="18" rx="4" transform="rotate(${i*45} 50 50)"/>`).join("")}<circle cx="50" cy="50" r="24"/></g><circle class="w" cx="50" cy="50" r="10"/>`
 };
 
 /* ---------- i dati vivi (solo letture di funzioni già presenti; ogni errore lascia la tessera pulita) ---------- */
@@ -103,13 +103,13 @@ const HZ_D={
   /* 💶 Cassa: saldo di oggi tra il punto più basso e il più alto previsti */
   cassa:()=>{const t=today();return hzTry(()=>{if(!P.pens||!P.pens.cassa||!P.pens.cassa.ini)return {s:"scrivi da quanto parti"};if(typeof pensHas==="function"&&!pensHas())return {s:"carica la scheda pensione"};const K=cassaCalc();if(!K||!K.ini||!hzNum(K.oggi))return {s:"scrivi da quanto parti"};
     const lim=add(t,365).slice(0,7),fins=K.rows.filter(r=>!r.ym||r.ym<=lim).map(r=>r.fin).filter(hzNum) /* scala del salvadanaio: i prossimi 12 mesi */,hi=Math.max(K.oggi,...fins),lo=Math.min(0,hzNum(K.min)?K.min:0),f=hi>lo?(K.oggi-lo)/(hi-lo):0,neg=hzNum(K.min)&&K.min<0;
-    return {f,neg,v:hzE(K.oggi),u:"saldo di oggi",s:neg?"⚠️ sotto zero "+(K.negFrom?(K.negFrom<=t?"già oggi":"dal "+fmt(K.negFrom,{day:"numeric",month:"short"})):""):(hzNum(K.min)?"punto più basso "+hzE(K.min):""),negFrom:K.negFrom||"",K};},{});},
+    return {f,neg,v:hzE(K.oggi),u:"saldo di oggi",s:neg?"⚠️ sotto zero "+(K.negFrom?(K.negFrom<=t?"già oggi":""+art("dal",K.negFrom)+fmt(K.negFrom,{day:"numeric",month:"short"})):""):(hzNum(K.min)?"punto più basso "+hzE(K.min):""),negFrom:K.negFrom||"",K};},{});},
   /* 🎖️ Pensione: giorni al congedo (data della scheda o delle Licenze) */
-  pens:()=>{const t=today();return hzTry(()=>{const S=licS(),R=lsJ("licenze-marco-v1")||{},cess=((P.pens&&P.pens.dati)||{}).cess||R.end;if(!cess)return {s:"carica la scheda pensione"};if(cess<t)return {rem:0,cess,s:"servizio concluso il "+fmt(cess,{day:"numeric",month:"long",year:"numeric"})};const n=Math.max(0,diff(t,cess)),st=(S&&S.start&&S.start<cess)?S.start:add(cess,-365),tot=Math.max(1,diff(st,cess));
+  pens:()=>{const t=today();return hzTry(()=>{const S=licS(),R=lsJ("licenze-marco-v1")||{},cess=((P.pens&&P.pens.dati)||{}).cess||R.end;if(!cess)return {s:"carica la scheda pensione"};if(cess<t)return {rem:0,cess,s:"servizio concluso "+art("il",cess)+fmt(cess,{day:"numeric",month:"long",year:"numeric"})};const n=Math.max(0,diff(t,cess)),st=(S&&S.start&&S.start<cess)?S.start:add(cess,-365),tot=Math.max(1,diff(st,cess));
     return {rem:Math.min(1,n/tot),cess,v:String(n),u:n===1?"giorno al congedo":"giorni al congedo",s:fmt(cess,{day:"numeric",month:"long",year:"numeric"})};},{});},
   /* 📅 Licenze: prossima assenza o licenza da collocare */
   lic:()=>{const t=today();return hzTry(()=>{const S=licS();if(!S)return {s:"imposta rientro e saldi"};const L=licCalc(S),B=absBlocks(S).filter(b=>b.to>=t)[0];
-    return B?{v:B.from<=t?"a casa":fmt(B.from,{day:"numeric",month:"short"}),u:B.from<=t?"fino al "+fmt(B.to,{day:"numeric",month:"short"}):"prossima assenza",s:B.abs+" "+(B.abs===1?"giorno":"giorni")+" a casa"}
+    return B?{v:B.from<=t?"a casa":fmt(B.from,{day:"numeric",month:"short"}),u:B.from<=t?"fino "+art("al",B.to)+fmt(B.to,{day:"numeric",month:"short"}):"prossima assenza",s:B.abs+" "+(B.abs===1?"giorno":"giorni")+" a casa"}
       :{s:"nessuna assenza in programma"};},{});},
   /* 📓 Diario: oggi è scritto? */
   dia:()=>{const t=today();return hzTry(()=>{const ok=diaHasNota(t);return {ok,s:ok?"nota di oggi scritta ✓":"due righe per oggi"};},{});},
@@ -185,13 +185,13 @@ function hzTile(x,D,small){const [k,n,c]=x;let d=D[k]||{};if(k==="cassa"&&!hzSal
 function hzDove(x){return x.go==="cal"?{s:"cal",pre:()=>{calFixed=false;setCalV("scad");}}:x.go==="pens"?{s:"pens",pre:()=>{pensV="adem";try{sessionStorage.setItem("pn-pensv","adem");}catch(e){}}}:x.go==="auto"?{s:"auto"}:{s:"piano",pre:()=>{piV="fare";piF="mese";}};}
 const HZ_REGOLE=[
   (t,D,I)=>{const x=I.find(y=>y.d&&y.d<t);return x&&{ic:"flag",c:"scad",w:1,t:x.t,u:"scaduta da "+hzG(diff(x.d,t))+" · "+x.src,g:hzDove(x)};},
-  (t,D)=>{const f=D.cassa.negFrom;return f&&diff(t,f)<=30&&{ic:"euro",c:"scad",w:1,t:"Saldo previsto sotto zero",u:(f<=t?"già oggi":"dal "+fmt(f,{weekday:"short",day:"numeric",month:"short"}))+" · guarda la Cassa",g:HZ_T[2][3]};},
+  (t,D)=>{const f=D.cassa.negFrom;return f&&diff(t,f)<=30&&{ic:"euro",c:"scad",w:1,t:"Saldo previsto sotto zero",u:(f<=t?"già oggi":""+"dal "+fmt(f,{weekday:"short",day:"numeric",month:"short"}))+" · guarda la Cassa",g:HZ_T[2][3]};},
   (t,D)=>D.cas.n>0&&{ic:"lock",c:"cas",w:1,t:D.cas.n+" "+(D.cas.n===1?"scadenza":"scadenze")+" in Cassaforte",u:"documenti da rinnovare presto",g:{h:"cassaforte.html"}},
   (t,D,I)=>{if(I.some(y=>y.d&&y.d<t))return null;const x=I.find(y=>y.d&&y.d>=t&&diff(t,y.d)<=7);return x&&{ic:"flag",c:"soon",t:x.t,u:rel(x.d)+" · "+x.src,g:hzDove(x)};},
   (t,D)=>{const K=D.cassa.K;if(!K)return null;const M=P.pens.mov||[],x=(K.items||[]).find(i=>i.d===t&&i.tipo==="e"&&(/^pen:/.test(i.k)||(i.mov&&K.movCat(M.find(m=>m.id===i.mov)||{})==="stip")));
     return x&&{ic:"wallet",c:"pens",t:/^pen:/.test(x.k)?"Oggi arriva la pensione":"Oggi arriva lo stipendio",u:hzSaldoVis()?hzE(x.imp)+" · nella Cassa":"guarda la Cassa",g:HZ_T[2][3]};},
   (t)=>{if(arLic())return null;const S=licS();if(!S)return null;const B=absBlocks(S).find(b=>b.to>=t),d1=add(t,1);if(!B)return null;
-    if(B.from===d1)return {ic:"umbrella",c:"lic",t:"Domani sei a casa",u:B.abs+" "+(B.abs===1?"giorno":"giorni")+" a casa, fino al "+fmt(B.to,{day:"numeric",month:"short"}),g:{h:"licenze.html"}};
+    if(B.from===d1)return {ic:"umbrella",c:"lic",t:"Domani sei a casa",u:B.abs+" "+(B.abs===1?"giorno":"giorni")+" a casa, fino "+art("al",B.to)+fmt(B.to,{day:"numeric",month:"short"}),g:{h:"licenze.html"}};
     if(B.from<=t&&add(B.to,1)===d1&&licDay(S,d1).c==="P")return {ic:"umbrella",c:"lic",t:"Domani si rientra in ufficio",u:"finisce il periodo a casa",g:{h:"licenze.html"}};return null;},
   (t,D,I,h)=>h>=19&&!D.dia.ok&&{ic:"note",c:"dia",t:"Due righe nel diario",u:"la nota di oggi è ancora da scrivere",g:HZ_T[6][3]},
   (t,D,I,h)=>h>=16&&D.tc.og===false&&{ic:"yin",c:"ben",t:"Tai Chi di oggi",u:"non ancora fatto · "+(D.tc.n||0)+" questa settimana",g:{h:"taichi.html"}}
@@ -203,14 +203,34 @@ function hzAdesso(out){if(!out.length)return "";
   return `<section class="hz-now" aria-label="Adesso"><h2 class="hz-h">Adesso</h2><div class="hz-nr">${out.map((x,i)=>`<a class="hz-q${x.w?" w":""}" href="${hzHref(x.g)}" data-hzq="${i}" style="${hzCol(x.c==="soon"?"pens":x.c)}">${ico(x.ic)}<span><b>${esc(x.t)}</b><small>${esc(x.u)}</small></span><i aria-hidden="true">›</i></a>`).join("")}</div></section>`;}
 
 /* ---------- la casa ---------- */
-let hzQ=[],hzFirst=true;
-function vCasa(){const D=hzDati(),{big,small}=hzTiles();
+let hzQ=[],hzT0=0;  /* ingresso di Oggi (20/12/2026): il riempimento parte UNA volta all'apertura; i ridisegni nei primi 700 ms lo riprendono dal punto giusto invece di toglierlo */
+function vCasa(){const c=vCasaParti();return c.now+c.home;}
+function vCasaParti(){const D=hzDati(),{big,small}=hzTiles();
   const Q=hzScelte(D),now=hzAdesso(Q);hzQ=Q.map(x=>x.g);  /* le scorciatoie ricordano dove portano */
   /* grandezza del testo (pn-aa, applicata con zoom da comune/barra.html): con «Grande» e «Molto grande» meno colonne, niente testi tagliati */
   const aa=hzTry(()=>+localStorage.getItem("pn-aa")||0,0);
-  const o=now+`<section class="hz-home${hzFirst?" hz-anim":""}${aa>0?" hz-aa"+aa:""}" aria-label="Le funzioni"><div class="hz-grid">${big.map(x=>hzTry(()=>hzTile(x,D),"")).join("")}</div>`+
+  if(!hzT0)hzT0=Date.now();const hzEl=Date.now()-hzT0,hzAn=hzEl<700?Math.max(hzEl,0)||-1:0;  /* hzAn: 0 = niente animazione; -1 = prima volta; >0 = ms già trascorsi */
+  const o=`<section class="hz-home${hzAn?" hz-anim":""}${aa>0?" hz-aa"+aa:""}"${hzAn&&hzAn>0?` style="--hz-d:-${hzAn}ms"`:""} aria-label="Le funzioni"><div class="hz-grid">${big.map(x=>hzTry(()=>hzTile(x,D),"")).join("")}</div>`+
     (small.length?`<div class="hz-mini">${small.map(x=>hzTry(()=>hzTile(x,D,true),"")).join("")}</div>`:"")+`</section>`;
-  hzFirst=false;return o;}
+  return {now,home:o};}
+
+/* ---------- ⌚ Orologio in Oggi (20/12/2026) ----------
+   Solo orologio (sezioni/orologio.js, file a parte caricato la prima volta che si apre Oggi). Non è un comando: nessun effetto al tocco.
+   Il contenitore #ogClock riserva lo spazio (quadrato) prima che il file arrivi. Oggi si ridisegna spesso (render, softRender):
+   il nodo già disegnato (hzClk) viene rimesso al posto del nuovo segnaposto, così non ci sono lampi né doppie istanze.
+   Fuori da Oggi l'orologio è smontato (hzClockOff, chiamata da bind()).
+   Impostazioni › «Orologio in Oggi» (pn-v1 → oggiOrologio: false = spento) e «Meteo nell'orologio» (oggiMeteo: false = nessuna richiesta di rete). */
+const hzClockOn=()=>!(typeof P==="object"&&P&&P.oggiOrologio===false);
+const hzMeteoOn=()=>!(typeof P==="object"&&P&&P.oggiMeteo===false);
+const hzClockHtml=()=>hzClockOn()?`<div class="og-clock" id="ogClock" aria-live="off"></div>`:"";
+let hzClk=null;
+function hzClockOff(){if(hzClk){try{if(window.orologioSmonta)window.orologioSmonta(hzClk);}catch(e){}hzClk=null;}}
+function hzClockMonta(){const ph=document.getElementById("ogClock");
+  if(!ph||!hzClockOn()){hzClockOff();return;}
+  if(hzClk&&hzClk!==ph&&hzClk.firstChild){ph.replaceWith(hzClk);return;}  /* già disegnato: lo rimetto, l'orologio non riparte */
+  if(typeof window.orologioMonta==="function"){hzClk=ph;try{window.orologioMonta(ph,{meteo:hzMeteoOn()});}catch(e){hzClk=null;}return;}
+  if(typeof lazyJS==="function")lazyJS("orologio.js",()=>{if(cur==="oggi")hzClockMonta();});
+  clearTimeout(hzClockMonta.t);hzClockMonta.t=setTimeout(()=>{const x=document.getElementById("ogClock");if(x&&!x.firstChild)x.classList.add("off");},8000);}  /* senza il file (né rete né copia) lo spazio si libera */
 
 /* ---------- passaggio animato ---------- */
 const hzRid=()=>!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -220,13 +240,10 @@ function hzApri(g,el){if(hzBusy&&Date.now()-hzBusy<400)return;hzBusy=Date.now();
   if(g.h){ /* un'altra pagina: transizione tra documenti se il browser la sa fare (e non è la Cassaforte), altrimenti breve dissolvenza */
     const vtDoc="onpagereveal" in window&&g.h!=="cassaforte.html";
     if(hzRid()||vtDoc){location.href=g.h;return;}
-    if(el)el.classList.add("hz-out");setTimeout(()=>{location.href=g.h;},160);return;}
+    if(el)el.classList.add("hz-out");location.href=g.h;return;}  /* subito: nessuna attesa artificiale */
   const fai=()=>{if(g.pre)hzTry(g.pre);go(g.s,true);};
   if(hzRid()){fai();hzBusy=0;return;}
-  /* fase 2: Investimenti e Cultura digitale si caricano a parte; se non sono ancora pronti si aspetta un attimo (al massimo 450 ms) così il disegno atterra sulla testata */
-  const lz={inv:"investimenti.js",cd:"cultura-dati.js"}[g.s];
-  if(lz&&!g.lz&&typeof lazyJS==="function"&&typeof LAZY!=="undefined"&&!(LAZY[lz]&&LAZY[lz].st==="ok")){let fatto=0;const via=()=>{if(fatto)return;fatto=1;hzBusy=0;hzApri(Object.assign({},g,{lz:1}),el);};
-    try{lazyJS(lz,via);}catch(e){}setTimeout(via,450);return;}
+  /* Investimenti e Cultura digitale si caricano a parte: si apre subito con lo scheletro «Un attimo…» (vInv/cdPronto) e il contenuto arriva appena pronto (20/12/2026: niente attesa) */
   const meta=()=>document.querySelector("#main .tt-art")||document.querySelector("#main h1");
   if(document.startViewTransition&&art){
     art.style.viewTransitionName="hz-eroe";hzVtOn=1;  /* durante il passaggio la testata non fa la sua animazione d'ingresso: si muove solo il disegno */
@@ -237,11 +254,15 @@ function hzApri(g,el){if(hzBusy&&Date.now()-hzBusy<400)return;hzBusy=Date.now();
 /* transizioni tra pagine interrotte (per esempio un secondo tocco o Indietro durante il passaggio): nessun errore */
 ["pagereveal","pageswap"].forEach(ev=>window.addEventListener(ev,e=>{const v=e.viewTransition;if(v){if(ev==="pageswap"&&/cassaforte\.html/.test(((e.activation||{}).entry||{}).url||""))v.skipTransition();  /* la Cassaforte non aderisce */
   v.ready.catch(()=>{});v.finished.catch(()=>{});if(v.updateCallbackDone)v.updateCallbackDone.catch(()=>{});}}));
-function bindCasa(){const T=HZ_T.concat(HZ_MIN);
+function bindCasa(){const T=HZ_T.concat(HZ_MIN);hzTry(hzClockMonta);
   document.querySelectorAll("[data-hz]").forEach(a=>a.onclick=e=>{const x=T.find(y=>y[0]===a.dataset.hz);if(!x)return;e.preventDefault();hzApri(x[3],a);});
   document.querySelectorAll("[data-hzq]").forEach(a=>a.onclick=e=>{const g=hzQ[+a.dataset.hzq];if(!g)return;e.preventDefault();hzApri(g,a);});}
 
 /* passaggi morbidi tra le linguette: dopo un tocco su una linguetta o una voce del menu il contenuto entra con una breve dissolvenza */
-let hzTab=false;
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".seg button,.sect button,.grp-tabs button");if(b)hzTab=true;},true);
-function hzDopo(m){if(!hzTab)return;hzTab=false;if(hzRid())return;m.classList.remove("hz-tab");void m.offsetWidth;m.classList.add("hz-tab");clearTimeout(hzDopo.t);hzDopo.t=setTimeout(()=>m.classList.remove("hz-tab"),260);}
+let hzTab=false,hzTabI=-1;
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".seg button,.sect button,.grp-tabs button");if(b){hzTab=true;const m=document.getElementById("main"),a=b.closest("main>*");hzTabI=a&&m?[...m.children].indexOf(a):-1;}},true);
+/* 20/12/2026: dissolvenza di 120 ms (opacità .6 → 1) solo sul pannello che cambia, cioè ciò che sta dopo le linguette toccate (o dopo la testata, per il menu); la pagina e la testata non lampeggiano */
+function hzDopo(m){if(!hzTab)return;hzTab=false;if(hzRid())return;const K=[...m.children];let da=hzTabI>=0?hzTabI+1:0;
+  if(hzTabI<0)K.forEach((c,i)=>{if(c.matches&&c.matches(".tt,.tt-via,.grp,.sec-cf,.og-head,.cal-head"))da=i+1;});
+  const P=K.slice(da).filter(c=>!(c.matches&&c.matches(".tt,.tt-via")));P.forEach(c=>{c.classList.remove("hz-pn");void c.offsetWidth;c.classList.add("hz-pn");});
+  clearTimeout(hzDopo.t);hzDopo.t=setTimeout(()=>P.forEach(c=>c.classList.remove("hz-pn")),160);}

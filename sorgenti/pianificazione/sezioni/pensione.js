@@ -5,7 +5,7 @@
    il codice pubblico non contiene nessun dato. I dati si caricano da un file privato «scheda pensione» (.json).
    Solo fatti e numeri dei documenti: nessun consiglio.
    📰 Novità su contratto e pensione per il personale della Guardia di Finanza: file pubblico «news-pensione.json»
-   (aggiornato alle 13, 17 e 23 da un'attività programmata, solo notizie generali con fonte e data, con l'elenco delle fonti controllate), collegato qui sull'iPad
+   (aggiornato ogni notte da un'attività programmata, solo notizie generali con fonte e data, con l'elenco delle fonti controllate), collegato qui sull'iPad
    alle tue leve, cifre e adempimenti («Cosa cambia per te»), con i parametri ancora attesi che servono al ricalcolo. */
 const PV=[["news","Novità"],["adem","Adempimenti"],["leve","Leve"],["cifre","Cifre"],["ced","Cedolino"],["cassa","Cassa"],["cont","Contatti e testi"],["doc","Documenti"]];
 let pensV=(()=>{try{const v=sessionStorage.getItem("pn-pensv");return PV.some(x=>x[0]===v)?v:"adem";}catch(e){return "adem";}})(), pensEd=null;
@@ -37,13 +37,13 @@ function vPens(){
   if(pensHas()&&window.innerWidth>=640)o=`<div class="pn-h"><h1>🎖️ Pensione</h1>${pensTlLine()}</div>`;
   if(!pensHas())return o+`<p class="sub">Il passaggio dal servizio alla pensione: adempimenti, leve, cifre, incassi e cassa fino al TFS.</p>`+skCard()+pensImport(true);
   const op=pensOpen(),late=op.filter(a=>a.d<t),next=op.filter(a=>a.d>=t).slice(0,1)[0],lp=lastPresence();
-  o+=`<p class="sub">${esc(p.src||"Dati della scheda pensione")}${p.rev?" · scheda rev. "+esc(String(p.rev))+(p.revAt?" del "+fmt(p.revAt.slice(0,10),{day:"numeric",month:"long"}):""):""}${p.at?" · caricati il "+fmt(p.at.slice(0,10),{day:"numeric",month:"long",year:"numeric"}):""}</p>
+  o+=`<p class="sub">${esc(p.src||"Dati della scheda pensione")}${p.rev?" · scheda rev. "+esc(String(p.rev))+(p.revAt?" "+art("del",p.revAt.slice(0,10))+fmt(p.revAt.slice(0,10),{day:"numeric",month:"long"}):""):""}${p.at?" · caricati "+art("il",iso(new Date(p.at)))+fmt(iso(new Date(p.at)),{day:"numeric",month:"long",year:"numeric"}):""}</p>
   <div class="pn-top"><div class="kpi">${cess&&!(typeof ttHa==="function"&&ttHa("cess"))?`<div><b>${Math.max(0,diff(t,cess))}</b><span>giorni alla cessazione (${fmt(cess,{day:"numeric",month:"short",year:"numeric"})})</span></div>`:""}
     ${lp?`<div><b>${fmt(lp,{day:"numeric",month:"short"})}</b><span>ultimo giorno in ufficio (dalle Licenze)</span></div>`:""}
     <div><b style="${late.length?"color:var(--scad)":""}">${late.length||op.length}</b><span>${late.length?"scadenze passate da guardare":"adempimenti e leve aperti"}</span></div>
     ${next?`<div><b>${fmt(next.d,{day:"numeric",month:"short"})}</b><span>prossima: ${esc(next.t.slice(0,60))}</span></div>`:""}</div>${window.innerWidth<640?pensTimeline2():""}</div>`;
   /* 3/11/2026: la linea del tempo sta accanto ai numeri; il riquadro dei promemoria per il Calendario non c'è più qui (resta nel Calendario) */
-  if(D.rientro){const S=licS();if(S&&S.start&&S.start!==D.rientro)o+=`<div class="warnbox" style="margin:0 0 12px">In Licenze il rientro è il ${fmt(S.start,{day:"numeric",month:"long"})}, nella scheda il ${fmt(D.rientro,{day:"numeric",month:"long"})}: controlla quale è giusto in <a href="licenze.html">Licenze</a>.</div>`;}
+  if(D.rientro){const S=licS();if(S&&S.start&&S.start!==D.rientro)o+=`<div class="warnbox" style="margin:0 0 12px">In Licenze il rientro è ${art("il",S.start)}${fmt(S.start,{day:"numeric",month:"long"})}, nella scheda ${art("il",D.rientro)}${fmt(D.rientro,{day:"numeric",month:"long"})}: controlla quale è giusto in <a href="licenze.html">Licenze</a>.</div>`;}
   o+=`<div class="seg" role="tablist" style="margin:0 0 14px;width:max-content;max-width:100%">${PV.map(([k,n])=>`<button role="tab" data-pv="${k}" class="${pensV===k?"on":""}" aria-selected="${pensV===k}">${n}${k==="adem"&&late.length?`<span class="n">${late.length}</span>`:""}${k==="news"&&newsNew()?`<span class="n">${newsNew()}</span>`:""}</button>`).join("")}</div>`;
   return o+({news:pensNews,adem:pensAdem,leve:pensLeve,cifre:pensCifre,ced:pensCed,cassa:pensCassa,cont:pensCont,doc:pensDoc}[pensV]||pensAdem)();
 }
@@ -182,13 +182,13 @@ function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,
     o+=csBox("oggi","💶 La tua cassa oggi",K.oggi!=null?`<span class="lbl">oggi</span><b>${c(Math.round(K.oggi))}</b>`:"",true,`<div class="kpi" style="margin-top:10px">
       ${K.oggi!=null?`<div><b>${c(Math.round(K.oggi))}</b><span>dovresti avere oggi</span></div>`:""}${r0?`<div><b>${c(Math.round(r0.fin))}</b><span>a fine ${ymLab(T,1)}${r0.real!=null?" (saldo vero)":""}</span></div>`:""}
       <div><b>${c(Math.round(K.min))}</b><span>punto più basso${K.minD?" ("+fmt(K.minD,{day:"numeric",month:"short",year:"numeric"})+")":""}</span></div>${last?`<div><b>${c(Math.round(last.fin))}</b><span>a fine ${ymLab(last.ym,1)}</span></div>`:""}</div>
-      ${neg?`<p class="lbl" style="color:var(--scad);margin:8px 0 0">⚠️ Il saldo previsto va sotto zero: la prima volta ${(()=>{const f=d=>fmt(d,{day:"numeric",month:"long",year:"numeric"}),u=K.negTo?add(K.negTo,-1):"";return !u?"dal "+f(K.negFrom):u===K.negFrom?"il "+f(u):"dal "+f(K.negFrom)+" al "+f(u);})()}. Il punto più basso è ${eur0(K.min)} ${K.minD<=K.t?"oggi":"il "+fmt(K.minD,{day:"numeric",month:"long",year:"numeric"})}.</p>`:""}
+      ${neg?`<p class="lbl" style="color:var(--scad);margin:8px 0 0">⚠️ Il saldo previsto va sotto zero: la prima volta ${(()=>{const f=d=>fmt(d,{day:"numeric",month:"long",year:"numeric"}),u=K.negTo?add(K.negTo,-1):"";return !u?"dal "+f(K.negFrom):u===K.negFrom?"il "+f(u):"dal "+f(K.negFrom)+" al "+f(u);})()}. Il punto più basso è ${eur0(K.min)} ${K.minD<=K.t?"oggi":""+art("il",K.minD)+fmt(K.minD,{day:"numeric",month:"long",year:"numeric"})}.</p>`:""}
       <div class="btns cs-add"><span class="lbl">🔎 Saldo previsto al</span><input type="date" id="csQ" class="pin" value="${esc(csQ||"")}" min="${esc(K.ini.d)}" max="${csFineYM()}-30">${csQ?`<b>${(()=>{const v=K.balAt(csQ);return v==null?"—":c(Math.round(v));})()}</b>`:""}</div>
-      <div class="btns"><button class="btn sm" data-csx="iniedit">Partenza: ${eur0(K.ini.imp)} al ${fmt(K.ini.d,{day:"numeric",month:"short",year:"numeric"})} · cambia</button></div>`);}
+      <div class="btns"><button class="btn sm" data-csx="iniedit">Partenza: ${eur0(K.ini.imp)} ${art("al",K.ini.d)}${fmt(K.ini.d,{day:"numeric",month:"short",year:"numeric"})} · cambia</button></div>`);}
   if(K.ini)o+=cassaChart(K);
   /* movimenti miei */
   const M=p.mov.slice().sort((a,b)=>a.tipo===b.tipo?(a.da<b.da?-1:1):a.tipo==="e"?-1:1),ed=csEd&&csEd!=="new"?p.mov.find(x=>x.id===csEd):null,f=ed||{tipo:"u",freq:"m",da:K.t,cal:1};
-  const mrow=x=>`<div class="row"><span class="pill ${x.tipo==="e"?"ok":""}">${x.tipo==="e"?"💰":"💶"}</span><div class="grow"><b>${esc(x.t)}</b><small>${esc((CS_FREQ[x.freq]||CS_FREQ.una)[0])} · ${x.freq==="una"?fmt(x.da,{day:"numeric",month:"short",year:"numeric"}):"dal "+fmt(x.da,{day:"numeric",month:"short",year:"numeric"})+(x.a?" al "+fmt(x.a,{day:"numeric",month:"short",year:"numeric"}):"")}${x.cal?" · 📆 nel Calendario":""}</small></div><b class="amt ${x.tipo==="u"?"u":""}">${x.tipo==="e"?"+":"−"}${eur0(x.imp)}</b><button class="btn sm" data-csm="${x.id}" aria-label="Modifica">✏️</button></div>`;
+  const mrow=x=>`<div class="row"><span class="pill ${x.tipo==="e"?"ok":""}">${x.tipo==="e"?"💰":"💶"}</span><div class="grow"><b>${esc(x.t)}</b><small>${esc((CS_FREQ[x.freq]||CS_FREQ.una)[0])} · ${x.freq==="una"?fmt(x.da,{day:"numeric",month:"short",year:"numeric"}):""+art("dal",x.da)+fmt(x.da,{day:"numeric",month:"short",year:"numeric"})+(x.a?" "+art("al",x.a)+fmt(x.a,{day:"numeric",month:"short",year:"numeric"}):"")}${x.cal?" · 📆 nel Calendario":""}</small></div><b class="amt ${x.tipo==="u"?"u":""}">${x.tipo==="e"?"+":"−"}${eur0(x.imp)}</b><button class="btn sm" data-csm="${x.id}" aria-label="Modifica">✏️</button></div>`;
   const mT=(tp)=>M.filter(x=>x.tipo===tp).reduce((a,x)=>a+movDates(x,T+"-01",T+"-31").length*(+x.imp||0),0),mE=mT("e"),mU=mT("u"),ME=M.filter(x=>x.tipo==="e"),MU=M.filter(x=>x.tipo==="u");
   /* 8/12/2026: avvisi sulle entrate tue (nessuna modifica senza un tuo tocco) */
   const cw=[],cess=cessAt(),decD=decYM()+"-01";
@@ -310,13 +310,13 @@ function bindCassa(p,num){const R=()=>render(),C=p.cassa;bindChart();C.spunte=C.
   document.querySelectorAll("[data-csp]").forEach(b=>b.onclick=()=>{const a=b.dataset.csp;C.punti=C.punti||[];
     if(a.startsWith("add:")){const ym=a.slice(4),d=$("cpD-"+ym).value,v=num($("cpI-"+ym).value);if(!d||v==null)return toast("Scrivi la data e il saldo vero");
       const eom=ym+"-"+String(ymDays(ym)).padStart(2,"0");if(d===eom)C.saldi[ym]=v;else{C.punti=C.punti.filter(x=>x.d!==d);C.punti.push({id:uid(),d,imp:v});}
-      save();R();toast("🏦 Saldo vero del "+fmt(d,{day:"numeric",month:"short"})+": da qui riparte il conto");return;}
+      save();R();toast("🏦 Saldo vero "+art("del",d)+fmt(d,{day:"numeric",month:"short"})+": da qui riparte il conto");return;}
     if(!confirm("Togliere questo saldo vero?"))return;if(a.startsWith("m:"))delete C.saldi[a.slice(2)];else C.punti=C.punti.filter(x=>x.id!==a.slice(2));save();R();});
   document.querySelectorAll("[data-csr]").forEach(i=>i.onchange=()=>{const v=num(i.value);if(v==null)delete C.saldi[i.dataset.csr];else C.saldi[i.dataset.csr]=v;save();R();toast(v==null?"Saldo tolto":"Saldo vero salvato: i mesi dopo ripartono da qui");});
 }
 /* ---- documenti e scheda ---- */
 function pensDoc(){const p=PENS(),files=p.files||[];
-  return pensDocAttesi()+`<div class="card k-pens"><h3>📎 Documenti</h3>${files.map(f=>`<div class="row"><span class="pill">${/pdf/.test(f.type)?"PDF":/image/.test(f.type)?"🖼️":"📄"}</span><div class="grow"><b>${esc(f.n)}</b><small>${Math.max(1,Math.round(f.size/1024))} KB · ${fmt(f.at.slice(0,10),{day:"numeric",month:"short",year:"numeric"})}</small></div><button class="btn sm" data-pfo2="${f.id}">Apri</button><button class="btn sm" data-pfx2="${f.id}" aria-label="Togli">×</button></div>`).join("")||'<p class="empty">Nessun documento: allega l’analisi previdenziale e i provvedimenti quando arrivano.</p>'}
+  return pensDocAttesi()+`<div class="card k-pens"><h3>📎 Documenti</h3>${files.map(f=>`<div class="row"><span class="pill">${/pdf/.test(f.type)?"PDF":/image/.test(f.type)?"🖼️":"📄"}</span><div class="grow"><b>${esc(f.n)}</b><small>${Math.max(1,Math.round(f.size/1024))} KB · ${fmt(iso(new Date(f.at)),{day:"numeric",month:"short",year:"numeric"})}</small></div><button class="btn sm" data-pfo2="${f.id}">Apri</button><button class="btn sm" data-pfx2="${f.id}" aria-label="Togli">×</button></div>`).join("")||'<p class="empty">Nessun documento: allega l’analisi previdenziale e i provvedimenti quando arrivano.</p>'}
     <div class="btns"><label class="btn sm pri" style="cursor:pointer">➕ Aggiungi PDF o foto<input type="file" id="pfIn2" accept="application/pdf,image/*" hidden></label></div>
     <p class="lbl" style="margin:8px 0 0">I documenti restano su questo iPad (massimo 15 MB l’uno) ed entrano nelle copie.</p></div>`+skCard()+pensImport(false);}
 function pensImport(first){return `<div class="card k-pens"><h3>📥 ${first?"Carica la scheda pensione":"Aggiorna la scheda"}</h3><p class="lbl" style="margin-top:0">${first?"Scegli il file «scheda pensione» (.json): contiene adempimenti, leve, cifre e incassi presi dall’analisi previdenziale. Resta solo su questo iPad.":"Un file nuovo sostituisce adempimenti, leve, cifre e incassi; le tue spunte, gli stati, le note, gli importi reali e i documenti restano."}</p>
@@ -483,11 +483,11 @@ const IP_ST={da:["Da verificare","soon"],ok:["Confermata","ok"],no:["Superata","
 function licPlanned(){const S=licS();if(!S)return null;let n=0;const st=S.start||today(),from=today()>st?today():st;
   for(let s=from;s<=S.end;s=add(s,1)){const d=licDay(S,s);if(d.k==="LAV"&&(d.c==="LP"||d.c==="LO"))n++;}return n;}
 function ipAuto(x){const A=newsData().attesa||[],a=x.attesa?A.find(y=>y.id===x.attesa):null,p=PENS();
-  if(x.auto==="licenza"){const n=licPlanned();if(n==null)return null;return n>=(+x.soglia||0)?{st:"ok",why:n+" giorni di licenza già messi in Licenze"}:{st:"no",why:"in Licenze ne risultano "+n+" su "+x.soglia+": completa il piano"};}
+  if(x.auto==="licenza"){const n=licPlanned();if(n==null)return null;return n>=(+x.soglia||0)?{st:"ok",why:n+(n===1?" giorno":" giorni")+" di licenza già messi in Licenze"}:{st:"no",why:"in Licenze ne risultano "+n+" su "+x.soglia+": completa il piano"};}
   if(x.auto==="arretrati"){const c=p.cedolini.find(y=>/arretrat/i.test(y.t));if(c&&c.ric!=null&&c.ric!=="")return{st:"ok",why:"arretrati arrivati nel cedolino di "+parse(c.ym+"-01").toLocaleDateString("it-IT",{month:"long",year:"numeric"})};if(cessAt()&&today()>cessAt())return{st:"no",why:"non risultano arrivati entro la cessazione"};return null;}
   if(!a||a.stato!=="uscito"||a.valore==null||a.valore==="")return a&&a.quando?{st:"da",why:a.quando}:null;
   const v=a.valore;
-  if(x.attesa==="dpr2527"){const d=String(v).slice(0,10);return d<=(x.entro||"2026-12-31")?{st:"ok",why:"in Gazzetta il "+fmt(d,{day:"numeric",month:"long",year:"numeric"})}:{st:"no",why:"in Gazzetta solo il "+fmt(d,{day:"numeric",month:"long",year:"numeric"})};}
+  if(x.attesa==="dpr2527"){const d=String(v).slice(0,10);return d<=(x.entro||"2026-12-31")?{st:"ok",why:"in Gazzetta "+art("il",d)+fmt(d,{day:"numeric",month:"long",year:"numeric"})}:{st:"no",why:"in Gazzetta solo "+art("il",d)+fmt(d,{day:"numeric",month:"long",year:"numeric"})};}
   if(x.attesa==="coeff2728"){const d=Math.abs(+v-(+x.atteso));return d<0.0051?{st:"ok",why:"ufficiale "+String(v).replace(".",",")+"%"}:{st:"no",why:"ufficiale "+String(v).replace(".",",")+"% (scheda "+String(x.atteso).replace(".",",")+"%): vedi il Ricalcolo"};}
   if(x.attesa==="tasso2026")return{st:"no",why:"tasso ufficiale +"+String(Math.round((+v-1)*1e4)/100).replace(".",",")+"%: chiedi al patronato se va applicato al montante e guarda il Ricalcolo"};
   if(x.attesa==="faf2027"){const d=(+v-(+x.atteso))/(+x.atteso);return Math.abs(d)<0.05?{st:"ok",why:"quota ufficiale "+eur0(v)}:{st:"no",why:"quota ufficiale "+eur0(v)+" (scheda "+eur0(x.atteso)+")"};}
@@ -512,7 +512,7 @@ function pensEsito(){const p=PENS(),E=p.esito,lv=n=>p.leve.find(l=>+l.n===n);
     <label class="wide">Note sul verbale<input data-es="nota" maxlength="240" value="${esc(E.nota||"")}" placeholder="infermità riconosciute, limitazioni, prossimi passi…"></label></div>
     <p class="lbl" style="margin:8px 0 0">Collegate: ${link}</p>${hint}</div>`;}
 function esitoApply(p){const E=p.esito,lv=n=>p.leve.find(l=>+l.n===n);
-  if(E.prot){const a=p.adem.find(x=>/Domanda di congedo presentata/.test(x.t));if(a)a.nota="prot. "+E.prot+(E.dProt?" del "+fmt(E.dProt,{day:"numeric",month:"short",year:"numeric"}):"");const l=lv(12);if(l&&l.stato!=="fatta")l.stato="fatta";}
+  if(E.prot){const a=p.adem.find(x=>/Domanda di congedo presentata/.test(x.t));if(a)a.nota="prot. "+E.prot+(E.dProt?" "+art("del",E.dProt)+fmt(E.dProt,{day:"numeric",month:"short",year:"numeric"}):"");const l=lv(12);if(l&&l.stato!=="fatta")l.stato="fatta";}
   if(E.cat){const l=lv(7);if(l){if(E.cat==="riserva"&&(l.stato==="da"||!l.stato))l.nota=l.nota||"categoria scelta: riserva";}}
   if(E.esito==="limitazioni"||E.esito==="non"){const l=lv(6);if(l&&l.stato==="no")l.stato="da";if(l&&!l.d&&cessAt())l.d=(+cessAt().slice(0,4)+2)+cessAt().slice(4);}}
 /* ---------- 📋 Documenti attesi ---------- */
@@ -563,7 +563,7 @@ function bindPens3(p,num){const R=()=>render();
 /* ---------- 🔄 Scheda che si aggiorna da sola ----------
    File pubblico «scheda-pensione.cifrata.json» (AES-256-GCM). La chiave (32 byte, base64url) sta solo su questo iPad
    in «pn-scheda-chiave», fuori dalle copie: senza chiave il file è illeggibile. Arriva con il collegamento …/licenze/#sk=<chiave>
-   (la parte dopo # non lascia mai l'iPad) o incollata a mano. Lo aggiornano Claude e l'attività delle 13 · 17 · 23
+   (la parte dopo # non lascia mai l'iPad) o incollata a mano. Lo aggiornano Claude e l'attività di ogni notte
    (strumenti/scheda_cifrata.py); qui si unisce con pensMerge: spunte, note, importi reali, esito e documenti restano. */
 const SK_KEY="pn-scheda-chiave",SK_META="pn-scheda-meta",SK_AAD="pianificazione-scheda-v1";let skBusy=false;
 const skKey=()=>{try{return localStorage.getItem(SK_KEY)||"";}catch(e){return "";}};
@@ -600,7 +600,7 @@ function skCard(){const k=skKey(),M=skMeta(),p=P.pens||{},when=s=>s?new Date(s).
     <div class="row"><span class="pill pens">rev. ${esc(String(p.rev||"—"))}</span><div class="grow"><b>Attivo</b><small>${p.revAt?"scheda del "+when(p.revAt)+" · ":""}${M.checked?"controllata il "+when(M.checked):"non ancora controllata"}</small></div><button class="btn sm" data-sk="now">Controlla ora</button></div>
     ${err?`<p class="lbl" style="color:var(--scad)">${err}</p>`:""}
     ${mods.length?`<details data-k="skmod"><summary>Ultime modifiche della scheda</summary>${mods.map(m=>`<div class="row"><span class="pill">rev. ${esc(String(m.rev))}</span><div class="grow">${esc(m.t||"")}<small>${when(m.at)}${/^https:\/\//.test(m.fonte||"")?` · <a href="${esc(m.fonte)}" target="_blank" rel="noopener">fonte</a>`:""}</small></div></div>`).join("")}</details>`:""}
-    <p class="lbl" style="margin:8px 0 0">Controllo a ogni apertura (al massimo ogni mezz’ora). Le modifiche arrivano da Claude e dall’attività delle 13, 17 e 23.</p>
+    <p class="lbl" style="margin:8px 0 0">Controllo a ogni apertura (al massimo ogni mezz’ora). Le modifiche arrivano da Claude e dall’attività di ogni notte.</p>
     <div class="btns"><button class="btn sm" data-sk="off">Disattiva</button></div></div>`;}
 function bindSk(){document.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>{const a=b.dataset.sk;
   if(a==="on"){const i=$("skIn"),v=(i&&i.value||"").trim();if(!skValid(v))return toast("La chiave non è valida (43 caratteri)");try{localStorage.setItem(SK_KEY,v);localStorage.removeItem(SK_META);}catch(e){}schedaFetch(true);render();}

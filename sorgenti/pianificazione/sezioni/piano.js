@@ -145,7 +145,7 @@ function piOggiCard(){const pr=piPrio(),I=piItems().filter(x=>["rit","oggi"].inc
   return `<div class="card k-piano"><h3>🧭 Piano <a href="#piano">Apri ›</a></h3>
     ${piRevDue()?`<div class="row"><div class="grow"><b>🗓️ Revisione della settimana</b><small>10 minuti: fatto, slitta, 3 priorità</small></div><button class="btn sm" data-pigo2="sett">Fai</button></div>`:""}
     ${pr.length?`<div class="lbl" style="margin:4px 0 2px">🎯 Priorità della settimana</div><ol class="pi-pr">${pr.map(p=>`<li>${esc(p)}</li>`).join("")}</ol>`:""}
-    ${I.length?`<div class="row"><div class="grow"><b>✅ ${I.length} ${I.length===1?"cosa":"cose"} per oggi</b><small>${I.slice(0,2).map(x=>esc(x.t)).join(" · ")}</small></div><button class="btn sm" data-pigo2="fare">Vedi</button></div>`:""}
+    ${I.length?`<div class="row"><div class="grow"><b>✅ ${I.length} ${I.length===1?"cosa":"cose"} per oggi</b><small>${I.slice(0,2).map(x=>esc(x.t)).join(" · ")}${I.length>2?(I.length===3?" · e 1 altra":" · e "+(I.length-2)+" altre"):""}</small></div><button class="btn sm" data-pigo2="fare">Vedi</button></div>`:""}
     ${T?`<div class="row"><div class="grow"><b>🛣️ ${esc(T.t)}</b><small>${piFd(T.d,{day:"numeric",month:"long",year:"numeric"})}</small></div><b>${diff(today(),T.d)} g</b></div>`:""}</div>`;}
 function bindPiano(){const qa=s=>document.querySelectorAll(s),R=()=>render(),gv=id=>{const e=$(id);return e?e.value.trim():"";};
   qa("[data-piv]").forEach(b=>b.onclick=()=>{piV=b.dataset.piv;try{sessionStorage.setItem("pn-piano-v",piV);}catch(e){}R();scrollTo({top:0});});

@@ -59,7 +59,7 @@ function mpMappa(){const t=today(),T=mpTappe(),y0=t.slice(0,7),anim=!document.qu
   svg+=`<circle class="og0" cx="${xo.toFixed(1)}" cy="${pts[ci][1].toFixed(1)}" r="15"/><circle class="og" cx="${xo.toFixed(1)}" cy="${pts[ci][1].toFixed(1)}" r="10"/></svg>`;
   /* una tappa */
   const card=([x,i],n)=>{const [ic,col]=MP_TIPI[x.ty]||MP_TIPI.mia,on=mpSel&&mpSel.i===i;
-    return `<button class="mp-t${x.past?" past":""}${x.late?" late":""}${on?" on":""}" data-mpi="${i}" style="--c:var(--${col});--cb:var(--${col}-bg)${anim?";animation-delay:"+Math.min(n,8)*35+"ms":""}" aria-label="${esc(x.t)}, ${esc(fmt(x.d,{weekday:"long",day:"numeric",month:"long",year:"numeric"}))}${x.g?", apre "+esc(MP_DOVE(x.g)):", dettagli"}">${ico(ic)}<span><b>${esc(fmt(x.d,{weekday:"short",day:"numeric",month:"short"}))}${x.a?" – "+esc(fmt(x.a,{month:"short",year:"2-digit"})):""}</b><small>${esc(x.t)}</small></span></button>`;};
+    return `<button class="mp-t${x.past?" past":""}${x.late?" late":""}${on?" on":""}" data-mpi="${i}" style="--c:var(--${col});--cb:var(--${col}-bg)${anim?";animation-delay:"+Math.min(n,5)*30+"ms":""}" aria-label="${esc(x.t)}, ${esc(fmt(x.d,{weekday:"long",day:"numeric",month:"long",year:"numeric"}))}${x.g?", apre "+esc(MP_DOVE(x.g)):", dettagli"}">${ico(ic)}<span><b>${esc(fmt(x.d,{weekday:"short",day:"numeric",month:"short"}))}${x.a?" – "+esc(fmt(x.a,{month:"short",year:"2-digit"})):""}</b><small>${esc(x.t)}</small></span></button>`;};
   let n=0,cells="";
   C.forEach((c,i)=>{const col=`grid-column:${i+1}`;
     if(c.gap){cells+=`<div class="mp-g" style="${col}">${c.gap} ${c.gap===1?"mese":"mesi"}</div>`;return;}

@@ -51,7 +51,7 @@ const cdTesto=s=>`${s.testo.map(p=>`<p>${esc(p)}</p>`).join("")}<div class="cd-p
 const cdProvaH=(s,full)=>`<p style="margin-top:0">${esc(s.prova.t)}</p><pre class="cd-prompt"${full?' id="cdPrompt"':""}>${esc(s.prova.prompt)}</pre><div class="dia-bar"><button class="btn pri" data-cdcopy="${s.id}">📋 Copia la richiesta</button><span class="lbl">poi incollala in un assistente (Claude, ChatGPT, Gemini o Copilot) e sostituisci i [segnaposto]</span></div><p class="lbl" style="margin:8px 0 0">👀 ${esc(s.prova.guarda)}</p>`;
 function cdQuizH(s){const c=CD(),A=cdAns[s.id]||{};
   return `${s.quiz.map((q,k)=>{const a=A[q.id],opts=cdMix(q,q.id);return `<div class="cd-q"><b>${k+1}. ${esc(q.q)}</b><div class="cd-opts">${opts.map(x=>`<button class="cd-opt${a?(x===q.ok?" ok":x===a?" no":""):""}" data-cdq="${q.id}" data-cds="${s.id}" data-cdx="${esc(x)}"${a===q.ok?" disabled":""}>${esc(x)}</button>`).join("")}</div>${a?`<p class="cd-e">${a===q.ok?"✅ Giusto.":"❌ Non è questa: riprova."} ${a===q.ok?esc(q.e):""}</p>`:""}</div>`;}).join("")}
-    ${c.fatte[s.id]?`<p class="cd-done">✓ Scheda fatta il ${fmt(c.fatte[s.id],{day:"numeric",month:"long"})}: le domande tornano nel ripasso.</p>`:""}`;}
+    ${c.fatte[s.id]?`<p class="cd-done">✓ Scheda fatta ${art("il",c.fatte[s.id])}${fmt(c.fatte[s.id],{day:"numeric",month:"long"})}: le domande tornano nel ripasso.</p>`:""}`;}
 const cdFonti=(s,k)=>s.fonti&&s.fonti.length?`<details class="more" data-k="${k}"><summary>🔎 Fonti</summary><div class="card k-cd nofold">${s.fonti.map(f=>`<div class="row"><div class="grow">${esc(f.c)}</div><a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">Apri ›</a></div>`).join("")}</div></details>`:"";
 
 function cdPercorso(){let o=`<div class="card k-cd cd-intro"><h3>🧭 Come funziona il percorso</h3><div class="wide">${CD_INTRO}</div></div>`;
@@ -63,7 +63,7 @@ function cdPercorso(){let o=`<div class="card k-cd cd-intro"><h3>🧭 Come funzi
   if(F.length)o+=`<details class="card k-cd fold cd-arch" data-fk="cd|arch"${foldSt["cd|arch"]===true?" open":""}><summary><h3>✅ Archivio · ${F.length} ${F.length===1?"scheda fatta":"schede fatte"}</h3></summary><p class="lbl" style="margin-top:0">Dalla più recente. Puoi riaprirle quando vuoi; le domande continuano a tornare nel 🔁 Ripasso.</p><div class="cd-g">${F.map(s=>cdBox(s,true)).join("")}</div></details>`;
   return o;}
 function cdBox(s,ap){const c=CD(),T=CD_D.temi[s.tema],f=c.fatte[s.id];
-  const st=!ap?`<span class="pill">🔒 bloccata</span>`:f?`<span class="pill ok">✓ fatta il ${fmt(f,{day:"numeric",month:"short"})}</span>`:`<span class="pill cd-todo">da fare</span>${c.lette[s.id]?`<span>letta, mancano le domande</span>`:""}`;
+  const st=!ap?`<span class="pill">🔒 bloccata</span>`:f?`<span class="pill ok">✓ fatta ${art("il",f)}${fmt(f,{day:"numeric",month:"short"})}</span>`:`<span class="pill cd-todo">da fare</span>${c.lette[s.id]?`<span>letta, mancano le domande</span>`:""}`;
   const h=`<span class="cd-wt">${s.ic} ${esc(s.t)}</span><span class="cd-wm"><span>${CD_LV[s.liv]} Livello ${s.liv} · ${T[0]} ${esc(T[1])}</span>${st}</span>`;
   const b=(CD_IMG[s.id]||"")+(!ap?`<p class="lbl">🔒 Si apre dopo ${CD_SBLOCCO} schede del livello ${s.liv-1} (ne hai fatte ${cdFatteU(s.liv-1)}).</p>`:
     cdTesto(s)+(s.prova?`<h4>🧪 Prova adesso</h4>${cdProvaH(s,false)}`:"")+`<h4>❓ Tre domande</h4>${cdQuizH(s)}`+cdFonti(s,"sf:"+s.id)+`<div class="dia-bar"><button class="btn sm" data-cdopen="${s.id}">⤢ Apri la scheda a pagina intera</button></div>`);

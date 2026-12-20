@@ -56,7 +56,7 @@ function vSt(){const N=stData(),S=N.sezioni||{},L=stLette(),old=stOre()>30;
   if(typeof newsFetch==="function")newsFetch(false);if(typeof cdNovFetch==="function")cdNovFetch();
   let o=`<h1>🗞️ Stampa di oggi</h1><p class="sub">Le notizie principali dai quotidiani online italiani ed esteri (tradotte in italiano), di Torino e del Piemonte, più le novità che ti riguardano: aggiornate ogni giorno alle 5 e alle 13, con le fonti per approfondire.</p>`;
   o+=`<div class="st-head">${(typeof ttHa==="function"&&ttHa("stEd"))?"":`<span class="pill st-ed">${N.updated?esc(stQuando()):"in attesa della prima edizione"}</span>`}<button class="btn sm" id="stRefresh">🔄 Aggiorna</button><button class="btn sm${stSolo()?" pri":""}" id="stSolo">${stSolo()?"✓ ":""}Solo da leggere</button></div>`;
-  if(N.updated&&old)o+=`<p class="st-old">⚠️ Questa edizione ha più di un giorno: la prossima arriva alle ${new Date().getHours()<13&&new Date().getHours()>=6?"13":"6"}.</p>`;
+  if(N.updated&&old)o+=`<p class="st-old">⚠️ Questa edizione ha più di un giorno: la prossima arriva alle ${new Date().getHours()<13&&new Date().getHours()>=5?"13":"5"}.</p>`;
   if(!N.updated)return o+`<div class="card k-st nofold"><p class="empty">Le notizie arrivano da internet: apri la sezione quando sei collegato.</p></div>`;
   o+=stPrima(S,L);
   o+=`<div class="seg st-tabs" role="tablist">${ST_TABS.map(([k,n,ks])=>{const c=ks.reduce((a,x)=>a+((S[x]||[]).filter(z=>!L[z.id]).length),0);return `<button role="tab" data-sttab="${k}" class="${stTab===k?"on":""}" aria-selected="${stTab===k}">${n}${c?` <span class="st-c">${c}</span>`:""}</button>`;}).join("")}</div>`;

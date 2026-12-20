@@ -7,7 +7,8 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;"
 const lsJ=k=>{try{return JSON.parse(localStorage.getItem(k)||"null");}catch(e){return null;}};
 const pad=n=>("0"+n).slice(-2),today=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());};
 const parse=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d);};
-const fmt=(s,o)=>parse(s).toLocaleDateString("it-IT",o||{weekday:"long",day:"numeric",month:"long"});
+const fmt=(s,o)=>{const O=o||{weekday:"long",day:"numeric",month:"long"},d=parse(s),r=d.toLocaleDateString("it-IT",O);return d.getDate()===1&&O.day==="numeric"&&(O.month==="long"||O.month==="short")?r.replace(/\b1\b/,"1°"):r;};
+const art=(p,s)=>{const g=parse(s).getDate();if(g!==8&&g!==11)return p+" ";const m={il:"l’",al:"all’",dal:"dall’",del:"dell’"}[p.toLowerCase()];return p[0]===p[0].toUpperCase()?m[0].toUpperCase()+m.slice(1):m;};
 function toast(t){if(typeof window.toast==="function"&&window.toast!==toast)return window.toast(t);let e=$("ikiToast");if(!e){e=document.createElement("div");e.id="ikiToast";e.className="iki-toast";document.body.appendChild(e);}e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),1800);}
 const KEY="pn-v1";
 function kv(mode,key,val){return new Promise((res,rej)=>{try{const r=indexedDB.open("licenze-marco",1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains("kv"))r.result.createObjectStore("kv");};
@@ -79,7 +80,7 @@ function ikiMio(){const K=ikiD(),wk=ikiWk(),N=K.nk[wk]||{},n=IKI_C.filter(c=>(K.
     <div class="form"><label>La persona a cui penso<input data-nk="chi" maxlength="60" value="${esc(N.chi||"")}" placeholder="per esempio: un collega, un amico"></label></div>
     ${[["r","🎁 Che cosa ho ricevuto da lei?"],["d","🤲 Che cosa le ho dato?"],["f","🌧️ Quali difficoltà le ho causato?"]].map(q=>`<label class="iki-l" style="--k:#be185d"><b>${q[1]}</b><textarea data-nk="${q[0]}" rows="2" maxlength="800" placeholder="un fatto concreto…">${esc(N[q[0]]||"")}</textarea></label>`).join("")}
     <div class="btns"><button class="btn pri" id="nkSave">${N.at?"✓ Aggiorna e riscrivi nel 📓 Diario":"✓ Salva e scrivi nel 📓 Diario"}</button>${N.at?`<span class="lbl">Fatto ${new Date(N.at).toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long"})}</span>`:""}</div>
-    ${past.length?sub("iki-nkp",`Le settimane passate (${past.length})`,past.slice(0,26).map(w=>{const x=K.nk[w];return `<div class="row"><div class="grow"><b>Settimana del ${fmt(w,{day:"numeric",month:"long",year:"numeric"})}${x.chi?" · "+esc(x.chi):""}</b><small>🎁 ${esc(x.r||"—")}<br>🤲 ${esc(x.d||"—")}<br>🌧️ ${esc(x.f||"—")}</small></div></div>`;}).join(""),false):""}`;
+    ${past.length?sub("iki-nkp",`Le settimane passate (${past.length})`,past.slice(0,26).map(w=>{const x=K.nk[w];return `<div class="row"><div class="grow"><b>Settimana ${art("del",w)}${fmt(w,{day:"numeric",month:"long",year:"numeric"})}${x.chi?" · "+esc(x.chi):""}</b><small>🎁 ${esc(x.r||"—")}<br>🤲 ${esc(x.d||"—")}<br>🌧️ ${esc(x.f||"—")}</small></div></div>`;}).join(""),false):""}`;
   return `<div class="iki-g">`+win("iki-mio",`✍️ Il mio schema <span class="pill">${n}/4</span>`,schema,true,"iki-c")+win("iki-nk",`🪞 Naikan della settimana ${N.at?'<span class="pill m">fatto ✓</span>':'<span class="pill">da fare</span>'}`,nai,true,"iki-c")+`</div>`;}
 function bindIkiMio(){const K=ikiD();let t=null;
   document.querySelectorAll("[data-ikc]").forEach(a=>a.oninput=()=>{K.c[a.dataset.ikc]=a.value;K.at=new Date().toISOString();clearTimeout(t);t=setTimeout(()=>{save();const s=$("ikiSv");if(s)s.textContent="Salvato ✓";},500);});
@@ -117,13 +118,13 @@ function vVol(){
   let o=win("v-intro",`🤲 Volontariato a Torino <span class="pill">${V.length} realtà</span>`,`<p style="margin:0">Fare volontariato vuol dire incontrare persone nuove ogni settimana, con uno scopo comune: è uno dei modi più naturali per dare un ikigai alle giornate della pensione. Tocca una realtà per aprirla.</p>
     <p class="lbl" style="margin:8px 0 0">Controllate sulle pagine ufficiali · ultimo aggiornamento ${OCC.updated?new Date(OCC.updated).toLocaleDateString("it-IT",{day:"numeric",month:"long",year:"numeric"}):"—"} · solo informazioni, nessun consiglio. Le tue scelte e le note restano su questo iPad.</p>`,true);
   const an=(OCC.annunci||[]).filter(a=>!a.scade||a.scade>=today());
-  if(an.length)o+=win("v-annunci",`📣 Annunci <span class="pill m">${an.length}</span>`,an.map(a=>sub("va-"+a.id,esc(a.n),`<p>${esc(a.cosa||"")}</p>${a.primo?`<div class="primo"><b>Primo passo:</b> ${esc(a.primo)}</div>`:""}<div class="lbl">${a.scade?"Fino al "+fmt(a.scade,{day:"numeric",month:"long"})+" · ":""}Fonte: <a class="lnk" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.fonte||"pagina")}</a></div>`,false)).join(""),true);
+  if(an.length)o+=win("v-annunci",`📣 Annunci <span class="pill m">${an.length}</span>`,an.map(a=>sub("va-"+a.id,esc(a.n),`<p>${esc(a.cosa||"")}</p>${a.primo?`<div class="primo"><b>Primo passo:</b> ${esc(a.primo)}</div>`:""}<div class="lbl">${a.scade?"Fino "+art("al",a.scade)+fmt(a.scade,{day:"numeric",month:"long"})+" · ":""}Fonte: <a class="lnk" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.fonte||"pagina")}</a></div>`,false)).join(""),true);
   o+=V.map(v=>{const my=M.occ[v.id]||{};return win("v-"+v.id,`${esc(v.n)}${my.st?` <span class="pill m">${esc(STI[my.st]||"")}</span>`:""}`,`
     <div class="meta">${v.contatto==="alto"?`<span class="pill m">👥 molto contatto con le persone</span>`:`<span class="pill">👥 contatto medio</span>`}</div>
     <p>${esc(v.cosa)}</p><p><b>Impegno:</b> ${esc(v.impegno)}</p><p><b>Requisiti:</b> ${esc(v.requisiti)}</p>
     <div class="primo"><b>Primo passo:</b> ${esc(v.primo)}</div>
     <div class="form"><label>Per me<select data-ost="${esc(v.id)}">${ST.map(([k,n])=>`<option value="${k}"${(my.st||"")===k?" selected":""}>${n}</option>`).join("")}</select></label><label>Nota<input data-onote="${esc(v.id)}" maxlength="160" value="${esc(my.n||"")}" placeholder="facoltativa"></label></div>
-    <div class="lbl" style="margin-top:8px">Fonte: <a class="lnk" href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.fonte)}</a> · controllato il ${fmt(v.ctrl,{day:"numeric",month:"long",year:"numeric"})}</div>`,false,"occ");}).join("");
+    <div class="lbl" style="margin-top:8px">Fonte: <a class="lnk" href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.fonte)}</a> · controllato ${art("il",v.ctrl)}${fmt(v.ctrl,{day:"numeric",month:"long",year:"numeric"})}</div>`,false,"occ");}).join("");
   return o;
 }
 /* riquadro per la scheda Oggi del Tai Chi: lo stato della settimana */

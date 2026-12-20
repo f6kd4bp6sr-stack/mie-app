@@ -1,4 +1,8 @@
 <script>
+/* 👆 Safari su iPad applica :active (riscontro alla pressione) solo se la pagina ascolta il tocco */
+document.addEventListener("touchstart",function(){},{passive:true});
+/* schede: la dissolvenza breve del contenuto parte solo quando la persona apre (non quando la pagina si ridisegna) */
+document.addEventListener("click",function(e){var s=e.target.closest&&e.target.closest("summary"),d=s&&s.parentNode;if(!d||d.tagName!=="DETAILS"||d.open)return;d.classList.add("det-an");setTimeout(function(){d.classList.remove("det-an");},260);},true);
 /* 🔠 Testo più grande (10/11/2026): tre misure, valide in tutte le pagine; scelta in ⚙️ Impostazioni, salvata in «pn-aa» */
 (function(){var Z=[1,1.1,1.2];function ap(){var v=0;try{v=+localStorage.getItem("pn-aa")||0;}catch(e){}document.documentElement.style.zoom=Z[v]||1;return v;}
   ap();window.pnAa=function(v){if(v==null)return ap();try{localStorage.setItem("pn-aa",String(v));}catch(e){}return ap();};
@@ -29,7 +33,7 @@
     if(document.querySelector(".updbar"))return;
     var css=document.createElement("style");
     css.textContent=".updbar{max-width:1180px;margin:22px auto 10px;padding:0 16px;font-size:13px;color:#5d6572;text-align:center}"+
-      ".updbar .u-line{font:inherit;border:0;background:none;color:inherit;cursor:pointer;padding:8px 14px;border-radius:999px;max-width:100%}"+
+      ".updbar .u-line{font:inherit;border:0;background:none;color:inherit;cursor:pointer;padding:0 14px;min-height:44px;border-radius:999px;max-width:100%}"+
       ".updbar .u-line:hover,.updbar.open .u-line{background:rgba(127,127,127,.13)}"+
       ".updbar .u-more{display:none;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:center;margin-top:6px}.updbar.open .u-more{display:flex}"+
       ".updbar b{font-variant-numeric:tabular-nums}.updbar .u-more button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:6px 12px;background:rgba(127,127,127,.16);color:inherit;cursor:pointer}"+

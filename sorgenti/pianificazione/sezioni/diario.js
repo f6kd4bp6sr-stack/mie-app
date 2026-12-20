@@ -37,6 +37,7 @@ function diaWeekQ(wk){const w=DIA.sett[wk];if(w&&w.q&&diaQ(w.q))return diaQ(w.q)
   if(q&&wk<=diaWk()){DIA.sett[wk]=Object.assign({},w||{},{q:q.id});diaSave();}return q;}
 const diaDone=wk=>{const w=DIA.sett[wk];return !!(w&&typeof w.t==="string"&&w.t.trim());};
 const diaWords=s=>(String(s||"").trim().match(/\S+/g)||[]).length;
+const diaPar=s=>{const n=diaWords(s);return n+(n===1?" parola":" parole");};
 /* 21/11/2026: «sei mesi» e «un anno» si contano a mesi di calendario (prima −182 e +365 giorni: con il 29 febbraio 2028 l'anno cadeva un giorno prima) */
 function diaAddM(s,m){const[y,mo,d]=s.split("-").map(Number),t=new Date(y,mo-1+m,1),last=new Date(t.getFullYear(),t.getMonth()+1,0).getDate();t.setDate(Math.min(d,last));return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");}
 function diaTappe(){const c=diaCess();return c?DIA_D.tappe.map(x=>Object.assign({},x,{dt:x.mesi!=null?diaAddM(c,x.mesi):add(c,x.giorni)})):[];}
@@ -80,11 +81,11 @@ function diaGiorno(){const t=today(),d=diaSel(),isT=d===t,wk=diaWk(d),q=diaWeekQ
   if(q)o+=`<div class="dia-spunto"><span class="lbl">💭 Spunto della settimana, se ti va · ${T[0]} ${esc(T[1])}</span><p>${esc(q.t)}</p>${diaDone(wk)?`<details class="more" data-k="dia-risp"><summary>La risposta che avevi scritto per questa settimana</summary><p class="dia-pre">${esc(w.t)}</p></details>`:`<button type="button" class="lnk" id="diaAltra">Un altro spunto</button>`}</div>`;
   o+=`<label class="dia-nl" for="diaNota">📝 Nota del giorno</label>
     <textarea id="diaNota" data-day="${d}" rows="7" placeholder="Com'è andata la giornata? Due righe bastano. Puoi dettare con il microfono della tastiera.">${esc(diaNota(d))}</textarea>
-    <div class="dia-bar"><span class="lbl" id="diaInfo">${diaHasNota(d)?"✓ Salvata · "+diaWords(diaNota(d))+" parole":"Si salva da sola mentre scrivi"}</span></div></div>`;
+    <div class="dia-bar"><span class="lbl" id="diaInfo">${diaHasNota(d)?"✓ Salvata · "+diaPar(diaNota(d)):"Si salva da sola mentre scrivi"}</span></div></div>`;
   /* termometro (uno alla settimana, come prima) */
   o+=`<div class="card k-dia"><h3>🌡️ Come sto con il passaggio <span class="lbl">facoltativo</span></h3><div class="dia-temp">${DIA_D.termometro.map(([e,n],i)=>`<button class="${w.temp===i+1?"on":""}" data-temp="${i+1}" aria-label="${esc(n)}"><span>${e}</span><small>${esc(n)}</small></button>`).join("")}</div>${diaTempChart()}${diaGentle()}<p class="lbl" style="margin:6px 0 0">Non è un test e non dà voti: serve solo a vedere l'andamento nel tempo.</p></div>`;
   /* rileggere: lo stesso giorno un mese e un anno fa (o la risposta di quella settimana) */
-  const old=[[diaMonths(d,-12),"Un anno fa"],[diaMonths(d,-1),"Un mese fa"]].map(([x,n])=>diaHasNota(x)?{n,b:diaFmtL(x),p:diaNota(x)}:diaDone(diaWk(x))?{n,b:"settimana dal "+fmt(diaWk(x),{day:"numeric",month:"short",year:"numeric"}),s:(diaQ(DIA.sett[diaWk(x)].q)||{}).t,p:DIA.sett[diaWk(x)].t}:null).filter(Boolean);
+  const old=[[diaMonths(d,-12),"Un anno fa"],[diaMonths(d,-1),"Un mese fa"]].map(([x,n])=>diaHasNota(x)?{n,b:diaFmtL(x),p:diaNota(x)}:diaDone(diaWk(x))?{n,b:"settimana "+art("dal",diaWk(x))+fmt(diaWk(x),{day:"numeric",month:"short",year:"numeric"}),s:(diaQ(DIA.sett[diaWk(x)].q)||{}).t,p:DIA.sett[diaWk(x)].t}:null).filter(Boolean);
   if(old.length)o+=`<div class="card k-dia"><h3>🔁 Rileggi</h3>${old.map(x=>`<div class="row dia-old"><div class="grow"><b>${x.n} scrivevi</b><small>${esc(x.b)}${x.s?" · "+esc(x.s):""}</small><p>${esc(x.p)}</p></div></div>`).join("")}</div>`;
   return o;}
 function diaTempWeeks(n){const out=[];let wk=diaWk();for(let i=0;i<n;i++){out.unshift(wk);wk=add(wk,-7);}return out;}
@@ -107,9 +108,9 @@ function diaTappeV(){const t=today(),c=diaCess(),T=diaTappe(),L=DIA.lettera,apre
   /* la lettera sigillata sta cifrata nella 🔐 Cassaforte; qui resta solo la data. Il testo lascia il Diario solo quando la Cassaforte conferma (diaLetSync). */
   else{const att=!L.inCassa&&diaLetAttesa(),goCf=`<a class="btn sm pri" href="cassaforte.html#lettera">🔐 Vai alla Cassaforte</a>`,
     avv=`<p class="dia-sealed">⏳ In attesa: apri la Cassaforte per custodirla. Finché non l'hai fatto, il testo resta qui nel Diario.</p>`;
-  if(L.inCassa)o+=`<p class="dia-sealed">🔐 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})} e custodita nella Cassaforte, cifrata. ${apre?(leggibile?"Si può aprire da oggi.":`Si apre ${diaFmtL(apre)}.`):"Si apre il giorno dopo l'ultimo giorno di servizio."}</p><a class="btn sm${leggibile?" pri":""}" href="cassaforte.html#lettera">🔐 ${leggibile?"Apri la lettera nella Cassaforte":"Vai alla Cassaforte"}</a>`;
-  else if(leggibile)o+=`<p class="lbl" style="margin-top:0">Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}.</p><div class="dia-letter">${esc(L.t).replace(/\n/g,"<br>")}</div>${att?avv+`<div class="dia-bar">${goCf}</div>`:""}`;
-  else o+=`<p class="dia-sealed">🔒 Sigillata il ${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}. ${apre?`Si apre ${diaFmtL(apre)}.`:"Si apre il giorno dopo l'ultimo giorno di servizio."}</p>${att?avv:""}<div class="dia-bar">${att?goCf:`<button class="btn sm pri" id="diaLetCf">🔐 Custodiscila nella Cassaforte</button>`}<button class="btn sm" id="diaLetUn">Riaprila per cambiarla</button></div>`;}
+  if(L.inCassa)o+=`<p class="dia-sealed">🔐 Sigillata ${art("il",L.sig.slice(0,10))}${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})} e custodita nella Cassaforte, cifrata. ${apre?(leggibile?"Si può aprire da oggi.":`Si apre ${diaFmtL(apre)}.`):"Si apre il giorno dopo l'ultimo giorno di servizio."}</p><a class="btn sm${leggibile?" pri":""}" href="cassaforte.html#lettera">🔐 ${leggibile?"Apri la lettera nella Cassaforte":"Vai alla Cassaforte"}</a>`;
+  else if(leggibile)o+=`<p class="lbl" style="margin-top:0">Sigillata ${art("il",L.sig.slice(0,10))}${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}.</p><div class="dia-letter">${esc(L.t).replace(/\n/g,"<br>")}</div>${att?avv+`<div class="dia-bar">${goCf}</div>`:""}`;
+  else o+=`<p class="dia-sealed">🔒 Sigillata ${art("il",L.sig.slice(0,10))}${fmt(L.sig.slice(0,10),{day:"numeric",month:"long",year:"numeric"})}. ${apre?`Si apre ${diaFmtL(apre)}.`:"Si apre il giorno dopo l'ultimo giorno di servizio."}</p>${att?avv:""}<div class="dia-bar">${att?goCf:`<button class="btn sm pri" id="diaLetCf">🔐 Custodiscila nella Cassaforte</button>`}<button class="btn sm" id="diaLetUn">Riaprila per cambiarla</button></div>`;}
   return o+`</div>`;}
 
 /* 🔁 Rileggi: note dei giorni e risposte settimanali insieme, dalla più recente; il filtro «📝 Giorni» mostra solo le note, un tema solo le risposte di quel tema */
@@ -121,8 +122,8 @@ function diaRileggi(){const f=diaTema;
   const byM={};R.forEach(x=>{(byM[x.d.slice(0,7)]=byM[x.d.slice(0,7)]||[]).push(x);});
   Object.keys(byM).forEach(m=>{const L=byM[m],cnt={},ng=L.filter(x=>x.g).length;L.forEach(x=>{if(x.g)return;const q=diaQ(DIA.sett[x.d].q);if(q)cnt[q.tema]=(cnt[q.tema]||0)+1;});
     o+=`<div class="card k-dia"><h3>${parse(m+"-01").toLocaleDateString("it-IT",{month:"long",year:"numeric"})} <span class="lbl">${(ng?["📝 "+ng]:[]).concat(Object.keys(cnt).map(k=>DIA_D.temi[k][0]+" "+cnt[k])).join(" · ")}</span></h3>${L.map(x=>{
-      if(x.g){const v=diaNota(x.d);return `<div class="row dia-old"><div class="grow"><b>📝 ${esc(diaFmtL(x.d))}</b><small>nota del giorno · ${diaWords(v)} parole · <button type="button" class="lnk" data-dopen="${x.d}">apri il giorno</button></small><p>${esc(v)}</p></div></div>`;}
-      const w=DIA.sett[x.d],q=diaQ(w.q),tp=w.temp&&DIA_D.termometro[w.temp-1]?DIA_D.termometro[w.temp-1][0]:"";return `<div class="row dia-old"><div class="grow"><b>${q?DIA_D.temi[q.tema][0]+" "+esc(q.t):"Domanda della settimana"}</b><small>risposta della settimana dal ${fmt(x.d,{day:"numeric",month:"short"})}${tp?" · "+tp:""} · ${diaWords(w.t)} parole</small><p>${esc(w.t)}</p></div></div>`;}).join("")}</div>`;});
+      if(x.g){const v=diaNota(x.d);return `<div class="row dia-old"><div class="grow"><b>📝 ${esc(diaFmtL(x.d))}</b><small>nota del giorno · ${diaPar(v)} · <button type="button" class="lnk" data-dopen="${x.d}">apri il giorno</button></small><p>${esc(v)}</p></div></div>`;}
+      const w=DIA.sett[x.d],q=diaQ(w.q),tp=w.temp&&DIA_D.termometro[w.temp-1]?DIA_D.termometro[w.temp-1][0]:"";return `<div class="row dia-old"><div class="grow"><b>${q?DIA_D.temi[q.tema][0]+" "+esc(q.t):"Domanda della settimana"}</b><small>risposta della settimana ${art("dal",x.d)}${fmt(x.d,{day:"numeric",month:"short"})}${tp?" · "+tp:""} · ${diaPar(w.t)}</small><p>${esc(w.t)}</p></div></div>`;}).join("")}</div>`;});
   return o;}
 
 function diaFoot(){const auto=diaCessAuto(),cb=lsJ("pn-copia-cloud"),on=!!(cb&&cb.gist&&!cb.err);
@@ -132,7 +133,7 @@ function diaFoot(){const auto=diaCessAuto(),cb=lsJ("pn-copia-cloud"),on=!!(cb&&c
 
 /* ---- riquadro nel riepilogo di oggi (Calendario): la nota di oggi (mai il testo), le tappe aperte, la lettera ---- */
 function diaCard(){const t=today(),rows=[];
-  if(diaHasNota(t))rows.push(`<div class="row"><div class="grow"><b>📝 Nota di oggi ✓</b><small>scritta · ${diaWords(diaNota(t))} parole</small></div><button class="btn sm" data-dgo="giorno">Apri</button></div>`);
+  if(diaHasNota(t))rows.push(`<div class="row"><div class="grow"><b>📝 Nota di oggi ✓</b><small>scritta · ${diaPar(diaNota(t))}</small></div><button class="btn sm" data-dgo="giorno">Apri</button></div>`);
   else{const q=diaWeekQ(diaWk(t));rows.push(`<div class="row"><div class="grow"><b>📝 Nota di oggi</b><small>ancora da scrivere${q?" · spunto: "+esc(q.t):""}</small></div><button class="btn sm" data-dgo="giorno">Scrivi</button></div>`);}
   diaTappe().filter(x=>x.dt<=t&&!(((DIA.tappe[x.id]||{}).r||[]).some(s=>(s||"").trim()))&&diff(x.dt,t)<=30).forEach(x=>rows.push(`<div class="row"><div class="grow"><b>${x.ic} ${esc(x.n)}</b><small>la tappa è aperta</small></div><button class="btn sm" data-dgo="tappe">Apri</button></div>`));
   const c=diaCess();if(DIA.lettera.sig&&c&&t>=add(c,1)&&!DIA.lettera.open)rows.push(DIA.lettera.inCassa?`<div class="row"><div class="grow"><b>✉️ La tua lettera si può aprire</b><small>è nella 🔐 Cassaforte</small></div><a class="btn sm" href="cassaforte.html#lettera">Apri</a></div>`:`<div class="row"><div class="grow"><b>✉️ La tua lettera si può aprire</b></div><button class="btn sm" data-dgo="tappe">Leggi</button></div>`);
@@ -155,7 +156,7 @@ function bindDia(){const R=()=>{diaFlush();render();},q=s=>document.querySelecto
   qa("[data-dopen]").forEach(b=>b.onclick=()=>{diaV="giorno";day(b.dataset.dopen);window.scrollTo(0,0);});
   const d=diaSel(),wk=diaWk(d);
   if($("diaAltra"))$("diaAltra").onclick=()=>{const cq=diaWeekQ(wk),n=cq&&diaPick(cq.tema,diaFase(d),wk+"x"+Date.now(),cq.id);if(n){DIA.sett[wk]=Object.assign({},DIA.sett[wk]||{},{q:n.id});diaSave();R();}};
-  if($("diaNota")){const ta=$("diaNota"),info=()=>{const i=$("diaInfo");if(i)i.textContent=ta.value.trim()?"✓ Salvata adesso · "+diaWords(ta.value)+" parole":"Si salva da sola mentre scrivi";
+  if($("diaNota")){const ta=$("diaNota"),info=()=>{const i=$("diaInfo");if(i)i.textContent=ta.value.trim()?"✓ Salvata adesso · "+diaPar(ta.value):"Si salva da sola mentre scrivi";
       document.querySelectorAll('[data-dday="'+ta.dataset.day+'"]').forEach(b=>{if(b.closest(".dia-strip")){const i2=b.querySelector("i");if(i2)i2.className=ta.value.trim()?"dot":"";}});};
     ta.oninput=()=>{clearTimeout(diaNT);diaNT=setTimeout(()=>{diaNT=null;diaSetNota(ta.dataset.day,ta.value);info();},700);};
     ta.onblur=()=>{if(diaNT){diaFlush();info();}};}
