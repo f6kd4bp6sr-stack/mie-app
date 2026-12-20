@@ -79,7 +79,7 @@ function piSub(k,t,b){return `<details class="subw"><summary>${t}</summary><div>
 
 /* ---------- 🛣️ la strada fino al 2029 ---------- */
 function piTappe(){const T=[],t=today();
-  try{const S=licS();if(S){const L=licCalc(S);T.push({d:L.end,t:"Ultimo giorno in servizio",ic:"🎖️",src:"Licenze",go:"licenze.html"});}}catch(e){}
+  try{const S=licS();if(S){const L=licCalc(S);T.push({d:L.end,t:"Ultimo giorno di servizio (congedo)",ic:"🎖️",src:"Licenze",go:"licenze.html"});}}catch(e){}
   try{const dec=((PENS().dati||{}).decor||"").slice(0,7);if(dec)T.push({d:dec+"-01",t:"Decorrenza della pensione",ic:"🌅",src:"Pensione"});}catch(e){}
   try{const K=cassaCalc();const seen={};(K.items||[]).forEach(x=>{
       if(x.k.startsWith("inc:"))T.push({d:x.d,t:x.t,ic:"💶",src:"Pensione · scheda",imp:x.imp});
@@ -104,13 +104,13 @@ function piStrada(){const T=piTappe(),t=today(),A=(typeof pensHas==="function"&&
 
 /* ---------- 💶 soldi mese per mese (dalla Cassa della Pensione) ---------- */
 function piSoldi(){let K=null;try{K=cassaCalc();}catch(e){}
-  if(!K||!K.ini)return `<div class="card k-piano"><h3>💶 Soldi mese per mese</h3><p>I conti si fanno nella <b>Cassa</b> della sezione Pensione: scrivi da quanto parti e la cassa mette in fila stipendi, pensione, rate del TFS e uscite fino al 2029. Qui ne vedi il riassunto dal congedo in poi.</p><button class="btn sm pri" data-pigocassa="1">Apri la Cassa ›</button></div>`;
+  if(!K||!K.ini)return `<div class="card k-piano"><h3>💶 Soldi mese per mese</h3><p>I conti si fanno nella <b>Cassa</b> della sezione Pensione: scrivi da quanto parti e la cassa mette in fila stipendi, pensione, rate del TFS (trattamento di fine servizio) e uscite fino al 2029. Qui ne vedi il riassunto dal congedo in poi.</p><button class="btn sm pri" data-pigocassa="1">Apri la Cassa ›</button></div>`;
   let dec="";try{dec=((PENS().dati||{}).decor||"").slice(0,7);}catch(e){}
   const R=K.rows.filter(r=>!dec||r.ym>=dec),c=v=>`<span class="amt ${v<0?"u":""}">${eur0(Math.round(v))}</span>`;
   const reg=R.filter(r=>!r.L.some(x=>x.k&&x.k.startsWith("inc:"))),me=reg.length?reg.reduce((a,r)=>a+r.e,0)/reg.length:0,mu=reg.length?reg.reduce((a,r)=>a+r.u,0)/reg.length:0;
   let o=`<div class="card k-piano"><h3>💶 Soldi dal congedo in poi <button class="lnk" data-pigocassa="1" style="margin-left:auto">Cassa ›</button></h3>
     <p class="lbl" style="margin-top:0">Presi dalla Cassa della Pensione (stesse cifre, solo riassunte). Nessun consiglio: sono le entrate e le uscite che hai inserito o che arrivano dalla scheda.</p>
-    <div class="kpi"><div><b>${c(me)}</b><span>entrate di un mese normale</span></div><div><b>${c(mu)}</b><span>uscite di un mese normale</span></div><div><b>${c(me-mu)}</b><span>differenza al mese</span></div><div><b>${c(K.min)}</b><span>punto più basso (${K.minD?fmt(K.minD,{day:"numeric",month:"short",year:"numeric"}):ymLab(K.minM)})</span></div></div>
+    <div class="kpi"><div><b>${c(me)}</b><span>entrate medie al mese (tredicesima compresa)</span></div><div><b>${c(mu)}</b><span>uscite medie al mese</span></div><div><b>${c(me-mu)}</b><span>differenza media al mese</span></div><div><b>${c(K.min)}</b><span>${csMinTxt(K,d=>fmt(d,{day:"numeric",month:"short",year:"numeric"}))}</span></div></div>
     <div class="tw"><table class="pi-tab"><thead><tr><th>Mese</th><th>Entrate</th><th>Uscite</th><th>Saldo a fine mese</th><th>Voci grandi</th></tr></thead><tbody>
     ${R.map(r=>{const big=r.L.filter(x=>Math.abs(x.imp)>=2000).map(x=>esc(x.t)).join(" · ");return `<tr${r.fin<0?' class="neg"':""}><td>${ymLab(r.ym,1)}</td><td>${c(r.e)}</td><td>${c(-r.u)}</td><td>${c(r.fin)}</td><td class="lbl">${big}</td></tr>`;}).join("")}</tbody></table></div></div>`;
   return o;}

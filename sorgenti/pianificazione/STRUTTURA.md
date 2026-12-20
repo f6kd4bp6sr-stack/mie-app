@@ -7,7 +7,7 @@ pian/
 ├── build.py        costruisce out/licenze/ (barra comune, menu in alto, dati Licenze condivisi, versione)
 ├── deploy.sh       pubblica solo la cartella /licenze/ del sito
 ├── pagine/
-│   ├── index.html     🏠 Pianificazione: menu ☀️ Oggi · 🧭 Piano · 📆 Calendario · 💶 Soldi · 🧘 Benessere · 📚 Imparare · 🧰 Altro
+│   ├── index.html     🏠 Pianificazione: menu ☀️ Oggi · 🧭 Piano · 📆 Calendario · 💶 Soldi · 😊 Benessere · 📚 Imparare · 🧰 Altro
 │   │                  (Calendario: Giorno/Settimana/Mese/Anno/Scadenze, con famiglia e benessere; Impostazioni: blocco, Calendario dell'iPad, copie)
 │   ├── licenze.html   📅 Licenze (prima era index.html)
 │   ├── taichi.html    🧘 Tai Chi, con 🌸 Ikigai (dati e codice da sezioni/ikigai_tc.js e metodo_dati.json)
@@ -36,11 +36,11 @@ pian/
 ├── ⚡ apertura più veloce (7/11/2026): build.py mette i dati di Cultura (`cultura-dati.js`) e il codice di Investimenti (`investimenti.js`) in file a parte, caricati da `lazyJS` solo quando servono (in cache per l'uso senza rete)
 ├── sezioni/tempo.js 🎟️ Tempo libero (7/11/2026; `pn-v1` → `tl.voci`): liste libri, film e serie, teatro e concerti, musica e podcast, cose da fare (voglio → in corso → fatto, stelle, «che cosa mi resta»); data → Scadenze (id `tl-…`), costo → prova nella Cassa (uscita `tl-…`); «In programma a Torino» e ➕ Voglio andarci dalle sezioni spettacoli/concerti/eventi della Stampa; spunti nelle Prove del Diario; catalogo BCT https://bct.comperio.it/
 ├── sezioni/investimenti.js 🌱 Investimenti (`pn-v1` → `inv`: prof, ris, som, deb, sim, ipo): legge Cassa e scheda della Pensione,
-│                     tassi da `news-pensione.json` → `mercati` (aggiornati dall’attività) o scritti a mano
+│                     tassi da `news-pensione.json` → `mercati` (aggiornati dall’attività, ogni valore con la sua data: oltre 14 giorni è segnato ⏳ «dato del …») o scritti a mano. Nessun conto è «dell'utente» nel codice: un conto remunerato compare tra i propri investimenti solo se è già nei dati salvati sul dispositivo o se lo si aggiunge dalla Ricerca. Inflazione: «ultimi 12 mesi» è un fatto ISTAT; per gli anni futuri il simulatore usa un'ipotesi dichiarata (di partenza il 3,2% dell'ultimo indice ufficiale di perequazione)
 ├── sezioni/metodo_dati.json  contiene solo la chiave `ikigai` (capitoli della scheda 🌸 Ikigai); inserito nel Tai Chi dal build
 ├── sezioni/ikigai_tc.js  🌸 Ikigai nel Tai Chi: codice, illustrazioni (IKI_IMG), volontariato a Torino
-├── sezioni/pratiche.js solo il visore dei file usato dalla Pensione (l'interfaccia di 🗂️ Pratiche è stata tolta il 7/11/2026; i dati `pn-v1` → `prat` e i file `pf-…` restano nelle copie)
-│                     file allegati nel database `licenze-…`, chiavi `pf-…` (non vanno nella copia su iCloud)
+├── sezioni/pratiche.js solo il visore dei file usato dalla Pensione (l'interfaccia di 🗂️ Pratiche è stata tolta il 7/11/2026; i dati `pn-v1` → `prat` restano nelle copie; per i file `pf-…` vedi sotto)
+│                     file allegati nel database `licenze-…`, chiavi `pf-…`: entrano nella copia su File/iCloud e nella copia automatica cifrata (fino a circa 8,5 MB in tutto, oltre restano solo nella copia su File), NON nelle copie giornaliere `snap-…`; i `cf-…` del Condominio non entrano in nessuna copia
 ├── sezioni/piano.js 🧭 Piano (`pn-v1` → `piano`): revisione della settimana, lista unica «Da fare» (le cose aggiunte qui si modificano ✏️ e si tolgono 🗑️), la strada fino al 2029, soldi dal congedo (riassunto della Cassa), primo anno
 ├── sezioni/casa.js 🏠 casa a disegni in cima a Oggi (9/12/2026): icone a tratto `ICO` (menu SECT e linguette dei gruppi), disegni delle tessere `HZ_ART`,
 ├── sezioni/orologio.js ⌚ orologio a lancette in Oggi (20/12/2026): `orologioMonta(el,{meteo})`, `orologioSmonta(el)`, `orologioMonta.attivi()`; file separato (`LAZY_FILES` in build.py, caricato da `lazyJS` da casa.js `hzClockMonta`, nella cache di sw.js); legge il meteo di Torino da api.open-meteo.com (cache `pn-orologio-meteo`); si spegne in Impostazioni (`pn-v1` → `oggiOrologio`, `oggiMeteo`)
@@ -92,7 +92,7 @@ Sito condiviso: `statici/fisica.html` e `statici/semestre.html` sono i rimandi a
 | chiave | valore |
 |---|---|
 | `formato` | `"contratto-v1"` (facoltativo; se c'è deve essere questo) |
-| `grado`, `grado2` | id del grado (`"vice-brigadiere"`) o nome esatto (`"Vice Brigadiere"`); `""` = nessuno |
+| `grado`, `grado2` | id del grado (`"maresciallo-capo"`) o nome esatto (`"Maresciallo capo"`); `""` = nessuno |
 | `grado2_dal`, `prestito_fine` | `"AAAA-MM"` o `""` |
 | `livello` | `"2024"`, `"2025"`, `"2026"`, `"2027"` · `mese`: 1-12 |
 | importi € (numero o testo all'italiana, 0-99.999,99, oppure `null`) | `assegno_funzionale`, `assegno_personale`, `ip_prima`, `ivc_2025`, `ivc_2026`, `detrazione`, `riscatto`, `prestito`, `sindacato`, `add_regionale`, `add_comunale` |
@@ -117,3 +117,10 @@ Esempio a valori finti: `{"formato":"contratto-v1","grado":"maresciallo-ordinari
 - `sezioni/cedolino_pdf.js`: lettore del cedolino NoiPA in JavaScript puro (copia invariata del lettore provato a parte; funzioni `cedPdfLeggiFile`, `cedPdfTesto`, `cedPdfLeggi`, `cedPdfControlli`, `cedPdfPerSimulatore`). Il build lo mette in `out/licenze/cedolino_pdf.js` (tra i file caricati al bisogno, con il controllo dei dati personali) e statici/sw.js lo tiene in cache: la pagina Contratto lo carica solo al primo tocco su «📄 Carica il cedolino in PDF», così l'apertura resta leggera (circa 70 KB in meno), e senza rete funziona perché è già in cache.
 - Flusso: scelta del file (`accept="application/pdf"`, su iPad dall'app File) → lettura in memoria (il PDF non viene conservato né inviato) → `ctDaPdf(d)` = `cedPdfPerSimulatore` + voci che il lettore non passa ancora (`altre_trattenute` da «recupero»/«altro», `altre_competenze` da indennità/altro, `add_fine` = scadenza più lontana delle addizionali, `tariffe_2024` = importo ÷ ore dello straordinario se la rata è fino a dicembre 2026, `ultimo_cedolino`) → riquadro di CONTROLLO (rata, grado riconosciuto o «scegli tu», voce → letto → ora nella pagina con una spunta per voce, avvisi dei controlli di coerenza) → «Usa questi valori» = `ctApplica(voci spuntate, {modo: "unisci"})`. Errori del lettore mostrati come sono.
 - «🔍 Confronta con il cedolino letto»: `cedolino(livello della rata, rata)` (fino a dicembre 2026 livello 2024) accanto a lordo, ritenute previdenziali, IRPEF netta e netto letti, con lo scarto.
+
+
+## File comuni di stile (20/12/2026)
+
+- `comune/tema.css`: variabili, tasti, linguette e stati, inserito dal build in tutte le pagine. I colori «ink/strong» hanno un valore di riserva e il calcolo `oklch(from …)` dentro `@supports`.
+- `comune/oggi.css`: colori delle sezioni di Oggi, inserito solo in `index.html`.
+- `comune/strisce.css` e `comune/strisce.js`: strisce «Come funziona» (classi `cf-`), inseriti solo nelle pagine che le usano.

@@ -139,7 +139,7 @@ function dayEditor(s,compact){
   if(calAdd==="nota")o+=`<div class="form addf"><label class="wide">Nota del giorno<textarea id="caN" rows="2" maxlength="300">${esc(D.dn||"")}</textarea></label><div class="btns wide"><button class="btn pri" data-ca="save:nota">Salva la nota</button>${D.dn?'<button class="btn danger" data-ca="save:notadel">Togli</button>':""}</div></div>`;
   // benessere
   if(s<=t){const tm=D.tc.filter(x=>x.s==="mattina").length,tp=D.tc.filter(x=>x.s==="pomeriggio").length;
-    o+=`<div class="row ben"><span class="pill ben">🧘</span><div class="grow"><div class="mood sm">${UMORE.map((u,i)=>`<button data-cmood="${i+1}" class="${+D.ben.umore===i+1?"on":""}" aria-label="umore ${i+1}">${u}</button>`).join("")}</div>
+    o+=`<div class="row ben"><span class="pill ben">😊</span><div class="grow"><div class="mood sm">${UMORE.map((u,i)=>`<button data-cmood="${i+1}" class="${+D.ben.umore===i+1?"on":""}" aria-label="umore ${i+1}">${u}</button>`).join("")}</div>
       <div class="btns" style="margin-top:6px"><button class="btn sm${tm?" ok":""}" data-tc="mattina">${tm?"✓ ":""}Tai Chi mattino</button><button class="btn sm${tp?" ok":""}" data-tc="pomeriggio">${tp?"✓ ":""}Tai Chi pomeriggio</button></div>
       <details class="benx"><summary>Sonno, passi, energia${D.ben.sonno?" · "+String(D.ben.sonno).replace(".",",")+" h":""}</summary><div class="form">
         <label>Ore di sonno<input data-bf="sonno" type="text" inputmode="decimal" placeholder="es. 7,5" value="${esc(String(D.ben.sonno||"").replace(".",","))}"></label>

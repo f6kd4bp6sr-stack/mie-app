@@ -1,0 +1,33 @@
+/* Strisce «Come funziona»: una scena di 3-6 stazioni (figura SVG senza testo + titolo e riga in HTML). Inserito dal build solo nelle pagine che le usano. */
+.cf{--cfk:var(--cfn);--cf2:var(--chp,var(--c));--cfv:var(--ok,var(--c));--cfr:var(--scad,var(--c));--cfm:color-mix(in srgb,var(--c) 30%,var(--card));padding:2px 0}
+.cf-h{margin:6px 0 14px;font-size:15px;line-height:1.35;font-weight:700;color:var(--ink)}.cf-h i{font-style:normal;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--c)}
+.cf-r{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:18px 12px}
+.cf-s{position:relative;flex:0 0 calc((100% - (var(--cfk) - 1)*12px)/var(--cfk));min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;cursor:default;-webkit-tap-highlight-color:transparent}
+.cf-f{position:relative;z-index:1;width:92px;height:92px;margin:0 0 10px;border-radius:26px;background:var(--cb);display:grid;place-items:center}
+.cf .cf-f svg{width:78px;height:78px;display:block;overflow:visible}
+.cf-s b{font-size:15px;line-height:1.25;font-weight:800;color:var(--ink)}
+.cf-s span{max-width:26ch;margin-top:3px;font-size:13px;line-height:1.35;color:var(--muted)}
+.cf-p{margin-top:8px;padding:3px 10px;border-radius:999px;background:var(--cb);color:var(--ink);font-size:13px;font-weight:700;font-style:normal;line-height:1.3}
+.cf-k{position:absolute;top:41px;left:calc(-50% + 48px);right:calc(50% + 54px);height:10px;border-radius:5px;background:repeating-linear-gradient(90deg,var(--c) 0 6px,transparent 6px 12px) center/100% 3px no-repeat,var(--cb);transform-origin:0 50%}
+.cf-k::after{content:"";position:absolute;right:-3px;top:50%;width:9px;height:9px;margin-top:-5.5px;border:solid var(--c);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.cf-nt{max-width:none;margin:14px 0 0;font-size:13px;line-height:1.4;color:var(--muted);text-align:center}
+/* nelle pagine a parte (Licenze, Tai Chi, Progressi): stazioni larghe come in Oggi, centrate; meno aria */
+.pg-img .cf{max-width:calc(var(--cfk)*242px - 12px);margin:0 auto;padding:0}.pg-img .cf-h{margin:4px 0 12px}.pg-img .cf-s{max-width:230px}.pg-img .cf-nt{margin:10px 0 0}
+.cf svg .a{fill:var(--c)}.cf svg .b{fill:var(--cb)}.cf svg .m{fill:var(--cfm)}.cf svg .w{fill:var(--card)}.cf svg .k{fill:var(--ink)}.cf svg .g{fill:var(--cf2)}.cf svg .v{fill:var(--cfv)}.cf svg .r{fill:var(--cfr)}
+.cf svg .b2{fill:color-mix(in srgb,var(--cf2) 40%,var(--card))}.cf svg .o{stroke:color-mix(in srgb,var(--c) 45%,transparent);stroke-width:2.5}.cf svg .o2{stroke:var(--c);stroke-width:2.5;stroke-dasharray:3 2.5}.cf svg .o3{stroke:var(--c);stroke-width:3}
+.cf svg .l,.cf svg .lt,.cf svg .lv,.cf svg .lw,.cf svg .ck,.cf svg .ckc,.cf svg .br{fill:none;stroke-linecap:round;stroke-linejoin:round}.cf svg .l,.cf svg .lt{stroke:var(--c);stroke-width:5}.cf svg .lv{stroke:var(--cfv)}.cf svg .lw{stroke:var(--card);stroke-width:4}
+.cf svg .ck{stroke:var(--card);stroke-width:4.5}.cf svg .ckc{stroke:var(--c);stroke-width:7}.cf svg .br{stroke:var(--cfv);stroke-width:3.5}.cf .cf-tick{stroke-dasharray:100}
+.cf .cf-g{transform-box:fill-box;transform-origin:50% 50%}.cf .cf-ob{transform-origin:50% 100%}.cf .cf-ot{transform-origin:50% 0}.cf .cf-ol{transform-origin:0 100%}.cf .cf-oc{transform-box:view-box;transform-origin:50% 52%}
+.cf-drop{--cfa:cfDrop}.cf-grow{--cfa:cfGrow}.cf-rise{--cfa:cfRise}.cf-pop{--cfa:cfPop}.cf-slide{--cfa:cfSlide}.cf-spin{--cfa:cfSpin}.cf-swing{--cfa:cfSwing}.cf-tilt{--cfa:cfTilt}.cf-line,.cf-unf{--cfa:cfLine;transform-origin:0 50%!important}.cf-tick{--cfa:cfTick}
+.cf-go .cf-s{animation:cfIn 220ms cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--cfi)*40ms)}
+.cf-go .cf-k{animation:cfK 280ms cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(140ms + var(--cfi)*70ms)}
+.cf-go .cf-g,.cf-s.rp .cf-g{animation-name:var(--cfa);animation-duration:520ms;animation-timing-function:cubic-bezier(.2,.8,.2,1);animation-fill-mode:backwards;animation-delay:calc(320ms + var(--cfi)*var(--cfst,200ms))}
+.cf-s.rp .cf-g{animation-delay:0s}
+@keyframes cfIn{from{opacity:0;transform:scale(.95)}}@keyframes cfK{from{transform:scaleX(0)}}
+@keyframes cfDrop{from{opacity:0;transform:translateY(-34px)}40%{opacity:1}}@keyframes cfGrow{from{transform:scale(.1)}}@keyframes cfRise{from{opacity:0;transform:translateY(18px)}}
+@keyframes cfPop{from{opacity:0;transform:scale(.4)}}@keyframes cfSlide{from{opacity:0;transform:translateX(-26px)}}@keyframes cfSpin{from{transform:rotate(-150deg)}}
+@keyframes cfSwing{0%{transform:rotate(-22deg)}40%{transform:rotate(14deg)}70%{transform:rotate(-6deg)}100%{transform:rotate(0)}}@keyframes cfTilt{0%{transform:rotate(-14deg)}60%{transform:rotate(5deg)}100%{transform:rotate(0)}}
+@keyframes cfLine{from{transform:scaleX(0)}}@keyframes cfTick{from{stroke-dashoffset:100}}
+@media (max-width:1000px){.cf{--cfk:var(--cfnc)}.cf-s.cf-nb .cf-k{display:none}}
+@media (max-width:600px){.cf{--cfk:2}.cf-k{display:none}}
+@media (prefers-reduced-motion:reduce){.cf *{animation:none!important}}

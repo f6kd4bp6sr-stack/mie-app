@@ -35,11 +35,11 @@ function vPens(){
   const p=PENS(),t=today(),D=p.dati,cess=D.cess||(licS()||{}).end;
   let o=`<h1>🎖️ Pensione</h1>`;
   if(pensHas()&&window.innerWidth>=640)o=`<div class="pn-h"><h1>🎖️ Pensione</h1>${pensTlLine()}</div>`;
-  if(!pensHas())return o+`<p class="sub">Il passaggio dal servizio alla pensione: adempimenti, leve, cifre, incassi e cassa fino al TFS.</p>`+skCard()+pensImport(true);
+  if(!pensHas())return o+`<p class="sub">Il passaggio dal servizio alla pensione: adempimenti, leve, cifre, incassi e cassa fino al TFS (trattamento di fine servizio).</p>`+skCard()+pensImport(true);
   const op=pensOpen(),late=op.filter(a=>a.d<t),next=op.filter(a=>a.d>=t).slice(0,1)[0],lp=lastPresence();
   o+=`<p class="sub">${esc(p.src||"Dati della scheda pensione")}${p.rev?" · scheda rev. "+esc(String(p.rev))+(p.revAt?" "+art("del",p.revAt.slice(0,10))+fmt(p.revAt.slice(0,10),{day:"numeric",month:"long"}):""):""}${p.at?" · caricati "+art("il",iso(new Date(p.at)))+fmt(iso(new Date(p.at)),{day:"numeric",month:"long",year:"numeric"}):""}</p>
-  <div class="pn-top"><div class="kpi">${cess&&!(typeof ttHa==="function"&&ttHa("cess"))?`<div><b>${Math.max(0,diff(t,cess))}</b><span>giorni alla cessazione (${fmt(cess,{day:"numeric",month:"short",year:"numeric"})})</span></div>`:""}
-    ${lp?`<div><b>${fmt(lp,{day:"numeric",month:"short"})}</b><span>ultimo giorno in ufficio (dalle Licenze)</span></div>`:""}
+  <div class="pn-top"><div class="kpi">${cess&&!(typeof ttHa==="function"&&ttHa("cess"))?`<div><b>${Math.max(0,diff(t,cess))}</b><span>giorni al congedo (ultimo giorno di servizio: ${fmt(cess,{day:"numeric",month:"short",year:"numeric"})})</span></div>`:""}
+    ${lp?`<div><b>${fmt(lp,{day:"numeric",month:"short"})}</b><span>ultimo giorno in ufficio (ultima presenza, dalle Licenze)</span></div>`:""}
     <div><b style="${late.length?"color:var(--scad)":""}">${late.length||op.length}</b><span>${late.length?"scadenze passate da guardare":"adempimenti e leve aperti"}</span></div>
     ${next?`<div><b>${fmt(next.d,{day:"numeric",month:"short"})}</b><span>prossima: ${esc(next.t.slice(0,60))}</span></div>`:""}</div>${window.innerWidth<640?pensTimeline2():""}</div>`;
   /* 3/11/2026: la linea del tempo sta accanto ai numeri; il riquadro dei promemoria per il Calendario non c'è più qui (resta nel Calendario) */
@@ -54,9 +54,9 @@ function pensAdem(){
     return `<div class="row"><button class="chk${a.fatto?" done":""}" data-pa2="${a.id}" aria-label="${a.fatto?"Riapri":"Segna fatto"}">✓</button><div class="grow${a.fatto?" lbl":""}"><b>${esc(a.t)}</b>${a.det?`<small>${esc(a.det)}</small>`:""}${a.nota?`<small>📝 ${esc(a.nota)}</small>`:""}</div>
       <span class="pill ${st}">${a.d?fmt(a.d,{day:"numeric",month:"short",year:"2-digit"}):esc(a.quando||"senza data")}</span><button class="btn sm" data-pae="${a.id}" aria-label="Modifica">✏️</button></div>
       ${pensEd===a.id?`<div class="form addf"><label>Data<input type="date" data-paf="d" value="${esc(a.d||"")}"></label><label class="wide">Nota (protocollo, risposta, ufficio…)<input data-paf="nota" maxlength="200" value="${esc(a.nota||"")}"></label><div class="btns wide"><button class="btn sm" data-pae="">Chiudi</button><button class="btn sm danger" data-pax="${a.id}">Togli</button></div></div>`:""}`;};
-  let o=pensEsito()+`<div class="card k-pens"><h3>🎖️ Fino alla cessazione</h3>${open.length?open.map(row).join(""):'<p class="empty">Tutto fatto. 👍</p>'}
+  let o=pensEsito()+`<div class="card k-pens"><h3>🎖️ Fino al congedo</h3>${open.length?open.map(row).join(""):'<p class="empty">Tutto fatto. 👍</p>'}
     <div class="btns"><input id="paT" maxlength="140" placeholder="Aggiungi un adempimento" class="pin"><input id="paD" type="date" class="pin" style="flex:0 1 170px;min-width:150px"><button class="btn sm" data-pa3="add">Aggiungi</button></div></div>`;
-  if(dopo.length)o+=`<h2>🧭 Dopo la cessazione</h2><div class="card k-pens">${dopo.map(row).join("")}</div>`;
+  if(dopo.length)o+=`<h2>🧭 Dopo il congedo</h2><div class="card k-pens">${dopo.map(row).join("")}</div>`;
   if(done.length)o+=`<details class="more"><summary>Fatti (${done.length})</summary><div class="card k-pens">${done.map(row).join("")}</div></details>`;
   return o+`<p class="lbl">Gli adempimenti con una data compaiono nel Calendario e nel file dei promemoria per il Calendario dell’iPad.</p>`;
 }
@@ -105,11 +105,18 @@ function movDates(x,from,to){if(!x||!x.da)return[];const st=CS_FREQ[x.freq]?CS_F
   for(let ym=x.da.slice(0,7),i=0;i<600;i++,ym=ymAdd(ym,st)){const d=dayIn(ym,x.da.slice(8,10));if(d>end)break;if(d>=from)out.push(d);}return out;}
 function cassaPen(){const p=PENS(),C=p.cassa,rcN=p.calc&&p.calc.base25?rcState().netto:null,penRc=rcN?Math.round(rcN/13):null;
   return{pen:+(has(C.pens)?C.pens:(penRc||p.dati.pensNetta||0)),penRc,man:has(C.pens)};}
-/* perequazione: ogni gennaio la pensione cresce con l'inflazione, a scaglioni (100% fino a 4 volte il minimo INPS, 90% fino a 5, 75% oltre) */
-function cassaPerq(){const C=PENS().cassa,pub=((newsData().mercati||[]).find(x=>x.id==="infl")||{}).valore,inf=has(C.perq)?+C.perq:(isFinite(+pub)&&pub!=null?+pub:2),mn=has(C.minimo)?+C.minimo:611.85;
+/* perequazione: ogni gennaio la pensione cresce con l'inflazione, a scaglioni (100% fino a 4 volte il minimo INPS, 90% fino a 5, 75% oltre).
+   20/12/2026: l'adeguamento di un gennaio si calcola sull'inflazione MEDIA dell'anno prima (indice provvisorio a novembre, conguaglio l'anno dopo),
+   non sul dato di un mese. Fatto: dal 1° gennaio 2027 l'indice provvisorio è 3,2% (decreto interministeriale del 13 novembre 2026, Gazzetta Ufficiale;
+   notizie del 25–27/11/2026). Per i gennaio dopo il 2027 il dato non esiste ancora: si usa un'IPOTESI (stesso 3,2%, modificabile).
+   Non verificato: se il primo adeguamento di chi va in pensione in corso d'anno spetta per intero o in proporzione ai mesi; l'app lo calcola per intero (stima). */
+const PEREQ={anno:2027,pct:3.2};
+function cassaPerq(){const C=PENS().cassa,mn=has(C.minimo)?+C.minimo:611.85,inf=has(C.perq)?+C.perq:PEREQ.pct;
   const p=PENS(),rc=p.calc&&p.calc.base25?rcState():null,{pen}=cassaPen(),L=rc&&rc.lordo?rc.lordo/13:pen/0.74,m4=4*mn,m5=5*mn;
-  const quota=L>0?(Math.min(L,m4)+Math.max(0,Math.min(L,m5)-m4)*0.9+Math.max(0,L-m5)*0.75)/L:1,lordoUp=L*inf/100*quota,nettoUp=lordoUp*0.64;
-  return{inf,quota,lordo:L,lordoUp,nettoUp,mn};}
+  const quota=L>0?(Math.min(L,m4)+Math.max(0,Math.min(L,m5)-m4)*0.9+Math.max(0,L-m5)*0.75)/L:1,base=L*quota*0.64,lordoUp=L*inf/100*quota,nettoUp=lordoUp*0.64;
+  /* tasso di un gennaio: il 2027 è quello ufficiale (vale per chi è già in pensione), dopo è l'ipotesi */
+  const rate=a=>a===PEREQ.anno?PEREQ.pct:inf;
+  return{inf,quota,lordo:L,lordoUp,nettoUp,mn,base,rate,uff:!has(C.perq)};}
 function cassaCalc(){const p=PENS(),C=p.cassa,D=p.dati,t=today(),T=t.slice(0,7),ini=C.ini&&C.ini.d&&has(C.ini.imp)?C.ini:null,start=ini?ini.d.slice(0,7):T;
   const SP=C.spunte||{},MV=C.sposta||{},SA=C.saldi||{},{pen}=cassaPen(),rit=+(C.rit||0),dec=decYM(),items=[];
   const put=(k,d,tipo,t,exp,x)=>{if(MV[k])d=dayIn(MV[k],d.slice(8,10));const s=SP[k]||{};
@@ -131,9 +138,9 @@ function cassaCalc(){const p=PENS(),C=p.cassa,D=p.dati,t=today(),T=t.slice(0,7),
       if(!/arretr/i.test(c.t||""))return;const extra=Math.round((has(c.ric)?+c.ric:+c.netto||0)-sa);if(extra<=0)return;
       const ia=put("ced:"+c.id,c.ym+"-27","e","Arretrati (dal Cedolino, oltre lo stipendio)",extra,{src:"Cedolino"});if(has(c.ric)){ia.ok=true;}return;}}
     const it=put("ced:"+c.id,c.ym+"-27","e",c.t,+c.netto||0,{src:"Cedolino",ced:c.id});if(has(c.ric)){it.imp=+c.ric;it.real=true;it.ok=true;}});
-  const PQ=pen?cassaPerq():null,penY=y=>{let v=pen;for(let a=+dec.slice(0,4)+1;a<=y;a++)v+=PQ?PQ.nettoUp*Math.pow(1+PQ.inf/100,a-+dec.slice(0,4)-1):0;return Math.round(v);};
+  const PQ=pen?cassaPerq():null,penY=y=>{let v=pen,f=1;for(let a=+dec.slice(0,4)+1;a<=y;a++){const r=PQ?PQ.rate(a):0;v+=PQ?PQ.base*r/100*f:0;f*=1+r/100;}return Math.round(v);};
   for(let ym=dec,i=0;ym<=csFineYM()&&pen;ym=ymAdd(ym,1),i++){if(i<rit)continue;const py=penY(+ym.slice(0,4)),up=py>pen&&ym.slice(5)==="01";
-    put("pen:"+ym,dayIn(ym,1),"e",i===rit&&rit?"Pensione + "+rit+" "+(rit===1?"mese":"mesi")+" arretrati":"Pensione"+(up?" (adeguata all’inflazione)":""),i===rit?pen*(rit+1):py,{src:"Ricalcolo"+(py>pen?" + perequazione":"")});
+    put("pen:"+ym,dayIn(ym,1),"e",i===rit&&rit?"Pensione + "+rit+" "+(rit===1?"mese":"mesi")+" arretrati":"Pensione"+(up?(+ym.slice(0,4)===PEREQ.anno?" (adeguata all’inflazione: indice ufficiale provvisorio)":" (adeguata all’inflazione: ipotesi)"):""),i===rit?pen*(rit+1):py,{src:"Ricalcolo"+(py>pen?" + perequazione":"")});
     if(ym.slice(5)==="12"&&ownIn(ym,"13").length)dupSkip.push({ym,t:"Tredicesima della pensione",why:"c’è già la tua entrata «"+ownIn(ym,"13")[0].t+"»"});
     else if(ym.slice(5)==="12"){const mesi=Math.min(12,12-(+dec.slice(0,4)===+ym.slice(0,4)?+dec.slice(5)-1:0));put("pen13:"+ym,dayIn(ym,1),"e","Tredicesima della pensione"+(mesi<12?" ("+mesi+"/12)":""),Math.round(py*mesi/12),{src:"Ricalcolo"});}}
   /* tasse da mettere in conto: dichiarazione dei redditi e addizionali trattenute sulla pensione (stime tue) */
@@ -169,6 +176,8 @@ function cassaCalc(){const p=PENS(),C=p.cassa,D=p.dati,t=today(),T=t.slice(0,7),
    let m2=Infinity;pts.forEach(q=>{if(q.v<m2){m2=q.v;minD=q.d;}});if(m2<Infinity){min=m2;minM=minD.slice(0,7);}
    for(const q of pts){if(!negOpen&&q.v<0){negOpen=true;negFrom=q.d;}else if(negOpen&&q.v>=0){negTo=q.d;break;}}if(!negOpen)negFrom="";}
   return{ini,start,T,t,rows,items,min,minM,minD,negFrom,negTo,movCat,oggi,balAt,fine:rows.length?rows[rows.length-1]:null,dupSkip};}
+/* 20/12/2026: il punto più basso è il saldo di oggi se la data è passata (o è oggi): non è una previsione; se è futura resta «punto più basso previsto» (dt = come scrivere la data) */
+const csMinTxt=(K,dt)=>K.minD&&K.minD<=K.t?"saldo di oggi (è il più basso da qui in avanti)":"punto più basso previsto"+(K.minD&&dt?" ("+dt(K.minD)+")":"");
 /* riquadro della Cassa che si apre e si chiude: titolo a sinistra, totali a destra (stato ricordato fra un disegno e l'altro) */
 function csBox(k,title,right,open,body){return `<details class="card k-pens csm csb" data-k="cb-${k}"${open?" open":""}><summary><span class="csm-h"><b class="csb-t">${title}</b></span><span class="csm-v">${right||""}</span></summary>${body}</details>`;}
 function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,man}=cassaPen(),rit=+(C.rit||0),T=K.T;
@@ -181,14 +190,14 @@ function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,
   else{const r0=K.rows.find(r=>r.ym===T),last=K.fine,neg=K.min<0;
     o+=csBox("oggi","💶 La tua cassa oggi",K.oggi!=null?`<span class="lbl">oggi</span><b>${c(Math.round(K.oggi))}</b>`:"",true,`<div class="kpi" style="margin-top:10px">
       ${K.oggi!=null?`<div><b>${c(Math.round(K.oggi))}</b><span>dovresti avere oggi</span></div>`:""}${r0?`<div><b>${c(Math.round(r0.fin))}</b><span>a fine ${ymLab(T,1)}${r0.real!=null?" (saldo vero)":""}</span></div>`:""}
-      <div><b>${c(Math.round(K.min))}</b><span>punto più basso${K.minD?" ("+fmt(K.minD,{day:"numeric",month:"short",year:"numeric"})+")":""}</span></div>${last?`<div><b>${c(Math.round(last.fin))}</b><span>a fine ${ymLab(last.ym,1)}</span></div>`:""}</div>
-      ${neg?`<p class="lbl" style="color:var(--scad);margin:8px 0 0">⚠️ Il saldo previsto va sotto zero: la prima volta ${(()=>{const f=d=>fmt(d,{day:"numeric",month:"long",year:"numeric"}),u=K.negTo?add(K.negTo,-1):"";return !u?"dal "+f(K.negFrom):u===K.negFrom?"il "+f(u):"dal "+f(K.negFrom)+" al "+f(u);})()}. Il punto più basso è ${eur0(K.min)} ${K.minD<=K.t?"oggi":""+art("il",K.minD)+fmt(K.minD,{day:"numeric",month:"long",year:"numeric"})}.</p>`:""}
+      <div><b>${c(Math.round(K.min))}</b><span>${csMinTxt(K,d=>fmt(d,{day:"numeric",month:"short",year:"numeric"}))}</span></div>${last?`<div><b>${c(Math.round(last.fin))}</b><span>a fine ${ymLab(last.ym,1)}</span></div>`:""}</div>
+      ${neg?`<p class="lbl" style="color:var(--scad);margin:8px 0 0">⚠️ Il saldo previsto va sotto zero: la prima volta ${(()=>{const f=d=>fmt(d,{day:"numeric",month:"long",year:"numeric"}),u=K.negTo?add(K.negTo,-1):"";return !u?art("dal",K.negFrom)+f(K.negFrom):u===K.negFrom?art("il",u)+f(u):art("dal",K.negFrom)+f(K.negFrom)+" "+art("al",u)+f(u);})()}. Il punto più basso è ${eur0(K.min)} ${K.minD<=K.t?"oggi":""+art("il",K.minD)+fmt(K.minD,{day:"numeric",month:"long",year:"numeric"})}.</p>`:""}
       <div class="btns cs-add"><span class="lbl">🔎 Saldo previsto al</span><input type="date" id="csQ" class="pin" value="${esc(csQ||"")}" min="${esc(K.ini.d)}" max="${csFineYM()}-30">${csQ?`<b>${(()=>{const v=K.balAt(csQ);return v==null?"—":c(Math.round(v));})()}</b>`:""}</div>
       <div class="btns"><button class="btn sm" data-csx="iniedit">Partenza: ${eur0(K.ini.imp)} ${art("al",K.ini.d)}${fmt(K.ini.d,{day:"numeric",month:"short",year:"numeric"})} · cambia</button></div>`);}
   if(K.ini)o+=cassaChart(K);
   /* movimenti miei */
   const M=p.mov.slice().sort((a,b)=>a.tipo===b.tipo?(a.da<b.da?-1:1):a.tipo==="e"?-1:1),ed=csEd&&csEd!=="new"?p.mov.find(x=>x.id===csEd):null,f=ed||{tipo:"u",freq:"m",da:K.t,cal:1};
-  const mrow=x=>`<div class="row"><span class="pill ${x.tipo==="e"?"ok":""}">${x.tipo==="e"?"💰":"💶"}</span><div class="grow"><b>${esc(x.t)}</b><small>${esc((CS_FREQ[x.freq]||CS_FREQ.una)[0])} · ${x.freq==="una"?fmt(x.da,{day:"numeric",month:"short",year:"numeric"}):""+art("dal",x.da)+fmt(x.da,{day:"numeric",month:"short",year:"numeric"})+(x.a?" "+art("al",x.a)+fmt(x.a,{day:"numeric",month:"short",year:"numeric"}):"")}${x.cal?" · 📆 nel Calendario":""}</small></div><b class="amt ${x.tipo==="u"?"u":""}">${x.tipo==="e"?"+":"−"}${eur0(x.imp)}</b><button class="btn sm" data-csm="${x.id}" aria-label="Modifica">✏️</button></div>`;
+  const mrow=x=>`<div class="row"><span class="pill ${x.tipo==="e"?"ok":""}">${x.tipo==="e"?"➕":"➖"}</span><div class="grow"><b>${esc(x.t)}</b><small>${esc((CS_FREQ[x.freq]||CS_FREQ.una)[0])} · ${x.freq==="una"?fmt(x.da,{day:"numeric",month:"short",year:"numeric"}):""+art("dal",x.da)+fmt(x.da,{day:"numeric",month:"short",year:"numeric"})+(x.a?" "+art("al",x.a)+fmt(x.a,{day:"numeric",month:"short",year:"numeric"}):"")}${x.cal?" · 📆 nel Calendario":""}</small></div><b class="amt ${x.tipo==="u"?"u":""}">${x.tipo==="e"?"+":"−"}${eur0(x.imp)}</b><button class="btn sm" data-csm="${x.id}" aria-label="Modifica">✏️</button></div>`;
   const mT=(tp)=>M.filter(x=>x.tipo===tp).reduce((a,x)=>a+movDates(x,T+"-01",T+"-31").length*(+x.imp||0),0),mE=mT("e"),mU=mT("u"),ME=M.filter(x=>x.tipo==="e"),MU=M.filter(x=>x.tipo==="u");
   /* 8/12/2026: avvisi sulle entrate tue (nessuna modifica senza un tuo tocco) */
   const cw=[],cess=cessAt(),decD=decYM()+"-01";
@@ -196,8 +205,8 @@ function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,
     if(k==="13"&&x.freq!=="una"&&x.freq!=="a")cw.push(`<div class="warnbox cs-w"><span>⚠️ <b>${esc(x.t)}</b>: la tredicesima di solito arriva una volta l’anno, a dicembre: così viene contata ${esc((CS_FREQ[x.freq]||CS_FREQ.m)[0])}.</span><span class="btns"><button class="btn sm pri" data-csm="${x.id}">Correggi</button></span></div>`);
     else if(!k&&x.freq==="m"&&!x.a&&!x.stipNo&&cess&&x.da<=cess&&movDates(x,decD,csFineYM()+"-31").length)cw.push(`<div class="warnbox cs-w"><span>❓ <b>${esc(x.t)}</b> (ogni mese) continua anche dopo la pensione. È lo stipendio? Se sì, va fermata all’ultimo mese di servizio.</span><span class="btns"><button class="btn sm pri" data-csw="stop:${x.id}">Sì, fermala a ${esc(ymLab(cess.slice(0,7),1))}</button><button class="btn sm" data-csw="no:${x.id}">No</button></span></div>`);});
   const sub=(lab,L,tot,cl)=>L.length?`<div class="cs-sub"><b>${lab}</b><span class="amt ${cl}">${cl?"−":"+"}${eur0(tot)} in ${ymLab(T)}</span></div>`+L.map(mrow).join(""):"";
-  o+=csBox("mov","🔁 Entrate e uscite tue",M.length?`<span class="lbl">${M.length} · ${ymLab(T)}</span><span class="amt">+${eur0(mE)}</span><span class="amt u">−${eur0(mU)}</span>`:"",!M.length||!!csEd||!!cw.length,`${cw.join("")}${M.length?sub("💰 Entrate",ME,mE,"")+sub("💶 Uscite",MU,mU,"u"):`<p class="empty">Aggiungi le spese di casa, le rate, le bollette, l’affitto che incassi, le entrate extra: una volta sola o ricorrenti.</p>`}
-    ${csEd?`<div class="form" style="margin-top:10px"><label>Tipo<select id="mvTi"><option value="u"${f.tipo==="u"?" selected":""}>💶 Uscita</option><option value="e"${f.tipo==="e"?" selected":""}>💰 Entrata</option></select></label>
+  o+=csBox("mov","🔁 Entrate e uscite tue",M.length?`<span class="lbl">${M.length} · ${ymLab(T)}</span><span class="amt">+${eur0(mE)}</span><span class="amt u">−${eur0(mU)}</span>`:"",!M.length||!!csEd||!!cw.length,`${cw.join("")}${M.length?sub("➕ Entrate",ME,mE,"")+sub("➖ Uscite",MU,mU,"u"):`<p class="empty">Aggiungi le spese di casa, le rate, le bollette, l’affitto che incassi, le entrate extra: una volta sola o ricorrenti.</p>`}
+    ${csEd?`<div class="form" style="margin-top:10px"><label>Tipo<select id="mvTi"><option value="u"${f.tipo==="u"?" selected":""}>➖ Uscita</option><option value="e"${f.tipo==="e"?" selected":""}>➕ Entrata</option></select></label>
       <label>Che cos’è<input id="mvT" maxlength="60" value="${esc(f.t||"")}" placeholder="per esempio spese di casa, rata auto, bolletta"></label>
       <label>Importo €<input id="mvI" inputmode="decimal" value="${has(f.imp)?esc(String(f.imp).replace(".",",")):""}" placeholder="0"></label>
       <label>Quante volte<select id="mvF">${Object.entries(CS_FREQ).map(([k,v])=>`<option value="${k}"${f.freq===k?" selected":""}>${v[0]}</option>`).join("")}</select></label>
@@ -209,11 +218,11 @@ function pensCassa(){const p=PENS(),C=p.cassa,D=p.dati,K=cassaCalc(),{pen,penRc,
     <label>Pensione netta al mese €${man?"":penRc?" (dal Ricalcolo)":""}<input data-cs="pens" inputmode="decimal" value="${esc(String(pen).replace(".",","))}" placeholder="0"></label>
     <label>Ritardo della prima pensione<select data-cs="rit">${[0,1,2,3,4].map(k=>`<option value="${k}"${rit===k?" selected":""}>${k?k+" "+(k===1?"mese":"mesi"):"nessuno"}</option>`).join("")}</select></label>
     <label>Ritardo di premio, TFS e F.A.F.<select data-cs="ritInc">${[0,1,2,3,4,6].map(k=>`<option value="${k}"${+(C.ritInc||0)===k?" selected":""}>${k?k+" "+(k===1?"mese":"mesi"):"nessuno"}</option>`).join("")}</select></label>
-    <label>Adeguamento all’inflazione ogni gennaio %<input data-cs="perq" inputmode="decimal" value="${has(C.perq)?esc(String(C.perq).replace(".",",")):""}" placeholder="${esc(String(cassaPerq().inf).replace(".",","))}"></label></div>
-    ${(()=>{const Q=cassaPerq();return `<p class="lbl" style="margin:8px 0 0">Perequazione dal gennaio ${Y1()}: con ${String(Q.inf).replace(".",",")}% di inflazione la pensione lorda (circa ${eur0(Q.lordo)} al mese) sale di circa ${eur0(Q.lordoUp)}, cioè ${eur0(Q.nettoUp)} netti al mese (stima: ${Math.round(Q.quota*100)}% dell’inflazione per gli scaglioni INPS, circa il 64% resta netto dopo IRPEF e addizionali). ${has(C.perq)?"Valore scritto da te.":"Di partenza l’inflazione ISTAT di oggi."}</p>`;})()}
+    <label>Adeguamento ogni gennaio % (ipotesi)<input data-cs="perq" inputmode="decimal" value="${has(C.perq)?esc(String(C.perq).replace(".",",")):""}" placeholder="${esc(String(cassaPerq().inf).replace(".",","))}"></label></div>
+    ${(()=>{const Q=cassaPerq(),pc=v=>String(v).replace(".",",");return `<p class="lbl" style="margin:8px 0 0">Perequazione: l’adeguamento di gennaio ${Y1()} usa l’inflazione media del ${Y1()-1}, che si conosce a novembre ${Y1()-1}. <b>Ipotesi: ${pc(Q.inf)}%</b>${Q.uff?" (ultimo indice ufficiale: "+pc(PEREQ.pct)+"% dal 1° gennaio "+PEREQ.anno+", decreto del 13 novembre 2026; il dato vero si conosce a novembre di ogni anno)":" (valore scritto da te)"}. Con questa ipotesi la pensione lorda (circa ${eur0(Q.lordo)} al mese) sale di circa ${eur0(Q.lordoUp)}, cioè ${eur0(Q.nettoUp)} netti al mese (stima: ${Math.round(Q.quota*100)}% dell’inflazione per gli scaglioni INPS, circa il 64% resta netto dopo IRPEF e addizionali). Il primo adeguamento è calcolato per intero: se per una pensione nuova spetta in proporzione ai mesi, sarà più basso (regola non verificata: è una stima). Gli scaglioni sono quelli della legge in vigore: la legge di bilancio 2027, ancora in discussione al 20 dicembre 2026, può cambiarli.</p>`;})()}
     <p class="lbl" style="margin:8px 0 0">${man?"Pensione scritta a mano: cancellala per usare quella del Ricalcolo. ":penRc?"La pensione segue il Ricalcolo (scheda Cifre). ":""}La scheda indica: pensione netta ${esc(D.pensForb||"—")}, possibile liquidazione provvisoria con 2–3 mesi di ritardo. Con il ritardo, gli arretrati arrivano tutti insieme con la prima pensione.</p>`);
   const TX=C.tax||{},mOpt=(sel)=>{let o2="";for(let ym=decYM();ym<=csFineYM();ym=ymAdd(ym,1))o2+=`<option value="${ym}"${sel===ym?" selected":""}>${ymLab(ym)}</option>`;return o2;};
-  o+=csBox("tax","🧾 Tasse da mettere in conto",(has(TX.dich)&&+TX.dich)||(has(TX.add)&&+TX.add)?`<span class="lbl">stime tue</span>`:`<span class="lbl">da stimare</span>`,false,`<p class="lbl" style="margin:10px 0 0">Nel primo anno di pensione possono arrivare il conguaglio della dichiarazione dei redditi ${Y1()} (stipendio fino a ${ymLab(ymAdd(decYM(),-1),1)} + pensione da ${ymLab(decYM(),1)}, con due CU) e le addizionali regionale e comunale dell’anno prima, trattenute a rate sulla pensione. Scrivi le tue stime: correggile quando arrivano le CU o il 730.</p>
+  o+=csBox("tax","🧾 Tasse da mettere in conto",(has(TX.dich)&&+TX.dich)||(has(TX.add)&&+TX.add)?`<span class="lbl">stime tue</span>`:`<span class="lbl">da stimare</span>`,false,`<p class="lbl" style="margin:10px 0 0">Nel primo anno di pensione possono arrivare il conguaglio della dichiarazione dei redditi ${Y1()} (stipendio fino a ${ymLab(ymAdd(decYM(),-1),1)} + pensione da ${ymLab(decYM(),1)}, con due CU, le certificazioni uniche) e le addizionali regionale e comunale dell’anno prima, trattenute a rate sulla pensione. Scrivi le tue stime: correggile quando arrivano le CU o il 730.</p>
     <div class="form" style="margin-top:8px"><label>Dichiarazione ${Y1()}: rimborso (+) o da pagare (−) €<input data-cs="tax.dich" inputmode="decimal" value="${has(TX.dich)?esc(String(TX.dich).replace(".",",")):""}" placeholder="per esempio −600"></label>
       <label>Mese<select data-cs="tax.dichM">${mOpt(TX.dichM||(Y1()+"-08"))}</select></label>
       <label>Addizionali trattenute sulla pensione € al mese<input data-cs="tax.add" inputmode="decimal" value="${has(TX.add)?esc(String(TX.add).replace(".",",")):""}" placeholder="per esempio 60"></label>
@@ -271,7 +280,7 @@ function bindChart(){const S=$("csHit"),C=window.__csCh;if(!S||!C)return;const s
     tip.innerHTML=`<b>${fmt(ref.d,{day:"numeric",month:"long",year:"numeric"})}</b>· prevista <b>${eur0(Math.round(pp.v))}</b>`;};
   S.onpointerdown=show;S.onpointermove=show;}
 /* giorni del Calendario e promemoria dell'iPad per i movimenti segnati «nel Calendario» */
-function cassaOn(s){return P.pens?(PENS().mov||[]).filter(x=>x.cal&&movDates(x,s,s).length).map(x=>({ic:x.tipo==="e"?"💰":"💶",t:x.t,amt:(x.tipo==="e"?"+":"−")+eur0(x.imp),c:"pens",k:"pens",id:"mov-"+x.id,sub:(x.tipo==="e"?"+":"−")+eur0(x.imp)+" · "+(CS_FREQ[x.freq]||CS_FREQ.una)[0]})):[];}
+function cassaOn(s){return P.pens?(PENS().mov||[]).filter(x=>x.cal&&movDates(x,s,s).length).map(x=>({ic:x.tipo==="e"?"➕":"➖",t:x.t,amt:(x.tipo==="e"?"+":"−")+eur0(x.imp),c:"pens",k:"pens",id:"mov-"+x.id,sub:(x.tipo==="e"?"+":"−")+eur0(x.imp)+" · "+(CS_FREQ[x.freq]||CS_FREQ.una)[0]})):[];}
 function cassaIcs(t){if(!P.pens)return[];const out=[],h=add(t,62);(PENS().mov||[]).filter(x=>x.cal).forEach(x=>movDates(x,t,h).forEach(d=>out.push({uid:"pens-mov-"+x.id+"-"+d,lines:["DTSTART;VALUE=DATE:"+dval(d),"DTEND;VALUE=DATE:"+dval(add(d,1)),"SUMMARY:"+icsEsc((x.tipo==="e"?"💰 ":"💶 ")+x.t+" "+(x.tipo==="e"?"+":"−")+eur0(x.imp)),"TRANSP:TRANSPARENT",...alarm(1)]})));return out;}
 /* riquadro di oggi: saldo da scrivere a inizio mese, movimenti da spuntare */
 function cassaNag(){const p=P.pens;if(!p||!p.cassa||!p.cassa.ini)return null;const K=cassaCalc(),prev=ymAdd(K.T,-1),day=+K.t.slice(8,10);
@@ -318,7 +327,7 @@ function bindCassa(p,num){const R=()=>render(),C=p.cassa;bindChart();C.spunte=C.
 function pensDoc(){const p=PENS(),files=p.files||[];
   return pensDocAttesi()+`<div class="card k-pens"><h3>📎 Documenti</h3>${files.map(f=>`<div class="row"><span class="pill">${/pdf/.test(f.type)?"PDF":/image/.test(f.type)?"🖼️":"📄"}</span><div class="grow"><b>${esc(f.n)}</b><small>${Math.max(1,Math.round(f.size/1024))} KB · ${fmt(iso(new Date(f.at)),{day:"numeric",month:"short",year:"numeric"})}</small></div><button class="btn sm" data-pfo2="${f.id}">Apri</button><button class="btn sm" data-pfx2="${f.id}" aria-label="Togli">×</button></div>`).join("")||'<p class="empty">Nessun documento: allega l’analisi previdenziale e i provvedimenti quando arrivano.</p>'}
     <div class="btns"><label class="btn sm pri" style="cursor:pointer">➕ Aggiungi PDF o foto<input type="file" id="pfIn2" accept="application/pdf,image/*" hidden></label></div>
-    <p class="lbl" style="margin:8px 0 0">I documenti restano su questo iPad (massimo 15 MB l’uno) ed entrano nelle copie.</p></div>`+skCard()+pensImport(false);}
+    <p class="lbl" style="margin:8px 0 0">I documenti restano su questo iPad (massimo 15 MB l’uno) ed entrano nella copia su File/iCloud e nella copia automatica cifrata (se il totale non supera circa 8 MB), non nelle copie giornaliere del dispositivo.</p></div>`+skCard()+pensImport(false);}
 function pensImport(first){return `<div class="card k-pens"><h3>📥 ${first?"Carica la scheda pensione":"Aggiorna la scheda"}</h3><p class="lbl" style="margin-top:0">${first?"Scegli il file «scheda pensione» (.json): contiene adempimenti, leve, cifre e incassi presi dall’analisi previdenziale. Resta solo su questo iPad.":"Un file nuovo sostituisce adempimenti, leve, cifre e incassi; le tue spunte, gli stati, le note, gli importi reali e i documenti restano."}</p>
   <div class="btns"><label class="btn sm${first?" pri":""}" style="cursor:pointer">📥 Scegli il file<input type="file" id="pnsIn" accept="application/json,.json" hidden></label></div></div>`;}
 /* unione: i dati nuovi della scheda + quello che hai già segnato sull'iPad */
@@ -362,7 +371,7 @@ function bindPens(){
 }
 /* riquadro nel riepilogo di oggi */
 function pensCard(){if(!pensHas())return "";const t=today(),op=pensOpen(),late=op.filter(a=>a.d<t),nx=op.filter(a=>a.d>=t).slice(0,3),cess=(P.pens.dati||{}).cess,nn=newsNew();
-  return `<div class="card k-pens"><h3>🎖️ Pensione <button class="lnk" data-go="pens">Apri ›</button></h3>${cess?`<div class="row"><div class="grow">Giorni alla cessazione</div><b>${Math.max(0,diff(t,cess))}</b></div>`:""}
+  return `<div class="card k-pens"><h3>🎖️ Pensione <button class="lnk" data-go="pens">Apri ›</button></h3>${cess?`<div class="row"><div class="grow">Giorni al congedo</div><b>${Math.max(0,diff(t,cess))}</b></div>`:""}
     ${nn?`<div class="row"><div class="grow"><b>📰 ${nn} ${nn===1?"novità che ti riguarda":"novità che ti riguardano"}</b><small>${esc((newsList().find(n=>!PENS().newsSeen.includes(n.id)&&newsTouch(n).length)||{}).titolo||"")}</small></div><button class="btn sm" data-gonews="1">Leggi</button></div>`:""}
     ${pensCassaCard()}
     ${late.length?`<div class="row"><div class="grow" style="color:var(--scad)"><b>${late.length} ${late.length===1?"scadenza passata":"scadenze passate"}</b><small>${esc(late[0].t.slice(0,70))}</small></div></div>`:""}
@@ -415,7 +424,7 @@ function pensNews(){
   if(K.length)o+=`<details class="more"><summary>🕒 Ultimi controlli</summary><div class="card k-pens">${K.map(k=>`<div class="row"><span class="pill pens">${whenIt(k.at)}</span><div class="grow">${k.notizie?`<b>${k.notizie} ${k.notizie===1?"novità":"novità"}</b> · `:""}${esc(k.note||"")}</div></div>`).join("")}</div></details>`;
   o+=`</div></div>`;
   return o;}
-const whenIt=t=>{const d=new Date(t);if(isNaN(d))return "";const o=new Date();return (d.toDateString()===o.toDateString()?"oggi":d.toLocaleDateString("it-IT",{day:"numeric",month:"short"}))+" "+d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"});};
+const whenIt=t=>{const d=new Date(t);if(isNaN(d))return "";const o=new Date();return (d.toDateString()===o.toDateString()?"oggi":fmt(iso(d),{day:"numeric",month:"short"}))+" "+d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"});};
 /* ---------- 🔁 Ricalcolo con la formula in chiaro (parametri della scheda + quelli pubblicati) ---------- */
 function rcState(){const p=PENS(),C=p.calc,R=p.ricalc,A=newsData().attesa||[],get=id=>A.find(x=>x.id===id)||{};
   const cU=get("coeff2728"),tU=get("tasso2026"),cUff=cU.valore!=null&&cU.valore!==""?+cU.valore:null,tUff=tU.valore!=null&&tU.valore!==""?+tU.valore:null,tSt=tU.stima!=null?+tU.stima:null;
@@ -502,9 +511,9 @@ function pensIpotesi(){const p=PENS();if(!p.ipotesi.length)return "";
 const ESITI=[["","—"],["idoneo","Idoneo"],["limitazioni","Idoneo con limitazioni"],["non","Non idoneo al servizio"],["altro","Altro (vedi nota)"]];
 function pensEsito(){const p=PENS(),E=p.esito,lv=n=>p.leve.find(l=>+l.n===n);
   const link=[[6,"Trattamento privilegiato"],[7,"Accesso all’ausiliaria"],[12,"Domanda di congedo"]].map(([n,t])=>{const l=lv(n);return l?`<span class="pill ${(LV_ST[l.stato]||LV_ST.da)[1]}">Leva ${n} · ${(LV_ST[l.stato]||LV_ST.da)[0]}</span>`:"";}).join(" ");
-  const hint=E.esito==="limitazioni"||E.esito==="non"?`<div class="warnbox" style="margin-top:8px">Con questo esito la scheda indica: ausiliaria preclusa (il moltiplicatore spetta di diritto) e possibile istanza di trattamento privilegiato entro due anni dal congedo (leva 6, termine ${cessAt()?fmt((+cessAt().slice(0,4)+2)+cessAt().slice(4),{day:"numeric",month:"long",year:"numeric"}):"due anni dopo la cessazione"}). Da verificare con il patronato.</div>`:E.esito==="idoneo"?`<div class="warnbox" style="margin-top:8px;background:var(--pens-bg);border-color:var(--pens)">Con l’idoneità la scelta fra riserva e ausiliaria resta aperta: la categoria indicata nella domanda decide il moltiplicatore (leva 7).</div>`:"";
+  const hint=E.esito==="limitazioni"||E.esito==="non"?`<div class="warnbox" style="margin-top:8px">Con questo esito la scheda indica: ausiliaria preclusa (il moltiplicatore spetta di diritto) e possibile istanza di trattamento privilegiato entro due anni dal congedo (leva 6, termine ${cessAt()?fmt((+cessAt().slice(0,4)+2)+cessAt().slice(4),{day:"numeric",month:"long",year:"numeric"}):"due anni dopo il congedo"}). Da verificare con il patronato.</div>`:E.esito==="idoneo"?`<div class="warnbox" style="margin-top:8px;background:var(--pens-bg);border-color:var(--pens)">Con l’idoneità la scelta fra riserva e ausiliaria resta aperta: la categoria indicata nella domanda decide il moltiplicatore (leva 7).</div>`:"";
   return `<div class="card k-pens"><h3>🩺 C.M.O. e domanda di congedo</h3><div class="form">
-    <label>Esito del verbale C.M.O.<select data-es="esito">${ESITI.map(([k,t])=>`<option value="${k}"${(E.esito||"")===k?" selected":""}>${t}</option>`).join("")}</select></label>
+    <label>Esito del verbale C.M.O. (Commissione Medica Ospedaliera)<select data-es="esito">${ESITI.map(([k,t])=>`<option value="${k}"${(E.esito||"")===k?" selected":""}>${t}</option>`).join("")}</select></label>
     <label>Data del verbale<input type="date" data-es="dVerb" value="${esc(E.dVerb||"")}"></label>
     <label>Categoria scelta nella domanda<select data-es="cat"><option value="">—</option><option value="riserva"${E.cat==="riserva"?" selected":""}>Riserva (mod. 1/A età-ris)</option><option value="ausiliaria"${E.cat==="ausiliaria"?" selected":""}>Ausiliaria (mod. 1/A età-aus)</option></select></label>
     <label>Protocollo della domanda di congedo<input data-es="prot" maxlength="60" value="${esc(E.prot||"")}" placeholder="numero del Comando Regionale"></label>
@@ -520,7 +529,7 @@ function pensDocAttesi(){const p=PENS(),L=p.docAttesi;if(!L.length)return "";con
   return `<div class="card k-pens"><h3>📋 Documenti attesi <span class="lbl" style="margin-left:auto;font-weight:600">${n}/${L.length}</span></h3>${L.map(d=>{const f=d.file&&files.find(x=>x.id===d.file);
     return `<div class="row"><button class="chk${d.ok?" done":""}" data-dak="${d.id}" aria-label="Segna">✓</button><div class="grow${d.ok?" lbl":""}"><b>${esc(d.t)}</b><small>${esc(d.da||"")}${d.quando?" · "+esc(d.quando):""}${f?" · 📎 "+esc(f.n):""}</small></div>
       ${f?`<button class="btn sm" data-pfo2="${f.id}">Apri</button>`:`<label class="btn sm" style="cursor:pointer">📎<input type="file" data-daf="${d.id}" accept="application/pdf,image/*" hidden></label>`}</div>`;}).join("")}
-    <p class="lbl" style="margin:8px 0 0">Spunta quando lo hai; con 📎 alleghi direttamente il PDF o la foto (resta su questo iPad e nelle copie).</p></div>`;}
+    <p class="lbl" style="margin:8px 0 0">Spunta quando lo hai; con 📎 alleghi direttamente il PDF o la foto (resta su questo iPad; entrano nella copia su File/iCloud e nella copia automatica cifrata (se il totale non supera circa 8 MB), non nelle copie giornaliere del dispositivo).</p></div>`;}
 /* ---------- 🗓️ linea del tempo: tappe vicine raggruppate, verticale sul telefono ---------- */
 /* 🗓️ linea del tempo accanto al titolo (3/11/2026): solo la linea con le date e «oggi»; toccando una tappa compare la descrizione */
 function pensTlLine(){const L=pensTappe();if(!L.length)return "";const t=today(),s=L.find(x=>x.id===pensTp);

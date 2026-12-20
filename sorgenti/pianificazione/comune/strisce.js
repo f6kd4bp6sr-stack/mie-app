@@ -1,0 +1,5 @@
+/* strisce «Come funziona»: la scena si racconta una volta quando entra in vista, poi resta ferma; un tocco su una stazione ne ripete il gesto */
+(function(){var R=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;function go(r){if(R)return;r.classList.remove('cf-go');void r.offsetWidth;r.classList.add('cf-go');clearTimeout(r._t);r._t=setTimeout(function(){r.classList.remove('cf-go')},2000);}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);go(e.target);}});},{threshold:.5}):null;
+function att(){document.querySelectorAll('.cf').forEach(function(r){if(io&&!r._o){r._o=1;io.observe(r);}});}att();document.addEventListener('DOMContentLoaded',att);
+document.addEventListener('click',function(e){var s=e.target.closest&&e.target.closest('.cf-s');if(!s||R)return;var r=s.closest('.cf');if(r.classList.contains('cf-go'))return;s.classList.remove('rp');void s.offsetWidth;s.classList.add('rp');clearTimeout(s._t);s._t=setTimeout(function(){s.classList.remove('rp');},700);});})();

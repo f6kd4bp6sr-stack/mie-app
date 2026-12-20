@@ -10,6 +10,10 @@ for _f in os.listdir(OUT): os.remove(OUT + _f)
 barra = open(D + 'comune/barra.html', encoding='utf-8').read()
 blocco = open(D + 'comune/blocco.html', encoding='utf-8').read()
 tema = open(D + 'comune/tema.css', encoding='utf-8').read()
+oggi = open(D + 'comune/oggi.css', encoding='utf-8').read()  # regole che servono solo a Pianificazione/Oggi: inserite solo in index.html, dopo tema.css
+# strisce «Come funziona»: CSS e JS in un solo punto (comune/strisce.*), inseriti solo nelle pagine che hanno i segnaposti /*@CF-CSS*/ e <!--@CF-JS-->
+strisce_css = open(D + 'comune/strisce.css', encoding='utf-8').read()
+strisce_js = '<script>' + open(D + 'comune/strisce.js', encoding='utf-8').read() + '</script>'
 NAV = [('index.html', '🏠 Pianificazione', 'pian'), ('index.html#st', '🗞️ Stampa di oggi', 'st'), ('licenze.html', '📅 Licenze', 'lic'), ('taichi.html', '🧘 Tai Chi e Ikigai', 'tc'), ('progressi.html', '📊 Progressi', 'prog'), ('contratto.html', '🧾 Contratto', 'ctr'), ('cassaforte.html', '🔐 Cassaforte', 'cas')]
 # 21/11/2026: nelle pagine Licenze, Tai Chi e Progressi compare anche la riga delle sezioni di Pianificazione (link a index.html#sezione)
 import re as _re
@@ -26,10 +30,12 @@ for p in sorted(glob.glob(D + 'pagine/*.html')):
     # 9/12/2026: passaggio animato tra le pagine dello stesso sito (View Transitions tra documenti) da e per le tessere di Oggi;
     # solo dove il browser lo sa fare e senza «Riduci movimento». La Cassaforte resta fuori (non si tocca).
     vtx = '' if name == 'cassaforte.html' else '<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}::view-transition-old(root){animation-duration:90ms;animation-timing-function:cubic-bezier(.4,0,1,1)}::view-transition-new(root){animation-duration:180ms;animation-delay:60ms;animation-timing-function:cubic-bezier(.2,.8,.2,1)}</style>'
-    nav = (LIC_ARCH + '<style id="tema">' + tema + '</style><script>document.body.setAttribute("data-app","%s")</script>' % app +
+    nav = (LIC_ARCH + '<style id="tema">' + tema + (oggi if name == 'index.html' else '') + '</style><script>document.body.setAttribute("data-app","%s")</script>' % app +
            '<nav class="appsw" aria-label="App">' + ''.join('<a data-a="%s"%s href="%s"%s>%s</a>' % (a, ' class="on"' if f == name else '', './' if f == 'index.html' else f, ' aria-current="page"' if f == name else '', '<span class="ai" aria-hidden="true">%s</span><span class="at">%s</span>' % tuple(t.split(' ', 1))) for f, t, a in NAV) + '</nav>' + ('' if name == 'index.html' else SECNAV))
     assert s.count('<!--@NAV-->') == 1, name
     pages[name] = s.replace('<!--@BARRA-->', barra).replace('<!--@NAV-->', blocco + nav)
+    assert pages[name].count('/*@CF-CSS*/') == (name != 'contratto.html' and name != 'cassaforte.html'), name
+    pages[name] = pages[name].replace('/*@CF-CSS*/', strisce_css).replace('<!--@CF-JS-->', strisce_js)
     # sicurezza della pagina: niente risorse o invii verso altri siti (solo GitHub per le copie e i progressi), niente indicizzazione
     _csp = ('<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\' \'unsafe-inline\'; style-src \'self\' \'unsafe-inline\'; '
             'img-src \'self\' data: blob:; font-src \'self\' data:; media-src \'self\' data: blob:; connect-src \'self\' https://api.github.com https://gist.githubusercontent.com' + (' https://api.open-meteo.com' if name == 'index.html' else '') + '; '

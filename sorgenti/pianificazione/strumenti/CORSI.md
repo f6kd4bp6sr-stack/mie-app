@@ -6,7 +6,7 @@ La sezione «🎓 Corsi» di Pianificazione mostra corsi online **gratuiti** di 
 - **Gratuito:** tutto il contenuto del corso si segue senza pagare. L'attestato può essere a pagamento, e va indicato. Restano fuori:
   - i corsi Coursera in cui la versione gratuita apre solo il primo modulo;
   - i corsi su abbonamento.
-- **Disponibile:** l'iscrizione è aperta il giorno del controllo, oppure il corso si segue al proprio ritmo. Restano fuori i corsi chiusi o archiviati senza accesso.
+- **Disponibile:** l'iscrizione è aperta nel giorno del controllo (la data `verificato` è mostrata nell'app), oppure il corso si segue al proprio ritmo. Restano fuori i corsi chiusi o archiviati senza accesso.
 - **Aperto a tutti** (scelta del proprietario, 3/11/2026): non serve essere iscritti all'università né avere credenziali d'ateneo; basta una registrazione libera (email, SPID o account). `aperto`: true. Restano fuori i corsi riservati a studenti, dipendenti o professionisti di un ente.
 - **In italiano:** il corso è in italiano (`Italiano`, `Italiano e inglese`), oppure ha sottotitoli **ufficiali** in italiano dichiarati sulla pagina del corso (`Sottotitoli in italiano`). La traduzione automatica del browser non conta.
 - **Università o ente universitario:** sono ammessi università, politecnici e i loro portali, cioè:

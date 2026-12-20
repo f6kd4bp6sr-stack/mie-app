@@ -81,7 +81,8 @@ button.danger{color:var(--warn)}
 .dow{font-size:13px;color:var(--muted);text-align:center;padding-bottom:2px}
 .cell{height:54px;min-width:0;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;padding:6px 1px 0;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;position:relative;cursor:pointer;border:2px solid transparent;overflow:hidden}
 .cell small{display:block;width:100%;text-align:center;font-size:13px;font-weight:700;letter-spacing:.01em;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cell small .full{display:none}
+.cell small{transition:none}
+.cell small .full,.cell small .hy{display:none}
 .cell.empty{background:transparent;cursor:default}
 .cell.P{background:var(--p-bg);color:var(--p)}
 .cell.LO{background:var(--lo-bg);color:var(--lo)}
@@ -133,6 +134,7 @@ nav.tabs button.on{color:var(--accent)}
   .cell{font-size:16px;height:66px;padding-top:8px}
   .cell small{font-size:13px;white-space:normal}
   .cell small .full{display:inline} .cell small .short{display:none}
+  .cell.fs small .full,.cell.fh small .full{display:none} .cell.fs small .short{display:inline} .cell.fh small .hy{display:inline} .cell.fh{height:auto;min-height:54px;padding-bottom:3px} .cell.fh small{flex:none;overflow:visible} .cell.fs small{letter-spacing:-.03em}
   nav.tabs{justify-content:center;gap:40px}
   nav.tabs button{flex:0 0 160px}
 }
@@ -142,6 +144,7 @@ nav.tabs button.on{color:var(--accent)}
   #pg1 .cols h2{margin:6px 4px 6px}
   #pg1 #events{display:none}
   #pg1 .cell{height:52px;padding-top:5px;font-size:15px}
+  #pg1 .cell.fh{height:auto;min-height:52px;padding-bottom:3px}
   #pg1 .mini{gap:6px;margin-top:8px}#pg1 .mini div{padding:5px 4px}#pg1 .mini b{font-size:18px}#pg1 .mini span{font-size:13px}
   #pg1 #dStatus{margin-top:4px!important}   /* «Prossime date»: le date sono già nei numeri di Oggi e nel calendario */
   #pg1 .card{padding:10px 12px;margin-bottom:10px;border-radius:14px}
@@ -245,39 +248,7 @@ body.pp-open{overflow:hidden}
 .pp-doc table{border-collapse:collapse;width:100%;margin:8px 0}.pp-doc th,.pp-doc td{border:1px solid #bbb;padding:5px 7px;text-align:left;font-size:14px}.pp-doc th{background:#f0f0f0}.pp-doc td.n{text-align:right;font-variant-numeric:tabular-nums}
 .pp-n{font-size:13px;color:#444}
 @media print{body>*:not(#printBox){display:none!important}#printBox,#printBox.on{display:block!important;position:static;overflow:visible;padding:0}.pp-bar{display:none}body{background:#fff}}
-/*@CF-CSS*/
-/* 🖼️ 20/12/2026 · strisce «Come funziona»: stesse regole di pagine/index.html */
-.cf{--cfk:var(--cfn);--cf2:var(--chp,var(--c));--cfv:var(--ok,var(--c));--cfr:var(--scad,var(--c));--cfm:color-mix(in srgb,var(--c) 30%,var(--card));padding:2px 0}
-.cf-h{margin:6px 0 14px;font-size:15px;line-height:1.35;font-weight:700;color:var(--ink)}.cf-h i{font-style:normal;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--c)}
-.cf-r{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:18px 12px}
-.cf-s{position:relative;flex:0 0 calc((100% - (var(--cfk) - 1)*12px)/var(--cfk));min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;cursor:default;-webkit-tap-highlight-color:transparent}
-.cf-f{position:relative;z-index:1;width:92px;height:92px;margin:0 0 10px;border-radius:26px;background:var(--cb);display:grid;place-items:center}
-.cf .cf-f svg{width:78px;height:78px;display:block;overflow:visible}
-.cf-s b{font-size:15px;line-height:1.25;font-weight:800;color:var(--ink)}
-.cf-s span{max-width:26ch;margin-top:3px;font-size:13px;line-height:1.35;color:var(--muted)}
-.cf-p{margin-top:8px;padding:3px 10px;border-radius:999px;background:var(--cb);color:var(--ink);font-size:13px;font-weight:700;font-style:normal;line-height:1.3}
-.cf-k{position:absolute;top:41px;left:calc(-50% + 48px);right:calc(50% + 54px);height:10px;border-radius:5px;background:repeating-linear-gradient(90deg,var(--c) 0 6px,transparent 6px 12px) center/100% 3px no-repeat,var(--cb);transform-origin:0 50%}
-.cf-k::after{content:"";position:absolute;right:-3px;top:50%;width:9px;height:9px;margin-top:-5.5px;border:solid var(--c);border-width:3px 3px 0 0;transform:rotate(45deg)}
-.cf-nt{margin:14px 0 0;font-size:13px;line-height:1.4;color:var(--muted);text-align:center}
-.cf svg .a{fill:var(--c)}.cf svg .b{fill:var(--cb)}.cf svg .m{fill:var(--cfm)}.cf svg .w{fill:var(--card)}.cf svg .k{fill:var(--ink)}.cf svg .g{fill:var(--cf2)}.cf svg .v{fill:var(--cfv)}.cf svg .r{fill:var(--cfr)}
-.cf svg .b2{fill:color-mix(in srgb,var(--cf2) 40%,var(--card))}.cf svg .o{stroke:color-mix(in srgb,var(--c) 45%,transparent);stroke-width:2.5}.cf svg .o2{stroke:var(--c);stroke-width:2.5;stroke-dasharray:3 2.5}
-.cf svg .l,.cf svg .lt,.cf svg .lv,.cf svg .lw,.cf svg .ck,.cf svg .ckc{fill:none;stroke-linecap:round;stroke-linejoin:round}.cf svg .l{stroke:var(--c);stroke-width:5}.cf svg .lt{stroke:var(--c);stroke-width:5}.cf svg .lv{stroke:var(--cfv)}.cf svg .lw{stroke:var(--card);stroke-width:4}
-.cf svg .ck{stroke:var(--card);stroke-width:4.5}.cf svg .ckc{stroke:var(--c);stroke-width:7}.cf .cf-tick{stroke-dasharray:100}
-.cf .cf-g{transform-box:fill-box;transform-origin:50% 50%}.cf .cf-ob{transform-origin:50% 100%}.cf .cf-ot{transform-origin:50% 0}.cf .cf-ol{transform-origin:0 100%}.cf .cf-oc{transform-box:view-box;transform-origin:50% 52%}
-.cf-drop{--cfa:cfDrop}.cf-grow{--cfa:cfGrow}.cf-rise{--cfa:cfRise}.cf-pop{--cfa:cfPop}.cf-slide{--cfa:cfSlide}.cf-spin{--cfa:cfSpin}.cf-swing{--cfa:cfSwing}.cf-tilt{--cfa:cfTilt}.cf-line{--cfa:cfLine;transform-origin:0 50%!important}.cf-unf{--cfa:cfLine;transform-origin:0 50%!important}.cf-tick{--cfa:cfTick}
-.cf-go .cf-s{animation:cfIn 220ms cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--cfi)*40ms)}
-.cf-go .cf-k{animation:cfK 280ms cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(140ms + var(--cfi)*70ms)}
-.cf-go .cf-g,.cf-s.cf-r .cf-g{animation-name:var(--cfa);animation-duration:520ms;animation-timing-function:cubic-bezier(.2,.8,.2,1);animation-fill-mode:backwards;animation-delay:calc(320ms + var(--cfi)*var(--cfst,200ms))}
-.cf-s.cf-r .cf-g{animation-delay:0s}
-@keyframes cfIn{from{opacity:0;transform:scale(.95)}}@keyframes cfK{from{transform:scaleX(0)}}
-@keyframes cfDrop{from{opacity:0;transform:translateY(-34px)}40%{opacity:1}}@keyframes cfGrow{from{transform:scale(.1)}}@keyframes cfRise{from{opacity:0;transform:translateY(18px)}}
-@keyframes cfPop{from{opacity:0;transform:scale(.4)}}@keyframes cfSlide{from{opacity:0;transform:translateX(-26px)}}@keyframes cfSpin{from{transform:rotate(-150deg)}}
-@keyframes cfSwing{0%{transform:rotate(-22deg)}40%{transform:rotate(14deg)}70%{transform:rotate(-6deg)}100%{transform:rotate(0)}}@keyframes cfTilt{0%{transform:rotate(-14deg)}60%{transform:rotate(5deg)}100%{transform:rotate(0)}}
-@keyframes cfLine{from{transform:scaleX(0)}}@keyframes cfTick{from{stroke-dashoffset:100}}
-@media (max-width:1000px){.cf{--cfk:var(--cfnc)}.cf-s.cf-nb .cf-k{display:none}}
-@media (max-width:600px){.cf{--cfk:2}.cf-k{display:none}}
-@media (prefers-reduced-motion:reduce){.cf *{animation:none!important}}
-/*@/CF-CSS*/</style>
+/*@CF-CSS*/</style>
 </head>
 <body>
 <!--@NAV-->
@@ -285,7 +256,7 @@ body.pp-open{overflow:hidden}
 <!-- ================= PAGINA 1: SITUAZIONE ================= -->
 <main id="pg1">
   <h1>Situazione</h1>
-  <div class="pg-img"><!--@CF-lic1--><div class="cf" data-d="Il saldo dei giorni di licenza: ogni licenza presa colora una casella; a parte permessi a ore, recuperi e altre assenze" style="--cfn:4;--cfnc:4;--c:var(--lp);--cb:var(--lp-bg);--cf2:var(--lo);--cfv:var(--p);--cfr:var(--fest)"><p class="cf-h">Il saldo dei giorni: ogni licenza presa colora una casella, quello che resta si vede subito</p><ol class="cf-r"><li class="cf-s" style="--cfi:0"><div class="cf-f"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="m" x="6" y="18" width="88" height="70" rx="10" opacity=".6"/><rect class="a" x="12" y="26" width="16" height="16" rx="4"/><rect class="a" x="32" y="26" width="16" height="16" rx="4"/><rect class="a" x="52" y="26" width="16" height="16" rx="4"/><rect class="a" x="72" y="26" width="16" height="16" rx="4"/><rect class="a" x="12" y="46" width="16" height="16" rx="4"/><rect class="a" x="32" y="46" width="16" height="16" rx="4"/><g class="cf-g cf-pop"><rect class="a" x="52" y="46" width="16" height="16" rx="4"/></g><rect class="w o" x="72" y="46" width="16" height="16" rx="4"/><rect class="w o" x="12" y="66" width="16" height="16" rx="4"/><rect class="w o" x="32" y="66" width="16" height="16" rx="4"/><rect class="w o" x="52" y="66" width="16" height="16" rx="4"/><rect class="w o" x="72" y="66" width="16" height="16" rx="4"/></svg></div><b>LP · anni precedenti</b><span>una casella per ogni giorno</span></li><li class="cf-s" style="--cfi:1"><i class="cf-k"></i><div class="cf-f"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="m" x="6" y="18" width="88" height="70" rx="10" opacity=".6"/><rect class="g" x="12" y="26" width="16" height="16" rx="4"/><rect class="g" x="32" y="26" width="16" height="16" rx="4"/><rect class="g" x="52" y="26" width="16" height="16" rx="4"/><g class="cf-g cf-pop"><rect class="g" x="72" y="26" width="16" height="16" rx="4"/></g><rect class="w o" x="12" y="46" width="16" height="16" rx="4"/><rect class="w o" x="32" y="46" width="16" height="16" rx="4"/><rect class="w o" x="52" y="46" width="16" height="16" rx="4"/><rect class="w o" x="72" y="46" width="16" height="16" rx="4"/><rect class="w o" x="12" y="66" width="16" height="16" rx="4"/><rect class="w o" x="32" y="66" width="16" height="16" rx="4"/><rect class="w o" x="52" y="66" width="16" height="16" rx="4"/><rect class="w o" x="72" y="66" width="16" height="16" rx="4"/></svg></div><b>LO · anno in corso</b><span>ogni licenza presa ne colora una</span></li><li class="cf-s" style="--cfi:2"><i class="cf-k"></i><div class="cf-f"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="m" x="6" y="18" width="88" height="70" rx="10" opacity=".6"/><rect class="m" x="12" y="26" width="16" height="16" rx="4"/><rect class="m" x="32" y="26" width="16" height="16" rx="4"/><rect class="m" x="52" y="26" width="16" height="16" rx="4"/><rect class="m" x="72" y="26" width="16" height="16" rx="4"/><rect class="m" x="12" y="46" width="16" height="16" rx="4"/><rect class="w o2" x="32" y="46" width="16" height="16" rx="4"/><rect class="w o2" x="52" y="46" width="16" height="16" rx="4"/><rect class="w o2" x="72" y="46" width="16" height="16" rx="4"/><rect class="w o2" x="12" y="66" width="16" height="16" rx="4"/><rect class="w o2" x="32" y="66" width="16" height="16" rx="4"/><rect class="w o2" x="52" y="66" width="16" height="16" rx="4"/><rect class="w o2" x="72" y="66" width="16" height="16" rx="4"/><g class="cf-g cf-pop"><circle class="v" cx="80" cy="80" r="14"/><path class="ck" d="M73 80l5 5 9-10"/></g></svg></div><b>Il saldo</b><span>le caselle vuote sono i giorni che restano</span></li><li class="cf-s" style="--cfi:3"><i class="cf-k"></i><div class="cf-f"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="w o" cx="50" cy="52" r="36"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(0 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(30 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(60 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(90 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(120 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(150 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(180 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(210 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(240 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(270 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(300 50 52)"/><rect class="m" x="48.5" y="20" width="3" height="7" rx="1.5" transform="rotate(330 50 52)"/><rect class="k" x="47.5" y="32" width="5" height="22" rx="2.5"/><g class="cf-g cf-spin cf-oc"><rect class="a" x="48" y="49" width="4" height="28" rx="2" transform="rotate(-120 50 52)"/></g><circle class="a" cx="50" cy="52" r="5"/></svg></div><b>A parte, senza caselle</b><span>permessi a ore e AL non scalano il saldo; il recupero festivo (RL) ha un saldo suo</span></li></ol></div><!--@/CF--></div>
+  <div class="pg-img"><!--@CF-lic1--><div class="cf" data-d="Il saldo dei giorni di licenza: ogni licenza presa colora una casella; a parte permessi a ore, recuperi e altre assenze" style="--cfn:4;--cfnc:4;--c:var(--lp);--cb:var(--lp-bg);--cf2:var(--lo);--cfv:var(--p);--cfr:var(--fest)"><p class="cf-h">Il saldo dei giorni: ogni licenza presa colora una casella, quello che resta si vede subito</p><ol class="cf-r"><li class="cf-s" style="--cfi:0"><div class="cf-f"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="m" x="6" y="18" width="88" height="70" rx="10" opacity=".6"/><rect class="a" x="12" y="26" width="16" height="16" rx="4"/><rect class="a" x="32" y="26" width="16" height="16" rx="4"/><rect class="a" x="52" y="26" width="16" height="16" rx="4"/><rect class="a" x="72" y="26" width="16" height="16" rx="4"/><rect class="a" x="12" y="46" width="16" height="16" rx="4"/><rect class="a" x="32" y="46" width="16" height="16" rx="4"/><g class="cf-g cf-pop"><rect class="a" x="52" y="46" width="16" height="16" rx="4"/></g><rect class="w o" x="72" y="46" width="16" height="16" rx="4"/><rect class="w o" x="12" y="66" width="16" height="16" rx="4"/><rect class="w o" x="32" y="66" width="16" height="16" rx="4"/><rect class="w o" x="52" y="66" width="16" height="16" rx="4"/><rect class="w o" x="72" y="66" width="16" height="16" rx="4"/></svg></div><b>LP · anni precedenti</b><span>una casella per ogni giorno</span></li><li class="cf-s" style="--cfi:1"><i class="cf-k"></i><div class="cf-f"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="m" x="6" y="18" width="88" height="70" rx="10" opacity=".6"/><rect class="g" x="12" y="26" width="16" height="16" rx="4"/><rect class="g" x="32" y="26" width="16" height="16" rx="4"/><rect class="g" x="52" y="26" width="16" height="16" rx="4"/><g class="cf-g cf-pop"><rect class="g" x="72" y="26" width="16" height="16" rx="4"/></g><rect class="w o" x="12" y="46" width="16" height="16" rx="4"/><rect class="w o" x="32" y="46" width="16" height="16" rx="4"/><rect class="w o" x="52" y="46" width="16" height="16" rx="4"/><rect class="w o" x="72" y="46" width="16" height="16" rx="4"/><rect class="w o" x="12" y="66" width="16" height="16" rx="4"/><rect class="w o" x="32" y="66" width="16" height="16" rx="4"/><rect class="w o" x="52" y="66" width="16" height="16" rx="4"/><rect class="w o" x="72" y="66" width="16" height="16" rx="4"/></svg></div><b>LO · anno in corso</b><span>ogni licenza presa ne colora una</span></li><li class="cf-s" style="--cfi:2"><i class="cf-k"></i><div class="cf-f"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="m" x="6" y="18" width="88" height="70" rx="10" opacity=".6"/><rect class="a" opacity=".4" x="12" y="26" width="16" height="16" rx="4"/><rect class="a" opacity=".4" x="32" y="26" width="16" height="16" rx="4"/><rect class="a" opacity=".4" x="52" y="26" width="16" height="16" rx="4"/><rect class="a" opacity=".4" x="72" y="26" width="16" height="16" rx="4"/><rect class="w o3" x="12" y="46" width="16" height="16" rx="4"/><rect class="w o3" x="32" y="46" width="16" height="16" rx="4"/><rect class="w o3" x="52" y="46" width="16" height="16" rx="4"/><rect class="w o3" x="72" y="46" width="16" height="16" rx="4"/><rect class="w o3" x="12" y="66" width="16" height="16" rx="4"/><rect class="w o3" x="32" y="66" width="16" height="16" rx="4"/><rect class="w o3" x="52" y="66" width="16" height="16" rx="4"/><rect class="w o3" x="72" y="66" width="16" height="16" rx="4"/><rect class="br" x="8" y="42" width="84" height="44" rx="9"/><g class="cf-g cf-pop"><circle class="v" cx="88" cy="42" r="11"/><path class="ck" d="M82 42l4 4 8-9"/></g></svg></div><b>Il saldo</b><span>le caselle vuote sono i giorni che restano</span></li><li class="cf-s" style="--cfi:3"><i class="cf-k"></i><div class="cf-f"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="w o" cx="38" cy="38" r="27"/><rect class="m" x="36.5" y="13" width="3" height="7" rx="1.5" transform="rotate(0 38 38)"/><rect class="m" x="36.5" y="13" width="3" height="7" rx="1.5" transform="rotate(90 38 38)"/><rect class="m" x="36.5" y="13" width="3" height="7" rx="1.5" transform="rotate(180 38 38)"/><rect class="m" x="36.5" y="13" width="3" height="7" rx="1.5" transform="rotate(270 38 38)"/><rect class="k" x="36" y="22" width="4.5" height="18" rx="2.2"/><rect class="a" x="37" y="36" width="4" height="20" rx="2" transform="rotate(-60 38 38)"/><circle class="a" cx="38" cy="38" r="4.5"/><rect class="m" x="54" y="56" width="42" height="34" rx="9"/><g class="cf-g cf-pop"><rect class="r" x="60" y="67" width="14" height="14" rx="4"/><rect class="r" x="77" y="67" width="14" height="14" rx="4"/></g></svg></div><b>A parte, senza caselle</b><span>permessi a ore e AL non scalano il saldo; il recupero festivo (RL) ha un saldo suo</span></li></ol></div><!--@/CF--></div>
   <p class="sub" id="subtitle"></p>
   <div id="saveStat" class="savestat"></div>
   <div id="warnings"></div>
@@ -304,7 +275,7 @@ body.pp-open{overflow:hidden}
   <div class="tiles" id="tiles"></div>
   <div class="card ctrl" id="ctrlPlan"></div>
 
-  <!-- 14/11/2026: tolto il riquadro «Ultimo giorno in ufficio prima del congedo» (il proprietario: inutile; l’ultimo giorno in servizio è quello scritto in Situazione) -->
+  <!-- 14/11/2026: tolto il riquadro «Ultimo giorno in ufficio prima del congedo» (il proprietario: inutile; l’ultimo giorno di servizio è quello scritto in Situazione) -->
   </div><div>
   <h2>Giorno per giorno</h2>
   <div class="card">
@@ -724,12 +695,12 @@ let selDay=null, calMonth=null, weekStart=null;
 function warningsHTML(st){
   let h="";
   if(!S.start) h+=`<div class="banner"><b>Scrivi la data del rientro</b> in fondo a “Situazione” (Primo giorno di rientro): finché manca, il calcolo parte da oggi.</div>`;
-  if(S.endAuto) h+=`<div class="banner"><b>Scrivi l’ultimo giorno in servizio</b> in fondo a “Situazione”: finché manca, il calcolo arriva a un anno da oggi.</div>`;
+  if(S.endAuto) h+=`<div class="banner"><b>Scrivi l’ultimo giorno di servizio</b> in fondo a “Situazione”: finché manca, il calcolo arriva a un anno da oggi.</div>`;
   if(st.X.length){
     const l=st.X.slice(0,6).map(r=>fmt(r.s,{day:"numeric",month:"short"})+" ("+r.c+")").join(", ");
     h+=`<div class="banner"><b>${st.X.length} ${st.X.length===1?"giorno supera":"giorni superano"} il saldo disponibile:</b> ${l}${st.X.length>6?"…":""}</div>`;
   }
-  if(codeOf(S.end)!=="P") h+=`<div class="banner">${art("Il",S.end)}${fmt(S.end,{day:"numeric",month:"long"})} risulta assente, ma è l’ultimo giorno in servizio: rimettilo in presenza.</div>`;
+  if(codeOf(S.end)!=="P") h+=`<div class="banner">${art("Il",S.end)}${fmt(S.end,{day:"numeric",month:"long"})} risulta assente, ma è l’ultimo giorno di servizio: rimettilo in presenza.</div>`;
   if(st.unplTot>0) h+=`<div class="banner big">${st.unplTot} ${st.unplTot===1?"giorno":"giorni"} di assenza ancora da collocare entro <b>${fmt(deadline(),{weekday:"long",day:"numeric",month:"long"})}</b>.</div>`;
   if(!CLOUD&&(Object.keys(S.days).length||S.start)&&(!lastBk()||diff(lastBk().slice(0,10),today())>7)) h+=`<div class="note">${lastBk()?"Ultima copia di sicurezza oltre 7 giorni fa.":"Non hai ancora salvato una copia di sicurezza."} Situazione → 💾 Salvataggio e copie → “Salva copia su File / iCloud”.</div>`;
   const rl26Left=balAt("2026-12-31").rl26;
@@ -741,8 +712,8 @@ function warningsHTML(st){
 const BNAME={lo25:"Licenza 2025",lo26:"Licenza 2026",lo27:"Licenza 2027",rl26:"Recupero festivi 2026",rl27:"Recupero festivi 2027"};
 function ctrlHTML(st){
   const L=[],ok=(t,d)=>L.push([1,t,d]),ko=(t,d)=>L.push([0,t,d]),D=s=>fmt(s,{day:"numeric",month:"long",year:"numeric"});
-  if(S.start&&!S.endAuto) ok("Periodo impostato",`dal ${D(S.start)} al ${D(S.end)} (ultimo giorno in servizio)`);
-  else ko("Periodo da completare",!S.start?"manca il primo giorno di rientro":"manca l’ultimo giorno in servizio");
+  if(S.start&&!S.endAuto) ok("Periodo impostato",`dal ${D(S.start)} al ${D(S.end)} (ultimo giorno di servizio)`);
+  else ko("Periodo da completare",!S.start?"manca il primo giorno di rientro":"manca l’ultimo giorno di servizio");
   const rest=Object.keys(BNAME).filter(k=>st.unpl[k]>0);
   if(!st.unplTot) ok("Tutte le assenze spettanti sono collocate","i saldi arrivano a zero entro il congedo");
   else ko(`${st.unplTot} ${st.unplTot===1?"giorno ancora da collocare":"giorni ancora da collocare"}`,rest.map(k=>`${BNAME[k]}: ${st.unpl[k]}`).join(" · ")+` · entro ${fmt(deadline(),{weekday:"long",day:"numeric",month:"long"})}`);
@@ -767,7 +738,7 @@ function printPlan(){
   const fin=Object.keys(BNAME).map(k=>`<td class="n">${S.bal[k]}</td><td class="n">${st.unpl[k]}</td>`);
   const h=`<div class="pp-bar"><button class="primary" id="ppGo">🖨️ Stampa o salva PDF</button><button id="ppX">Chiudi</button></div>
   <div class="pp-doc"><h1>Piano delle assenze</h1>
-  <p>Periodo: dal <b>${D(startDate())}</b> al <b>${D(S.end)}</b> (ultimo giorno in servizio) · settimana corta lun–ven · preparato ${art("il",today())}${fmt(today(),{day:"numeric",month:"long",year:"numeric"})}</p>
+  <p>Periodo: dal <b>${D(startDate())}</b> al <b>${D(S.end)}</b> (ultimo giorno di servizio) · settimana corta lun–ven · preparato ${art("il",today())}${fmt(today(),{day:"numeric",month:"long",year:"numeric"})}</p>
   <p>${B.length} blocchi di assenza · ${B.reduce((a,b)=>a+b.len,0)} giorni a casa (weekend e festivi compresi) · assenze: LP ${st.LP} · LO ${st.LO} · RL ${st.RL}${st.AL?" · AL "+st.AL:""} · presenze in ufficio ${st.P}</p>
   <table><thead><tr><th>#</th><th>Dal</th><th>Al</th><th>Giorni</th><th>Giornate di assenza</th><th>Rientro in ufficio</th></tr></thead><tbody>${rows||'<tr><td colspan="6">Nessuna assenza nel piano.</td></tr>'}</tbody></table>
   <h2>Saldi</h2><table><thead><tr><th></th>${Object.values(BNAME).map(n=>`<th colspan="2">${n}</th>`).join("")}</tr><tr><th></th>${Object.keys(BNAME).map(()=>"<th>inizio</th><th>fine</th>").join("")}</tr></thead><tbody><tr><td>giorni</td>${fin.join("")}</tr></tbody></table>
@@ -836,6 +807,12 @@ function cellClass(s){
   return r.c+(r.bk==="X"?" X":"");
 }
 const SHORT={"2026-11-01":"Ognis.","2026-12-08":"Immac.","2026-12-25":"Natale","2026-12-26":"S.Stef.","2027-01-01":"Capod.","2027-01-06":"Epifan.","2027-03-28":"Pasqua","2027-03-29":"Pasquet.","2027-04-25":"25 Apr","2027-05-01":"1° Mag","2027-06-02":"2 Giu"};
+const HY={"2026-11-01":"Ogni&shy;ssanti","2026-12-08":"Imma&shy;colata","2026-12-26":"Santo Stefano","2027-01-01":"Capo&shy;danno","2027-01-06":"Epi&shy;fania","2027-03-29":"Pasqua&shy;etta","2027-04-25":"Libera&shy;zione"};  /* due righe nelle caselle strette (iPad in verticale) */
+/* nomi delle feste nelle caselle: per intero se ci stanno (≥ 13 px), altrimenti la forma breve; il nome intero è anche nel title della casella */
+function calFit(){const c=$("cal");if(!c)return;const ov=e=>{const r=document.createRange();r.selectNodeContents(e);return r.getBoundingClientRect().width>e.clientWidth+.1};c.querySelectorAll(".cell small .full").forEach(f=>{const cell=f.closest(".cell"),sm=f.parentNode,sh=sm.querySelector(".short");cell.classList.remove("fs","fh");if(getComputedStyle(f).display==="none")return;
+  if(!ov(sm)&&f.getClientRects().length<=1)return;
+  cell.classList.add("fs");if(ov(sm)){cell.classList.remove("fs");cell.classList.add("fh");}});}
+window.addEventListener("resize",()=>{clearTimeout(calFit.t);calFit.t=setTimeout(calFit,150);});
 function renderCal(){
   if(!calMonth){ const b=today()<startDate()?startDate():today(); calMonth=b.slice(0,7)+"-01"; }
   const first=parse(calMonth);
@@ -846,7 +823,7 @@ function renderCal(){
   for(let s=calMonth; parse(s).getMonth()===m; s=add(s,1)){
     const cls=cellClass(s); const r=R.rows[R.idx[s]];
     let lab="";
-    if(HOL[s]) lab=`<span class="short">${SHORT[s]||HOL[s]}</span><span class="full">${HOL[s]}</span>`;
+    if(HOL[s]) lab=`<span class="short">${SHORT[s]||HOL[s]}</span><span class="hy">${HY[s]||SHORT[s]||HOL[s]}</span><span class="full">${HOL[s]}</span>`;
     else if(EVT[s]) lab=esc(String(EVT[s]).split(" ")[0].slice(0,8));
     else if(inPeriod(s)&&r&&r.k==="LAV") lab=r.c;
     else if(inPeriod(s)&&r&&r.k==="WE") lab=parse(s).getDay()===6?"sab":"dom";
@@ -855,6 +832,7 @@ function renderCal(){
     h+=`<div class="cell ${cls}${ev}${s===t?" today":""}${s===selDay?" sel":""}" data-d="${s}" title="${esc(EVT[s]||HOL[s]||"")}">${parse(s).getDate()}${tag}</div>`;
   }
   $("cal").innerHTML=h;
+  calFit();
 }
 function renderDay(){
   if(!selDay){ const t=today(); selDay=t<startDate()?startDate():(t>S.end?S.end:t); }
@@ -1108,9 +1086,5 @@ window.__flush=()=>{ try{ flushAll(); }catch(e){} };
 </script>
 <script>window.APP_VERSION="1076903edb";window.APP_BUILD="2026-10-03T20:30+02:00";</script>
 <!--@BARRA-->
-<!--@CF-JS--><script>/* 🖼️ strisce «Come funziona» (20/12/2026): la scena si racconta una volta quando entra in vista, poi resta ferma; un tocco su una stazione ne ripete il gesto */
-(function(){var R=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;function go(r){if(R)return;r.classList.remove('cf-go');void r.offsetWidth;r.classList.add('cf-go');clearTimeout(r._t);r._t=setTimeout(function(){r.classList.remove('cf-go')},2000);}
-var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);go(e.target);}});},{threshold:.5}):null;
-function att(){document.querySelectorAll('.cf').forEach(function(r){if(io&&!r._o){r._o=1;io.observe(r);}});}att();document.addEventListener('DOMContentLoaded',att);
-document.addEventListener('click',function(e){var s=e.target.closest&&e.target.closest('.cf-s');if(!s||R)return;var r=s.closest('.cf');if(r.classList.contains('cf-go'))return;s.classList.remove('cf-r');void s.offsetWidth;s.classList.add('cf-r');clearTimeout(s._t);s._t=setTimeout(function(){s.classList.remove('cf-r');},700);});})();</script><!--@/CF-JS--></body>
+<!--@CF-JS--><!--@/CF-JS--></body>
 </html>

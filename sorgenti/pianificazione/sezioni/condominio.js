@@ -115,7 +115,7 @@ function cnStorico(C){
   return o+`</div>`;}
 /* documenti originali (PDF o foto) tenuti su questo iPad */
 function cnDocs(C){const y0=new Date().getFullYear(),F=C.files.slice().sort((a,b)=>a.y<b.y?1:a.y>b.y?-1:0);
-  return `<div class="card k-condo"><h3>📎 Documenti dell'amministratore <span class="pill">${F.length}</span></h3><p class="lbl">Qui puoi tenere i documenti originali, anno per anno. Restano solo su questo iPad e non entrano nelle copie di sicurezza: conserva anche gli originali.</p>`+
+  return `<div class="card k-condo"><h3>📎 Documenti dell'amministratore <span class="pill">${F.length}</span></h3><p class="lbl">Qui puoi tenere i documenti originali, anno per anno. Restano solo su questo iPad e non entrano in nessuna copia (né giornaliera, né su File/iCloud, né automatica): conserva anche gli originali.</p>`+
     (F.length?F.map(f=>`<div class="row"><span class="pill">${esc(f.y)}</span><span class="grow">${esc(f.n)}</span><button class="btn sm" data-cnfo="${f.id}">Apri</button><button class="btn sm" data-cnfx="${f.id}" aria-label="Togli il documento">✕</button></div>`).join(""):`<p class="empty">Nessun documento allegato.</p>`)+
     `<div class="btns cn-add"><label>Anno <select id="cnFy">${Array.from({length:12},(_,i)=>y0+1-i).map(y=>`<option${y===y0?" selected":""}>${y}</option>`).join("")}</select></label><label class="btn sm" style="cursor:pointer">➕ Aggiungi PDF o foto<input type="file" id="cnFin" accept="application/pdf,image/*" hidden></label></div></div>`;}
 function bindCondo(){

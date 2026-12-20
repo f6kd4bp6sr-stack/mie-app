@@ -18,11 +18,11 @@ const TT_ART={altro:()=>`<rect class="a" x="16" y="16" width="31" height="31" rx
 function ttSpec(k){const t=today();
   if(k==="piano"){const d=HZ_D.piano();return {a:"piano",c:"piano",d,f:[{v:String(d.og||0),l:ttG(d.og||0,"cosa da fare oggi","cose da fare oggi")},{v:String(d.late||0),l:"in ritardo",w:(d.late||0)>0}]};}
   if(k==="cal"){const d=HZ_D.cal(),nx=hzTry(()=>piItems().filter(x=>x.d)[0],null),f=[{v:fmt(t,{weekday:"long"}),l:fmt(t,{day:"numeric",month:"long",year:"numeric"})}];
-    if(nx){const n=diff(t,nx.d);f.push({v:n<0?"scaduta":fmt(nx.d,{day:"numeric",month:"short"}),l:nx.t+" · "+(n<0?"da "+hzG(-n):rel(nx.d)),w:n<0});}else f.push({v:"—",l:"nessuna scadenza aperta"});
+    if(nx){const n=diff(t,nx.d);f.push({v:n<0?"scaduta":fmt(nx.d,{day:"numeric",month:"short"}),l:nx.t+" · "+(n<0?"da "+hzG(-n):rel(nx.d))+(nx.go&&nx.go!=="cal"?" · dalla sezione "+nx.src.replace(/^\S+\s/,"")+" (non è tra le Scadenze)":""),w:n<0});}else f.push({v:"—",l:"nessuna scadenza aperta"});
     return {a:"cal",c:"cal",d,f,ov:hzNum(d.day)?d.day:null};}
   if(k==="pens"){
     if(typeof pensV!=="undefined"&&pensV==="cassa"){const d=HZ_D.cassa(),K=d.K;if(!K)return {a:"cassa",c:"pens",d,na:"Cassa",f:[]};
-      return {a:"cassa",c:"pens",d,na:"Cassa",f:[{v:eur0(K.oggi),l:"saldo di oggi"},{v:eur0(K.min),l:"punto più basso · "+(K.minD?ttData(K.minD):ymLab(K.minM)),w:K.min<0}]};}
+      return {a:"cassa",c:"pens",d,na:"Cassa",f:[{v:eur0(K.oggi),l:"saldo di oggi"},{v:eur0(K.min),l:K.minD&&K.minD<=K.t?"il più basso da qui in avanti (è quello di oggi)":"punto più basso previsto · "+(K.minD?ttData(K.minD):ymLab(K.minM)),w:K.min<0}]};}
     const d=HZ_D.pens();ttMostra.cess=!!d.cess;
     if(!d.cess)return {a:"pens",c:"pens",d,f:[]};
     if(d.cess<t)return {a:"pens",c:"pens",d,f:[{v:"concluso",l:"il servizio"},{v:ttData(d.cess),l:"ultimo giorno di servizio"}]};

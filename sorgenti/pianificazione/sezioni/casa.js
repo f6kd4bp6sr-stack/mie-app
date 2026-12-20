@@ -95,7 +95,7 @@ const hzE=n=>eur0(n).replace(" €","\u00a0€");  /* importo senza andare a cap
 const HZ_D={
   /* 🧭 Piano: cose da fare oggi e in ritardo */
   piano:()=>{const t=today();return hzTry(()=>{const I=piItems(),late=I.filter(x=>piBucket(x.d)==="rit").length,og=I.filter(x=>piBucket(x.d)==="oggi").length,pr=piPrio().length,n=late+og;
-    return {n,late,og,v:n?String(n):"",u:n?(late?"da fare, "+late+" in ritardo":"da fare oggi"):"niente per oggi",s:pr?"🎯 "+pr+" priorità della settimana":"priorità da scegliere"};},{});},
+    return {n,late,og,v:n?String(n):"",u:n?(late?(og?"da fare, di cui "+late+" in ritardo":"in ritardo, niente in programma per oggi"):"da fare oggi"):"niente per oggi",s:pr?"🎯 "+pr+" priorità della settimana":"priorità da scegliere"};},{});},
   /* 📆 Calendario: il giorno di oggi e la prossima scadenza */
   cal:()=>{const t=today();return hzTry(()=>{const I=piItems().filter(x=>x.d),nx=I[0],day=parse(t).getDate();
     if(!nx)return {day,s:"nessuna scadenza aperta"};const n=diff(t,nx.d);
@@ -103,7 +103,7 @@ const HZ_D={
   /* 💶 Cassa: saldo di oggi tra il punto più basso e il più alto previsti */
   cassa:()=>{const t=today();return hzTry(()=>{if(!P.pens||!P.pens.cassa||!P.pens.cassa.ini)return {s:"scrivi da quanto parti"};if(typeof pensHas==="function"&&!pensHas())return {s:"carica la scheda pensione"};const K=cassaCalc();if(!K||!K.ini||!hzNum(K.oggi))return {s:"scrivi da quanto parti"};
     const lim=add(t,365).slice(0,7),fins=K.rows.filter(r=>!r.ym||r.ym<=lim).map(r=>r.fin).filter(hzNum) /* scala del salvadanaio: i prossimi 12 mesi */,hi=Math.max(K.oggi,...fins),lo=Math.min(0,hzNum(K.min)?K.min:0),f=hi>lo?(K.oggi-lo)/(hi-lo):0,neg=hzNum(K.min)&&K.min<0;
-    return {f,neg,v:hzE(K.oggi),u:"saldo di oggi",s:neg?"⚠️ sotto zero "+(K.negFrom?(K.negFrom<=t?"già oggi":""+art("dal",K.negFrom)+fmt(K.negFrom,{day:"numeric",month:"short"})):""):(hzNum(K.min)?"punto più basso "+hzE(K.min):""),negFrom:K.negFrom||"",K};},{});},
+    return {f,neg,v:hzE(K.oggi),u:"saldo di oggi",s:neg?"⚠️ sotto zero "+(K.negFrom?(K.negFrom<=t?"già oggi":""+art("dal",K.negFrom)+fmt(K.negFrom,{day:"numeric",month:"short"})):""):(hzNum(K.min)?(K.minD&&K.minD<=t?"oggi è il più basso da qui in avanti":"punto più basso previsto "+hzE(K.min)):""),negFrom:K.negFrom||"",K};},{});},
   /* 🎖️ Pensione: giorni al congedo (data della scheda o delle Licenze) */
   pens:()=>{const t=today();return hzTry(()=>{const S=licS(),R=lsJ("licenze-marco-v1")||{},cess=((P.pens&&P.pens.dati)||{}).cess||R.end;if(!cess)return {s:"carica la scheda pensione"};if(cess<t)return {rem:0,cess,s:"servizio concluso "+art("il",cess)+fmt(cess,{day:"numeric",month:"long",year:"numeric"})};const n=Math.max(0,diff(t,cess)),st=(S&&S.start&&S.start<cess)?S.start:add(cess,-365),tot=Math.max(1,diff(st,cess));
     return {rem:Math.min(1,n/tot),cess,v:String(n),u:n===1?"giorno al congedo":"giorni al congedo",s:fmt(cess,{day:"numeric",month:"long",year:"numeric"})};},{});},
@@ -220,7 +220,8 @@ function vCasaParti(){const D=hzDati(),{big,small}=hzTiles();
    il nodo già disegnato (hzClk) viene rimesso al posto del nuovo segnaposto, così non ci sono lampi né doppie istanze.
    Fuori da Oggi l'orologio è smontato (hzClockOff, chiamata da bind()).
    Impostazioni › «Orologio in Oggi» (pn-v1 → oggiOrologio: false = spento) e «Meteo nell'orologio» (oggiMeteo: false = nessuna richiesta di rete). */
-const hzClockOn=()=>!(typeof P==="object"&&P&&P.oggiOrologio===false);
+let hzClkFail=false;  /* il file dell'orologio non è arrivato: niente colonna riservata finché la pagina resta aperta */
+const hzClockOn=()=>!hzClkFail&&!(typeof P==="object"&&P&&P.oggiOrologio===false);
 const hzMeteoOn=()=>!(typeof P==="object"&&P&&P.oggiMeteo===false);
 const hzClockHtml=()=>hzClockOn()?`<div class="og-clock" id="ogClock" aria-live="off"></div>`:"";
 let hzClk=null;
@@ -230,7 +231,7 @@ function hzClockMonta(){const ph=document.getElementById("ogClock");
   if(hzClk&&hzClk!==ph&&hzClk.firstChild){ph.replaceWith(hzClk);return;}  /* già disegnato: lo rimetto, l'orologio non riparte */
   if(typeof window.orologioMonta==="function"){hzClk=ph;try{window.orologioMonta(ph,{meteo:hzMeteoOn()});}catch(e){hzClk=null;}return;}
   if(typeof lazyJS==="function")lazyJS("orologio.js",()=>{if(cur==="oggi")hzClockMonta();});
-  clearTimeout(hzClockMonta.t);hzClockMonta.t=setTimeout(()=>{const x=document.getElementById("ogClock");if(x&&!x.firstChild)x.classList.add("off");},8000);}  /* senza il file (né rete né copia) lo spazio si libera */
+  clearTimeout(hzClockMonta.t);hzClockMonta.t=setTimeout(()=>{const x=document.getElementById("ogClock");if(x&&!x.firstChild){hzClkFail=true;x.classList.add("off");const o=x.parentNode;if(o&&o.classList)o.classList.remove("has-clk");}},8000);}  /* senza il file (né rete né copia) lo spazio si libera */
 
 /* ---------- passaggio animato ---------- */
 const hzRid=()=>!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);

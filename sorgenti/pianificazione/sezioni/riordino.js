@@ -2,15 +2,15 @@
    Menu delle sezioni: Oggi · Piano · Calendario · Soldi · Benessere · Imparare · Altro.
    Ogni voce con più parti mostra in alto le sue linguette; le sezioni di prima restano tutte (stessi dati, stessi indirizzi):
    💶 Soldi     = 🎖️ Pensione (#pens) + 🌱 Investimenti (#inv)
-   🧘 Benessere = panoramica (#bene) + 📓 Diario (#dia), con i collegamenti a Tai Chi e Ikigai
+   😊 Benessere = panoramica (#bene) + 📓 Diario (#dia), con i collegamenti a Tai Chi e Ikigai
    📚 Imparare  = 🤖 Cultura digitale (#cd) + 🎓 Corsi online (#corsi), con «la prossima cosa da studiare»
    🧰 Altro     = 🚗 Auto, 🏢 Condominio, 🎟️ Tempo libero, 🗄️ Archivio, ⚙️ Impostazioni
-   🗄️ Archivio: Auto ci va da sola quando la riconsegna è passata o segnata fatta; Licenze dopo l'ultimo giorno in servizio.
+   🗄️ Archivio: Auto ci va da sola quando la riconsegna è passata o segnata fatta; Licenze dopo l'ultimo giorno di servizio.
    Le date stanno solo nei dati dell'iPad: nel codice non c'è nessun dato personale.
    (Scritto dal lavoro programmato del 21/11, completato e provato nella conversazione.) */
 const GRP={
   soldi:{ic:"💶",t:"Soldi",m:[["pens","🎖️ Pensione"],["inv","🌱 Investimenti"]]},
-  bene:{ic:"🧘",t:"Benessere",m:[["bene","🧘 Come sto"],["dia","📓 Diario"]],link:[["taichi.html","🥋 Tai Chi ›"],["taichi.html#ikigai","🌸 Ikigai ›"]]},
+  bene:{ic:"😊",t:"Benessere",m:[["bene","😊 Come sto"],["dia","📓 Diario"]],link:[["taichi.html","🧘 Tai Chi ›"],["taichi.html#ikigai","🌸 Ikigai ›"]]},
   imp:{ic:"📚",t:"Imparare",m:[["cd","🤖 Cultura digitale"],["corsi","🎓 Corsi online"]]},
   altro:{ic:"🧰",t:"Altro",m:[["auto","🚗 Auto"],["condo","🏢 Condominio"],["tl","🎟️ Tempo libero"],["arch","🗄️ Archivio"],["set","⚙️ Impostazioni"]]}
 };
@@ -44,11 +44,11 @@ function impNext(){const R=[],C=(P.corsi&&P.corsi.st)||{};
       :`<div class="row"><div class="grow"><b>🎓 Nessun corso in corso</b><small>scegline uno con ⭐ nei Corsi online</small></div><button class="btn sm" data-s="corsi">Scegli</button></div>`);}
   return R.length?`<div class="card k-cd nofold imp-next"><div class="lbl" style="margin:0 0 4px"><b>📌 La prossima cosa da studiare</b></div>${R.join("")}</div>`:"";}
 
-/* 🧘 Benessere: come sto e i collegamenti */
-function vBene(){let o=`<h1>🧘 Come sto</h1><p class="sub">Umore, sonno e Tai Chi delle ultime settimane. L’umore e il sonno si segnano nel giorno di ☀️ Oggi; il Tai Chi nella sua pagina.</p><div class="cols2">`;
+/* 😊 Benessere: come sto e i collegamenti */
+function vBene(){let o=`<h1>😊 Come sto</h1><p class="sub">Umore, sonno e Tai Chi delle ultime settimane. L’umore e il sonno si segnano nel giorno di ☀️ Oggi; il Tai Chi nella sua pagina.</p><div class="cols2">`;
   o+=benCard();
   o+=`<div class="card k-ben"><h3>🔗 Dove andare</h3>
-    <a class="row" href="taichi.html"><div class="grow"><b>🥋 Tai Chi</b><small>sessioni, esercizi e andamento</small></div><span class="pill">Apri ›</span></a>
+    <a class="row" href="taichi.html"><div class="grow"><b>🧘 Tai Chi</b><small>sessioni, esercizi e andamento</small></div><span class="pill">Apri ›</span></a>
     <a class="row" href="taichi.html#ikigai"><div class="grow"><b>🌸 Ikigai</b><small>capitoli, Naikan della settimana, volontariato</small></div><span class="pill">Apri ›</span></a>
     <button class="row alt-row" data-s="dia"><div class="grow"><b>📓 Diario del passaggio</b><small>due righe al giorno, le tappe e la lettera</small></div><span class="pill">Apri ›</span></button></div>`;
   return o+`</div>`;}
@@ -64,11 +64,11 @@ function vAltro(){const a=arAuto(),nA=(a?1:0)+(arLic()?1:0);
 
 /* 🗄️ Archivio */
 function vArch(){const a=arAuto(),l=arLic(),D=d=>fmt(d,{day:"numeric",month:"long",year:"numeric"});
-  let o=`<h1>🗄️ Archivio</h1><p class="sub">Le sezioni concluse escono da sole dal menu e restano qui, con tutti i loro dati. Auto ci arriva quando la riconsegna è passata o segnata fatta; Licenze dopo l’ultimo giorno in servizio.</p>`;
+  let o=`<h1>🗄️ Archivio</h1><p class="sub">Le sezioni concluse escono da sole dal menu e restano qui, con tutti i loro dati. Auto ci arriva quando la riconsegna è passata o segnata fatta; Licenze dopo l’ultimo giorno di servizio.</p>`;
   if(!a&&!l)return o+`<div class="card nofold"><p class="empty">Per ora l’archivio è vuoto: tutte le sezioni sono ancora in uso.</p></div>`;
   o+=`<div class="alt-g">`;
   if(a)o+=`<button class="card alt-t nofold" data-s="auto"><span class="alt-i">🚗</span><b>Auto</b><small>riconsegna del ${esc(D(a))} · checklist e confronto dei costi</small></button>`;
-  if(l)o+=`<a class="card alt-t nofold" href="licenze.html"><span class="alt-i">📅</span><b>Licenze</b><small>ultimo giorno in servizio: ${esc(D(l))}</small></a>`;
+  if(l)o+=`<a class="card alt-t nofold" href="licenze.html"><span class="alt-i">📅</span><b>Licenze</b><small>ultimo giorno di servizio: ${esc(D(l))}</small></a>`;
   return o+`</div>`;}
 
 /* ☀️ Oggi in breve: le 3 priorità, la prossima scadenza, come sto */
@@ -78,7 +78,7 @@ function ogTop(){const t=today(),pr=(typeof piPrio==="function"?piPrio():[]).sli
   let o=`<div class="og-top">`;
   o+=`<div class="card k-piano nofold"><h3>🎯 Priorità della settimana</h3>${pr.length?`<ol class="pi-pr">${pr.map(p=>`<li>${esc(p)}</li>`).join("")}</ol>`:`<p class="empty">Nessuna ancora: le scegli nella revisione della settimana.</p>`}<div class="btns"><button class="btn sm" data-pigo2="sett">🧭 ${pr.length?"Piano":"Scegli le priorità"}</button></div></div>`;
   o+=`<div class="card k-scad nofold"><h3>📌 Prossima scadenza</h3>${nx?`<div class="og-big">${esc(nx.t)}</div><div class="lbl">${fmt(nx.d,{weekday:"long",day:"numeric",month:"long"})} · ${nx.d<t?`<b style="color:var(--scad)">scaduta</b>`:rel(nx.d)} · ${nx.src}</div>`:`<p class="empty">Nessuna scadenza aperta. 👍</p>`}<div class="btns"><button class="btn sm" data-pigo2="fare">✅ Tutte le cose da fare</button></div></div>`;
-  o+=`<div class="card k-ben nofold"><h3>🧘 Come sto</h3><div class="og-big">${b.oggi?UMORE[b.oggi-1]+" umore "+b.oggi+"/5":"umore di oggi da segnare"}</div><div class="lbl">${b.m!=null?`media degli ultimi 7 giorni: ${String(b.m).replace(".",",")} (${b.n} ${b.n===1?"giorno":"giorni"} segnati) · `:""}Tai Chi questa settimana: <b>${b.tc}</b></div><div class="btns"><button class="btn sm" data-s="bene">Benessere ›</button></div></div>`;
+  o+=`<div class="card k-ben nofold"><h3>😊 Come sto</h3><div class="og-big">${b.oggi?UMORE[b.oggi-1]+" umore "+b.oggi+"/5":"umore di oggi da segnare"}</div><div class="lbl">${b.m!=null?`media degli ultimi 7 giorni: ${String(b.m).replace(".",",")} (${b.n} ${b.n===1?"giorno":"giorni"} segnati) · `:""}Tai Chi questa settimana: <b>${b.tc}</b></div><div class="btns"><button class="btn sm" data-s="bene">Benessere ›</button></div></div>`;
   return o+`</div>`;}
 
 function bindRiordino(){document.querySelectorAll("[data-impcd]").forEach(b=>b.onclick=()=>{try{cdV="perc";cdSel=b.dataset.impcd;}catch(e){}go("cd");});}

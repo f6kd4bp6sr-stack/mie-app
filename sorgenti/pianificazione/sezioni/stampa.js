@@ -19,7 +19,7 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden)stFetch();
 const stAll=()=>{const S=stData().sezioni||{};return ST_SEZ.flatMap(([k])=>(S[k]||[]).map(n=>Object.assign({sez:k},n)));};
 const stOre=()=>{const u=stData().updated;return u?(Date.now()-new Date(u).getTime())/36e5:Infinity;};
 function stQuando(){const N=stData();if(!N.updated)return "";const d=new Date(N.updated);
-  return (N.edizione==="pomeriggio"?"🌤️ Edizione del pomeriggio":N.edizione==="sera"?"🌙 Edizione della sera":"☀️ Edizione del mattino")+" · "+d.toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long"})+", "+d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"});}
+  return (N.edizione==="pomeriggio"?"🌤️ Edizione del pomeriggio":N.edizione==="sera"?"🌙 Edizione della sera":"☀️ Edizione del mattino")+" · "+fmt(iso(d),{weekday:"long",day:"numeric",month:"long"})+", "+d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"});}
 
 /* 21/11/2026 (scelte del proprietario «1 tutto 2 tutte 3 più notizie 4 implementiamo 5 subito»): la Stampa come un giornale.
    📰 Prima pagina (notizia principale grande + 4 medie + «Oggi a Torino») e quattro linguette:
@@ -52,11 +52,15 @@ function stPerMe(){let o="";
     o+=`<div class="card k-st"><h3>🤖 IA e app</h3>${V.length?V.map(v=>`<article class="st-n"><h3 class="st-t">${esc(v.t)}</h3><p class="st-ev">${fmt(v.d,{day:"numeric",month:"long",year:"numeric"})}${v.fonte?" · "+esc(v.fonte):""}</p><p class="st-s">${esc(v.s||"")}</p>${/^https:\/\//.test(v.url||"")?`<div class="st-f"><a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.fonte||"Fonte")} ›</a></div>`:""}</article>`).join(""):`<p class="lbl">Ancora nessuna novità scaricata.</p>`}
       <div class="btns"><button class="btn sm" data-stgo="cd">Tutte in 🤖 Cultura digitale › Novità</button></div></div>`;}
   return o;}
+/* 20/12/2026: le edizioni escono alle 5 e alle 13, ma l'attività parte al minuto :01 e impiega qualche minuto: fino a 90 minuti dopo l'ora dell'edizione, se i dati non sono ancora quelli nuovi, si dice che sta arrivando */
+function stProssima(N){const n=new Date(),h=n.getHours(),sl=[5,13].map(x=>{const d=new Date(n);d.setHours(x,0,0,0);return d;}).filter(d=>d<=n).pop();
+  if(sl&&n-sl<90*60000&&!(Date.parse(N.updated)>=sl.getTime()))return "l’edizione delle "+sl.getHours()+" sta arrivando";
+  return "la prossima arriva alle "+(h>=5&&h<13?"13":"5");}
 function vSt(){const N=stData(),S=N.sezioni||{},L=stLette(),old=stOre()>30;
   if(typeof newsFetch==="function")newsFetch(false);if(typeof cdNovFetch==="function")cdNovFetch();
   let o=`<h1>🗞️ Stampa di oggi</h1><p class="sub">Le notizie principali dai quotidiani online italiani ed esteri (tradotte in italiano), di Torino e del Piemonte, più le novità che ti riguardano: aggiornate ogni giorno alle 5 e alle 13, con le fonti per approfondire.</p>`;
   o+=`<div class="st-head">${(typeof ttHa==="function"&&ttHa("stEd"))?"":`<span class="pill st-ed">${N.updated?esc(stQuando()):"in attesa della prima edizione"}</span>`}<button class="btn sm" id="stRefresh">🔄 Aggiorna</button><button class="btn sm${stSolo()?" pri":""}" id="stSolo">${stSolo()?"✓ ":""}Solo da leggere</button></div>`;
-  if(N.updated&&old)o+=`<p class="st-old">⚠️ Questa edizione ha più di un giorno: la prossima arriva alle ${new Date().getHours()<13&&new Date().getHours()>=5?"13":"5"}.</p>`;
+  if(N.updated&&old)o+=`<p class="st-old">⚠️ Questa edizione ha più di un giorno: ${stProssima(N)}.</p>`;
   if(!N.updated)return o+`<div class="card k-st nofold"><p class="empty">Le notizie arrivano da internet: apri la sezione quando sei collegato.</p></div>`;
   o+=stPrima(S,L);
   o+=`<div class="seg st-tabs" role="tablist">${ST_TABS.map(([k,n,ks])=>{const c=ks.reduce((a,x)=>a+((S[x]||[]).filter(z=>!L[z.id]).length),0);return `<button role="tab" data-sttab="${k}" class="${stTab===k?"on":""}" aria-selected="${stTab===k}">${n}${c?` <span class="st-c">${c}</span>`:""}</button>`;}).join("")}</div>`;

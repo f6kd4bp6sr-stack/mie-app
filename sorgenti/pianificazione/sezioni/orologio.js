@@ -16,7 +16,7 @@
 (function (w) {
   'use strict';
 
-  var LAT = 45.07, LON = 7.69;               // Torino centro, come nell'originale
+  var LAT = 45.07, LON = 7.69;               // Torino centro
   var CHIAVE = 'pn-orologio-meteo';
   var ATTESA = 15 * 60e3;                    // al massimo una richiesta ogni 15 minuti
   var VALIDO = 3 * 3600e3;                   // un dato in cache più vecchio di 3 ore non si mostra
@@ -44,7 +44,7 @@
     return 'M' + p0 + 'A' + r + ' ' + r + ' 0 ' + (a - da > 180 ? 1 : 0) + ' 1 ' + pt(a, r, cx, cy);
   }
 
-  /* ---------------- La luna (Meeus, cap. 49), come nell'originale ---------------- */
+  /* ---------------- La luna (Meeus, cap. 49) ---------------- */
   var MOON_0 = 10962.76, MONTH = 29.530588861;
   function faseLunare(k) {                   // istante in ms della fase k (intero = luna nuova, +0.25 primo quarto…)
     var T = k / 1236.85, E = 1 - 0.002516 * T, r = Math.PI / 180, q = Math.round((k % 1 + 1) % 1 * 4);
@@ -74,7 +74,7 @@
     return e.map(function (s) { return s[0] + s.slice(1).map(r3).join(' '); }).join('');
   }
 
-  /* ---------------- Cifre a tratto (stessa geometria dell'originale) ---------------- */
+  /* ---------------- Cifre a tratto ---------------- */
   var GL = {
     0: [0.62, [['M', 0.31, 0], ['Q', 0, 0, 0, 0.5], ['Q', 0, 1, 0.31, 1], ['Q', 0.62, 1, 0.62, 0.5], ['Q', 0.62, 0, 0.31, 0]]],
     1: [0.36, [['M', 0.02, 0.24], ['L', 0.28, 0], ['L', 0.28, 1]]],
@@ -161,8 +161,8 @@
     s += '</defs>';
 
     // Riquadro scuro arrotondato
-    s += '<rect width="1000" height="1000" rx="78" fill="' + u('bx') + '"/>';
-    s += '<rect x="1.5" y="1.5" width="997" height="997" rx="76.5" fill="none" stroke="#FFF3D6" stroke-opacity=".11" stroke-width="3"/>';
+    s += '<rect width="1000" height="1000" rx="150" fill="' + u('bx') + '"/>';
+    s += '<rect x="1.5" y="1.5" width="997" height="997" rx="148.5" fill="none" stroke="#FFF3D6" stroke-opacity=".11" stroke-width="3"/>';
     s += '<g transform="translate(60 60) scale(880)">';
     // Ombra della cassa sul riquadro (senza filtri)
     s += '<circle cx=".5" cy=".535" r=".56" fill="' + u('om') + '"/>';
@@ -172,7 +172,7 @@
     s += '<circle cx=".5" cy=".5" r=".4995" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".002"/>';
     s += '<circle cx=".5" cy=".5" r=".4668" fill="none" stroke="#000" stroke-opacity=".75" stroke-width=".004"/>';
 
-    // Quadrante (coordinate dell'originale, ridotte per stare dentro la lunetta)
+    // Quadrante (ridotto per stare dentro la lunetta)
     s += '<g transform="translate(.5 .5) scale(.935) translate(-.5 -.5)">';
     s += '<circle cx=".5" cy=".5" r=".5" fill="' + u('qd') + '"/>';
     s += '<circle cx=".5" cy=".5" r=".5" fill="' + u('vl') + '"/>';                                              // brunito caldo, tenue
@@ -468,7 +468,7 @@
     svg.setAttribute('viewBox', '0 0 1000 1000');
     svg.setAttribute('role', 'img');
     svg.setAttribute('focusable', 'false');
-    svg.setAttribute('style', 'display:block;width:100%;height:auto;max-width:100%;border-radius:7.8%;box-shadow:0 .9% 2.2% rgba(0,0,0,.5),0 .2% .5% rgba(0,0,0,.6)');
+    svg.setAttribute('style', 'display:block;width:100%;height:auto;max-width:100%');  // angoli e ombra del riquadro sono nel CSS della pagina (.og-clock)
     var inst = { el: el, svg: svg, ora: typeof op.ora === 'function' ? op.ora : null, meteo: op.meteo !== false, vivo: true, on: false, dentro: true,
       timer: 0, anims: null, rif: {}, visto: svg.isConnected, aOre: null, aMin: null, et: '', blocco: null, letto: 0, io: null };
     Array.prototype.forEach.call(svg.querySelectorAll('[data-r]'), function (n) {
