@@ -1,42 +1,58 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-20T05:16+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-20T13:05+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra-fiducia",
-        "t": "Manovra: ok notturno in commissione, fiducia alla Camera martedì, voto finale in Senato il 30 dicembre",
-        "s": "La commissione Bilancio ha chiuso le modifiche nella notte. Tornano Quota 64 (64 anni e 39 di contributi, 38 per le donne) con assegno da maggio 2027 e il condono edilizio per circa 4,26 milioni di pratiche. Fiducia alla Camera martedì, approvazione definitiva in Senato prevista il 30 dicembre.",
+        "id": "it-manovra-aula",
+        "t": "Manovra in aula alla Camera: fiducia lunedì, voto finale martedì 22, poi il Senato dopo Natale",
+        "s": "Chiusa l'esame in commissione dopo circa 17 ore, il testo arriva in aula oggi alle 16. Tra le misure: Quota 64 sperimentale dal 1° maggio 2027 (64 anni e 39 di contributi, 38 per le donne) e condono edilizio con silenzio-assenso. Il Senato riprende dal 28 dicembre.",
         "d": "2026-12-20",
         "fonti": [
           {
             "n": "Adnkronos",
-            "url": "https://www.adnkronos.com/economia/manovra-novita-testo-quota-64-condono-rottamazioni_5wddVvIqqDqD9E5t9TJLj9"
+            "url": "https://www.adnkronos.com/economia/manovra-camera-quota-64-misure-oggi_iN3LZZtMxtp1w0U0Xi25m"
+          },
+          {
+            "n": "Adnkronos (calendario dei lavori)",
+            "url": "https://www.adnkronos.com/politica/parlamento-lavori-camera-senato-natale_4iA9dUn2yMgMhEJvvda9gz"
           }
         ]
       },
       {
-        "id": "it-meteo-allerte",
-        "t": "Maltempo, allerta arancione in Emilia-Romagna, Liguria e Toscana per domenica 20 dicembre",
-        "s": "Una perturbazione atlantica porta piogge e neve in quota al Nord e in parte del Centro. Allerta arancione per rischio idrogeologico in Emilia-Romagna, nel Levante ligure e in una zona della Toscana; gialla in altre aree toscane e in Campania.",
-        "d": "2026-12-19",
+        "id": "it-frosinone-muro",
+        "t": "Vallerotonda, crolla un muro su un parcheggio: muoiono due amiche di 24 e 25 anni",
+        "s": "Nella notte il muro è caduto sull'auto appena parcheggiata nel Frusinate. Il secondo corpo è stato recuperato verso le 4:30 dopo ore di scavi. La procura di Cassino ha sequestrato l'area per accertare le cause; il sindaco ha proclamato il lutto cittadino.",
+        "d": "2026-12-20",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/19/meteo-previsioni-allerte-domani"
+            "url": "https://tg24.sky.it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze"
           }
         ]
       },
       {
-        "id": "it-riserva-alimentare",
-        "t": "Manovra: proposta una società pubblica per le scorte di cibo in caso di crisi",
-        "s": "Un emendamento dei relatori prevede la Riserva Alimentare Nazionale, società del ministero dell'Economia operativa dal 2027. Gestirebbe scorte e magazzini con 3 milioni iniziali più altri fondi. Il Pd ne chiede il ritiro per l'assenza di discussione in commissione Agricoltura.",
-        "d": "2026-12-19",
+        "id": "it-a4-desenzano",
+        "t": "A4 tra Desenzano e Sirmione: furgone contro un camion fermo, tre morti e nove feriti",
+        "s": "Verso le 3:30 un furgone con sei persone ha urtato un camion in piazzola; poco dopo un'auto si è schiantata contro il furgone. Morti due passeggeri e il conducente dell'auto, tutti cinquantenni; tra i feriti un bambino. Si valuta un colpo di sonno o la scarsa visibilità.",
+        "d": "2026-12-20",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/20/incidente-a4-desenzano-sirmione-morti-feriti"
+          }
+        ]
+      },
+      {
+        "id": "it-salvato",
+        "t": "È morta Ersilia Salvato, tra i fondatori di Rifondazione Comunista: aveva 85 anni",
+        "s": "Esponente della sinistra nota per l'impegno contro la camorra e per i diritti dei detenuti, è stata deputata e poi senatrice per circa 25 anni. Lasciò Rifondazione nel 1998 per dissenso sul sostegno al governo Prodi e fu poi sindaca di Castellammare di Stabia.",
+        "d": "2026-12-20",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://ilpost.it/2026/12/19/riserva-alimentare-nazionale-legge-di-bilancio-2027"
+            "url": "https://www.ilpost.it/2026/12/20/morta-ersilia-salvato-politica-comunista"
           }
         ]
       },
@@ -55,27 +71,43 @@
     ],
     "mondo": [
       {
-        "id": "mo-iran-hormuz",
-        "t": "Iran avverte gli Usa: rischi maggiori per le truppe se i combattimenti riprendono",
-        "s": "Il comandante militare iraniano Ali Abdollahi ha detto che un'eventuale ripresa della guerra esporrebbe di più i soldati americani. Le forze di sicurezza iraniane riferiscono che quattro petroliere hanno urtato mine nello Stretto di Hormuz e preso fuoco.",
+        "id": "mo-israele-proteste",
+        "t": "Tel Aviv, proteste contro il governo Eisenkot: autostrada bloccata, decine di arresti e agenti feriti",
+        "s": "Migliaia di persone sono scese in piazza sabato sera: falò, idranti e granate stordenti. La polizia parla di oltre 20 arresti e 29 agenti feriti, bilancio poi aggiornato. Netanyahu, ora all'opposizione, ha chiesto nuove manifestazioni; Eisenkot invita alla calma.",
         "d": "2026-12-20",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+            "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
             "l": "en"
+          },
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/19/israele-proteste-contro-governo-eisenkot-netanyahu-foto"
           }
         ]
       },
       {
-        "id": "mo-israele-proteste",
-        "t": "Tel Aviv, proteste contro il governo Eisenkot: bloccata l'autostrada, scontri con la polizia",
-        "s": "Manifestazioni convocate dall'ex premier Netanyahu, ora all'opposizione. Alcuni dimostranti hanno bloccato l'Ayalon e acceso un falò; la polizia ha usato granate stordenti. Le forze di sicurezza hanno evacuato il presidente della Knesset Kahana, bloccato in casa da una folla.",
-        "d": "2026-12-19",
+        "id": "mo-houthi-arabia",
+        "t": "Yemen, gli Houthi colpiscono impianti energetici sauditi e minacciano i porti sul Mar Rosso",
+        "s": "Tra venerdì e domenica missili e droni hanno causato blackout temporanei e danneggiato un impianto del gas vicino a Jeddah. L'Arabia Saudita ha colpito il porto yemenita di Ras Isa. Gli Houthi invitano a lasciare i porti sauditi.",
+        "d": "2026-12-20",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/19/israele-proteste-contro-governo-eisenkot-netanyahu-foto"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/20/houthi-arabia-saudita-attacchi"
+          }
+        ]
+      },
+      {
+        "id": "mo-kerch",
+        "t": "Ucraina: nuovo attacco al ponte di Kerch con circa 200 tra droni e razzi",
+        "s": "Nella notte tra sabato e domenica è stato lanciato un nuovo attacco al ponte che collega la Russia alla Crimea, a pochi giorni dal precedente. I danni non sono ancora noti. Il ponte è una via chiave per i rifornimenti russi al fronte sud.",
+        "d": "2026-12-20",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/20/lucraina-ha-condotto-un-nuovo-attacco-contro-il-ponte-di-kerch"
           }
         ]
       },
@@ -93,6 +125,32 @@
       }
     ],
     "estero": [
+      {
+        "id": "es-libano-hezbollah",
+        "t": "Beirut, sostenitori di Hezbollah in piazza vicino alla sede del governo: scontro sul futuro del gruppo",
+        "s": "Il raduno precede un discorso del leader Naim Qassem. Le proteste nascono dalla decisione del 1° dicembre di rinviare alla Corte suprema il caso di esplosivi sequestrati. Il premier Salam vuole dialogo ma non cambia linea.",
+        "d": "2026-12-20",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-india-pakistan",
+        "t": "India e Pakistan convocano i rispettivi diplomatici dopo un incidente al confine",
+        "s": "Nuova Delhi accusa Islamabad di consentire infiltrazioni e contrabbando; il Pakistan respinge e parla di un contadino disarmato ucciso il 17 dicembre da spari della guardia di frontiera indiana vicino a Kasur. Le tensioni restano alte.",
+        "d": "2026-12-20",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "es-cuba-difese",
         "t": "Cuba rafforza le difese di fronte alla pressione militare americana",
@@ -121,6 +179,18 @@
       }
     ],
     "economia": [
+      {
+        "id": "ec-irpef-giovani",
+        "t": "Manovra: proposto un taglio del 30% dell'imponibile per gli under 30 assunti a tempo indeterminato",
+        "s": "L'emendamento approvato in commissione riduce la base imponibile sui redditi fino a 40.000 euro, in via sperimentale per il 2027. Non è ancora legge: serve il voto finale della Camera il 22 dicembre e poi il Senato.",
+        "d": "2026-12-20",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/20/manovra-taglio-irpef-neoassunti-cosa-cambia"
+          }
+        ]
+      },
       {
         "id": "ec-pensioni-gennaio",
         "t": "Pensioni, a gennaio rivalutazione provvisoria del 3,2%: minime verso 631 euro",
@@ -210,14 +280,14 @@
         ]
       },
       {
-        "id": "pi-maltempo",
-        "t": "Piemonte: tornano le precipitazioni, venti forti sull'Appennino e neve a 1000-1500 metri",
-        "s": "Tra il pomeriggio e la sera di sabato piogge sulle Alpi Pennine e Lepontine e sull'Appennino, con venti in intensificazione verso la Liguria. Domenica i fenomeni calano al mattino; lunedì possibile favonio nelle valli alpine occidentali.",
+        "id": "pi-neve-alpi",
+        "t": "Piemonte, neve sulle alte valli: fino a 30 centimetri oltre i 1.700 metri",
+        "s": "Una perturbazione porta piogge in pianura e neve tra sabato sera e la notte: 10-20 cm dai 1.500 metri, quota neve tra 800 e 1.500. Domenica i fenomeni si attenuano; lunedì possibile foehn nelle valli occidentali.",
         "d": "2026-12-19",
         "fonti": [
           {
-            "n": "RadioGold",
-            "url": "https://radiogold.it/news-alessandria/455330-precipitazioni-provincia-alessandria-piemonte/"
+            "n": "L'Agenda News",
+            "url": "https://www.lagendanews.com/neve-in-piemonte-sabato-domenica-alpi/"
           }
         ]
       },
@@ -230,6 +300,18 @@
           {
             "n": "Targatocn",
             "url": "https://www.targatocn.it/2026/12/19/leggi-notizia/argomenti/attualita/articolo/savigliano-riattivata-la-circolazione-ferroviaria-dopo-linvestimento-mortale.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-cuneo-giunta",
+        "t": "Cuneo, approvato il bilancio previsionale: evitata la caduta della giunta e il commissariamento",
+        "s": "Si parla dei possibili successori della sindaca Manassero in caso di rinuncia a un secondo mandato: tra i nomi il vicesindaco Luca Serale, Cristina Clerico e Sara Tomatis.",
+        "d": "2026-12-20",
+        "fonti": [
+          {
+            "n": "Targatocn",
+            "url": "https://www.targatocn.it/2026/12/20/leggi-notizia/argomenti/politica/articolo/retroscena-cuneo-luca-serale-il-silente-protagonista-di-questa-convulsa-fase-politico-amministrativ.html"
           }
         ]
       }
@@ -351,6 +433,21 @@
         "quando": "dal 26 dic al 5 gen 2027, apertura serale fino alle 21-22 (31 dic fino alle 17)",
         "dove": "Reggia di Venaria, Venaria Reale",
         "costo": "15 € (8 € solo Piano nobile)"
+      },
+      {
+        "id": "ev-cuneo-domenica",
+        "t": "Cuneo: mercatini «Made in Cuneo» e mostra «Roald Dahl & Quentin Blake»",
+        "s": "Mercatino natalizio in via Roma (con maltempo in piazza Seminario) e mostra allo Spazio Innovazione; alle 17 proiezione di «Willy Wonka» allo Spazio Incontri.",
+        "d": "2026-12-20",
+        "fonti": [
+          {
+            "n": "Targatocn",
+            "url": "https://www.targatocn.it/2026/12/20/leggi-notizia/argomenti/eventi/articolo/domenica-in-granda-tra-mercatini-di-natale-sapori-della-tradizione-e-attivita-allaria-aperta.html"
+          }
+        ],
+        "quando": "dom 20 dic: mercatini 10:30-19:30; mostra 9-13 e 14-19:30",
+        "dove": "via Roma, Cuneo",
+        "costo": "gratis"
       }
     ],
     "spettacoli": [
@@ -441,34 +538,6 @@
             "url": "https://www.mymovies.it/cinema/torino/?f=54796"
           }
         ]
-      },
-      {
-        "id": "spe-tea-buona-novella",
-        "t": "La buona novella, teatro musicale su testi e musiche di De André",
-        "s": "Spettacolo di teatro narrativo e musicale ispirato ai Vangeli apocrifi, regia di Ivana Ferri, con Bruno Maria Ferraro e Celeste Gugliandolo e musicisti dal vivo. Produzione Tangram Teatro e Teatro Stabile di Torino; dura 1 ora e 20 minuti senza intervallo.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Teatro Stabile Torino",
-            "url": "https://www.teatrostabiletorino.it/en/cartellone/la-buona-novella-15-20-dic-2026/"
-          }
-        ],
-        "quando": "fino a dom 20 dic: sab 19 ore 19:30; dom 20 ore 16:00",
-        "dove": "Teatro Gobetti, Torino"
-      },
-      {
-        "id": "spe-tea-stupidi-intenti",
-        "t": "I miei stupidi intenti, con Giuseppe Cederna e Arianna Scommegna",
-        "s": "Regia di Michele Altamura e Gabriele Paolocà, in scena anche Leonardo Capuano e gli stessi Altamura e Paolocà. Dura 1 ora e 40 minuti senza intervallo.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Teatro Stabile Torino",
-            "url": "https://www.teatrostabiletorino.it/cartellone/i-miei-stupidi-intenti-15-20-dic-2026/"
-          }
-        ],
-        "quando": "fino a dom 20 dic: sab 19 ore 19:30; dom 20 ore 16:00",
-        "dove": "Teatro Carignano, Torino"
       },
       {
         "id": "spe-tea-schiaccianoci",
@@ -913,10 +982,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-20T05:16+01:00",
-      "edizione": "mattina",
-      "notizie": 63,
-      "note": "Fonti lette: Adnkronos, Sky TG24, Il Post, Torino Oggi, Targatocn, RadioGold, Al Jazeera (en), siti ufficiali di Turismo Torino, Teatro Stabile, MYmovies. Solo link di libera lettura: scartati Euronews (articolo marcato premium) e Sky TG24 sull'IA e la crittografia (testo riservato agli abbonati). ANSA, Reuters, BBC, Guardian e altre grandi testate non provate (ricerca rifiutata in passato). Cultura e scienza vuote: nessuna notizia fresca di libera lettura. Concerti ripresi dall'edizione precedente (non è lunedì). Copia locale riallineata a origin/main: nessun push forzato."
+      "at": "2026-12-20T13:05+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 68,
+      "note": "Fonti lette: Adnkronos, Sky TG24, Il Post, Targatocn, L'Agenda News, Al Jazeera (en), siti ufficiali di Turismo Torino, Teatro Stabile, MYmovies, The Space (ripresi dal mattino). Scartati per la lettura libera: Euronews (articolo premium) e le pagine ANSA (avviso cookie/abbonamento Consentless). TorinoToday non leggibile. Reuters, BBC, Guardian e altre grandi testate estere non raggiungibili dalla ricerca. Cultura e scienza vuote. Concerti e cinema ripresi dal mattino (non è lunedì), tolti due spettacoli teatrali finiti. Copia locale già allineata a origin/main."
     }
   ]
 }
