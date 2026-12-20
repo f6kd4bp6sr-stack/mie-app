@@ -27,6 +27,9 @@ html,body{margin:0;background:var(--fm-bg);color:var(--fm-ink);font:17px/1.4 -ap
 header{position:sticky;top:0;z-index:2;padding:max(24px,env(safe-area-inset-top)) 18px 6px;background:color-mix(in srgb,var(--fm-bg) 84%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);display:flex;align-items:center;gap:10px}
 header .dot{width:32px;height:32px;border-radius:var(--r-s,10px);background:var(--fm-acc-p,var(--c));color:#fff;display:grid;place-items:center;font:700 16px -apple-system,system-ui,sans-serif}
 header h1{font-size:24px;margin:0;flex:1}
+header h1,nav button.on{text-shadow:0 1px 0 color-mix(in srgb,var(--fm-bg) 70%,#fff),0 2px 4px rgba(0,0,0,.22)}
+:root[data-tema=scuro] :is(header h1,nav button.on){text-shadow:0 -1px 0 rgba(0,0,0,.75),0 1px 0 rgba(255,255,255,.16),0 3px 6px rgba(0,0,0,.7)}
+@media (prefers-color-scheme:dark){:root:not([data-tema=chiaro]) :is(header h1,nav button.on){text-shadow:0 -1px 0 rgba(0,0,0,.75),0 1px 0 rgba(255,255,255,.16),0 3px 6px rgba(0,0,0,.7)}}
 header button{border:0;background:none;font-size:22px;padding:4px;min-width:44px;min-height:44px;margin:-6px -10px -6px 0}
 main{padding:4px 16px calc(env(safe-area-inset-bottom) + 74px);max-width:640px;margin:0 auto}
 nav{position:fixed;left:0;right:0;bottom:0;z-index:3;display:flex;justify-content:space-around;padding:4px 4px max(6px,calc(env(safe-area-inset-bottom) - 16px));background:color-mix(in srgb,var(--fm-card) 88%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--fm-line)}
@@ -152,15 +155,15 @@ a.tag.acc[href*="gtt.to.it"]{display:inline-block;padding:10px 14px;margin-top:4
 <div id="ptr" aria-hidden="true">↓ Trascina per aggiornare</div>
 <nav id="nav" hidden></nav>
 <div id="menu" aria-hidden="true"><div class="velo"></div><div class="pann" role="dialog" aria-label="Menu"><div class="mtesta"><h2>Family</h2><button type="button" class="mchiudi" aria-label="Chiudi il menu">✕</button></div><div id="menuV"></div></div></div>
-<script src="avvio.js?v=6134b37c1a"></script>
-<script src="profilo.js?v=6134b37c1a"></script>
-<script src="motore.js?v=6134b37c1a"></script>
-<script src="avvisi.js?v=6134b37c1a"></script>
-<script src="vicino.js?v=6134b37c1a"></script>
-<script src="mappa.js?v=6134b37c1a"></script>
-<script src="percorso.js?v=6134b37c1a"></script>
-<script src="disegni.js?v=6134b37c1a"></script>
-<script src="festa.js?v=6134b37c1a"></script>
-<script src="app.js?v=6134b37c1a"></script>
+<script src="avvio.js?v=1e59482416"></script>
+<script src="profilo.js?v=1e59482416"></script>
+<script src="motore.js?v=1e59482416"></script>
+<script src="avvisi.js?v=1e59482416"></script>
+<script src="vicino.js?v=1e59482416"></script>
+<script src="mappa.js?v=1e59482416"></script>
+<script src="percorso.js?v=1e59482416"></script>
+<script src="disegni.js?v=1e59482416"></script>
+<script src="festa.js?v=1e59482416"></script>
+<script src="app.js?v=1e59482416"></script>
 </body>
 </html>
