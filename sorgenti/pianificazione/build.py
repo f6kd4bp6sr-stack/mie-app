@@ -17,8 +17,16 @@ strisce_js = '<script>' + open(D + 'comune/strisce.js', encoding='utf-8').read()
 NAV = [('index.html', '🏠 Pianificazione', 'pian'), ('index.html#st', '🗞️ Stampa di oggi', 'st'), ('licenze.html', '📅 Licenze', 'lic'), ('taichi.html', '🧘 Tai Chi e Ikigai', 'tc'), ('progressi.html', '📊 Progressi', 'prog'), ('contratto.html', '🧾 Contratto', 'ctr'), ('cassaforte.html', '🔐 Cassaforte', 'cas')]
 # 21/11/2026: nelle pagine Licenze, Tai Chi e Progressi compare anche la riga delle sezioni di Pianificazione (link a index.html#sezione)
 import re as _re
-_sect = _re.findall(r'\["(\w+)","([^"]+)","([^"]+)","--\w+"\]', _re.search(r'const SECT=\[(.*?)\];', open(D + 'pagine/index.html', encoding='utf-8').read()).group(1))
-SECNAV = '<nav class="secsw" aria-label="Sezioni di Pianificazione">' + ''.join('<a href="./#%s">%s <span>%s</span></a>' % (k, i, t) for k, i, t in _sect) + '</nav>'
+_sect = _re.findall(r'\["(\w+)","([^"]+)","([^"]+)","(--\w+)"\]', _re.search(r'const SECT=\[(.*?)\];', open(D + 'pagine/index.html', encoding='utf-8').read()).group(1))
+# 20/12/2026: stesse icone a tratto del menu di Pianificazione (ICO e SECT_ICO di sezioni/casa.js), non più emoji: il menu è uguale in tutte le pagine
+_casa = open(D + 'sezioni/casa.js', encoding='utf-8').read()
+_ICO = dict(_re.findall(r"^\s+(\w+):'([^']*)',?\s*$", _re.search(r'const ICO=\{(.*?)\n\};', _casa, _re.S).group(1), _re.M))
+_SICO = dict(_re.findall(r'(\w+):"(\w+)"', _re.search(r'const SECT_ICO=\{(.*?)\};', _casa).group(1)))
+def _ico(k, emoji):
+    return '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">%s</svg>' % _ICO[_SICO[k]] if _SICO.get(k) in _ICO else emoji
+SECNAV = '<nav class="secsw" aria-label="Sezioni di Pianificazione">' + ''.join('<a href="./#%s" data-k="%s"><span class="ic">%s</span><span>%s</span></a>' % (k, k, _ico(k, i), t) for k, i, t, c in _sect) + '</nav>'
+assert SECNAV.count('<svg') == len(_sect), 'icone del menu mancanti'
+SECNAV_CSS = ''.join('.secsw a[data-k=%s] .ic{--c:var(%s)}' % (k, c) for k, i, t, c in _sect)
 # 21/11/2026 (proposta 4): dopo l'ultimo giorno in servizio (scritto solo nei dati dell'iPad) Licenze esce dalla barra in alto e resta nell'Archivio
 LIC_ARCH = '<script>try{var _l=JSON.parse(localStorage.getItem("licenze-marco-v1")||"null"),_d=new Date(),_t=_d.getFullYear()+"-"+String(_d.getMonth()+1).padStart(2,"0")+"-"+String(_d.getDate()).padStart(2,"0");if(_l&&_l.end&&_l.end<_t)document.documentElement.classList.add("lic-arch");}catch(e){}</script><style>.lic-arch .appsw a[data-a=lic]:not(.on){display:none}</style>'
 pages = {}
@@ -30,7 +38,7 @@ for p in sorted(glob.glob(D + 'pagine/*.html')):
     # 9/12/2026: passaggio animato tra le pagine dello stesso sito (View Transitions tra documenti) da e per le tessere di Oggi;
     # solo dove il browser lo sa fare e senza «Riduci movimento». La Cassaforte resta fuori (non si tocca).
     vtx = '' if name == 'cassaforte.html' else '<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}::view-transition-old(root){animation-duration:90ms;animation-timing-function:cubic-bezier(.4,0,1,1)}::view-transition-new(root){animation-duration:180ms;animation-delay:60ms;animation-timing-function:cubic-bezier(.2,.8,.2,1)}</style>'
-    nav = (LIC_ARCH + '<style id="tema">' + tema + (oggi if name == 'index.html' else '') + '</style><script>document.body.setAttribute("data-app","%s")</script>' % app +
+    nav = (LIC_ARCH + '<style id="tema">' + tema + (oggi if name == 'index.html' else SECNAV_CSS) + '</style><script>document.body.setAttribute("data-app","%s")</script>' % app +
            '<nav class="appsw" aria-label="App">' + ''.join('<a data-a="%s"%s href="%s"%s>%s</a>' % (a, ' class="on"' if f == name else '', './' if f == 'index.html' else f, ' aria-current="page"' if f == name else '', '<span class="ai" aria-hidden="true">%s</span><span class="at">%s</span>' % tuple(t.split(' ', 1))) for f, t, a in NAV) + '</nav>' + ('' if name == 'index.html' else SECNAV))
     assert s.count('<!--@NAV-->') == 1, name
     pages[name] = s.replace('<!--@BARRA-->', barra).replace('<!--@NAV-->', blocco + nav)

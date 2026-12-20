@@ -66,12 +66,23 @@
     var turn = (((q - 1 + (now - before) / (next - before)) / 4) % 1 + 1) % 1;
     return { turn: turn, lit: (1 - Math.cos(turn * 2 * Math.PI)) / 2, waxing: turn < 0.5 };
   }
-  // Sagoma della parte illuminata in un quadrato 0..1 (disco di diametro 1)
+  // Luna: disco di centro (0.5, 0.735) e raggio MR, in coordinate assolute del quadrante (niente clip, mask o trasformazioni annidate).
+  var LC = [0.5, 0.735];
+  var CRATERI = [[0.67, 0.63, 0.13], [0.63, 0.27, 0.07], [0.44, 0.5, 0.04], [0.4, 0.76, 0.06], [0.33, 0.33, 0.08], [0.2, 0.55, 0.05]];   // x, y, raggio nel disco 0..1
+  // Parte illuminata = un solo tracciato: semicerchio del bordo + terminatore ellittico (due archi).
   function sagomaLuna(m) {
-    var c = 0.276, t = (1 - 2 * Math.min(1, Math.max(0, m.lit))) * 0.5, q = function (n) { return m.waxing ? n : 1 - n; };
-    var e = [['M', 0.5, 0], ['C', q(0.5 + t * 0.5523), 0, q(0.5 + t), 0.5 - c, q(0.5 + t), 0.5], ['C', q(0.5 + t), 0.5 + c, q(0.5 + t * 0.5523), 1, 0.5, 1],
-      ['C', q(0.5 + c), 1, q(1), 0.5 + c, q(1), 0.5], ['C', q(1), 0.5 - c, q(0.5 + c), 0, 0.5, 0], ['Z']];
-    return e.map(function (s) { return s[0] + s.slice(1).map(r3).join(' '); }).join('');
+    var f = Math.min(1, Math.max(0, m.lit));
+    if (f < 0.004) return '';
+    var R = MR, cx = LC[0], cy = LC[1], b = R * (1 - 2 * f), rx = Math.max(Math.abs(b), 0.0001);
+    var top = r3(cx) + ' ' + r3(cy - R), bot = r3(cx) + ' ' + r3(cy + R);
+    if (m.waxing) return 'M' + top + 'A' + R + ' ' + R + ' 0 0 1 ' + bot + 'A' + r3(rx) + ' ' + R + ' 0 0 ' + (b > 0 ? 0 : 1) + ' ' + top + 'Z';
+    return 'M' + top + 'A' + R + ' ' + R + ' 0 0 0 ' + bot + 'A' + r3(rx) + ' ' + R + ' 0 0 ' + (b > 0 ? 1 : 0) + ' ' + top + 'Z';
+  }
+  // Un cratere è «in luce» se sta oltre il terminatore (lato illuminato)
+  function craterInLuce(c, m) {
+    var f = Math.min(1, Math.max(0, m.lit)), b = 1 - 2 * f;
+    var u = (c[0] - 0.5) * 2, v = (c[1] - 0.5) * 2, term = b * Math.sqrt(Math.max(0, 1 - v * v)), rr = c[2] * 2 * 0.7;
+    return (m.waxing ? u - rr > term : -u - rr > term) && f >= 0.004;
   }
 
   /* ---------------- Cifre a tratto ---------------- */
@@ -122,7 +133,8 @@
     return 'M' + lista(a.concat(b)) + 'Z';
   }
   function meta(pts) { return 'M' + lista(pts.map(function (p) { return [p[1], -p[0]]; })) + 'Z'; }   // mezza sagoma: dà il filo di luce
-  function mano(pts, fessura) { return { d: contorno(pts) + (fessura ? contorno(fessura) : ''), f: meta(pts) + (fessura ? meta(fessura) : '') }; }
+  function metaS(pts) { return 'M' + lista(pts.map(function (p) { return [-p[1], -p[0]]; })) + 'Z'; }   // metà sinistra (in luce)
+  function mano(pts, fessura) { return { d: contorno(pts) + (fessura ? contorno(fessura) : ''), f: meta(pts) + (fessura ? meta(fessura) : ''), l: metaS(pts) + (fessura ? metaS(fessura) : '') }; }
 
   /* ---------------- Costruzione del disegno ---------------- */
   var NUMERI = [12, 1, 2, 4, 5, 7, 8, 10, 11];
@@ -151,32 +163,53 @@
     s += '<linearGradient id="' + id + 'v2" x1="0" y1="0" x2="1" y2="1">' + st(0, '#FFFFFF', 0.1) + st(1, '#FFFFFF', 0.5) + '</linearGradient>';
     s += '<linearGradient id="' + id + 'is" x1="0" y1="0" x2="1" y2="1">' + st(0, '#000', 0.95) + st(0.45, '#000', 0.25) + st(1, '#000', 0) + '</linearGradient>';
     s += '<radialGradient id="' + id + 'cp" cx=".34" cy=".28" r=".75">' + st(0, '#FFFFFF', 0.16) + st(0.55, '#FFFFFF', 0.03) + st(1, '#FFFFFF', 0) + '</radialGradient>';
-    s += '<radialGradient id="' + id + 'lu" cx=".38" cy=".34" r=".75">' + st(0, '#FFFFFF') + st(0.5, '#DDD6C4') + st(1, '#9C8552') + '</radialGradient>';
-    s += '<radialGradient id="' + id + 'cr" cx=".5" cy=".5" r=".5">' + st(0, '#5C4A28', 0.7) + st(0.8, '#7C6A44', 0.5) + st(1, '#7C6A44', 0) + '</radialGradient>';
+    s += '<radialGradient id="' + id + 'lu" gradientUnits="userSpaceOnUse" cx=".47" cy=".705" r=".105">' + st(0, '#F1EEE3') + st(0.5, '#BEB7A4') + st(1, '#7A725E') + '</radialGradient>';
+    s += '<radialGradient id="' + id + 'ds" cx=".4" cy=".35" r=".7">' + st(0, '#2E2418') + st(1, '#0F0A06') + '</radialGradient>';
+    s += '<radialGradient id="' + id + 'cr" cx=".5" cy=".5" r=".5">' + st(0, '#0E0905', 0.92) + st(0.75, '#2C2316', 0.8) + st(1, '#5A4E38', 0.3) + '</radialGradient>';
     s += '<linearGradient id="' + id + 'cl" x1="0" y1="0" x2="1" y2="1">' + st(0, '#FFFFFF', 0) + st(1, '#FFFFFF', 0.65) + '</linearGradient>';
     s += '<linearGradient id="' + id + 'ic" x1="0" y1="0" x2="1" y2="1">' + st(0, '#000', 0.98) + st(0.5, '#000', 0.2) + st(1, '#F2DDB0', 0.5) + '</linearGradient>';
     s += '<radialGradient id="' + id + 'pn" cx=".35" cy=".3" r=".75">' + st(0, '#FFFFFF') + st(0.45, '#D8B867') + st(1, '#6B5120') + '</radialGradient>';
     s += '<radialGradient id="' + id + 'om" cx=".5" cy=".5" r=".5">' + st(0.8, '#000', 0.55) + st(1, '#000', 0) + '</radialGradient>';
-    s += '<clipPath id="' + id + 'cc"><path data-r="lunaClip" d=""/></clipPath>';
+    // --- 3D: una sola luce in alto a sinistra ---
+    s += '<radialGradient id="' + id + 'bq" gradientUnits="userSpaceOnUse" cx="300" cy="230" r="1050">' + st(0, '#4E4338') + st(0.45, '#2E2620') + st(1, '#0E0B09') + '</radialGradient>';   // riquadro lievemente convesso
+    s += '<linearGradient id="' + id + 'bb" x1="0" y1="0" x2="1" y2="1">' + st(0, '#FFF3D6', 0.5) + st(0.35, '#FFF3D6', 0.06) + st(0.65, '#000', 0.1) + st(1, '#000', 0.75) + '</linearGradient>';
+    s += '<linearGradient id="' + id + 'bi" x1="0" y1="0" x2="1" y2="1">' + st(0, '#000', 0.5) + st(0.4, '#000', 0) + st(0.6, '#FFF3D6', 0) + st(1, '#FFF3D6', 0.18) + '</linearGradient>';
+    s += '<linearGradient id="' + id + 'c1" gradientUnits="userSpaceOnUse" x1=".08" y1=".08" x2=".92" y2=".92">' + st(0, '#FFFFFF') + st(0.2, '#F4F2EC') + st(0.24, '#A29F97') + st(0.46, '#4C4944') + st(0.5, '#171513') + st(0.54, '#76726B') + st(0.76, '#DAD7CF') + st(0.8, '#FFFFFF') + st(1, '#EDEAE3') + '</linearGradient>';   // smusso lucido: passaggi netti chiaro/scuro
+    s += '<linearGradient id="' + id + 'c2" gradientUnits="userSpaceOnUse" x1=".08" y1=".08" x2=".92" y2=".92">' + st(0, '#FAF8F2') + st(0.3, '#D0CDC5') + st(0.5, '#74716B') + st(0.7, '#9A978F') + st(1, '#DEDBD3') + '</linearGradient>';   // satinatura, luce da ore 10-11
+    s += '<linearGradient id="' + id + 'c3" gradientUnits="userSpaceOnUse" x1=".92" y1=".08" x2=".08" y2=".92">' + st(0, '#FFF', 0) + st(0.22, '#FFF', 0.3) + st(0.32, '#FFF', 0) + st(0.62, '#000', 0.28) + st(0.72, '#000', 0) + st(0.9, '#FFF', 0.18) + st(1, '#FFF', 0) + '</linearGradient>';   // seconda direzione: spazzolatura circolare
+    s += '<linearGradient id="' + id + 'c4" gradientUnits="userSpaceOnUse" x1=".08" y1=".08" x2=".92" y2=".92">' + st(0, '#0B0806') + st(0.45, '#2A231B') + st(0.55, '#6A5A44') + st(1, '#A8977A') + '</linearGradient>';   // rehaut inclinato
+    s += '<radialGradient id="' + id + 'so" gradientUnits="userSpaceOnUse" cx=".47" cy=".47" r=".52">' + st(0, '#6A4B26', 0.34) + st(0.5, '#3A2812', 0.14) + st(1, '#000', 0) + '</radialGradient>';   // alone caldo centrale
+    s += '<radialGradient id="' + id + 'fs" cx=".5" cy=".5" r=".052" spreadMethod="repeat">' + st(0, '#1C130B') + st(0.5, '#080503') + st(1, '#1C130B') + '</radialGradient>';   // fondo dei contatori: cerchi concentrici
+    s += '<linearGradient id="' + id + 'g1" gradientUnits="userSpaceOnUse" x1=".1" y1=".08" x2=".55" y2=".5">' + st(0, '#FFF', 0.92) + st(0.45, '#FFF', 0.4) + st(1, '#FFF', 0) + '</linearGradient>';   // fascia del vetro: sfuma verso il centro
+    s += '<linearGradient id="' + id + 'fl" x1="0" y1="0" x2="1" y2="1">' + st(0, '#FFF', 0.95) + st(0.4, '#FFF', 0.05) + st(0.6, '#FFF', 0.05) + st(1, '#FFF', 0.7) + '</linearGradient>';
+    s += '<linearGradient id="' + id + 'cm" gradientUnits="userSpaceOnUse" x1=".15" y1=".1" x2=".85" y2=".9">' + st(0, '#FFF8E2') + st(0.5, '#EBD6A4') + st(1, '#D2B77E') + '</linearGradient>';   // faccia dei numeri: crema
+    s += '<radialGradient id="' + id + 'ps" cx=".32" cy=".28" r=".8">' + st(0, '#FFFFFF') + st(0.3, '#F1D98F') + st(0.7, '#A98938') + st(1, '#4E3A12') + '</radialGradient>';
     s += '</defs>';
 
-    // Riquadro scuro arrotondato
-    s += '<rect width="1000" height="1000" rx="150" fill="' + u('bx') + '"/>';
-    s += '<rect x="1.5" y="1.5" width="997" height="997" rx="148.5" fill="none" stroke="#FFF3D6" stroke-opacity=".11" stroke-width="3"/>';
+    // Riquadro scuro arrotondato: superficie convessa, smusso chiaro in alto a sinistra e scuro in basso a destra
+    s += '<rect width="1000" height="1000" rx="150" fill="' + u('bq') + '"/>';
+    s += '<rect x="2.5" y="2.5" width="995" height="995" rx="147.5" fill="none" stroke="' + u('bb') + '" stroke-width="5"/>';
+    s += '<rect x="9" y="9" width="982" height="982" rx="141" fill="none" stroke="' + u('bi') + '" stroke-width="3"/>';
     s += '<g transform="translate(60 60) scale(880)">';
-    // Ombra della cassa sul riquadro (senza filtri)
-    s += '<circle cx=".5" cy=".535" r=".56" fill="' + u('om') + '"/>';
-    // Cassa: lunetta in acciaio con smusso
-    s += '<circle cx=".5" cy=".5" r=".4838" fill="none" stroke="' + u('ca') + '" stroke-width=".0325"/>';
-    s += '<circle cx=".5" cy=".5" r=".4725" fill="none" stroke="' + u('cb') + '" stroke-width=".009"/>';
-    s += '<circle cx=".5" cy=".5" r=".4995" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".002"/>';
-    s += '<circle cx=".5" cy=".5" r=".4668" fill="none" stroke="#000" stroke-opacity=".75" stroke-width=".004"/>';
+    // Ombra di contatto della cassa sul riquadro: in basso a destra (gradiente, nessun filtro)
+    s += '<circle cx=".522" cy=".552" r=".545" fill="' + u('om') + '"/>';
+    // Cassa in acciaio: smusso esterno lucido, corpo satinato (due direzioni), gola scura, rehaut inclinato
+    s += '<circle cx=".5" cy=".5" r=".4965" fill="none" stroke="' + u('c1') + '" stroke-width=".007"/>';
+    s += '<circle cx=".5" cy=".5" r=".4815" fill="none" stroke="' + u('c2') + '" stroke-width=".0235"/>';
+    s += '<circle cx=".5" cy=".5" r=".4815" fill="none" stroke="' + u('c3') + '" stroke-width=".0235"/>';
+    s += '<circle cx=".5" cy=".5" r=".4685" fill="none" stroke="' + u('c1') + '" stroke-width=".0035"/>';
+    s += '<circle cx=".5" cy=".5" r=".4655" fill="none" stroke="#000" stroke-opacity=".85" stroke-width=".003"/>';
+    s += '<circle cx=".5" cy=".5" r=".4605" fill="none" stroke="' + u('c4') + '" stroke-width=".009"/>';
 
     // Quadrante (ridotto per stare dentro la lunetta)
     s += '<g transform="translate(.5 .5) scale(.935) translate(-.5 -.5)">';
     s += '<circle cx=".5" cy=".5" r=".5" fill="' + u('qd') + '"/>';
-    s += '<circle cx=".5" cy=".5" r=".5" fill="' + u('vl') + '"/>';                                              // brunito caldo, tenue
-    s += '<circle cx=".5" cy=".5" r=".5" fill="none" stroke="' + u('is') + '" stroke-width=".06"/>';    // ombra interna della cassa, netta in alto a sinistra
+    var W = '';                                                        // finitura soleil: 24 spicchi alternati, appena percettibili
+    for (var wi = 0; wi < 24; wi += 2) W += 'M.5 .5L' + pt(wi * 15, 0.5, 0.5, 0.5) + 'A.5 .5 0 0 1 ' + pt(wi * 15 + 15, 0.5, 0.5, 0.5) + 'Z';
+    s += '<path d="' + W + '" fill="#FFE7B8" fill-opacity=".016"/>';
+    s += '<circle cx=".5" cy=".5" r=".5" fill="' + u('so') + '"/>';
+    s += '<circle cx=".5" cy=".5" r=".5" fill="' + u('vl') + '"/>';
+    s += '<circle cx=".5" cy=".5" r=".5" fill="none" stroke="' + u('is') + '" stroke-width=".07"/>';    // ombra della cassa sul quadrante, in alto a sinistra
     s += '<circle cx=".5" cy=".5" r=".5" fill="' + u('ln') + '"/>';
     // Binario dei minuti: due anelli sottili e 120 tacche
     s += '<circle cx=".5" cy=".5" r=".4805" fill="none" stroke="#D9BE84" stroke-opacity=".35" stroke-width=".003"/>';
@@ -196,78 +229,96 @@
     s += '<path d="' + L + '" stroke="' + CREMA + '" stroke-width=".022"/>';
     s += '<path d="' + L + '" stroke="#FFF" stroke-opacity=".55" stroke-width=".005" transform="translate(-.004 0)"/>';
 
-    // Contatori: disco incavato, anello di 30 tacche
+    // Contatori incassati: parete in ombra in alto a sinistra e in luce in basso a destra, fondo a cerchi concentrici
     var cont = function (c) {
-      var o = '<circle cx="' + c[0] + '" cy="' + c[1] + '" r=".1245" fill="#080503" fill-opacity=".75"/>';
-      o += '<circle cx="' + c[0] + '" cy="' + c[1] + '" r=".126" fill="none" stroke="' + u('ic') + '" stroke-width=".011"/>';
-      o += '<circle cx="' + c[0] + '" cy="' + c[1] + '" r=".108" pathLength="30" transform="rotate(-90 ' + c[0] + ' ' + c[1] + ')" fill="none" stroke="#D9BE84" stroke-opacity=".5" stroke-width=".022" stroke-dasharray=".12 .88" stroke-dashoffset=".06"/>';
+      var x = c[0], y = c[1];
+      var o = '<circle cx="' + x + '" cy="' + y + '" r=".1275" fill="none" stroke="#000" stroke-opacity=".5" stroke-width=".006" transform="translate(-.002 -.003)"/>';
+      o += '<circle cx="' + x + '" cy="' + y + '" r=".1245" fill="' + u('fs') + '"/>';
+      o += '<circle cx="' + x + '" cy="' + y + '" r=".1215" fill="none" stroke="' + u('ic') + '" stroke-width=".0125"/>';
+      o += '<circle cx="' + x + '" cy="' + y + '" r=".1135" fill="none" stroke="' + u('is') + '" stroke-opacity=".9" stroke-width=".014"/>';
+      o += '<circle cx="' + x + '" cy="' + y + '" r=".108" pathLength="30" transform="rotate(-90 ' + x + ' ' + y + ')" fill="none" stroke="#D9BE84" stroke-opacity=".5" stroke-width=".022" stroke-dasharray=".12 .88" stroke-dashoffset=".06"/>';
       return o;
     };
     s += cont(SUBS.t) + cont(SUBS.p) + cont(SUBS.g);
-    // Archi rossi dentellati (riempiti dai dati): base piena sottile + denti
+    // Archi rossi dentellati in rilievo: ombra sotto, luce sul bordo alto
     ['t', 'p', 'g'].forEach(function (k) {
-      s += '<path data-r="arc' + k + '" d="" fill="none" stroke="#000" stroke-opacity=".45" stroke-width=".03" transform="translate(.003 .005)"/>';
+      s += '<path data-r="arc' + k + '" d="" fill="none" stroke="#000" stroke-opacity=".65" stroke-width=".028" stroke-dasharray=".0072 .0046" transform="translate(.0035 .005)"/>';
       s += '<path data-r="arc' + k + '" d="" fill="none" stroke="' + u('rb') + '" stroke-width=".012" stroke-linecap="round"/>';
       s += '<path data-r="arc' + k + '" d="" fill="none" stroke="' + u('rb') + '" stroke-width=".026" stroke-dasharray=".0072 .0046"/>';
+      s += '<path data-r="arc' + k + '" d="" fill="none" stroke="#FFD2C2" stroke-opacity=".6" stroke-width=".0035" stroke-dasharray=".0072 .0046" transform="translate(-.0018 -.0028)"/>';
     });
-    // Segno delle 24 ore sul bordo (mezzogiorno in alto)
-    s += '<g transform="translate(.5 .735)"><g data-r="m24"><path d="M0 -.1L0 -.142" stroke="#000" stroke-opacity=".5" stroke-width=".014" stroke-linecap="round" transform="translate(.003 .004)"/><path d="M0 -.1L0 -.142" stroke="' + u('rb') + '" stroke-width=".011" stroke-linecap="round"/></g></g>';
+    // Segno delle 24 ore (mezzogiorno in alto): piccola lancetta rubino rifinita, con ombra, che sporge dal bordo come nell'originale
+    var seg = 'M0 -.104L0 -.128';
+    s += '<g transform="translate(.5 .735)"><g data-r="m24"><path d="' + seg + '" stroke="#000" stroke-opacity=".6" stroke-width=".017" stroke-linecap="round" transform="translate(.004 .006)"/>';
+    s += '<path d="' + seg + '" stroke="#6E1F12" stroke-width=".0155" stroke-linecap="round"/><path d="' + seg + '" stroke="#D9503F" stroke-width=".0105" stroke-linecap="round"/>';
+    s += '<path d="' + seg + '" stroke="#FF9C84" stroke-opacity=".85" stroke-width=".003" stroke-linecap="round" transform="translate(-.0022 0)"/></g></g>';
 
-    // Luna: oblò, disco spento, parte illuminata, crateri, ombreggiatura sferica
-    s += '<circle cx=".5" cy=".735" r=".0895" fill="#090604" stroke="#000" stroke-opacity=".6" stroke-width=".006"/>';
-    s += '<g transform="translate(' + r3(0.5 - MR) + ' ' + r3(0.735 - MR) + ') scale(' + MR * 2 + ')">';
-    s += '<circle cx=".5" cy=".5" r=".5" fill="#2A2217"/>';
-    s += '<path data-r="lunaLit" d="" fill="' + u('lu') + '"/>';
-    s += '<g clip-path="' + u('cc') + '">';
-    [[0.67, 0.63, 0.13], [0.63, 0.27, 0.07], [0.44, 0.5, 0.04], [0.4, 0.76, 0.06], [0.33, 0.33, 0.08], [0.2, 0.55, 0.05]].forEach(function (c) {
-      s += '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="' + c[2] + '" fill="' + u('cr') + '"/><circle cx="' + c[0] + '" cy="' + c[1] + '" r="' + c[2] + '" fill="none" stroke="' + u('cl') + '" stroke-width=".014"/>';
+    // Luna (coordinate assolute): pozzo scuro, disco in ombra con crateri tenui, parte illuminata, crateri scavati, sfera, anello d'oro in rilievo
+    var LX = LC[0], LY = LC[1];
+    s += '<circle cx="' + LX + '" cy="' + LY + '" r=".0895" fill="#070503" stroke="#000" stroke-opacity=".6" stroke-width=".006"/>';
+    s += '<circle cx="' + LX + '" cy="' + LY + '" r="' + MR + '" fill="' + u('ds') + '"/>';
+    var cc = function (c) { return [r3(LX - MR + c[0] * MR * 2), r3(LY - MR + c[1] * MR * 2), r3(c[2] * MR * 2)]; };
+    CRATERI.forEach(function (c, i) {
+      var q = cc(c);
+      s += '<circle data-r="cd' + i + '" cx="' + q[0] + '" cy="' + q[1] + '" r="' + q[2] + '" fill="#000" fill-opacity=".35" stroke="#EBD6A4" stroke-opacity=".22" stroke-width=".0035"/>';
     });
-    s += '</g><circle cx=".5" cy=".5" r=".5" fill="' + u('ln') + '"/></g>';
-    s += '<circle cx=".5" cy=".735" r=".0845" fill="none" stroke="' + u('or') + '" stroke-width=".014"/>';
-    s += '<circle cx=".5" cy=".735" r=".0755" fill="none" stroke="#000" stroke-opacity=".55" stroke-width=".005"/>';
-    s += '<circle cx=".5" cy=".735" r=".0935" fill="none" stroke="#000" stroke-opacity=".5" stroke-width=".005"/>';
+    s += '<path data-r="lunaLit" d="" fill="' + u('lu') + '"/>';
+    CRATERI.forEach(function (c, i) {
+      var q = cc(c);
+      s += '<g data-r="cl' + i + '" opacity="0"><circle cx="' + q[0] + '" cy="' + q[1] + '" r="' + q[2] + '" fill="' + u('cr') + '"/><circle cx="' + q[0] + '" cy="' + q[1] + '" r="' + q[2] + '" fill="none" stroke="' + u('cl') + '" stroke-width=".0035"/></g>';
+    });
+    s += '<circle cx="' + LX + '" cy="' + LY + '" r="' + MR + '" fill="' + u('ln') + '"/>';
+    s += '<circle cx="' + LX + '" cy="' + LY + '" r="' + MR + '" fill="none" stroke="#000" stroke-opacity=".7" stroke-width=".004"/>';
+    s += '<circle cx="' + LX + '" cy="' + LY + '" r=".0845" fill="none" stroke="#000" stroke-opacity=".55" stroke-width=".016" transform="translate(.004 .006)"/>';
+    s += '<circle cx="' + LX + '" cy="' + LY + '" r=".0845" fill="none" stroke="' + u('or') + '" stroke-width=".019"/>';
+    s += '<circle cx="' + LX + '" cy="' + LY + '" r=".0845" fill="none" stroke="#FFF9E6" stroke-opacity=".7" stroke-width=".0035" transform="translate(-.0025 -.0035)"/>';
+    s += '<circle cx="' + LX + '" cy="' + LY + '" r=".0755" fill="none" stroke="#000" stroke-opacity=".7" stroke-width=".006"/>';
 
     // Numeri in rilievo: ombra a strati, bordo scuro, oro, filo di luce
     var NC = 'fill="none" stroke-linecap="round" stroke-linejoin="round"';
-    s += '<path id="' + id + 'n" d="' + N + '" ' + NC + ' transform="translate(.008 .012)" stroke="#000" stroke-opacity=".3" stroke-width=".03"/>';
-    s += '<path d="' + N + '" ' + NC + ' transform="translate(.007 .011)" stroke="#000" stroke-opacity=".9" stroke-width=".0245"/>';
-    s += '<path d="' + N + '" ' + NC + ' stroke="#3B2A10" stroke-width=".0255"/>';
-    s += '<path d="' + N + '" ' + NC + ' stroke="' + u('or') + '" stroke-width=".0215"/>';
-    s += '<path d="' + N + '" ' + NC + ' stroke="#FFF9E6" stroke-opacity=".95" stroke-width=".007" transform="translate(-.003 -.004)"/>';
+    s += '<path d="' + N + '" ' + NC + ' transform="translate(.0065 .0095)" stroke="#000" stroke-opacity=".85" stroke-width=".0235"/>';                    // ombra portata corta e netta
+    s += '<path d="' + N + '" ' + NC + ' transform="translate(.009 .013)" stroke="#000" stroke-opacity=".22" stroke-width=".027"/>';
+    s += '<path d="' + N + '" ' + NC + ' transform="translate(.0015 .002)" stroke="#2A1C08" stroke-width=".0235"/>';                                          // fianco scuro (lato opposto alla luce)
+    s += '<path d="' + N + '" ' + NC + ' transform="translate(-.0013 -.0017)" stroke="#FFF1C8" stroke-width=".0225"/>';                                      // fianco smussato chiaro (lato luce)
+    s += '<path d="' + N + '" ' + NC + ' stroke="' + u('cm') + '" stroke-width=".0185"/>';                                                                   // faccia superiore crema
+    s += '<path d="' + N + '" ' + NC + ' stroke="#FFFDF2" stroke-opacity=".9" stroke-width=".0055" transform="translate(-.0028 -.0036)"/>';
     // Cifre dei contatori (temperatura e pioggia)
     s += '<path data-r="txt" d="" ' + NC + ' transform="translate(.004 .006)" stroke="#000" stroke-opacity=".6" stroke-width=".016"/>';
     s += '<path data-r="txt" d="" ' + NC + ' stroke="' + CREMA + '" stroke-width=".0115"/>';
     s += '<path data-r="txt" d="" ' + NC + ' stroke="#FFF" stroke-opacity=".5" stroke-width=".0035" transform="translate(-.0016 -.002)"/>';
     s += '</g>';   // fine quadrante
 
-    // Vetro bombato: falce di luce in alto a sinistra e rimando in basso a destra, cupola tenue
+    // Vetro zaffiro bombato: cupola, fascia curva in alto a sinistra che sfuma verso il centro, rimando sottile in basso a destra, filo di luce sullo spigolo
     s += '<circle cx=".5" cy=".5" r=".4668" fill="' + u('cp') + '"/>';
-    s += '<path d="M.04 .39A.47 .47 0 0 1 .74 .09L.62 .17Q.27 .27 .13 .6Q.06 .5 .04 .39Z" fill="' + u('vt') + '"/>';       // fascia chiara in alto a sinistra, bordo netto
-    s += '<path d="M.955 .64A.47 .47 0 0 1 .6 .955Q.76 .85 .955 .64Z" fill="' + u('v2') + '"/>';                        // rimando in basso a destra
-    s += '<circle cx=".5" cy=".5" r=".4605" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width=".006" stroke-dasharray=".9 2" stroke-dashoffset="-2.15"/>';
+    s += '<path d="M.05 .36A.47 .47 0 0 1 .72 .085Q.56 .13 .4 .26Q.22 .4 .13 .63Q.07 .5 .05 .36Z" fill="' + u('g1') + '"/>';
+    s += '<path d="M.955 .64A.47 .47 0 0 1 .6 .955Q.76 .85 .955 .64Z" fill="' + u('v2') + '"/>';
+    s += '<circle cx=".5" cy=".5" r=".4655" fill="none" stroke="' + u('fl') + '" stroke-width=".005"/>';
 
     // Lancette, in primo piano: ore (sotto), minuti, perno, secondi (sopra)
     s += '<g transform="translate(.5 .5) scale(.935)">';
-    var ombra = function (k, m, dx, dy) {
-      return '<g transform="translate(' + dx + ' ' + dy + ')" fill="#000" stroke="#000" stroke-linejoin="round"><g data-r="' + k + '"><path d="' + m.d + '" fill-rule="evenodd" fill-opacity=".55" stroke="none"/></g></g>';
+    // Ombre nette che ruotano con la lancetta ma restano spostate in basso a destra; più alta è la lancetta, più è staccata e morbida
+    var ombra = function (k, m, dx, dy, op, soft) {
+      return '<g transform="translate(' + dx + ' ' + dy + ')" fill="#000" stroke="#000" stroke-linejoin="round"><g data-r="' + k + '"><path d="' + m.d + '" fill-rule="evenodd" fill-opacity="' + op + '" stroke="none"/><path d="' + m.d + '" fill-rule="evenodd" fill-opacity="' + r3(op * 0.3) + '" stroke-opacity="' + r3(op * 0.3) + '" stroke-width="' + soft + '"/></g></g>';
     };
+    // Sezione a due falde (dauphine): metà in luce, metà in ombra lungo l'asse
     var corpo = function (k, m, fill) {
-      return '<g data-r="' + k + '"><path d="' + m.d + '" fill-rule="evenodd" fill="' + fill + '" stroke="#3B2A10" stroke-width=".0028" stroke-linejoin="round"/><path d="' + m.f + '" fill-rule="evenodd" fill="#000" fill-opacity=".2"/><path d="' + m.d + '" fill="none" stroke="#FFF" stroke-opacity=".8" stroke-width=".002" stroke-linejoin="round" transform="translate(-.0016 -.0016)"/></g>';
+      return '<g data-r="' + k + '"><path d="' + m.d + '" fill-rule="evenodd" fill="' + fill + '" stroke="#3B2A10" stroke-width=".0028" stroke-linejoin="round"/><path d="' + m.f + '" fill-rule="evenodd" fill="#000" fill-opacity=".34"/><path d="' + m.l + '" fill-rule="evenodd" fill="#FFF" fill-opacity=".2"/><path d="' + m.d + '" fill="none" stroke="#FFF" stroke-opacity=".8" stroke-width=".002" stroke-linejoin="round" transform="translate(-.0016 -.0016)"/></g>';
     };
-    s += ombra('ore', ore, 0.007, 0.011) + corpo('ore', ore, u('o2'));
-    s += ombra('min', min, 0.017, 0.027) + corpo('min', min, u('oh'));
-    // Perno centrale rifinito
-    s += '<circle r=".046" cx=".008" cy=".012" fill="#000" fill-opacity=".3"/>';
-    s += '<circle r=".04" fill="' + u('oh') + '" stroke="#3B2A10" stroke-width=".003"/>';
-    s += '<circle r=".031" fill="#2A1E0C"/>';
-    s += '<circle r=".027" fill="' + u('pn') + '"/>';
-    s += '<circle r=".027" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".002" transform="translate(-.001 -.001)"/>';
-    s += '<circle r=".011" fill="#3B2A10" fill-opacity=".7"/>';
+    s += ombra('ore', ore, 0.006, 0.009, 0.6, 0.004) + corpo('ore', ore, u('o2'));
+    s += ombra('min', min, 0.015, 0.024, 0.5, 0.008) + corpo('min', min, u('oh'));
+    // Perno centrale a più gradini con cappuccio lucido
+    s += '<circle r=".047" cx=".009" cy=".013" fill="#000" fill-opacity=".45"/>';
+    s += '<circle r=".042" fill="' + u('o2') + '" stroke="#2A1D08" stroke-width=".003"/>';
+    s += '<circle r=".0385" fill="none" stroke="#FFF" stroke-opacity=".6" stroke-width=".0022" transform="translate(-.0012 -.0014)"/>';
+    s += '<circle r=".0335" fill="' + u('oh') + '" stroke="#3B2A10" stroke-width=".003"/>';
+    s += '<circle r=".027" fill="#1E1406"/>';
+    s += '<circle r=".0245" fill="' + u('ps') + '"/>';
+    s += '<ellipse cx="-.0075" cy="-.009" rx=".0085" ry=".005" fill="#FFF" fill-opacity=".85" transform="rotate(-38 -.0075 -.009)"/>';
     // Secondi: sottile, lunga come i minuti, con contrappeso; ombra sfalsata
-    s += '<g transform="translate(.03 .046)" opacity=".5"><g data-r="sec"><path d="' + sec.d + '" fill="#000"/><circle cy=".086" r=".017" fill="#000"/></g></g>';
+    s += '<g transform="translate(.026 .04)" opacity=".42"><g data-r="sec"><path d="' + sec.d + '" fill="#000" stroke="#000" stroke-opacity=".3" stroke-width=".006"/><circle cy=".086" r=".017" fill="#000"/></g></g>';
     s += '<g data-r="sec"><path d="' + sec.d + '" fill="' + u('rs') + '"/>';
     s += '<circle cy=".086" r=".017" fill="' + u('rs') + '" stroke="#5A1A10" stroke-width=".0018"/><circle cy=".086" r=".0065" fill="#1A0C08"/>';
-    s += '<circle r=".0155" fill="' + u('rs') + '" stroke="#5A1A10" stroke-width=".002"/><circle r=".0055" fill="#E8CF98"/></g>';
+    s += '<circle r=".0155" fill="' + u('rs') + '" stroke="#5A1A10" stroke-width=".002"/><circle r=".0055" fill="#E8CF98"/><circle cx="-.004" cy="-.005" r=".0032" fill="#FFF" fill-opacity=".8"/></g>';
     s += '</g></g></svg>';
     return s;
   }
@@ -342,8 +393,13 @@
     var blocco = Math.floor(ms / 600e3);     // la fase cambia pianissimo: ogni 10 minuti basta
     if (blocco === inst.blocco) return;
     inst.blocco = blocco;
-    var d = sagomaLuna(lunaA(ms));
-    imposta(inst, 'lunaLit', 'd', d); imposta(inst, 'lunaClip', 'd', d);
+    var m = lunaA(ms);
+    imposta(inst, 'lunaLit', 'd', sagomaLuna(m));
+    CRATERI.forEach(function (c, i) {
+      var l = craterInLuce(c, m);
+      imposta(inst, 'cl' + i, 'opacity', l ? 1 : 0); imposta(inst, 'cd' + i, 'opacity', l ? 0 : 1);
+    });
+    inst.luna = m;
   }
   function aggiorna(inst, d) {
     var h = d.getHours(), m = d.getMinutes(), s = d.getSeconds();
@@ -374,6 +430,7 @@
     inst.anims = [];
     Object.keys(PERIODI).forEach(function (k) {
       inst.rif[k].forEach(function (n) {
+        n.style.transformBox = 'view-box'; n.style.transformOrigin = '0 0';   // rotazione attorno all'origine locale, esplicita (Safari)
         var a = n.animate(kf, { duration: PERIODI[k], iterations: Infinity, easing: k === 'sec' ? easing() : 'linear' });
         a.pause(); inst.anims.push({ a: a, k: k });
       });
