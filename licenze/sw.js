@@ -1,5 +1,5 @@
-// Pianificazione: funziona anche senza internet. Versione da719d1b89
-const CACHE = 'licenze-da719d1b89';
+// Pianificazione: funziona anche senza internet. Versione a9b0986ab8
+const CACHE = 'licenze-a9b0986ab8';
 const FILES = ['./', './index.html', './licenze.html', './taichi.html', './progressi.html', './contratto.html', './cassaforte.html', './metodo.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './jsqr.js', './qrcode.js', './cultura-dati.js', './investimenti.js', './cedolino_pdf.js', './orologio.js'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('licenze-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

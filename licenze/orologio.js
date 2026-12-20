@@ -147,7 +147,7 @@
     var cuoreGrad = function (n, a, b, c) { return '<linearGradient id="' + id + n + '" x1="0" y1="0" x2="1" y2="1">' + a + b + (c || '') + '</linearGradient>'; };
     var st = function (o, c, a) { return '<stop offset="' + o + '" stop-color="' + c + '"' + (a != null ? ' stop-opacity="' + a + '"' : '') + '/>'; };
 
-    s += '<div data-orl style="position:relative;overflow:hidden;border-radius:15%;contain:layout paint;isolation:isolate"><svg><defs>';
+    s += '<div data-orl style="position:relative;overflow:hidden;border-radius:50%;contain:layout paint;isolation:isolate"><svg><defs>';
     s += '<linearGradient id="' + id + 'bx" x1="0" y1="0" x2="0" y2="1">' + st(0, '#3A3129') + st(1, '#110E0C') + '</linearGradient>';
     s += cuoreGrad('ca', st(0, '#FFFFFF'), st(0.25, '#E3E1DC'), st(0.5, '#7E7A73') + st(0.72, '#1B1917') + st(1, '#B9B5AC'));          // lunetta: luce in alto a sinistra, ombra in basso a destra
     s += cuoreGrad('cb', st(0, '#1B1916'), st(0.5, '#77716A'), st(1, '#E8E2D4'));                                // smusso interno, luce inversa
@@ -181,13 +181,9 @@
     s += '<linearGradient id="' + id + 'cm" gradientUnits="userSpaceOnUse" x1=".15" y1=".1" x2=".85" y2=".9">' + st(0, '#FFF8E2') + st(0.5, '#EBD6A4') + st(1, '#D2B77E') + '</linearGradient>';   // faccia dei numeri: crema
     s += '</defs>';
 
-    // Riquadro scuro arrotondato: superficie convessa, smusso chiaro in alto a sinistra e scuro in basso a destra
-    s += '<rect width="1000" height="1000" rx="150" fill="' + u('bq') + '"/>';
-    s += '<rect x="2.5" y="2.5" width="995" height="995" rx="147.5" fill="none" stroke="' + u('bb') + '" stroke-width="5"/>';
-    s += '<rect x="9" y="9" width="982" height="982" rx="141" fill="none" stroke="' + u('bi') + '" stroke-width="3"/>';
-    s += '<g transform="translate(60 60) scale(880)">';
+    // 20/12/2026: senza riquadro di fondo; la cassa riempie tutto il contenitore (tondo)
+    s += '<g transform="translate(4 4) scale(992)">';
     // Ombra di contatto della cassa sul riquadro: in basso a destra (gradiente, nessun filtro)
-    s += '<circle cx=".522" cy=".552" r=".545" fill="' + u('om') + '"/>';
     // Cassa in acciaio: smusso esterno lucido, corpo satinato (due direzioni), gola scura, rehaut inclinato
     s += '<circle cx=".5" cy=".5" r=".4965" fill="none" stroke="' + u('c1') + '" stroke-width=".007"/>';
     s += '<circle cx=".5" cy=".5" r=".4815" fill="none" stroke="' + u('c2') + '" stroke-width=".0235"/>';
@@ -298,7 +294,7 @@
 
     // Livelli mobili: ogni lancetta è un <svg> proprio dentro un <div> che ruota (transform CSS sul div, mai su elementi SVG).
     // L'ombra è un div esterno fermo, spostato in basso a destra, che contiene il div che ruota con la lancetta.
-    var SV = function (defs, body) { return '<svg viewBox="0 0 1000 1000" width="100%" height="100%" aria-hidden="true" focusable="false" style="display:block"><defs>' + defs + '</defs><g transform="translate(500 500) scale(822.8)">' + body + '</g></svg>'; };
+    var SV = function (defs, body) { return '<svg viewBox="0 0 1000 1000" width="100%" height="100%" aria-hidden="true" focusable="false" style="display:block"><defs>' + defs + '</defs><g transform="translate(500 500) scale(927.52)">' + body + '</g></svg>'; };
     var LV = 'position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;';
     var ruota = function (k, body, defs, tr) {
       return '<div style="' + LV + (tr ? 'transform:translate(' + tr[0] + '%,' + tr[1] + '%)' : '') + '"><div data-r="' + k + '" style="' + LV + 'transform-origin:50% 50%;will-change:transform">' + SV(defs, body) + '</div></div>';
