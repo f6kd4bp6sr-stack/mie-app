@@ -376,7 +376,7 @@
       dati = { ora: Date.now(), temp: c, giorni: giorni };
       try { localStorage.setItem(CHIAVE, JSON.stringify(dati)); } catch (e) { /* spazio pieno o navigazione privata */ }
       registro.forEach(function (i) { if (i.meteo) mostraMeteo(i); });
-    }).catch(function () { /* senza rete l'orologio funziona lo stesso */ })
+    }).catch(function () { ultimo = Date.now() - ATTESA + 120000; /* senza rete l'orologio funziona lo stesso; richiesta fallita: nuovo tentativo dopo 2 minuti, non 15 */ })
       .then(function () { clearTimeout(tm); inVolo = false; });
   }
 
