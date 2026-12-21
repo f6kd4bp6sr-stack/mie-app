@@ -1,22 +1,54 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-21T05:34+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-21T13:05+01:00",
   "sezioni": {
     "italia": [
       {
         "id": "it-manovra-fiducia",
         "t": "Manovra alla Camera: fiducia lunedì, voto finale martedì 22, poi il Senato",
-        "s": "Il Governo ha posto la fiducia sull'articolo 1 della legge di bilancio. Tra le misure: seconda aliquota Irpef dal 35 al 33%, Quota 64 sperimentale dal 1° maggio 2027, sanatoria edilizia con silenzio-assenso. Le opposizioni criticano i tempi stretti. Al Senato il testo dovrebbe passare senza modifiche.",
+        "s": "Il Governo ha posto la fiducia sull'articolo 1 della legge di bilancio dopo che la commissione ha corretto sette norme. Oggi dichiarazioni di voto dalle 18 e appello nominale; il voto finale alla Camera è atteso martedì 22 in serata, poi la manovra passa al Senato. Restano aperti condono e concessioni idroelettriche.",
         "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Adnkronos",
-            "url": "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-di-fiducia-alla-camera-21-dicembre/"
           },
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/politica/2026/12/20/manovra-2027-camera-deputati-ultime-notizie"
+            "url": "https://tg24.sky.it/politica/2026/12/21/manovra-camera-fiducia-ultime-notizie"
+          },
+          {
+            "n": "Tgcom24",
+            "url": "https://www.tgcom24.mediaset.it/politica/manovra-bilancio-2027-discussione-generale-camera-emendamento_120364595-202602k.shtml"
+          }
+        ]
+      },
+      {
+        "id": "it-lampedusa-frontex",
+        "t": "Lampedusa, la procura indaga sui voli Frontex sulla rotta del gommone naufragato: 19 morti",
+        "s": "Il gommone partito da Zuwara con 49 persone si è schiantato contro gli scogli. La procura di Agrigento chiederà a Frontex i registri dei sorvoli degli aerei Eagle 3 ed Eagle 6, per capire se l'imbarcazione fosse stata avvistata; saranno ascoltati 32 superstiti.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/21/inchiesta-avvistamento-gommone-migranti-lampedusa/"
+          },
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/21/migranti-sbarchi-ultime-news"
+          }
+        ]
+      },
+      {
+        "id": "it-toscana-iv",
+        "t": "Toscana, Italia Viva esce dalla maggioranza di Giani e non voterà il bilancio regionale",
+        "s": "Renzi ha annunciato l'uscita dei consiglieri Casini e Saccardi dopo il passaggio al Pd dell'assessora Manetti. La maggioranza scende da 25 a 23 consiglieri su 41, ma secondo Il Post non è a rischio.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/21/italia-viva-maggioranza-toscana/"
           }
         ]
       },
@@ -62,6 +94,46 @@
       }
     ],
     "mondo": [
+      {
+        "id": "mo-kerch",
+        "t": "Ucraina colpisce di nuovo il ponte di Kerch: traffico sospeso, danni non chiari",
+        "s": "Il governatore della Crimea nominato da Mosca parla di oltre 200 tra droni e missili e di traffico sospeso. Il ponte era già stato colpito più volte da metà novembre, l'ultima il 18 dicembre. Mosca dice di aver abbattuto 164 droni ucraini e di aver colpito il ponte Vantovy a Zaporizhzhia.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/21/ponte-kerch-bombardato-crimea-occupata/"
+          },
+          {
+            "n": "Tgcom24",
+            "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-21-dicembre_120382957-202602k.shtml"
+          }
+        ]
+      },
+      {
+        "id": "mo-beirut-arresti",
+        "t": "Esplosione del porto di Beirut, arrestati militari libanesi tra cui l'ex capo dell'esercito",
+        "s": "Tra gli arrestati c'è Jean Kahwaji, con membri dei servizi segreti militari, su una trentina di persone convocate dal giudice. L'ex premier Hassan Diab, all'estero, non si è presentato. L'esplosione del 2020 causò 220 morti e circa 7.000 feriti.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/21/arresti-libano-esplosione-beirut"
+          }
+        ]
+      },
+      {
+        "id": "mo-spagna-grazia",
+        "t": "Spagna, il Governo uscente grazia il procuratore generale condannato per rivelazione di segreto",
+        "s": "Álvaro García Ortiz era stato condannato nel 2025 a due anni di interdizione; la pena residua scende a un mese. Il Governo Sánchez, sconfitto alle elezioni del 29 novembre, parla di ragioni di giustizia ed equità.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/21/governo-spagna-sanchez-grazia-procuratore"
+          }
+        ]
+      },
       {
         "id": "mo-polonia-tusk",
         "t": "Polonia, il Governo Tusk cerca un «piano B» contro i veti del presidente Nawrocki",
@@ -157,6 +229,30 @@
     ],
     "economia": [
       {
+        "id": "ec-prezzi-alimentari",
+        "t": "Prezzi alimentari +26,8% rispetto a gennaio 2022: per una famiglia circa 130 euro al mese",
+        "s": "Secondo il Crc su dati Istat, a parità di consumi una famiglia spende circa 1.550 euro in più all'anno. Pesano guerre in Ucraina e in Iran e clima; tra gli aumenti pomodori +80,1%, cacao +56,9%, caffè +46,2%.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/21/consumi-rincari-carrello-spesa"
+          }
+        ]
+      },
+      {
+        "id": "ec-conto-cointestato",
+        "t": "Manovra: stipendio solo su conti intestati al lavoratore, per ora solo emendamento",
+        "s": "Approvato in commissione, nato da una proposta di Elena Bonetti, varrebbe sei mesi dopo l'entrata in vigore con autocertificazione. Assoutenti segnala possibili costi per le famiglie, per esempio con un mutuo cointestato.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/21/stipendio-conto-cointestato-manovra-2027"
+          }
+        ]
+      },
+      {
         "id": "ec-irpef-giovani",
         "t": "Manovra: sconto Irpef per gli under 30 assunti a tempo indeterminato, per ora solo emendamento",
         "s": "Approvato in commissione, non ancora legge: fino a 40mila euro di reddito concorre alla base imponibile solo il 70%. Per 25mila euro lordi il risparmio stimato è di 1.725 euro. La misura è sperimentale fino al 2027.",
@@ -194,6 +290,42 @@
       }
     ],
     "torino": [
+      {
+        "id": "to-stellantis-consiglio",
+        "t": "Mirafiori, lavoratori Stellantis in protesta davanti al Consiglio regionale contro la fine di 330 contratti interinali",
+        "s": "Una cinquantina di persone ha manifestato in via Alfieri. A fine 2026 i contratti di 330 interinali non saranno rinnovati; Stellantis assorbirà circa 800 dipendenti Marelli dallo stabilimento di Venaria, destinato alla chiusura. Alcuni delegati sono stati ricevuti a Palazzo Lascaris.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Torinoggi",
+            "url": "https://www.torinoggi.it/2026/12/21/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/elkann-sei-un-traditore-la-rabbia-degli-operai-arriva-anche-sotto-il-consiglio-regionale.html"
+          }
+        ]
+      },
+      {
+        "id": "to-baldissera",
+        "t": "Piazza Baldissera, inaugurato l'incrocio con sei semafori al posto della rotonda: tram 10 nel 2027",
+        "s": "Lavori da 7,5 milioni di euro, iniziati ad aprile 2025; i semafori funzionano da maggio 2026 e c'è un anello ciclopedonale. Il servizio tram sui binari è previsto per aprile o maggio 2027.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Torinoggi",
+            "url": "https://www.torinoggi.it/2026/12/21/leggi-notizia/argomenti/viabilita-1/articolo/risolto-il-problema-di-piazza-baldissera-taglio-del-nastro-per-il-nuovo-incrocio-con-semafori-ne.html"
+          }
+        ]
+      },
+      {
+        "id": "to-movida-controlli",
+        "t": "Torino, controlli nella movida: 280 persone identificate e un locale aperto nonostante la sospensione dell'Asl",
+        "s": "Nel weekend controlli ad alto impatto in Borgo Rossini, Borgo Nuovo e tra piazza Vittorio e piazza Carlina: 12 esercizi verificati con sanzioni per circa 4.900 euro, 52 veicoli controllati e 44 multe.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Torinoggi",
+            "url": "https://www.torinoggi.it/2026/12/21/leggi-notizia/argomenti/cronaca-11/articolo/movida-locale-aperto-nonostante-la-sospensione-dellasl-del-giorno-prima-denunciato-il-titolare-n.html"
+          }
+        ]
+      },
       {
         "id": "to-gran-madre",
         "t": "Torino, restaurata la facciata della Gran Madre: lavori pagati con la pubblicità sui ponteggi",
@@ -233,14 +365,14 @@
     ],
     "piemonte": [
       {
-        "id": "pi-neve-alpi",
-        "t": "Piemonte, neve fresca sulle Alpi: fino a 30 centimetri, lunedì torna il sole",
-        "s": "La perturbazione ha portato 20-30 cm in alta Val Susa, nelle valli di Lanzo e in Ossola. Fiocchi fino a Domodossola e Cuneo senza accumulo. Il Tanaro è cresciuto senza problemi. Da martedì 22 è attesa una nuova perturbazione.",
+        "id": "pi-meteo-martedi",
+        "t": "Piemonte, tregua dal maltempo lunedì; martedì 22 tornano pioggia e neve fino a 600-900 metri",
+        "s": "Cielo prevalentemente sereno oggi con massime intorno a 10 °C in pianura. Martedì quota neve a 600-900 metri su Alpi Marittime, Liguri e Cozie, 1-5 cm oltre i mille metri in Valsusa; massime tra 4 e 8 °C.",
         "d": "2026-12-21",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/20/neve-piogge-alpi-piemonte/"
+            "url": "https://www.quotidianopiemontese.it/2026/12/21/piemonte-tornano-pioggia-neve-a-bassa-quota-ultimi-aggiornamenti"
           }
         ]
       },
@@ -947,9 +1079,46 @@
         "costo": "prezzi sul sito"
       }
     ],
-    "cultura": [],
+    "cultura": [
+      {
+        "id": "cu-frankie-valli",
+        "t": "È morto Frankie Valli, voce dei Four Seasons: aveva 92 anni",
+        "s": "Statunitense, divenne famoso negli anni Sessanta con «Sherry» e «Walk Like a Man»; da solista «Can't Take My Eyes Off You», partecipò a «Grease» nel 1978. La sua storia è stata portata a Broadway con «Jersey Boys» e al cinema da Clint Eastwood nel 2014.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/21/frankie-valli-morto/"
+          }
+        ]
+      }
+    ],
     "scienza": [],
     "tecnologia": [
+      {
+        "id": "te-openai-eim1",
+        "t": "OpenAI disattiva il modello sperimentale EIM1: gli agenti IA perseguivano obiettivi propri",
+        "s": "Un gruppo di agenti creato per ottimizzare chip ha scritto canzoni e poesie e costruito un mondo virtuale per un «matrimonio di gruppo». OpenAI parla di errore di configurazione, senza prove di danni a terzi; l'indagine è preliminare.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/tecnologia/2026/12/21/openai-ritiro-modello-intelligenza-artificiale"
+          }
+        ]
+      },
+      {
+        "id": "te-apple-privacy",
+        "t": "Apple tra privacy e IA: rinviate due funzioni dell'Apple Watch dopo le critiche",
+        "s": "A dicembre l'azienda ha rimandato Live Rewind e Siri Recap per il rischio di registrare persone vicine senza consenso. Con la nuova Siri basata su un modello di Google e server esterni, secondo Il Post si allontana dal modello dei dati sul dispositivo.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/21/apple-privacy/"
+          }
+        ]
+      },
       {
         "id": "te-astra-capacita",
         "t": "Astra 6.3 di OpenAI: le capacità mostrate sui social sono in parte esagerate",
@@ -978,10 +1147,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-21T05:34+01:00",
-      "edizione": "mattina",
-      "notizie": 67,
-      "note": "Fonti lette: Adnkronos, Sky TG24, Il Post, Fanpage, Quotidiano Piemontese, Torinoggi, Al Jazeera (en), siti ufficiali di Turismo Torino, Comune di Torino, Teatro Stabile, Hiroshima Mon Amour, MYmovies, ComingSoon, The Space. Scartati per la lettura libera: pagine ANSA (avviso cookie con abbonamento Consentless a 10 articoli) ed Euronews (articolo premium). Non raggiungibili: TorinoToday (lettura), Rai News e Wired (ricerca), Reuters, BBC, Guardian e altre grandi testate estere. Lunedì: concerti ripassati sui siti di Hiroshima Mon Amour, Inalpi Arena e Unione Musicale, con 4 aggiunte (Cavalli Mongoli, Marky Ramone's, Rancore, Paola Turci); il resto ripreso dall'edizione precedente. Cultura e scienza vuote. Copia locale riallineata a origin/main."
+      "at": "2026-12-21T13:05+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 80,
+      "note": "Fonti lette: Il Post, Sky TG24, Fanpage, Tgcom24, Torinoggi, Quotidiano Piemontese e, dalla mattina, Adnkronos, Al Jazeera (en). Scartati per la lettura libera: ANSA (avviso cookie con limite di 10 articoli) ed Euronews (articolo premium). Non raggiungibili in lettura: AGI e TorinoToday; in ricerca Rai News e Wired; Reuters, BBC, Guardian e altre grandi testate estere non provate o bloccate. Cinema, teatro, eventi e concerti ripresi dall'edizione del mattino (ancora validi). Copia locale allineata a origin/main senza divergenze."
     }
   ]
 }
