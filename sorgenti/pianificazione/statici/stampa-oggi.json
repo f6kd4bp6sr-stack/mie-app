@@ -1,135 +1,138 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-20T13:05+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-21T05:34+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra-aula",
-        "t": "Manovra in aula alla Camera: fiducia lunedì, voto finale martedì 22, poi il Senato dopo Natale",
-        "s": "Chiusa l'esame in commissione dopo circa 17 ore, il testo arriva in aula oggi alle 16. Tra le misure: Quota 64 sperimentale dal 1° maggio 2027 (64 anni e 39 di contributi, 38 per le donne) e condono edilizio con silenzio-assenso. Il Senato riprende dal 28 dicembre.",
-        "d": "2026-12-20",
+        "id": "it-manovra-fiducia",
+        "t": "Manovra alla Camera: fiducia lunedì, voto finale martedì 22, poi il Senato",
+        "s": "Il Governo ha posto la fiducia sull'articolo 1 della legge di bilancio. Tra le misure: seconda aliquota Irpef dal 35 al 33%, Quota 64 sperimentale dal 1° maggio 2027, sanatoria edilizia con silenzio-assenso. Le opposizioni criticano i tempi stretti. Al Senato il testo dovrebbe passare senza modifiche.",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Adnkronos",
-            "url": "https://www.adnkronos.com/economia/manovra-camera-quota-64-misure-oggi_iN3LZZtMxtp1w0U0Xi25m"
+            "url": "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
           },
           {
-            "n": "Adnkronos (calendario dei lavori)",
-            "url": "https://www.adnkronos.com/politica/parlamento-lavori-camera-senato-natale_4iA9dUn2yMgMhEJvvda9gz"
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/politica/2026/12/20/manovra-2027-camera-deputati-ultime-notizie"
           }
         ]
       },
       {
-        "id": "it-frosinone-muro",
-        "t": "Vallerotonda, crolla un muro su un parcheggio: muoiono due amiche di 24 e 25 anni",
-        "s": "Nella notte il muro è caduto sull'auto appena parcheggiata nel Frusinate. Il secondo corpo è stato recuperato verso le 4:30 dopo ore di scavi. La procura di Cassino ha sequestrato l'area per accertare le cause; il sindaco ha proclamato il lutto cittadino.",
-        "d": "2026-12-20",
+        "id": "it-maltempo",
+        "t": "Maltempo: lunedì 21 allerta arancione in tre regioni e gialla in quattordici",
+        "s": "La Protezione civile segnala rischio idraulico e idrogeologico in parti di Campania, Emilia-Romagna e Friuli Venezia Giulia; temporali più intensi su Campania, Basilicata e Calabria. Chiuse le scuole in sei comuni del Casertano. Neve sulle Alpi oltre i 1.500 metri.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/20/frosinone-crolla-muro-morte-due-ragazze"
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/attualita/maltempo-allerta-meteo-arancione-gialla-21-dicembre-2026-temporali-protezione-civile-regioni-colpite/"
+          },
+          {
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/cronaca/maltempo-allerta-meteo-arancione-gialla-oggi-21-dicembre-scuole-chiuse_51Pmme6WRzBqz7VxwtW09p"
           }
         ]
       },
       {
-        "id": "it-a4-desenzano",
-        "t": "A4 tra Desenzano e Sirmione: furgone contro un camion fermo, tre morti e nove feriti",
-        "s": "Verso le 3:30 un furgone con sei persone ha urtato un camion in piazzola; poco dopo un'auto si è schiantata contro il furgone. Morti due passeggeri e il conducente dell'auto, tutti cinquantenni; tra i feriti un bambino. Si valuta un colpo di sonno o la scarsa visibilità.",
-        "d": "2026-12-20",
+        "id": "it-covid-contagi",
+        "t": "Covid, contagi più che raddoppiati in una settimana: 4.587 casi",
+        "s": "Nei dati settimanali i decessi salgono da 12 a 30 e la positività dal 12,3 al 18,8%. In Lombardia 3.450 casi. Tra i campioni sequenziati prevale la variante PJ.2.1. Pregliasco prevede il picco dell'influenza nella prima metà di gennaio.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/20/incidente-a4-desenzano-sirmione-morti-feriti"
+            "n": "Adnkronos",
+            "url": "https://www.adnkronos.com/cronaca/covid-contagio-influenza-dicembre-2026_1x0p8rkOytvFOjL2wWvhDm"
           }
         ]
       },
       {
         "id": "it-salvato",
         "t": "È morta Ersilia Salvato, tra i fondatori di Rifondazione Comunista: aveva 85 anni",
-        "s": "Esponente della sinistra nota per l'impegno contro la camorra e per i diritti dei detenuti, è stata deputata e poi senatrice per circa 25 anni. Lasciò Rifondazione nel 1998 per dissenso sul sostegno al governo Prodi e fu poi sindaca di Castellammare di Stabia.",
-        "d": "2026-12-20",
+        "s": "Nata a Castellammare di Stabia, fu deputata dal 1976 e senatrice dal 1983 al 2001, vicepresidente del Senato dal 1996. Nel 1998 lasciò Rifondazione per il ritiro del sostegno al governo Prodi. Fu sindaca della sua città tra il 2002 e il 2004.",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Il Post",
             "url": "https://www.ilpost.it/2026/12/20/morta-ersilia-salvato-politica-comunista"
           }
         ]
-      },
-      {
-        "id": "it-chiomenti-hacker",
-        "t": "Attacco informatico allo studio legale Chiomenti: sottratti file con bozze di accordi",
-        "s": "Secondo Bloomberg il gruppo «2027 Dataleaks» ha rubato documenti riservati dello studio. Chiomenti conferma una violazione tramite ingegneria sociale su un dipendente, parla di pochi file di natura commerciale senza impatto sui sistemi e dice di aver avvisato le autorità.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/19/attacco-hacker-studio-chiomenti"
-          }
-        ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-israele-proteste",
-        "t": "Tel Aviv, proteste contro il governo Eisenkot: autostrada bloccata, decine di arresti e agenti feriti",
-        "s": "Migliaia di persone sono scese in piazza sabato sera: falò, idranti e granate stordenti. La polizia parla di oltre 20 arresti e 29 agenti feriti, bilancio poi aggiornato. Netanyahu, ora all'opposizione, ha chiesto nuove manifestazioni; Eisenkot invita alla calma.",
-        "d": "2026-12-20",
+        "id": "mo-polonia-tusk",
+        "t": "Polonia, il Governo Tusk cerca un «piano B» contro i veti del presidente Nawrocki",
+        "s": "Per aggirare i veti, l'esecutivo punta a ricorsi alla Corte costituzionale contro leggi approvate dal PiS, su aborto e magistratura. Dall'agosto 2025 il presidente ha bloccato 57 leggi. Il rischio è che la legittimità della Corte, contestata, renda inefficace la strada.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/20/donald-tusk-corte-costituzionale-polonia-veto"
+          }
+        ]
+      },
+      {
+        "id": "mo-giordania-impiccagioni",
+        "t": "Giordania, impiccati tre uomini per l'attacco alla chiesa: in tutto nove le esecuzioni",
+        "s": "Le condanne riguardano l'attacco armato del 23 ottobre a un funerale greco-ortodosso a Karak. Secondo l'agenzia statale Petra è la più ampia esecuzione di massa dal marzo 2017, quando furono impiccate quindici persone.",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+            "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
             "l": "en"
-          },
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/19/israele-proteste-contro-governo-eisenkot-netanyahu-foto"
           }
         ]
       },
       {
-        "id": "mo-houthi-arabia",
-        "t": "Yemen, gli Houthi colpiscono impianti energetici sauditi e minacciano i porti sul Mar Rosso",
-        "s": "Tra venerdì e domenica missili e droni hanno causato blackout temporanei e danneggiato un impianto del gas vicino a Jeddah. L'Arabia Saudita ha colpito il porto yemenita di Ras Isa. Gli Houthi invitano a lasciare i porti sauditi.",
-        "d": "2026-12-20",
+        "id": "mo-brasile-bolsonaro",
+        "t": "Brasile, il giudice Moraes riduce le pene a decine di condannati per l'8 gennaio",
+        "s": "Da giovedì Alexandre de Moraes ha firmato oltre cento decisioni di riduzione, 40 solo sabato. Secondo gli analisti il periodo in carcere di Bolsonaro potrebbe scendere da circa sette anni a circa due anni e tre mesi.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/20/houthi-arabia-saudita-attacchi"
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters",
+            "l": "en"
           }
         ]
       },
       {
-        "id": "mo-kerch",
-        "t": "Ucraina: nuovo attacco al ponte di Kerch con circa 200 tra droni e razzi",
-        "s": "Nella notte tra sabato e domenica è stato lanciato un nuovo attacco al ponte che collega la Russia alla Crimea, a pochi giorni dal precedente. I danni non sono ancora noti. Il ponte è una via chiave per i rifornimenti russi al fronte sud.",
-        "d": "2026-12-20",
+        "id": "mo-usa-vance",
+        "t": "Stati Uniti, il vicepresidente Vance contestato al congresso di Turning Point a Phoenix",
+        "s": "Durante il discorso di circa 40 minuti, sabato 19, alcuni presenti lo hanno fischiato gridando «Never Vance» e «End the war», contro la guerra all'Iran. Il sito collega le proteste alle sconfitte repubblicane alle elezioni di metà mandato di novembre.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/20/lucraina-ha-condotto-un-nuovo-attacco-contro-il-ponte-di-kerch"
-          }
-        ]
-      },
-      {
-        "id": "mo-gaza-unifil",
-        "t": "Gaza e Libano: raid a Maghazi, l'Onu proroga alcune missioni Unifil fino al 2027",
-        "s": "Un raid israeliano su un'abitazione nel campo di Maghazi ha ucciso una madre e la figlia. Il Consiglio di Sicurezza ha autorizzato Unifil a proseguire alcune attività fino al 2027. Secondo Channel 12 il governo israeliano darebbe a Hamas quattro mesi per il disarmo.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/19/guerra-iran-usa-trump-news-diretta"
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
+            "l": "en"
           }
         ]
       }
     ],
     "estero": [
       {
+        "id": "es-israele-proteste",
+        "t": "Tel Aviv, la più grande protesta contro il nuovo Governo: 45 arresti e 43 agenti feriti",
+        "s": "Secondo la polizia sabato sera sono state arrestate 45 persone; almeno 34 i ricoverati, 13 agenti. Per l'agenzia Afp erano 7-8mila. La protesta segue l'appello di Netanyahu a far cadere il governo Eisenkot, in carica da circa dieci giorni.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+            "l": "en"
+          }
+        ]
+      },
+      {
         "id": "es-libano-hezbollah",
-        "t": "Beirut, sostenitori di Hezbollah in piazza vicino alla sede del governo: scontro sul futuro del gruppo",
-        "s": "Il raduno precede un discorso del leader Naim Qassem. Le proteste nascono dalla decisione del 1° dicembre di rinviare alla Corte suprema il caso di esplosivi sequestrati. Il premier Salam vuole dialogo ma non cambia linea.",
-        "d": "2026-12-20",
+        "t": "Beirut, manifestazione di Hezbollah vicino alla sede del Governo: un morto e 23 feriti",
+        "s": "Le fonti parlano di 75mila persone o, secondo una fonte di sicurezza citata da Afp, 200mila. All'uscita una sparatoria ha ucciso una persona; l'esercito ha arrestato il presunto autore. Il presidente Aoun nega che Usa o Arabia Saudita dettino le sue scelte.",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Al Jazeera",
@@ -140,39 +143,13 @@
       },
       {
         "id": "es-india-pakistan",
-        "t": "India e Pakistan convocano i rispettivi diplomatici dopo un incidente al confine",
-        "s": "Nuova Delhi accusa Islamabad di consentire infiltrazioni e contrabbando; il Pakistan respinge e parla di un contadino disarmato ucciso il 17 dicembre da spari della guardia di frontiera indiana vicino a Kasur. Le tensioni restano alte.",
-        "d": "2026-12-20",
+        "t": "India e Pakistan convocano i rispettivi diplomatici dopo la morte di un civile al confine",
+        "s": "Il 17 dicembre il fuoco della Forza di sicurezza di frontiera indiana ha ucciso nei pressi di Kasur un civile pakistano. Delhi parla di ripetuti tentativi di infiltrazione. Islamabad ha convocato il vice alto commissario indiano.",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-cuba-difese",
-        "t": "Cuba rafforza le difese di fronte alla pressione militare americana",
-        "s": "Il vice ministro delle Forze armate Legra ha detto all'Assemblea che l'Avana ha rivisto i piani di emergenza per possibili attacchi aerei Usa e svolto oltre 1.700 esercitazioni locali. Il Parlamento chiede dialogo; il vice ministro degli Esteri esclude trattative in corso.",
-        "d": "2026-12-18",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-golan-caschi-blu",
-        "t": "Nepal e Siria chiedono un'inchiesta Onu sul colpo israeliano che ha ucciso quattro caschi blu nepalesi",
-        "s": "Il ministro degli Esteri nepalese a Damasco chiede piena responsabilità per il tiro d'artiglieria sul Golan occupato. Israele parla di colpo non intenzionale, avvia un'inchiesta e sospende i tiri di artiglieria. Il Consiglio di Sicurezza ha condannato l'attacco venerdì.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
             "l": "en"
           }
         ]
@@ -181,9 +158,9 @@
     "economia": [
       {
         "id": "ec-irpef-giovani",
-        "t": "Manovra: proposto un taglio del 30% dell'imponibile per gli under 30 assunti a tempo indeterminato",
-        "s": "L'emendamento approvato in commissione riduce la base imponibile sui redditi fino a 40.000 euro, in via sperimentale per il 2027. Non è ancora legge: serve il voto finale della Camera il 22 dicembre e poi il Senato.",
-        "d": "2026-12-20",
+        "t": "Manovra: sconto Irpef per gli under 30 assunti a tempo indeterminato, per ora solo emendamento",
+        "s": "Approvato in commissione, non ancora legge: fino a 40mila euro di reddito concorre alla base imponibile solo il 70%. Per 25mila euro lordi il risparmio stimato è di 1.725 euro. La misura è sperimentale fino al 2027.",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Sky TG24",
@@ -192,150 +169,100 @@
         ]
       },
       {
-        "id": "ec-pensioni-gennaio",
-        "t": "Pensioni, a gennaio rivalutazione provvisoria del 3,2%: minime verso 631 euro",
-        "s": "L'adeguamento provvisorio è del 3,2% e la minima passerebbe da 611,85 a circa 631,43 euro al mese. Un emendamento alla manovra, ancora da approvare, alzerebbe la quota di inflazione riconosciuta per le pensioni tra quattro e sei volte il minimo. Tornano anche le trattenute delle addizionali.",
-        "d": "2026-12-19",
+        "id": "ec-natale-vacanze",
+        "t": "Natale, quasi 6 milioni di italiani in vacanza con una spesa media di 420 euro",
+        "s": "Secondo i sondaggi Swg e Confturismo-Confcom sono 5,9 milioni, 200mila in meno dello scorso anno. Il 79% resta in Italia; città d'arte al 33%, montagna al 30%. In testa Campania e Puglia.",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/19/pensione-cedolino-gennaio-2027-rivalutazione-conguagli"
+            "url": "https://tg24.sky.it/economia/2026/12/20/natale-vacanze-italiani-spesa"
           }
         ]
       },
       {
-        "id": "ec-bilancio-condono",
-        "t": "Legge di bilancio: la maggioranza rinuncia a riaprire il condono del 2003",
-        "s": "Dopo le critiche delle opposizioni la riapertura dei termini, chiesta da Fratelli d'Italia per la Campania, è stata ritirata. Salvini ha ritirato anche le modifiche leghiste sulle concessioni idroelettriche. Il testo deve passare alla Camera entro lunedì e al Senato entro fine anno.",
-        "d": "2026-12-19",
+        "id": "ec-cgia-negozi",
+        "t": "Cgia: quasi nove acquisti su dieci restano nei negozi fisici, a Natale ancora di più",
+        "s": "Nel 2025 l'e-commerce ha pesato per il 13% sui circa 472 miliardi di vendite al dettaglio. Tra il 2015 e il 2025 i negozi di vicinato sono calati di 86mila. In Italia compra online il 56,2% della popolazione contro il 73,6% della media Ue.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/?homepagePosition=2.1"
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/20/acquisti-regali-natale-negozi-cgia"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-metro-linea1",
-        "t": "Manovra: 10 milioni per completare la linea 1 della metropolitana di Torino fino a Cascine Vica",
-        "s": "La commissione Bilancio ha approvato un emendamento di Grimaldi (Avs) che stanzia 10 milioni e impegna il governo a trovare i fondi per la tratta Fermi-Cascine Vica dal Fondo per il trasporto rapido di massa. Secondo il proponente l'opera è all'85% e il cantiere è fermo da mesi.",
-        "d": "2026-12-19",
+        "id": "to-gran-madre",
+        "t": "Torino, restaurata la facciata della Gran Madre: lavori pagati con la pubblicità sui ponteggi",
+        "s": "Il 20 dicembre la cerimonia di riconsegna con il sindaco Lo Russo. Il cantiere, chiuso il 9, è stato finanziato da One Srl con gli spazi pubblicitari: circa un milione, più 70mila euro per i gruppi marmorei di Carlo Chelli.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/19/leggi-notizia/argomenti/viabilita-1/articolo/manovra-via-libera-a-emendamento-per-linea-1-della-metropolitana.html"
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/20/celebrato-restauro-chiesa-gran-madre-torino/"
           }
         ]
       },
       {
-        "id": "to-carignano-incidente",
-        "t": "Carignano, tre giovani morti in un incidente notturno in una rotonda",
-        "s": "Intorno alle 2 un'auto si è ribaltata nella rotonda tra strada Orbassano e via Virle: tre ragazzi tra 16 e 19 anni sono morti, un quarto occupante è grave all'ospedale di Cuneo. I carabinieri ricostruiscono la dinamica; si ipotizza una velocità eccessiva.",
-        "d": "2026-12-19",
+        "id": "to-mirafiori-droga",
+        "t": "Mirafiori, quasi dieci chili di droga nel bagagliaio: arrestata una donna di 23 anni",
+        "s": "Durante un controllo ad alto impatto in via Vigliani sono stati trovati 6,6 chili di marijuana e oltre 3 di hashish. La donna è ai domiciliari. Nell'operazione identificate 81 persone e controllati 44 veicoli.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/19/leggi-notizia/argomenti/cronaca-11/articolo/terribile-incidente-nella-notte-a-carignano-perde-la-vita-un-ragazzo-di-18-anni.html"
+            "n": "Torinoggi",
+            "url": "https://www.torinoggi.it/2026/12/20/leggi-notizia/argomenti/cronaca-11/articolo/quasi-10-chili-di-droga-in-auto-a-mirafiori-arrestata-una-23enne.html"
           }
         ]
       },
       {
-        "id": "to-sant-ambrogio",
-        "t": "Incidente a Sant'Ambrogio di Torino: quattro feriti, un 36enne in codice rosso a Rivoli",
-        "s": "Nella notte, verso le 23, più auto sono state coinvolte in uno scontro a Sant'Ambrogio. Un uomo di 36 anni è stato portato in codice rosso a Rivoli, gli altri tre feriti, meno gravi, all'ospedale San Luigi di Orbassano.",
-        "d": "2026-12-19",
+        "id": "to-molinette-fegato",
+        "t": "Molinette, un fegato diviso in due salva un bambino e un uomo",
+        "s": "Il trapianto è partito da un donatore a cuore fermo, con organi mantenuti da una macchina di circolazione extracorporea. Secondo l'équipe è il primo in Italia. Il bambino è in riabilitazione, l'uomo è tornato a casa.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/19/leggi-notizia/argomenti/cronaca-11/articolo/maxi-incidente-nella-notte-a-santambrogio-un-36enne-in-codice-rosso-a-rivoli.html"
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/20/molinette-torino-fegato-da-donatore-a-cuore-fermo-salva-due-vite/"
           }
         ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-sfruttamento-cuneo",
-        "t": "Cuneo: controllo giudiziario su un'azienda agricola per sfruttamento del lavoro",
-        "s": "Dopo la morte di un lavoratore straniero nel dormitorio aziendale, il gip ha disposto il controllo giudiziario e un sequestro preventivo fino a 22.392 euro. Tra le irregolarità contestate paghe di circa 6,50 euro l'ora e alloggi senza riscaldamento. Siamo alle indagini preliminari.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Targatocn",
-            "url": "https://www.targatocn.it/2026/12/19/leggi-notizia/argomenti/cronaca-1/articolo/sfruttamento-del-lavoro-controllo-giudiziario-di-unazienda-agricola-cuneese-e-sequestro-preventi.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-scuole-montagna",
-        "t": "Cuneese, scuole di montagna: entro il 2035 i bambini di 6-13 anni potrebbero scendere a 4.795",
-        "s": "Lo studio Uncem presentato a Cuneo stima il calo dagli attuali 5.641 a 4.795 senza migrazioni, o a 5.225 con flussi positivi. In Piemonte il 40,6% dei comuni totalmente montani non ha scuole statali. La Regione ha stanziato 750mila euro per il 2026-27.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Targatocn",
-            "url": "https://www.targatocn.it/2026/12/19/leggi-notizia/argomenti/attualita/articolo/scuole-di-montagna-il-cuneese-guarda-al-2035-i-flussi-migratori-possono-frenare-il-calo-degli-stud.html"
-          }
-        ]
-      },
-      {
         "id": "pi-neve-alpi",
-        "t": "Piemonte, neve sulle alte valli: fino a 30 centimetri oltre i 1.700 metri",
-        "s": "Una perturbazione porta piogge in pianura e neve tra sabato sera e la notte: 10-20 cm dai 1.500 metri, quota neve tra 800 e 1.500. Domenica i fenomeni si attenuano; lunedì possibile foehn nelle valli occidentali.",
-        "d": "2026-12-19",
+        "t": "Piemonte, neve fresca sulle Alpi: fino a 30 centimetri, lunedì torna il sole",
+        "s": "La perturbazione ha portato 20-30 cm in alta Val Susa, nelle valli di Lanzo e in Ossola. Fiocchi fino a Domodossola e Cuneo senza accumulo. Il Tanaro è cresciuto senza problemi. Da martedì 22 è attesa una nuova perturbazione.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "L'Agenda News",
-            "url": "https://www.lagendanews.com/neve-in-piemonte-sabato-domenica-alpi/"
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/20/neve-piogge-alpi-piemonte/"
           }
         ]
       },
       {
-        "id": "pi-savigliano-treno",
-        "t": "Savigliano, uomo investito da un treno: linee per Cuneo e Savona ferme fino alle 13.30",
-        "s": "Sabato mattina la circolazione è rimasta ferma tra Cavallermaggiore e Savigliano. I treni sono ripartiti gradualmente alle 13.30; Trenitalia ha attivato bus sostitutivi tra Carmagnola e Fossano.",
-        "d": "2026-12-19",
+        "id": "pi-strade-storiche",
+        "t": "Regione Piemonte, 750mila euro per il turismo outdoor: nove progetti sulle strade storiche di montagna",
+        "s": "Il bando del 1° ottobre finanzia a fondo perduto l'80% della spesa, fino a 200mila euro a progetto. I lavori sono previsti nelle province di Alessandria (3), Cuneo (3), Biella, Vercelli e Verbano-Cusio-Ossola. Le strade storiche censite sono 65.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Targatocn",
-            "url": "https://www.targatocn.it/2026/12/19/leggi-notizia/argomenti/attualita/articolo/savigliano-riattivata-la-circolazione-ferroviaria-dopo-linvestimento-mortale.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-cuneo-giunta",
-        "t": "Cuneo, approvato il bilancio previsionale: evitata la caduta della giunta e il commissariamento",
-        "s": "Si parla dei possibili successori della sindaca Manassero in caso di rinuncia a un secondo mandato: tra i nomi il vicesindaco Luca Serale, Cristina Clerico e Sara Tomatis.",
-        "d": "2026-12-20",
-        "fonti": [
-          {
-            "n": "Targatocn",
-            "url": "https://www.targatocn.it/2026/12/20/leggi-notizia/argomenti/politica/articolo/retroscena-cuneo-luca-serale-il-silente-protagonista-di-questa-convulsa-fase-politico-amministrativ.html"
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/20/750-mila-euro-per-il-turismo-outdoor-in-piemonte-previsti-9-interventi-su-strade-storiche-montane/"
           }
         ]
       }
     ],
     "eventi": [
       {
-        "id": "ev-gran-madre",
-        "t": "«Quando a Natale scoppiò la pace»: apertura del Sacrario della Gran Madre",
-        "s": "Visite al Sacrario Militare per ricordare le tregue di Natale della Prima guerra mondiale, a cura di AssoFanti Torino.",
-        "d": "2026-12-19",
-        "quando": "dom 20 dic, 10-12 e 15-17",
-        "dove": "Piazza Gran Madre, Torino",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/it/visita/eventi/natale-di-capitale-2026"
-          }
-        ]
-      },
-      {
         "id": "ev-avvento",
         "t": "Calendario dell’Avvento in piazza Castello",
         "s": "Ogni pomeriggio i Vigili del fuoco aprono una nuova casella del grande calendario.",
-        "d": "2026-12-19",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Turismo Torino",
@@ -349,7 +276,7 @@
         "id": "ev-luci-artista",
         "t": "Luci d'Artista: installazioni luminose in tutta la città",
         "s": "Le opere luminose d'artista illuminano le vie e le piazze di Torino per l'inverno.",
-        "d": "2026-12-19",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Turismo Torino",
@@ -364,7 +291,7 @@
         "id": "ev-villaggio",
         "t": "Villaggio di Natale e pista di pattinaggio in piazza Solferino",
         "s": "Casette del mercatino e pista del ghiaccio nel centro città.",
-        "d": "2026-12-19",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Turismo Torino",
@@ -376,24 +303,10 @@
         "dove": "Piazza Solferino, Torino"
       },
       {
-        "id": "ev-lets-christmas",
-        "t": "Let's Christmas Show 2026",
-        "s": "Spettacolo natalizio nel programma degli eventi di Natale a Torino.",
-        "d": "2026-12-19",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/it/visita/eventi/eventi-di-natale-da-non-perdere-a-torino-2026-2027"
-          }
-        ],
-        "quando": "dom 20 dic 2026 (orario sul sito)",
-        "dove": "Teatro San Giuseppe, Torino"
-      },
-      {
         "id": "ev-palazzo-madama-giardini",
         "t": "Giardini. L'arte di vivere la natura nel Settecento, mostra a Palazzo Madama",
         "s": "Esposizione dedicata ai giardini e al rapporto con la natura nel Settecento, in corso nel museo di piazza Castello.",
-        "d": "2026-12-19",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Eventi Città di Torino",
@@ -407,7 +320,7 @@
         "id": "ev-tiepolo",
         "t": "I disegni dei Tiepolo, padre e figlio, ai Musei Reali",
         "s": "Mostra sull'opera grafica di Giambattista e Giandomenico Tiepolo.",
-        "d": "2026-12-19",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Turismo Torino",
@@ -423,7 +336,7 @@
         "id": "ev-reggia",
         "t": "Sere di Natale alla Reggia di Venaria",
         "s": "Visite serali al Piano nobile e alla mostra «Atelier dei Moderni».",
-        "d": "2026-12-19",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Turismo Torino",
@@ -435,19 +348,32 @@
         "costo": "15 € (8 € solo Piano nobile)"
       },
       {
-        "id": "ev-cuneo-domenica",
-        "t": "Cuneo: mercatini «Made in Cuneo» e mostra «Roald Dahl & Quentin Blake»",
-        "s": "Mercatino natalizio in via Roma (con maltempo in piazza Seminario) e mostra allo Spazio Innovazione; alle 17 proiezione di «Willy Wonka» allo Spazio Incontri.",
-        "d": "2026-12-20",
+        "id": "ev-natale-barocco",
+        "t": "Natale Barocco: musica e cioccolato a Palazzo Barolo",
+        "s": "Appuntamento natalizio nel Salone delle Feste di Palazzo Barolo che unisce musica barocca e cioccolato.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Targatocn",
-            "url": "https://www.targatocn.it/2026/12/20/leggi-notizia/argomenti/eventi/articolo/domenica-in-granda-tra-mercatini-di-natale-sapori-della-tradizione-e-attivita-allaria-aperta.html"
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/it/visita/eventi/natale-barocco-musica-and-cioccolato"
           }
         ],
-        "quando": "dom 20 dic: mercatini 10:30-19:30; mostra 9-13 e 14-19:30",
-        "dove": "via Roma, Cuneo",
-        "costo": "gratis"
+        "quando": "dom 27 dic 2026, 16:00-17:30",
+        "dove": "Palazzo Barolo, via delle Orfane 7, Torino"
+      },
+      {
+        "id": "ev-giaveno-luci",
+        "t": "Festival delle Luci a Giaveno",
+        "s": "Concerti, mercatini e appuntamenti nel centro storico di Giaveno durante le feste, con orari diversi per ogni evento.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/it/visita/eventi/festival-delle-luci-2026"
+          }
+        ],
+        "quando": "fino al 6 gen 2027 (orari di ogni appuntamento sul sito)",
+        "dove": "Centro storico, Giaveno"
       }
     ],
     "spettacoli": [
@@ -455,14 +381,10 @@
         "id": "spe-cin-avengers",
         "t": "Avengers: Doomsday",
         "s": "Film d'azione e fantascienza dei fratelli Russo: eroi di più universi Marvel si alleano contro Victor Von Doom mentre il Multiverso rischia il collasso.",
-        "d": "2026-12-20",
-        "quando": "oggi dom 20 dic, orari indicativi: The Space dalle 10:00 alle 22:40; Cinema Ideal 15:00, 17:00, 18:05, 18:30, 21:10, V.O. sottotitolata 20:10",
+        "d": "2026-12-21",
+        "quando": "da lun 21 dic; orari indicativi dalla scheda del Cinema Ideal: 15:00, 18:05, 21:10 (V.O. sottotitolata 20:10); The Space: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
-          {
-            "n": "MYmovies (The Space)",
-            "url": "https://www.mymovies.it/cinema/torino/5884/"
-          },
           {
             "n": "MYmovies (Cinema Ideal)",
             "url": "https://www.mymovies.it/cinema/torino/5071/"
@@ -473,8 +395,8 @@
         "id": "spe-cin-dune",
         "t": "Dune: Parte Tre",
         "s": "Fantascienza di Denis Villeneuve: diciassette anni dopo la guerra, Irulan si unisce a una congiura contro Paul Atreides.",
-        "d": "2026-12-20",
-        "quando": "oggi dom 20 dic, orari indicativi: The Space 11:00, 14:15, 17:30, 20:45, 21:45; Cinema Ideal 15:30, 18:30, 21:30 (V.O. sottotitolata 21:30)",
+        "d": "2026-12-21",
+        "quando": "da lun 21 dic; orari indicativi dalla scheda del Cinema Ideal: 15:30, 18:30, 21:30; The Space: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
@@ -487,8 +409,8 @@
         "id": "spe-cin-nella-gioia",
         "t": "Nella gioia e nel dolore",
         "s": "Drammatico di Ferzan Ozpetek: un'attrice di cinquant'anni scopre un Alzheimer precoce e gli amici le restano accanto.",
-        "d": "2026-12-20",
-        "quando": "oggi dom 20 dic, orari indicativi: The Space 10:00, 14:50, 17:20, 20:30; Cinema Ideal 15:40, 18:20, 21:00",
+        "d": "2026-12-21",
+        "quando": "da lun 21 dic; orari indicativi dalla scheda del Cinema Ideal: 15:40, 18:20, 21:00; The Space: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
@@ -501,8 +423,8 @@
         "id": "spe-cin-succedera",
         "t": "Succederà questa notte",
         "s": "Commedia sentimentale di Nanni Moretti: Greta e Matteo si incontrano sempre nel momento sbagliato, ma continuano a sperare.",
-        "d": "2026-12-20",
-        "quando": "oggi dom 20 dic, 19:10; altri orari sul sito della sala",
+        "d": "2026-12-21",
+        "quando": "da lun 21 dic; orari sul sito della sala",
         "dove": "The Space Cinema Torino",
         "fonti": [
           {
@@ -515,8 +437,8 @@
         "id": "spe-cin-notte-fragole",
         "t": "La notte delle fragole (commedia)",
         "s": "Commedia di Alessandro Genovesi: l'equilibrio di una famiglia cambia quando l'ex di una moglie chiede ospitalità.",
-        "d": "2026-12-20",
-        "quando": "oggi dom 20 dic, 23:25 e 00:25; altri orari sul sito della sala",
+        "d": "2026-12-21",
+        "quando": "da lun 21 dic; orari sul sito della sala",
         "dove": "The Space Cinema Torino",
         "fonti": [
           {
@@ -529,8 +451,8 @@
         "id": "spe-cin-hexe",
         "t": "Hexe - Il regno delle streghe (per tutti)",
         "s": "Animazione di Jason Hand e Fawn Veerasunthorn: la sedicenne Billie scopre di avere poteri magici e arriva nel regno incantato di Hexe.",
-        "d": "2026-12-20",
-        "quando": "oggi dom 20 dic, orari indicativi: The Space 13:05; Cinema Ideal 15:00",
+        "d": "2026-12-21",
+        "quando": "da lun 21 dic; orario indicativo dalla scheda del Cinema Ideal: 15:00; The Space: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
@@ -543,21 +465,21 @@
         "id": "spe-tea-schiaccianoci",
         "t": "Lo Schiaccianoci con il Balletto dell'Opera di Tbilisi al Teatro Regio",
         "s": "Balletto di Nina Ananiashvili e Aleksej Fadeečev con il Balletto dell'Opera di Tbilisi, l'Orchestra e il Coro di voci bianche del Regio; direttore Levan Jagaev.",
-        "d": "2026-12-19",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Teatro Regio Torino",
             "url": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/nutcracker"
           }
         ],
-        "quando": "fino al 29 dic: dom 20 ore 15:00; lun 21, mar 22, mer 23 ore 20:00; poi 27-29 dic (orari sul sito)",
+        "quando": "lun 21, mar 22 e mer 23 dic ore 20:00; poi 27-29 dic (orari sul sito), fino al 29 dic",
         "dove": "Teatro Regio, Torino"
       },
       {
         "id": "spe-tea-rosencrantz",
         "t": "Rosencrantz e Guildenstern sono morti, di Tom Stoppard, regia di Alberto Rizzi",
         "s": "Commedia di Tom Stoppard, regia di Alberto Rizzi, con Francesco Pannofino, Francesco Acquaroli e Paolo Sassanelli (1 ora e 20 minuti, senza intervallo).",
-        "d": "2026-12-19",
+        "d": "2026-12-21",
         "quando": "lun 21 e mar 22 dic ore 19:30; mer 23 dic ore 20:45",
         "dove": "Teatro Carignano, Torino",
         "fonti": [
@@ -566,6 +488,20 @@
             "url": "https://www.teatrostabiletorino.it/en/cartellone/rosencrantz-e-guildenstern-sono-morti-21-23-dic-2026/"
           }
         ]
+      },
+      {
+        "id": "spe-tea-nel-blu",
+        "t": "Nel blu, di e con Mario Perrotta, musiche di Domenico Modugno",
+        "s": "Spettacolo musicale scritto e interpretato da Mario Perrotta con tre musicisti (pianoforte e fisarmonica, chitarra e mandolino, violoncello); regia in collaborazione con Paola Roscioli. Durata 1 ora e 30 minuti.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Teatro Stabile Torino",
+            "url": "https://www.teatrostabiletorino.it/en/cartellone/nel-blu-26-dic-2026-3-gen-2027/"
+          }
+        ],
+        "quando": "dal 26 dic al 3 gen 2027: sab 26 ore 19:30; dom 27 ore 16:00; lun 28 e mar 29 ore 19:30; mer 30 ore 20:45; gio 31 ore 20:30; ven 1 gen ore 20:45; sab 2 ore 19:30; dom 3 ore 16:00",
+        "dove": "Teatro Gobetti, Torino"
       }
     ],
     "concerti": [
@@ -643,6 +579,21 @@
             "url": "https://lingottomusica.it/en/evento/daniil-trifonov/"
           }
         ]
+      },
+      {
+        "id": "co-cavalli-mongoli",
+        "t": "Cavalli Mongoli in concerto",
+        "s": "Serata di musica dal vivo all'Hiroshima.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Hiroshima Mon Amour",
+            "url": "https://hiroshimamonamour.org/eventi/cavalli-mongoli/"
+          }
+        ],
+        "quando": "ven 15 gen 2027, 21:00",
+        "dove": "Hiroshima Mon Amour, Torino",
+        "costo": "10 €"
       },
       {
         "id": "co-boosta-fusions",
@@ -801,19 +752,19 @@
         ]
       },
       {
-        "id": "co-pezzali",
-        "t": "Max Pezzali con «Max Forever» in cinque serate",
-        "s": "Tre date torinesi del tour con i brani della storia di Max Pezzali.",
-        "d": "2026-12-07",
-        "quando": "lun 8, mar 9, gio 11, sab 13 e dom 14 mar 2027, 21:00",
-        "dove": "Inalpi Arena, Torino",
-        "costo": "13 e 14 mar esauriti; per le altre date sul sito del venditore",
+        "id": "co-marky-ramone",
+        "t": "Marky Ramone's in concerto",
+        "s": "Concerto rock del batterista storico dei Ramones con la sua band.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Inalpi Arena",
-            "url": "https://www.inalpiarena.it/eventi/max-pezzali-tickets-ae1329"
+            "n": "Hiroshima Mon Amour",
+            "url": "https://hiroshimamonamour.org/eventi/marky-ramones/"
           }
-        ]
+        ],
+        "quando": "dom 7 mar 2027, 21:00",
+        "dove": "Hiroshima Mon Amour, Torino",
+        "costo": "28 €"
       },
       {
         "id": "co-seun-kuti",
@@ -831,6 +782,21 @@
         "costo": "25 €"
       },
       {
+        "id": "co-rancore",
+        "t": "Rancore in concerto",
+        "s": "Concerto del rapper e cantautore romano.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Hiroshima Mon Amour",
+            "url": "https://hiroshimamonamour.org/eventi/rancore-4/"
+          }
+        ],
+        "quando": "gio 11 mar 2027, 21:00",
+        "dove": "Hiroshima Mon Amour, Torino",
+        "costo": "22 €"
+      },
+      {
         "id": "co-glory",
         "t": "«Glory»: Battistoni dirige Orchestra e Coro del Teatro Regio",
         "s": "Concerto sinfonico-corale della stagione 2026-2027 del Regio.",
@@ -846,6 +812,21 @@
         "costo": "prezzi sul sito"
       },
       {
+        "id": "co-pezzali",
+        "t": "Max Pezzali con «Max Forever» in cinque serate",
+        "s": "Tre date torinesi del tour con i brani della storia di Max Pezzali.",
+        "d": "2026-12-07",
+        "quando": "lun 8, mar 9, gio 11, sab 13 e dom 14 mar 2027, 21:00",
+        "dove": "Inalpi Arena, Torino",
+        "costo": "13 e 14 mar esauriti; per le altre date sul sito del venditore",
+        "fonti": [
+          {
+            "n": "Inalpi Arena",
+            "url": "https://www.inalpiarena.it/eventi/max-pezzali-tickets-ae1329"
+          }
+        ]
+      },
+      {
         "id": "co-de-gregori",
         "t": "Francesco De Gregori, tour nei teatri 2027",
         "s": "Concerto del cantautore romano nella tournée teatrale «Nevergreen».",
@@ -859,6 +840,21 @@
             "url": "https://www.ticketone.it/event/francesco-de-gregori-nevergreen-perfette-sconosciute-teatri-2027-teatro-colosseo-22129990/"
           }
         ]
+      },
+      {
+        "id": "co-paola-turci",
+        "t": "Paola Turci in concerto",
+        "s": "Concerto della cantautrice pop e rock.",
+        "d": "2026-12-21",
+        "fonti": [
+          {
+            "n": "Hiroshima Mon Amour",
+            "url": "https://hiroshimamonamour.org/eventi/paola-turci/"
+          }
+        ],
+        "quando": "mer 24 mar 2027, 21:00",
+        "dove": "Hiroshima Mon Amour, Torino",
+        "costo": "30 €"
       },
       {
         "id": "co-gazzelle",
@@ -955,26 +951,26 @@
     "scienza": [],
     "tecnologia": [
       {
-        "id": "te-anthropic-limiti",
-        "t": "Anthropic limiterà Claude sulle richieste di preaddestramento di nuove intelligenze artificiali",
-        "s": "Dal prossimo modello della serie Opus, Claude rifiuterà richieste su preaddestramento, dati di addestramento e metodi per accelerare lo sviluppo di modelli. Le richieste verranno dirottate su una versione precedente. Le restrizioni non riguardano i modelli usati nella ricerca interna dell'azienda.",
-        "d": "2026-12-19",
+        "id": "te-astra-capacita",
+        "t": "Astra 6.3 di OpenAI: le capacità mostrate sui social sono in parte esagerate",
+        "s": "Video virali attribuiscono al modello la lettura del labiale e la ricostruzione di documenti distrutti. I test indipendenti confermano solo in parte: indovinato un PIN a quattro cifre in quattro casi su cinque, circa un terzo delle parole lette sul labiale.",
+        "d": "2026-12-21",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/"
+            "url": "https://www.ilpost.it/2026/12/20/capacita-astra-openai-esagerate/"
           }
         ]
       },
       {
-        "id": "te-nanda-dimissioni",
-        "t": "Google DeepMind, si dimette Neel Nanda: «rischio di un incidente Chernobyl dell'IA»",
-        "s": "Il responsabile del team di interpretabilità dice che il settore corre troppo e rischia di non capire più i modelli. Passa a Metr, organizzazione che valuta i rischi dell'IA. Google non ha commentato, secondo quanto riportato dal Guardian.",
-        "d": "2026-12-19",
+        "id": "te-assistenza-umano",
+        "t": "Assistenza clienti con IA: cresce la richiesta del diritto a parlare con una persona",
+        "s": "Il sindaco di New York Mamdani sostiene una proposta che obbliga le aziende a offrire assistenza umana. In Spagna e California esistono già vincoli; in Italia ci sono proposte di legge e un emendamento. A livello Ue il Digital Fairness Act proposto prevede lo stesso diritto.",
+        "d": "2026-12-21",
         "fonti": [
           {
-            "n": "Adnkronos",
-            "url": "https://www.adnkronos.com/economia/ia-allarme-chernobyl-ricercatore-google_7wy0PYfVnDcByNQ5uJGJ36"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/20/assistenza-clienti-ai-umani/"
           }
         ]
       }
@@ -982,10 +978,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-20T13:05+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 68,
-      "note": "Fonti lette: Adnkronos, Sky TG24, Il Post, Targatocn, L'Agenda News, Al Jazeera (en), siti ufficiali di Turismo Torino, Teatro Stabile, MYmovies, The Space (ripresi dal mattino). Scartati per la lettura libera: Euronews (articolo premium) e le pagine ANSA (avviso cookie/abbonamento Consentless). TorinoToday non leggibile. Reuters, BBC, Guardian e altre grandi testate estere non raggiungibili dalla ricerca. Cultura e scienza vuote. Concerti e cinema ripresi dal mattino (non è lunedì), tolti due spettacoli teatrali finiti. Copia locale già allineata a origin/main."
+      "at": "2026-12-21T05:34+01:00",
+      "edizione": "mattina",
+      "notizie": 67,
+      "note": "Fonti lette: Adnkronos, Sky TG24, Il Post, Fanpage, Quotidiano Piemontese, Torinoggi, Al Jazeera (en), siti ufficiali di Turismo Torino, Comune di Torino, Teatro Stabile, Hiroshima Mon Amour, MYmovies, ComingSoon, The Space. Scartati per la lettura libera: pagine ANSA (avviso cookie con abbonamento Consentless a 10 articoli) ed Euronews (articolo premium). Non raggiungibili: TorinoToday (lettura), Rai News e Wired (ricerca), Reuters, BBC, Guardian e altre grandi testate estere. Lunedì: concerti ripassati sui siti di Hiroshima Mon Amour, Inalpi Arena e Unione Musicale, con 4 aggiunte (Cavalli Mongoli, Marky Ramone's, Rancore, Paola Turci); il resto ripreso dall'edizione precedente. Cultura e scienza vuote. Copia locale riallineata a origin/main."
     }
   ]
 }
