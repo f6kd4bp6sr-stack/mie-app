@@ -1,7 +1,7 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-20T16:50:00+01:00",
+  "updated": "2026-12-21T01:01:00+01:00",
   "voci": [
     {
       "id": "n20261219-fondo184",
@@ -673,8 +673,8 @@
       "n": "INPS",
       "url": "https://www.inps.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-20T01:02:00+01:00",
-      "esito": "ok"
+      "ultimo": "2026-12-21T01:01:00+01:00",
+      "esito": "ok (messaggio 4153 e circolare 121 senza testo leggibile)"
     },
     {
       "n": "Ministero del Lavoro",
@@ -743,14 +743,14 @@
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-20T01:02:00+01:00",
+      "ultimo": "2026-12-21T01:01:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-20T01:02:00+01:00",
+      "ultimo": "2026-12-21T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -848,7 +848,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-20T01:02:00+01:00",
+      "ultimo": "2026-12-21T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -904,7 +904,7 @@
       "n": "QuiFinanza",
       "url": "https://quifinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-19T01:03:00+01:00",
+      "ultimo": "2026-12-21T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -918,7 +918,7 @@
       "n": "Milano Finanza",
       "url": "https://www.milanofinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-10-31T09:15:00+01:00",
+      "ultimo": "2026-12-21T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -1050,11 +1050,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-15T01:02:00+01:00",
-      "notizie": 0,
-      "note": "giro di martedì 15/12: nessuna notizia nuova verificata (SILF fermo all'11/12, USIF e QuiFinanza solo materiale già presente; informazionefiscale 11/12: gli emendamenti del Governo non toccano la previdenza dedicata, prossima seduta della Commissione Bilancio il 15/12, aula alla Camera attesa dal 18/12, già nota). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12, riletto su Infodifesa; coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati: inflazione definitiva di novembre attesa il 16/12; BCE invariata; BTP 10 anni nessun dato più recente con doppia fonte (SoldiOnline 4,15% al 10/12 già superato dall'11/12); conti deposito 12/24/36 mesi riletti su conti-deposito.net, invariati (il miglior libero oggi è Trade Republic 4%, non banca italiana: resta il dato precedente). BBVA cambia a gennaio. Prodotti invariati. Fonti ufficiali non riviste una a una in questo giro (solo ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main"
-    },
-    {
       "at": "2026-12-16T01:02:00+01:00",
       "notizie": 0,
       "note": "giro di mercoledì 16/12: nessuna notizia nuova verificata (QuiFinanza 10/12 su aumenti a regime fino a 216 euro, DPR in vigore dal 19/12 e arretrati attesi gennaio-febbraio 2027: stime sindacali già coperte). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati: ISTAT, definitivo di novembre non ancora disponibile alla ricerca (resta il provvisorio 5,5%); BCE invariata; BTP 10 anni nessun dato più recente con doppia fonte; conti deposito invariati; BBVA cambia a gennaio. Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate su ISTAT, Camera, sindacati). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main"
@@ -1078,6 +1073,11 @@
       "at": "2026-12-20T01:02:00+01:00",
       "notizie": 1,
       "note": "giro di domenica 20/12: 1 notizia nuova (19/12: secondo Infodifesa, letta due volte, il fondo da 18,4 miliardi, art. 52-bis, è stato approvato in Commissione Bilancio, voto in Aula atteso il 20/12; nessuna seconda fonte né comunicato ufficiale; sindacati GdF senza comunicati nuovi dopo il 18/12). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni con dati non coincidenti (4,18% chiusura 18/12 SoldiOnline, 4,21% apertura QuiFinanza), resta 4,2% al 17/12; BCE 2,75%, inflazione 5,4%, conti deposito e BBVA senza novità. Prodotti invariati. Messaggio INPS 4153 del 14/12 non leggibile (pagina senza testo). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con checkout"
+    },
+    {
+      "at": "2026-12-21T01:01:00+01:00",
+      "notizie": 0,
+      "note": "giro di lunedì 21/12: nessuna notizia nuova verificata (SILF, USIF e Infodifesa senza comunicati nuovi su previdenza dedicata dopo il 19/12: esito del voto in Aula del 20/12 non riportato; circolare INPS 121 dell'11/12 e messaggio 4153 senza testo leggibile). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BTP 10 anni 4,2% riletto al 18/12 con due fonti (4,19% e 4,21%, in corso di seduta); BCE 2,75%, inflazione 5,4%, BTP 2 e 5 anni, conti deposito e BBVA invariati (Facile.it indica 24 mesi 4,10% Guber Banca, una sola fonte: non entra). Prodotti invariati. Tema fondi non cercato (tolto il 14/11). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: giro del lunedì fatto. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con checkout"
     }
   ],
   "mercati": [
@@ -1125,11 +1125,11 @@
       "id": "btp10",
       "t": "BTP a 10 anni (rendimento lordo)",
       "valore": 4.2,
-      "d": "2026-12-17",
-      "fonte": "SoldiOnline",
-      "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-scende-a-1008-punti-cosa-sta-succedendo-ai-rendimenti",
+      "d": "2026-12-18",
+      "fonte": "Milano Finanza e QuiFinanza",
+      "url": "https://www.milanofinanza.it/news/rendimenti-dei-titoli-di-stato-stabili-202612181447107848",
       "unita": "%",
-      "nota": "chiusura del 17/12, spread 100,8 punti (+6,2 punti base sul giorno prima); QuiFinanza 17/12 mattina 4,17%, spread 103 (coincidono entro 0,05 punti)"
+      "nota": "18/12, dato in corso di seduta: 4,19% (Milano Finanza, ore 15) e 4,21% (QuiFinanza, apertura; spread 101 punti), coincidono entro 0,05 punti; chiusura 17/12 4,2%"
     },
     {
       "id": "btpv",
