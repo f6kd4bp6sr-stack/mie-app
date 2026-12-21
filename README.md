@@ -10,6 +10,8 @@ Cinque app separate pubblicate con GitHub Pages dallo stesso repository. Ognuna 
 | 🚋 **Muoviti** (iPhone) | [/mie-app/muoviti/](https://f6kd4bp6sr-stack.github.io/mie-app/muoviti/) | `muoviti/` | [`sorgenti/muoviti/`](sorgenti/muoviti/README.md) | chiavi `mv-…` (es. `mv-casa`, `mv-out3`, `mv-mine`, `mv-giorni`, `mv-vac`) | `muoviti-…` |
 | 👪 **Family** (iPhone) | Regia dentro Muoviti ([/mie-app/muoviti/#family](https://f6kd4bp6sr-stack.github.io/mie-app/muoviti/#family)); ingressi `/family/a/` … `/e/` | `family/` (+ `muoviti/family-*.js`) | [`sorgenti/family/`](sorgenti/family/README.md) | chiavi `fm-…` | `family-…` |
 
+**21/12/2026 — Festa e Stampa** (la festa del QR e le lettere di Natale da stampare) si sono spostate nel repository nuovo «App-trasporti», insieme a Family e Muoviti: qui non ci sono più. Le lettere si stampano dalla Regia della nuova installazione.
+
 Gli indirizzi non cambiano: le icone sulla schermata Home e i dati salvati restano.
 
 Punti di contatto voluti: Pianificazione pubblica `licenze/mondo-sync.js`, che «Il mio mondo» usa per mandare ai genitori i progressi cifrati; Muoviti ospita la Regia di Family con il motore `sorgenti/family/motore.js`.
