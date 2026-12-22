@@ -1,8 +1,47 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-21T01:01:00+01:00",
+  "updated": "2026-12-22T01:01:00+01:00",
   "voci": [
+    {
+      "id": "n20261221-aulabilancio",
+      "d": "2026-12-21",
+      "titolo": "Legge di bilancio 2027: fiducia alla Camera il 21/12, voto finale il 22/12; il fondo previdenziale è nell'art. 52-bis",
+      "sintesi": "Secondo Infodifesa (21/12) l'art. 52-bis del maxiemendamento istituisce presso il MEF il Fondo per la specificità previdenziale: 18,434 miliardi dal 2030 al 2063 (36 milioni nel 2030, circa 1,086 miliardi l'anno dal 2063). Calendario (Fanpage 21/12, Tgcom24 19/12, pmi.it): fiducia alla Camera il 21/12, voto finale il 22/12, Senato entro il 31/12 (secondo pmi.it Aula dal 28/12). L'esito della fiducia non è ancora riportato. Nessun comunicato ufficiale trovato.",
+      "fonte": "Infodifesa",
+      "url": "https://infodifesa.it/pensioni-militari-forze-ordine-18-miliardi-2063-regole-calcolo/",
+      "fonti2": [
+        "https://www.fanpage.it/live/manovra-2027-diretta-voto-di-fiducia-alla-camera-21-dicembre/",
+        "https://www.tgcom24.mediaset.it/politica/manovra-bilancio-2027-quota-64-pensioni-votazioni_120299214-202602k.shtml",
+        "https://www.pmi.it/economia/mercati/498637/manovra-2027.html"
+      ],
+      "temi": [
+        "previdenza"
+      ],
+      "tocca": [
+        "moltiplicatore",
+        "coefficienti"
+      ],
+      "effetto": "Per ora non cambia nulla per chi va in pensione: il fondo non modifica coefficienti né requisiti e le risorse partono dal 2030; il testo è ancora in esame in Parlamento."
+    },
+    {
+      "id": "n20261220-usifpunto",
+      "d": "2026-12-20",
+      "titolo": "Previdenza dedicata: secondo USIF il fondo è «uno strumento, non il risultato»; risorse dal 2030 e confronto da aprire",
+      "sintesi": "Secondo USIF (20/12, letto due volte) dopo il confronto del 16/12 a Palazzo Vidoni il Governo ha ritirato la proposta contestata (mesi figurativi per chi è in servizio, previdenza complementare per i neoassunti) e si è aperta la strada a un fondo specifico, con risorse dal 2030 fino a circa 1,086 miliardi l'anno dal 2063. Il sindacato chiede un confronto su criteri, destinatari e benefici (anche per chi è vicino alla pensione o già in quiescenza) e su come finanziare gli anni prima del 2030. Una sola fonte; nessun comunicato ufficiale.",
+      "fonte": "USIF",
+      "url": "https://usif.it/notizie/previdenza-dedicata-a-che-punto-siamo.html",
+      "fonti2": [],
+      "temi": [
+        "previdenza",
+        "contratto"
+      ],
+      "tocca": [
+        "moltiplicatore",
+        "arretrati"
+      ],
+      "effetto": "Per ora non cambia nulla per chi va in pensione: criteri e benefici del fondo sono ancora da definire al tavolo con il Governo."
+    },
     {
       "id": "n20261219-fondo184",
       "d": "2026-12-19",
@@ -743,14 +782,14 @@
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-21T01:01:00+01:00",
+      "ultimo": "2026-12-22T01:01:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-21T01:01:00+01:00",
+      "ultimo": "2026-12-22T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -848,7 +887,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-21T01:01:00+01:00",
+      "ultimo": "2026-12-22T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -890,7 +929,7 @@
       "n": "Sky TG24",
       "url": "https://tg24.sky.it/economia",
       "tipo": "testata",
-      "ultimo": "2026-12-01T01:07:00+01:00",
+      "ultimo": "2026-12-22T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -904,7 +943,7 @@
       "n": "QuiFinanza",
       "url": "https://quifinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-21T01:01:00+01:00",
+      "ultimo": "2026-12-22T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -918,7 +957,7 @@
       "n": "Milano Finanza",
       "url": "https://www.milanofinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-21T01:01:00+01:00",
+      "ultimo": "2026-12-22T01:01:00+01:00",
       "esito": "ok"
     },
     {
@@ -1050,11 +1089,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-16T01:02:00+01:00",
-      "notizie": 0,
-      "note": "giro di mercoledì 16/12: nessuna notizia nuova verificata (QuiFinanza 10/12 su aumenti a regime fino a 216 euro, DPR in vigore dal 19/12 e arretrati attesi gennaio-febbraio 2027: stime sindacali già coperte). Parametri invariati (DPR in Gazzetta il 4/12, coefficienti, tasso 2026; quota F.A.F. 2027 attesa). Mercati: ISTAT, definitivo di novembre non ancora disponibile alla ricerca (resta il provvisorio 5,5%); BCE invariata; BTP 10 anni nessun dato più recente con doppia fonte; conti deposito invariati; BBVA cambia a gennaio. Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate su ISTAT, Camera, sindacati). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main"
-    },
-    {
       "at": "2026-12-17T01:03:00+01:00",
       "notizie": 1,
       "note": "giro di giovedì 17/12: 1 notizia nuova (16/12: il Governo ha ritirato l'emendamento sulla previdenza dedicata dopo il tavolo del 15/12, secondo Infodifesa e USIF-SILF-SIAF; nessun comunicato ufficiale trovato). Inflazione definitiva di novembre 5,4% (ISTAT 16/12, letta due volte). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). BCE: decisione di dicembre attesa nel pomeriggio, resta il dato precedente. BTP 10 anni 4,13% anche il 14 e 16/12 (solo QuiFinanza, senza seconda fonte: resta il dato dell'11/12); conti deposito, BBVA, prodotti invariati. Fonti ufficiali viste solo con ricerche mirate (non una a una). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale allineata a origin/main"
@@ -1078,6 +1112,11 @@
       "at": "2026-12-21T01:01:00+01:00",
       "notizie": 0,
       "note": "giro di lunedì 21/12: nessuna notizia nuova verificata (SILF, USIF e Infodifesa senza comunicati nuovi su previdenza dedicata dopo il 19/12: esito del voto in Aula del 20/12 non riportato; circolare INPS 121 dell'11/12 e messaggio 4153 senza testo leggibile). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BTP 10 anni 4,2% riletto al 18/12 con due fonti (4,19% e 4,21%, in corso di seduta); BCE 2,75%, inflazione 5,4%, BTP 2 e 5 anni, conti deposito e BBVA invariati (Facile.it indica 24 mesi 4,10% Guber Banca, una sola fonte: non entra). Prodotti invariati. Tema fondi non cercato (tolto il 14/11). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: giro del lunedì fatto. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con checkout"
+    },
+    {
+      "at": "2026-12-22T01:01:00+01:00",
+      "notizie": 2,
+      "note": "giro di martedì 22/12: 2 notizie nuove (21/12: art. 52-bis, calendario della legge di bilancio con fiducia alla Camera il 21/12, voto finale il 22/12 e Senato entro il 31/12, letto su Infodifesa, Fanpage, Tgcom24 e pmi.it, esito della fiducia non ancora riportato; 20/12: comunicato USIF «A che punto siamo?», letto due volte). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni senza dati coincidenti più recenti del 18/12; BCE, inflazione, conti deposito e BBVA senza novità. Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main"
     }
   ],
   "mercati": [
