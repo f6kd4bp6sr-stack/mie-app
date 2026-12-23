@@ -1,7 +1,7 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-23T01:02:00+01:00",
+  "updated": "2026-12-23T23:12:00+01:00",
   "voci": [
     {
       "id": "n20261222-camerasi",
@@ -281,6 +281,28 @@
         "ausiliaria"
       ],
       "effetto": "Per ora non cambia nulla: è solo una bozza. Se approvata, aumenterebbe l'importo della quota contributiva della pensione per chi cessa dal 2027, non per chi è già in pensione."
+    },
+    {
+      "id": "n20261117-vicebrigadieri",
+      "d": "2026-11-17",
+      "titolo": "Vice Brigadieri GdF ex App. Sc. Q.S.: aumenti e arretrati fermi; per il SILF la Ragioneria può rispondere entro l'anno",
+      "sintesi": "Secondo il SILF (17/11), sull'assegno ad personam dei Vice Brigadieri una risposta definitiva della Ragioneria Generale dello Stato potrebbe arrivare entro l'anno: non è una scadenza ufficiale. Per il sindacato l'adeguamento è fermo da circa 3 anni (nota 221 del 22/7: corsi dal 24° al 28°, 24° pochi casi). Il punto: assegno «per differenza parametro» (art. 3 c. 6 D.Lgs. 193/2003) oppure omnicomprensivo (art. 45 D.Lgs. 95/2017). SILF e USMIA indicano circa 80 € al mese non pagati. Ricorsi al TAR: SILF, iscrizione entro il 31/12/2026; SINAFI, adesioni chiuse il 10/10, avviso di avvio del 26/11; USMIA lo propone senza scadenze. Nessun atto ufficiale trovato.",
+      "fonte": "SILF",
+      "url": "https://www.silfnazionale.it/2026/11/17/incontro-con-il-sottosegretario-freni-abbiamo-limpressione-che-il-mef-non-possa-o-non-voglia-occuparsi-dei-finanzieri/",
+      "fonti2": [
+        "https://www.silfnazionale.it/2026/09/18/ricorso-gratuito-per-i-vicebrigadieri/",
+        "https://www.silfnazionale.it/wp-content/uploads/2026/07/SILF-221-2026-Assegno-ad-personam.pdf",
+        "https://www.sinafi.org/avviso-per-i-vicebrigadieri-ricorso-gratuito-per-ladeguamento-stipendiale-e-la-corresponsione-dellassegno-perequativo-e-degli-arretrati/",
+        "https://www.usmia.it/ricorso-vbrig"
+      ],
+      "temi": [
+        "contratto"
+      ],
+      "tocca": [
+        "arretrati",
+        "aumenti"
+      ],
+      "effetto": "Per ora non cambia nulla. Secondo il SILF, con l'adeguamento salirebbero l'indennità mensile pensionabile e l'assegno di funzione."
     },
     {
       "id": "n20261113-maggioranza",
@@ -1108,11 +1130,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-18T01:01:00+01:00",
-      "notizie": 0,
-      "note": "giro di venerdì 18/12: nessuna notizia nuova verificata (previdenza dedicata: sul sito SILF e USIF solo il comunicato del 16/12, già presente; Infodifesa senza novità dopo il ritiro dell'emendamento). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BCE sui depositi 2,75% (decisione 17/12, efficace dal 23/12; letta due volte su ecb.europa.eu, confermata da SoldiOnline); BTP 10 anni 4,2% (chiusura 17/12, SoldiOnline + QuiFinanza); conti deposito vincolati 4,0/4,0/3,75% riletti su conti-deposito.net il 18/12, invariati; il libero resta quello di prima (la home indica Conto Progetto 4% promozionale ma senza seconda fonte); BBVA cambia a gennaio (la base segue il tasso BCE); BTP 2 e 5 anni senza dato nuovo con doppia fonte. Prodotti invariati. Tema fondi non cercato (tolto il 14/11). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con fetch e reset"
-    },
-    {
       "at": "2026-12-19T01:03:00+01:00",
       "notizie": 1,
       "note": "giro di sabato 19/12: 1 notizia nuova (18/12: emendamento del Governo del 17/12 che istituisce un nuovo fondo per la previdenza dedicata fino a 1.086 milioni l'anno nel 2063, secondo Infodifesa letta due volte, con i comunicati SILF e USIF-SILF-SIAF del 18/12 come seconda fonte; nessun comunicato ufficiale trovato). Parametri invariati (DPR in Gazzetta il 4/12, in vigore da oggi 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: nessun dato nuovo con doppia fonte (BTP 10 anni 4,2% al 17/12, BCE 2,75%, inflazione 5,4%, conti deposito e BBVA). Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata (dati personali non toccati). Copia locale riallineata a origin/main (HEAD staccato) con checkout"
@@ -1136,6 +1153,11 @@
       "at": "2026-12-23T01:02:00+01:00",
       "notizie": 1,
       "note": "giro di mercoledì 23/12: 1 notizia nuova (22/12: voto finale della Camera sulla legge di bilancio 2027, 210 sì e 139 no, letto su FIRSTonline e Sardegna Notizie 24; testo al Senato entro il 31/12; fondo art. 52-bis non citato dalle due pagine). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BTP 10 anni 4,26% al 22/12 (due fonti entro 0,05); BCE 2,75%, inflazione 5,4%, BTP 2 e 5 anni, conti deposito e BBVA senza novità. Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate); messaggio INPS 4153 e circolare 121 non riletti. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main."
+    },
+    {
+      "at": "2026-12-23T23:12:00+01:00",
+      "notizie": 1,
+      "note": "aggiunta a mano, fuori dal giro notturno: voce n20261117-vicebrigadieri (SILF 17/11, con SILF 18/9 e nota 221 del 22/7, SINAFI, USMIA: pagine rilette il 23/12) e nuova ricerca mirata «vicebrigadieri» in NOVITA.md. Nessun atto ufficiale trovato. Resto del file invariato."
     }
   ],
   "mercati": [

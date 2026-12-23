@@ -27,6 +27,14 @@ for n in V:
     if len(n['titolo']) > 120 or len(n['sintesi']) > 700 or len(n.get('effetto', '')) > 300: err('testo troppo lungo ' + n['id'])
     if not set(n['temi']) <= TEMI or not n['temi']: err('temi ' + n['id'])
     if not set(n['tocca']) <= TAG: err('tocca ' + n['id'] + ': ' + str(set(n['tocca']) - TAG))
+# 23/12/2026, ricerca mirata «vicebrigadieri»: una sola voce di base (i solleciti la aggiornano) e titolo con ⚠️ solo se fra i collegamenti c'è una fonte ufficiale
+UFF = ('rgs.mef.gov.it', 'noipa.mef.gov.it', 'mef.gov.it', 'gdf.gov.it', 'giustizia-amministrativa.it', 'gazzettaufficiale.it')
+VB = [n for n in V if 'vicebrigadieri' in n['id']]
+if sum(1 for n in VB if n['id'] == 'n20261117-vicebrigadieri') > 1: err('vicebrigadieri: voce di base doppia')
+for n in VB:
+    if n['titolo'].startswith('\u26a0') and not any(u in l for l in [n['url']] + list(n.get('fonti2', [])) for u in UFF):
+        err('vicebrigadieri: titolo con avviso senza fonte ufficiale ' + n['id'])
+    if set(n['temi']) != {'contratto'}: err('vicebrigadieri: tema ' + n['id'])
 for a in o.get('attesa', []):
     for k in ('id', 't', 'stato'):
         if k not in a: err('attesa: manca ' + k)

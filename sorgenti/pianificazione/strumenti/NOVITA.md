@@ -7,6 +7,22 @@ Un'attività programmata lo aggiorna **una volta al giorno, di notte, alle 1:01*
 - **contratto**: accordi 2025-2027 (e successivi), DPR di recepimento, Gazzetta Ufficiale, aumenti, arretrati, F.E.S.I., circolari NoiPA o del Comando Generale.
 - **previdenza**: previdenza dedicata (tavolo del Governo con la Funzione Pubblica), moltiplicatore art. 3 c. 7 D.Lgs. 165/1997, ausiliaria, coefficienti per chi esce per limiti di età, TFS/TFR.
 - **inps**: circolari e messaggi INPS (TFS, termini di pagamento, coefficienti di trasformazione 2027-2028, tasso di capitalizzazione 2026, requisiti), legge di bilancio 2027.
+- **vicebrigadieri** (ricerca mirata aggiunta il 23/12/2026; tema `contratto`, tocca `arretrati`, `aumenti`): adeguamento stipendiale e arretrati dei Vice Brigadieri della Guardia di Finanza ex Appuntati Scelti Q.S.; parere della Ragioneria Generale dello Stato sull'assegno ad personam («per differenza parametro», art. 3 c. 6 D.Lgs. 193/2003, oppure omnicomprensivo, art. 45 D.Lgs. 95/2017); ricorsi al TAR e sentenze; pagamenti NoiPA.
+  - **Ricerche**: 3 per giro, a rotazione fra queste 5 (con la regola 10: prima WebSearch, poi WebFetch solo sugli indirizzi trovati):
+    1. vicebrigadieri Guardia di Finanza assegno ad personam Ragioneria Generale dello Stato
+    2. vice brigadieri ex appuntati scelti QS arretrati NoiPA
+    3. ricorso TAR vicebrigadieri adeguamento stipendiale SILF SINAFI USMIA
+    4. sentenza assegno personale art. 3 comma 6 D.Lgs. 193/2003 art. 45 D.Lgs. 95/2017
+    5. 26° 27° 28° corso vicebrigadieri aggiornamento stipendio
+  - **Siti**: rgs.mef.gov.it, noipa.mef.gov.it, gdf.gov.it, giustizia-amministrativa.it; silfnazionale.it, sinafi.org, usif.it, usmia.it, siafinanzieri.it; infodifesa.it, forzearmate.org, nonsolomarescialli.it.
+  - **Controlli prima di scrivere**:
+    - entra solo un **fatto nuovo**: parere della Ragioneria, circolare, pagamento, sentenza, deposito o scadenza di un ricorso. I solleciti ripetuti non fanno una voce nuova: aggiornano la voce esistente `n20261117-vicebrigadieri` (sintesi con «aggiornato il …», stessa `id`, stessa `d`);
+    - il titolo inizia con «⚠️» solo per: parere della Ragioneria uscito, pagamento annunciato, sentenza;
+    - una notizia solo sindacale si scrive «secondo …»; un atto ufficiale va letto alla fonte ufficiale (Ragioneria, NoiPA, Comando Generale, Giustizia amministrativa) prima di scriverlo come fatto;
+    - vale la doppia verifica della regola 1; date, corsi e importi si riportano solo se letti nella pagina (se due fonti danno corsi o importi diversi, scrivi entrambi con la fonte);
+    - niente importi o situazioni personali, niente consigli (nemmeno «conviene aderire» o «bisogna chiedere»): solo che cosa è successo, quando e secondo chi;
+    - nel registro (`controlli`) scrivi ogni giorno una frase su questa ricerca: quali delle 5 ricerche hai fatto e l'esito («vicebrigadieri: ricerche 1, 2, 3; nessun fatto nuovo»).
+  - **Fine della ricerca**: quando gli arretrati risultano pagati (fonte ufficiale), oppure il 31/12/2027: da allora togli questo punto e lascia l'ultima voce.
 - ~~fondi~~: **TEMA TOLTO il 14/11/2026 su richiesta del proprietario** (Fondo di previdenza del Corpo, F.A.F., C.I.A.N.: materia di circolari interne, non utile qui). Non cercare e non inserire notizie su questi fondi; il tema `fondi` non è più valido.
 
 ## Fonti da controllare ogni mattina
@@ -26,15 +42,17 @@ Prima le fonti ufficiali (sono quelle che contano), poi i sindacati (spesso arri
 - Corte dei conti — corteconti.it (registrazione dei DPR, sentenze su moltiplicatore e pensioni militari)
 - Parlamento — camera.it, senato.it (testo e emendamenti della legge di bilancio)
 - Agenzia delle Entrate — agenziaentrate.gov.it (interpelli su TFS, F.A.F., indennità)
+- Ragioneria Generale dello Stato — rgs.mef.gov.it (pareri e circolari sul trattamento economico; ricerca «vicebrigadieri»)
+- Giustizia amministrativa — giustizia-amministrativa.it (sentenze di TAR e Consiglio di Stato; ricerca «vicebrigadieri»)
 
-**Sindacati della Guardia di Finanza**: USIF (usif.it), SILF (silfnazionale.it), SINAFI (sinafi.org), SIM GdF.
+**Sindacati della Guardia di Finanza**: USIF (usif.it), SILF (silfnazionale.it), SINAFI (sinafi.org), SIAF (siafinanzieri.it), SIM GdF.
 
 **Sindacati di polizia**
 - Polizia di Stato: SIULP (siulp.it), SAP, FSP Polizia, COISP (coisp.it), SIAP (siap-polizia.org), UIL Polizia (uilpolizia.com), SILP CGIL (silpcgil.it), MP (mpnazionale.it), CONSAP, UGL Polizia, ANFP (anfp.it, funzionari)
 - Polizia Penitenziaria: SAPPE (sappe.it), Al.Si.P.Pe. (alsippe.it), OSAPP, UILPA PP, FNS CISL (fnscisl.it)
 - Carabinieri e Forze armate: USMIA, NSC, SIM Carabinieri, USAMI (usami-aeronautica.it), SIULM
 
-**Testate di settore**: Infodifesa, Corriere dei Militari, ForzeArmate.org, poliziapenitenziaria.it, PensioniOggi.
+**Testate di settore**: Infodifesa, Corriere dei Militari, ForzeArmate.org, NonSoloMarescialli (nonsolomarescialli.it), poliziapenitenziaria.it, PensioniOggi.
 
 
 ## Regole
