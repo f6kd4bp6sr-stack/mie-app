@@ -1,85 +1,122 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-23T05:21+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-23T13:05+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra",
-        "t": "Legge di bilancio 2027: via libera della Camera, il Senato la esaminerà dopo Natale",
-        "s": "Il testo approvato dall'Aula della Camera passa al Senato. Tra le misure: seconda soglia Irpef da 50 a 55mila euro (risparmio massimo 500 euro l'anno, solo per il 2027), regime forfettario fino a 100mila euro, bollo abolito per le auto fino a 80 kW.",
-        "d": "2026-12-22",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/22/legge-di-bilancio-2027-cosa-ce/"
-          },
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/economia/news/2026-12-22/manovra-misure-irpef-pensioni-bollo-bonus-40572219/"
-          }
-        ]
-      },
-      {
-        "id": "it-bombe-roma",
-        "t": "A Roma continuano le esplosioni di bombe carta nei quartieri orientali",
-        "s": "Una bomba carta è esplosa nella notte tra il 20 e il 21 dicembre nell'androne di un palazzo di via Delia, senza feriti. Dall'inizio dell'anno gli episodi sono circa sessanta; chi indaga li collega a scontri tra bande per lo spaccio.",
-        "d": "2026-12-22",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://ilpost.it/2026/12/22/bombe-carta-roma-est-criminallita-organizzata-senese"
-          }
-        ]
-      },
-      {
-        "id": "it-eurofighter",
-        "t": "Aiuti all'Ucraina: Bloomberg parla di 12 Eurofighter italiani, la Difesa smentisce",
-        "s": "Secondo Bloomberg il tredicesimo pacchetto italiano varrebbe fino a 2 miliardi di euro, con munizioni per la difesa aerea e 12 Eurofighter in dismissione. Il ministero della Difesa nega e ricorda che il contenuto è riservato; Palazzo Chigi non commenta.",
-        "d": "2026-12-22",
+        "id": "it-lampedusa",
+        "t": "Naufragio di Lampedusa: sale a 21 il numero dei morti dopo un nuovo recupero",
+        "s": "I vigili del fuoco hanno recuperato il corpo di un uomo adulto alle Grottacce, vicino al punto del naufragio del 18 dicembre: le vittime diventano 21. Il gommone era partito da Zuwara, in Libia. Le bare di alcune madri e dei figli sono state portate a Porto Empedocle.",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/22/guerra-ucraina-russia-ultime-notizie-diretta"
+            "url": "https://tg24.sky.it/cronaca/2026/12/23/naufragio-lampedusa-morti-ultime-notizie"
+          }
+        ]
+      },
+      {
+        "id": "it-campi-flegrei",
+        "t": "Campi Flegrei, scossa di magnitudo 4.0 durante uno sciame sismico",
+        "s": "L'Ingv ha registrato alle 8:22 una scossa Md 4.0 a est di Pozzuoli, a circa 1 km di profondità, avvertita nell'area flegrea e a Napoli. Lo sciame era iniziato alle 22:31 del 22 dicembre, con 71 terremoti nelle prime ore.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/napoli/lingv-spiega-cosa-sta-succedendo-ai-campi-flegrei-i-dati-sulla-scossa-di-magnitudo-4-durante-lo-sciame-sismico/"
+          }
+        ]
+      },
+      {
+        "id": "it-campo-largo",
+        "t": "Centrosinistra: la bozza del programma comune tra patrimoniale, Ucraina e diritti",
+        "s": "Il «campo largo» ha una bozza di programma, ancora non definitiva. Prevede un contributo dell'1,5% sui patrimoni netti oltre 30 milioni (2% oltre 100), ius soli temperato e riconoscimento della Palestina. Sull'Ucraina c'è una formula generica che rinvia la questione.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/politica/2026/12/23/campo-largo-programma"
+          }
+        ]
+      },
+      {
+        "id": "it-sondaggio-armi",
+        "t": "Sondaggio Youtrend: il 58% degli italiani vorrebbe fermare l'invio di armi a Kiev",
+        "s": "Nel sondaggio per Sky TG24 (19-21 dicembre, 1.610 interviste online, margine ±2,4%) il 58% è per fermare le armi e il 29% per proseguire. Il 40% si aspetta una tregua o la pace, il 41% la continuazione della guerra.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/politica/2026/12/23/sondaggio-youtrend-armi-ucraina-italiani"
+          }
+        ]
+      },
+      {
+        "id": "it-salvini-voto",
+        "t": "Salvini prepara la Lega a un possibile voto anticipato, Fratelli d'Italia frena",
+        "s": "Salvini vorrebbe arrivare a fine legislatura ma ritiene di doversi preparare al voto anticipato, con l'obiettivo del 10% per la Lega. Le ipotesi di data vanno da maggio all'autunno; Fratelli d'Italia dice che non c'è alcuna accelerazione e che deciderà a inizio anno.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/politica/news/2026-12-23/centrodestra-salvini-voto-40566959/"
+          }
+        ]
+      },
+      {
+        "id": "it-traffico-natale",
+        "t": "Esodo di Natale: bollino rosso su strade e autostrade il 23 pomeriggio e il 24 mattina",
+        "s": "Anas e Viabilità Italia prevedono traffico molto intenso dal 23 al 28 dicembre, con aumenti fino al 30% il 23 e il 24. Il 25 e il 26 il traffico è normale; il 27 tornano i flussi intensi per i rientri.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/attualita/previsioni-traffico-natale-2026-flussi-intensi-e-rallentamenti-a-partire-dal-23-dicembre/"
           }
         ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-tregua",
-        "t": "Russia colpisce Kyiv e Zaporizhzhia alla vigilia della tregua di Natale",
-        "s": "Un missile balistico su Kyiv ha ucciso una persona e ne ha ferite 14; a Zaporizhzhia i morti sono almeno sei e nove i feriti. La prima delle tre tregue previste scatta alle 00:01 di giovedì (ora di Mosca). Kyiv attende il ritorno di altri 700 prigionieri.",
+        "id": "mo-ucraina",
+        "t": "Ucraina: attacchi russi su Kiev e Zaporizhzhia poche ore prima della tregua di Natale",
+        "s": "Le autorità ucraine parlano di almeno sette morti secondo Sky TG24 e di almeno dieci secondo Euronews, con blackout a Kiev. Dopo la mediazione Usa sono previste tre tregue: 24-26 dicembre, Capodanno e 6-8 gennaio. Mosca promette una risposta alle violazioni.",
         "d": "2026-12-23",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/23/guerra-ucraina-russia-ultime-notizie-diretta"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
             "l": "en"
           }
         ]
       },
       {
-        "id": "mo-ambasciatore",
-        "t": "L'Ucraina nomina un nuovo ambasciatore a Washington, vacante da agosto",
-        "s": "Zelensky ha scelto Oleksiy Gavrysh, finora ambasciatore in Norvegia. Il posto era libero dopo le dimissioni di Olha Stefanishyna; molti candidati avevano rifiutato. Annunciati cambi anche nelle ambasciate nel Regno Unito e in Francia.",
-        "d": "2026-12-22",
+        "id": "mo-iran",
+        "t": "Iran: Trump dice che non ci sono piani immediati di nuove azioni militari",
+        "s": "Dopo l'incontro a Mar-a-Lago Trump ha escluso piani immediati, avvertendo che Washington potrebbe agire se Teheran non cede. Il blocco navale Usa e le sanzioni hanno ridotto l'export di petrolio iraniano e Teheran affronta una crisi energetica.",
+        "d": "2026-12-23",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/22/ucraina-ambasciatore-washington/"
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran",
+            "l": "en"
           }
         ]
       },
       {
-        "id": "mo-peru",
-        "t": "Perù, frana su una strada nelle Ande: almeno 23 morti",
-        "s": "La frana a San Gabán, nella regione di Puno, ha travolto più di 200 metri della strada tra Perù e Brasile e spinto diversi veicoli in un fiume. Si contano circa 100 feriti. È la seconda frana grave in due settimane dopo le piogge legate a El Niño.",
-        "d": "2026-12-22",
+        "id": "mo-gaza",
+        "t": "Gaza: attacchi israeliani uccidono almeno quattro persone, il Board of Peace chiede il disarmo di Hamas",
+        "s": "Secondo Al Jazeera i raid a Khan Younis, Maghazi e Nuseirat hanno ucciso almeno quattro persone, tra cui un ingegnere del ministero della Salute. Il Board of Peace guidato dagli Usa chiede che Hamas si disarmi; Hamas ribadisce l'impegno alla tregua.",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+            "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
             "l": "en"
           }
         ]
@@ -87,27 +124,27 @@
     ],
     "estero": [
       {
-        "id": "es-chip",
-        "t": "Ue contraria alle nuove restrizioni americane sull'export di chip per l'IA",
-        "s": "Ursula von der Leyen critica la legge del Congresso Usa che inasprisce i controlli sui chip legati all'intelligenza artificiale, perché valgono anche per i partner più stretti. Il testo attende la firma di Trump, che ha espresso riserve.",
-        "d": "2026-12-22",
+        "id": "es-serbia-droni",
+        "t": "Esplosione in Serbia: secondo il New York Times dietro c'erano droni lanciati su ordine russo",
+        "s": "Euronews riporta l'inchiesta del New York Times sull'esplosione del 12 dicembre alla fabbrica Prva Iskra, con almeno 20 morti e oltre 1.700 feriti: indizi preliminari che portano ai servizi militari russi. Mosca smentisce; la Commissione Ue è «molto preoccupata».",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink",
+            "url": "https://www.euronews.com/2026/12/23/drones-launched-on-russias-orders-caused-serbia-explosives-factory-blast-report-says",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-senegal",
-        "t": "Il Fmi approva un prestito da 2 miliardi di dollari al Senegal",
-        "s": "Il Fondo monetario ha dato il via libera e sbloccato 365,6 milioni di dollari. Intanto oltre 800 lavoratori dei Giochi olimpici giovanili attendono ancora salari arretrati. Il debito nascosto del Paese supera gli 11 miliardi.",
+        "id": "es-svizzera-80",
+        "t": "Svizzera: il governo valuta il limite di 80 km/h in autostrada se manca il carburante",
+        "s": "Il Consiglio federale studia un taglio temporaneo da 120 a 80 km/h in caso di carenza prolungata di carburante. Il ministro Parmelin lo ritiene la misura più semplice; l'Svp è contraria. Il diesel costa in media 1,79 franchi al litro dopo il blocco di Hormuz.",
         "d": "2026-12-23",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay",
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch",
             "l": "en"
           }
         ]
@@ -115,102 +152,115 @@
     ],
     "economia": [
       {
-        "id": "ec-tobin",
-        "t": "Manovra 2027: la Tobin tax sulle transazioni in Borsa raddoppia",
-        "s": "L'aliquota sui trasferimenti di azioni sale dallo 0,4 allo 0,8%; sui mercati regolamentati dallo 0,2 allo 0,4%. Esclusi i fondi e gli Etf e le società italiane sotto i 500 milioni di capitalizzazione. Per le banche cade l'addizionale Ires del 3%.",
-        "d": "2026-12-22",
+        "id": "ec-stipendio-cointestato",
+        "t": "Manovra 2027: divieto di accreditare lo stipendio su un conto cointestato, tra dubbi e ripensamenti",
+        "s": "La legge di bilancio, in attesa del Senato, vieta da luglio l'accredito dello stipendio su conti cointestati o di altri, per tutelare l'autonomia economica delle donne. Forza Italia e Azione hanno preso le distanze; Fratelli d'Italia ha approvato un ordine del giorno per rivedere la norma.",
+        "d": "2026-12-23",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/22/tobin-tax-raddoppia-manovra-2027"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/23/stipendio-conto-corrente-cointestato-divieto-legge-di-bilancio-2027/"
           }
         ]
       },
       {
-        "id": "ec-auto",
-        "t": "Mercato auto europeo in crescita: +6,1% da gennaio a novembre",
-        "s": "Secondo i dati Acea le immatricolazioni in Europa sono 12,84 milioni. In Italia +8%. Le elettriche nell'Ue crescono del 51,4% (quota 24,2%); tra i marchi cinesi Byd cresce del 128,3% e supera Tesla.",
-        "d": "2026-12-22",
+        "id": "ec-affitti-istat",
+        "t": "Affitti: con l'adeguamento Istat un aumento medio di circa 48 euro al mese",
+        "s": "Idealista stima un rincaro medio di circa 48 euro mensili per un trilocale se il canone segue l'inflazione di novembre (Foi +5,2%). Milano è la più cara con +99 euro. Chi ha la cedolare secca non applica l'adeguamento.",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/motori/2026/12/22/mercato-auto-europa-vendite-immatricolazioni-dati-2026"
+            "url": "https://tg24.sky.it/economia/2026/12/23/affitti-aumento-inflazione-canoni-citta"
           }
         ]
       },
       {
-        "id": "ec-conti",
-        "t": "Bankitalia: nel 2025 cala il costo medio dei conti correnti, a 81,3 euro",
-        "s": "La spesa media di gestione scende di 4 euro (-4,7%). I conti tradizionali costano 94 euro (-7,1), quelli online 33,2 euro (+2,6) e quelli postali 74,1 euro (+2,5). L'Unione nazionale consumatori critica gli aumenti dei canoni.",
-        "d": "2026-12-22",
+        "id": "ec-bce-contanti",
+        "t": "La Bce consiglia di tenere un po' di contante in casa per i rischi informatici",
+        "s": "Anneli Tuominen, responsabile della vigilanza bancaria Bce, in un'intervista a Handelsblatt invita a tenere una piccola scorta per le emergenze. Gli attacchi informatici alle banche sarebbero 90 nel 2026, contro 45 nel 2025.",
+        "d": "2026-12-23",
         "fonti": [
           {
-            "n": "AGI",
-            "url": "https://www.agi.it/economia/news/2026-12-22/conti-correnti-costo-bankitalia-40566062/"
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/23/bce-contanti-casa-attacchi-hacker-banche"
+          }
+        ]
+      },
+      {
+        "id": "ec-inflazione-eurozona",
+        "t": "Eurozona: l'inflazione di novembre scende al 3,7%, in Italia è al 5,6%",
+        "s": "Secondo la stima Eurostat riportata da Euronews l'inflazione nell'area euro è al 3,7% (4% a ottobre), con energia a +18,1%. L'Italia è tra i Paesi più alti, con energia a +32,4%; la Germania è al 2,7%.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/23/christmas-2026-where-inflation-is-hitting-europes-festive-budgets-hardest",
+            "l": "en"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-gdf",
-        "t": "Guardia di Finanza di Torino: nel 2026 scoperti 117 evasori totali, sequestri per 15,6 milioni",
-        "s": "Il bilancio dell'anno conta 1.114 controlli antifrode, 167 denunciati per reati tributari e 9 arresti. I sequestri raddoppiano rispetto agli 8,7 milioni del 2025; trovati anche 243 lavoratori totalmente in nero.",
-        "d": "2026-12-22",
+        "id": "to-carrefour-sciopero",
+        "t": "Sciopero ex Carrefour nel Torinese: presidio a Nichelino, domani tocca ai punti Borello",
+        "s": "I sindacati parlano di un'adesione media di circa il 60%; presidio a Nichelino, in via dei Cacciatori 111, dalle 9:30. L'azienda GS sostiene che la rete lavori regolarmente. Il 24 dicembre sciopero nelle 42 unità Borello in Piemonte.",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/22/leggi-notizia/argomenti/cronaca-11/articolo/un-anno-di-controlli-per-la-gdf-di-torino-scoperti-117-evasori-totali-raddoppiati-i-sequestri-15.html"
+            "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/natale-caldo-tra-le-corsie-dei-supermercati-oggi-sciopero-e-presidio-carrefour-domani-tocca-a-bor.html"
           }
         ]
       },
       {
-        "id": "to-regina-margherita",
-        "t": "Torino, 2,2 milioni per rendere corso Regina Margherita meno a rischio allagamenti",
-        "s": "La Giunta ha approvato il progetto per il tratto tra via Cossa e corso Svizzera, finanziato con fondi europei PN Metro Plus. Previsti asfalto drenante, più verde, caditoie nuove e bacini interrati per raccogliere la pioggia.",
-        "d": "2026-12-22",
+        "id": "to-torino-lione-cipess",
+        "t": "Torino-Lione: il Cipess assegna 50,1 milioni alle opere compensative in Val Susa",
+        "s": "Il Cipess ha ripartito 50.100.742 euro per il periodo 2026-2030 a favore di 32 interventi in 11 Comuni legati alla sezione transfrontaliera. La notizia viene dall'Osservatorio Torino-Lione.",
+        "d": "2026-12-23",
         "fonti": [
           {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/22/torino-22-milioni-per-riqualificare-corso-regina-margherita-contro-il-rischio-allagamenti/"
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/viabilita-1/articolo/torino-lione-via-libera-del-cipess-a-501-milioni-di-euro-per-le-opere-compensative-in-val-susa.html"
           }
         ]
       },
       {
-        "id": "to-dora",
-        "t": "Torino, recuperato un cadavere nelle acque della Dora Riparia",
-        "s": "I Vigili del fuoco, con droni, sommozzatori e squadre su corda, hanno recuperato un corpo nell'alveo della Dora. Hanno collaborato Carabinieri e Protezione civile. La fonte letta non indica l'identità né le cause.",
-        "d": "2026-12-22",
+        "id": "to-spina3-vitali",
+        "t": "Spina 3: la Giunta approva il completamento del Comprensorio Vitali",
+        "s": "Il via libera sblocca il permesso per una nuova torre accanto all'edificio a corte già autorizzato. Le opere di urbanizzazione valgono oltre 6,6 milioni: parco con area fitness e giochi, rifacimento di tratti di via Verolengo e via Borgaro, nuovo semaforo in piazza Piero della Francesca.",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://torinoggi.it/2026/12/22/leggi-notizia/argomenti/cronaca-11/articolo/rinvenuto-un-cadavere-nelle-acque-della-dora-riparia.html"
+            "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/attualita-31/articolo/spina-3-via-libera-dalla-giunta-al-completamento-del-comprensorio-vitali.html"
           }
         ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-inps-medici",
-        "t": "Piemonte, l'Inps cerca 75 medici: domande entro il 27 gennaio 2027",
-        "s": "La selezione riguarda incarichi da libero professionista legati alla riforma della disabilità in vigore dal 1° gennaio 2027. I posti sono 35 a Torino, 10 a Cuneo, 6 ad Alessandria, Asti e Novara. Si candida solo via posta elettronica certificata.",
-        "d": "2026-12-22",
+        "id": "pi-atap-biella",
+        "t": "Atap sopprime alcune corse il 23 dicembre per mancanza di autisti",
+        "s": "L'azienda di trasporto, che serve anche il Biellese, dice di aver esaurito il personale abilitato. Non sono previsti avvisi alle fermate: gli orari si controllano sul sito o al numero verde 800 912716. Per i giorni successivi non ci sono indicazioni.",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/22/piemonte-linps-cerca-75-medici-entro-quando-candidarsi-e-come/"
+            "url": "https://www.quotidianopiemontese.it/2026/12/23/atap-corse-soppresse-personale-biella/"
           }
         ]
       },
       {
-        "id": "pi-saldi",
-        "t": "Saldi invernali in Piemonte dal 5 gennaio 2027, per otto settimane",
-        "s": "Fino al 4 gennaio sono vietate le vendite promozionali di articoli di moda e stagionali, salvo il sottocosto. A Torino, Alessandria, Asti, Biella e Vercelli i saldi finiscono il 2 marzo; i negozi devono esporre il cartello almeno tre giorni prima.",
-        "d": "2026-12-22",
+        "id": "pi-consiglio-regionale",
+        "t": "Consiglio regionale del Piemonte: 19 leggi approvate nel 2026 e spesa in calo",
+        "s": "Il presidente Davide Nicco ha presentato il bilancio dell'anno: 46 sedute e 1.082 votazioni. Per il 2027 la spesa corrente scende di circa 1,3 milioni, da 55,47 a 54,16 milioni. La nuova biblioteca regionale ha superato 4.000 visite.",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/22/i-saldi-invernali-partono-anche-in-piemonte-ecco-date-e-regole/"
+            "url": "https://www.quotidianopiemontese.it/2026/12/23/consiglio-regionale-19-leggi-approvate-e-spesa-in-calo-nel-2026/"
           }
         ]
       }
@@ -890,18 +940,67 @@
         "costo": "prezzi sul sito"
       }
     ],
-    "cultura": [],
+    "cultura": [
+      {
+        "id": "cu-eastwood",
+        "t": "È morto Clint Eastwood, aveva 96 anni",
+        "s": "Attore e regista statunitense, protagonista del cinema western e poliziesco e autore di numerosi film come regista. La notizia è del 23 dicembre; la pagina non indica la causa.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/23/clint-eastwood-morto/"
+          }
+        ]
+      }
+    ],
     "scienza": [],
     "tecnologia": [
       {
-        "id": "te-acn",
-        "t": "Cybersicurezza: l'agenzia nazionale mette in guardia dagli attacchi con IA durante le feste",
-        "s": "L'Acn segnala attacchi condotti con sistemi di IA capaci di agire da soli, che in poche ore individuano falle e rubano dati. Il rischio cresce con i controlli rallentati delle festività. Consigli: aggiornare i dispositivi, attivare l'autenticazione a due fattori, diffidare di messaggi sospetti.",
-        "d": "2026-12-22",
+        "id": "te-pc-2027",
+        "t": "Pc nel 2027: prezzi in aumento del 15,7% e consegne in calo, stima Idc",
+        "s": "Secondo Idc il prezzo medio mondiale dei computer salirà del 15,7% e le consegne scenderanno dell'11,2% a 227 milioni, per la domanda di memorie dei data center. Le novità attese si basano in gran parte su indiscrezioni.",
+        "d": "2026-12-23",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/tecnologia/2026/12/22/attacchi-hacker-ai-allerta-agenzia-cybersicurezza"
+            "url": "https://tg24.sky.it/tecnologia/2026/12/23/pc-notebook-modelli-uscita-2027"
+          }
+        ]
+      },
+      {
+        "id": "te-microdrama-mediaset",
+        "t": "Mediaset punta sui microdrama, il primo interamente generato con l'IA",
+        "s": "Su Infinity c'è una sezione di serie brevi in verticale con 16 titoli, molti turchi. Il primo microdrama creato con l'IA è «Questo Natale non mentirmi»; l'articolo lo giudica di qualità scadente. Il formato cresce in Cina, Usa e Corea del Sud.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/23/mediaset-microdrama/"
+          }
+        ]
+      },
+      {
+        "id": "te-shopping-ai",
+        "t": "Acquisti online con l'IA: le ricerche su «agentic commerce» salgono a 210 al mese",
+        "s": "Secondo dati Dataforseo le ricerche mensili sono 210, contro 40 dell'anno scorso. L'articolo consiglia di fare domande specifiche, verificare prezzi sui siti originali e leggere le recensioni oltre ai riassunti.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/23/shopping-online-ai-acquisti-consigli"
+          }
+        ]
+      },
+      {
+        "id": "te-miodottore-ia",
+        "t": "MioDottore presenta assistenti basati sull'IA per medici e pazienti",
+        "s": "Il gruppo Docplanner ha illustrato a Roma gli strumenti NOA per i medici (riepilogo visite, prenotazioni, ricerca di evidenze) e NOVA per i pazienti. Dal 2027 saranno integrati nel gestionale, sotto la supervisione del medico.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/salute/news/2026-12-23/miodottore-intelligenza-artificiale-medici-pazienti-sanita-40578164/"
           }
         ]
       }
@@ -909,10 +1008,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-23T05:21+01:00",
-      "edizione": "mattina",
-      "notizie": 62,
-      "note": "Fonti lette (testo integrale): Il Post, Sky TG24, Torino Oggi, Quotidiano Piemontese, AGI, Al Jazeera (en), Euronews (en; la pagina porta un'etichetta «premium» nei metadati ma il testo era completo). Scartate: ANSA (cookie wall con limite di 10 articoli), Al Jazeera diretta Iran e articolo El Niño (testo tagliato), Fanpage (articoli tecnologia troppo vecchi o con invito all'abbonamento), Euronews Italia sui regali (del 21/12). Non raggiungibili: TorinoToday (articolo non aperto), Rai News e Wired (ricerca rifiutata), Reuters, BBC, Guardian e altre grandi testate estere (non cercate: ricerca rifiutata in precedenza). Nessun articolo trovato su come la stampa estera racconta l'Italia oggi. Cinema, teatro, eventi e concerti: aggiornati dall'edizione precedente (date controllate, nessun concerto passato); orari del cinema da MYmovies/The Space come di ieri. Copia locale riallineata a origin/main (HEAD staccato)."
+      "at": "2026-12-23T13:05+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 70,
+      "note": "Fonti lette (testo integrale, data e ora sulla pagina): Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, AGI, Al Jazeera (en), Euronews (en; alcune pagine portano l'etichetta «premium» nei metadati ma il testo era completo). Scartate o non aperte: ANSA (cookie wall con limite di articoli), AGI e TorinoToday in alcune pagine (non raggiungibili). Rai News e Wired: ricerca rifiutata. Reuters, BBC, Guardian e altre grandi testate estere: ricerca rifiutata. Nessun articolo trovato su come la stampa estera racconta l'Italia oggi. Cinema, teatro, eventi e concerti: copiati dall'edizione del mattino (date controllate, nessun concerto passato). Copia locale riallineata a origin/main (HEAD staccato, nessun commit locale perso)."
     }
   ]
 }
