@@ -1,8 +1,27 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-22T01:01:00+01:00",
+  "updated": "2026-12-23T01:02:00+01:00",
   "voci": [
+    {
+      "id": "n20261222-camerasi",
+      "d": "2026-12-22",
+      "titolo": "Legge di bilancio 2027: la Camera approva il 22/12 con 210 sì e 139 no; il testo passa al Senato entro il 31/12",
+      "sintesi": "Secondo FIRSTonline (22/12) e Sardegna Notizie 24 (22/12), letti due volte, il voto finale alla Camera sulla legge di bilancio 2027 è di 210 favorevoli e 139 contrari (fiducia del 21/12: 216 sì, 134 no, 4 astenuti). Il Senato deve dare il via libera definitivo entro il 31/12 per evitare l'esercizio provvisorio (FIRSTonline indica il voto tra il 28 e il 30/12). Le due pagine non citano il Fondo per la specificità previdenziale (art. 52-bis) né le forze dell'ordine: la conferma del testo approvato non è stata trovata in fonti ufficiali. Aggiornato il 23/12 rispetto alla notizia del 21/12.",
+      "fonte": "FIRSTonline",
+      "url": "https://www.firstonline.info/manovra-2027-la-camera-approva-ora-la-partita-si-sposta-al-senato-ancora-aperti-i-nodi-su-condono-conti-correnti-e-idroelettrico/",
+      "fonti2": [
+        "https://sardegnanotizie24.it/manovra-2027-si-della-camera-con-210-voti-ora-la-parola-passa-al-senato/"
+      ],
+      "temi": [
+        "previdenza"
+      ],
+      "tocca": [
+        "moltiplicatore",
+        "coefficienti"
+      ],
+      "effetto": "Per ora non cambia nulla per chi va in pensione: il testo deve ancora essere approvato dal Senato e il fondo, se confermato, parte dal 2030."
+    },
     {
       "id": "n20261221-aulabilancio",
       "d": "2026-12-21",
@@ -712,8 +731,8 @@
       "n": "INPS",
       "url": "https://www.inps.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-21T01:01:00+01:00",
-      "esito": "ok (messaggio 4153 e circolare 121 senza testo leggibile)"
+      "ultimo": "2026-12-23T01:02:00+01:00",
+      "esito": "ok"
     },
     {
       "n": "Ministero del Lavoro",
@@ -761,7 +780,7 @@
       "n": "Camera dei deputati",
       "url": "https://www.camera.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-20T01:02:00+01:00",
+      "ultimo": "2026-12-23T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -782,14 +801,14 @@
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-22T01:01:00+01:00",
+      "ultimo": "2026-12-23T01:02:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-22T01:01:00+01:00",
+      "ultimo": "2026-12-23T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -887,7 +906,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-22T01:01:00+01:00",
+      "ultimo": "2026-12-23T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -929,7 +948,7 @@
       "n": "Sky TG24",
       "url": "https://tg24.sky.it/economia",
       "tipo": "testata",
-      "ultimo": "2026-12-22T01:01:00+01:00",
+      "ultimo": "2026-12-23T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -943,7 +962,7 @@
       "n": "QuiFinanza",
       "url": "https://quifinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-22T01:01:00+01:00",
+      "ultimo": "2026-12-23T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -957,7 +976,7 @@
       "n": "Milano Finanza",
       "url": "https://www.milanofinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-22T01:01:00+01:00",
+      "ultimo": "2026-12-23T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -1089,11 +1108,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-17T01:03:00+01:00",
-      "notizie": 1,
-      "note": "giro di giovedì 17/12: 1 notizia nuova (16/12: il Governo ha ritirato l'emendamento sulla previdenza dedicata dopo il tavolo del 15/12, secondo Infodifesa e USIF-SILF-SIAF; nessun comunicato ufficiale trovato). Inflazione definitiva di novembre 5,4% (ISTAT 16/12, letta due volte). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). BCE: decisione di dicembre attesa nel pomeriggio, resta il dato precedente. BTP 10 anni 4,13% anche il 14 e 16/12 (solo QuiFinanza, senza seconda fonte: resta il dato dell'11/12); conti deposito, BBVA, prodotti invariati. Fonti ufficiali viste solo con ricerche mirate (non una a una). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale allineata a origin/main"
-    },
-    {
       "at": "2026-12-18T01:01:00+01:00",
       "notizie": 0,
       "note": "giro di venerdì 18/12: nessuna notizia nuova verificata (previdenza dedicata: sul sito SILF e USIF solo il comunicato del 16/12, già presente; Infodifesa senza novità dopo il ritiro dell'emendamento). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BCE sui depositi 2,75% (decisione 17/12, efficace dal 23/12; letta due volte su ecb.europa.eu, confermata da SoldiOnline); BTP 10 anni 4,2% (chiusura 17/12, SoldiOnline + QuiFinanza); conti deposito vincolati 4,0/4,0/3,75% riletti su conti-deposito.net il 18/12, invariati; il libero resta quello di prima (la home indica Conto Progetto 4% promozionale ma senza seconda fonte); BBVA cambia a gennaio (la base segue il tasso BCE); BTP 2 e 5 anni senza dato nuovo con doppia fonte. Prodotti invariati. Tema fondi non cercato (tolto il 14/11). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con fetch e reset"
@@ -1117,6 +1131,11 @@
       "at": "2026-12-22T01:01:00+01:00",
       "notizie": 2,
       "note": "giro di martedì 22/12: 2 notizie nuove (21/12: art. 52-bis, calendario della legge di bilancio con fiducia alla Camera il 21/12, voto finale il 22/12 e Senato entro il 31/12, letto su Infodifesa, Fanpage, Tgcom24 e pmi.it, esito della fiducia non ancora riportato; 20/12: comunicato USIF «A che punto siamo?», letto due volte). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni senza dati coincidenti più recenti del 18/12; BCE, inflazione, conti deposito e BBVA senza novità. Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main"
+    },
+    {
+      "at": "2026-12-23T01:02:00+01:00",
+      "notizie": 1,
+      "note": "giro di mercoledì 23/12: 1 notizia nuova (22/12: voto finale della Camera sulla legge di bilancio 2027, 210 sì e 139 no, letto su FIRSTonline e Sardegna Notizie 24; testo al Senato entro il 31/12; fondo art. 52-bis non citato dalle due pagine). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BTP 10 anni 4,26% al 22/12 (due fonti entro 0,05); BCE 2,75%, inflazione 5,4%, BTP 2 e 5 anni, conti deposito e BBVA senza novità. Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate); messaggio INPS 4153 e circolare 121 non riletti. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main."
     }
   ],
   "mercati": [
@@ -1163,12 +1182,12 @@
     {
       "id": "btp10",
       "t": "BTP a 10 anni (rendimento lordo)",
-      "valore": 4.2,
-      "d": "2026-12-18",
+      "valore": 4.26,
+      "d": "2026-12-22",
       "fonte": "Milano Finanza e QuiFinanza",
-      "url": "https://www.milanofinanza.it/news/rendimenti-dei-titoli-di-stato-stabili-202612181447107848",
+      "url": "https://www.milanofinanza.it/investimenti-trading/rendimenti-dei-titoli-di-stato-in-rialzo-202612221528468978",
       "unita": "%",
-      "nota": "18/12, dato in corso di seduta: 4,19% (Milano Finanza, ore 15) e 4,21% (QuiFinanza, apertura; spread 101 punti), coincidono entro 0,05 punti; chiusura 17/12 4,2%"
+      "nota": "22/12, dati in corso di seduta: 4,26% (Milano Finanza, ore 15:20) e 4,24% (QuiFinanza, ore 9:16; spread 103 punti), coincidono entro 0,05 punti"
     },
     {
       "id": "btpv",
