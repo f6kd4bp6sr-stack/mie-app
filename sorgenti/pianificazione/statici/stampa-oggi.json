@@ -1,9 +1,21 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-24T05:12+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-24T13:05+01:00",
   "sezioni": {
     "italia": [
+      {
+        "id": "it-caregiver",
+        "t": "Approvata la prima legge italiana sui caregiver familiari: fino a 400 euro al mese",
+        "s": "Il Senato dà il via libera alla norma che riconosce chi assiste un familiare: contributo fino a 400 euro mensili, esentasse, con ISEE sotto i 25mila euro e almeno 91 ore settimanali di assistenza. Il Governo stima circa 63mila beneficiari su 7 milioni di caregiver; le opposizioni criticano importi e criteri.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/24/legge-caregiver-approvata"
+          }
+        ]
+      },
       {
         "id": "it-manovra",
         "t": "Manovra 2027: via libera della Camera, ora il testo passa al Senato",
@@ -17,30 +29,14 @@
         ]
       },
       {
-        "id": "it-campo-largo",
-        "t": "Campo largo, intesa sul programma: formula generica sull’Ucraina e contributo sui grandi patrimoni",
-        "s": "I leader del centrosinistra hanno trovato un testo comune: sostegno al popolo ucraino e pace negoziata, con aiuti rivolti soprattutto ai civili. Per ridurre le tasse su lavoro e imprese si propone un contributo dell’1,5% sopra i 30 milioni di patrimonio e del 2% sopra i 100. Più Europa critica il rinvio sulle armi.",
-        "d": "2026-12-23",
+        "id": "it-ebook",
+        "t": "Libri scolastici digitali a metà prezzo: l'obbligo slitta di un anno",
+        "s": "Il decreto Milleproroghe, approvato martedì sera dal Consiglio dei ministri, sposta dall'anno scolastico 2027/2028 al 2028/2029 l'obbligo per gli editori di vendere testi scolastici e universitari in digitale al 50% del prezzo del cartaceo. Altre modifiche chieste dal Parlamento potrebbero arrivare con la conversione in legge, tra gennaio e febbraio.",
+        "d": "2026-12-24",
         "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/politica/2026/12/23/campo-largo-programma"
-          },
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/23/le-prime-pagine-di-oggi-4772/"
-          }
-        ]
-      },
-      {
-        "id": "it-cultura-dimissioni",
-        "t": "Ministero della Cultura: si dimette la direttrice generale di Gabinetto con altri sette collaboratori",
-        "s": "Dopo la rimozione della capo di gabinetto, Caterina Bova ha lasciato l’incarico insieme a sette persone dello staff. Il ministero parla di normale avvicendamento di personale di fiducia e nega il caos; il M5S chiede che il ministro Giuli riferisca in Parlamento.",
-        "d": "2026-12-22",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/politica/2026/12/22/ministero-cultura-giuli-direttrice-gabinetto-dimissioni"
+            "url": "https://www.ilpost.it/2026/12/24/rinvio-obbligo-vendita-ebook-meta-prezzo"
           }
         ]
       },
@@ -55,66 +51,136 @@
             "url": "https://tg24.sky.it/cronaca/2026/12/23/supermercati-aperti-natale-2026"
           }
         ]
+      },
+      {
+        "id": "it-neve-natale",
+        "t": "Natale quasi senza neve: fiocchi solo sopra i 1.500 metri, alto il rischio valanghe",
+        "s": "Per Natale e Santo Stefano la neve è prevista soltanto in quota sulle Alpi settentrionali; il 26 dicembre torna intorno ai 1.200 metri sull'Appennino abruzzese. Temperature sopra la media in alcune regioni. Il pericolo valanghe è al grado 4, «forte», sulle Alpi orientali.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Fanpage.it",
+            "url": "https://www.fanpage.it/attualita/dove-nevichera-a-natale-e-santo-stefano-pochi-fiocchi-e-solo-in-quota-ma-resta-alto-il-rischio-valanghe/"
+          }
+        ]
+      },
+      {
+        "id": "it-campania-staff",
+        "t": "Campania: un emendamento al bilancio salva i comandati negli staff politici",
+        "s": "Il Consiglio regionale ha approvato un emendamento alla legge di stabilità che permette ai dipendenti comandati di restare negli staff politici nel 2027, in via sperimentale. Servono 1,5 milioni, ricavati da risparmi su più fondi; l'intesa va definita entro il 31 marzo 2027.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Fanpage.it",
+            "url": "https://www.fanpage.it/napoli/consiglio-regionale-campania-salvi-i-comandati-negli-staff-politici-con-un-emendamento-al-bilancio/"
+          }
+        ]
       }
     ],
     "mondo": [
       {
         "id": "mo-tregua-ucraina",
-        "t": "Ucraina e Russia: è iniziata la prima delle tre tregue di Natale",
-        "s": "La pausa proposta dagli Stati Uniti è partita alle 22 italiane del 23 dicembre; le altre due sono previste il 31 dicembre-1 gennaio e il 6-7 gennaio. Gli attacchi russi sulle città ucraine sono continuati fino a poche ore prima, con 17 morti. Nelle tregue passate entrambe le parti si sono accusate di violazioni.",
-        "d": "2026-12-23",
+        "t": "Ucraina e Russia: scatta la tregua di Natale di 48 ore dopo raid mortali",
+        "s": "Il cessate il fuoco è iniziato mercoledì alle 21:01 GMT e dura fino al 25 dicembre. Nelle ore precedenti gli attacchi hanno ucciso almeno 20 persone, tra cui cinque a Kiev e 11 a Zaporizhzhia. È la prima delle tre tregue festive mediate dagli Stati Uniti.",
+        "d": "2026-12-24",
         "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+            "l": "en"
+          },
           {
             "n": "Il Post",
             "url": "https://www.ilpost.it/2026/12/23/tregua-natale-ucraina-russia/"
-          },
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire",
-            "l": "en"
           }
         ]
       },
       {
         "id": "mo-iran-hormuz",
-        "t": "Iran: Trump esclude azioni immediate, a Hormuz tre petroliere colpite da mine secondo i Pasdaran",
-        "s": "Dopo l’incontro con il premier israeliano Eisenkot, Trump ha detto di non avere un piano immediato contro l’Iran. Intanto il Corpo delle Guardie della rivoluzione sostiene che tre petroliere siano esplose dopo aver urtato mine; il comando americano non ha commentato. Il petrolio è sceso.",
-        "d": "2026-12-23",
+        "t": "Hormuz: quattro petroliere in fiamme dopo aver urtato mine, undici in due giorni",
+        "s": "Secondo l'esercito iraniano quattro petroliere hanno preso fuoco nella notte nello Stretto di Hormuz, che resta chiuso. A Mar-a-Lago Trump ha incontrato il premier israeliano e ha avvertito Teheran che, se non cambia atteggiamento, finirà male.",
+        "d": "2026-12-24",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/23/guerra-iran-usa-trump-news-diretta"
-          },
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
-            "l": "en"
+            "url": "https://tg24.sky.it/mondo/2026/12/24/guerra-iran-usa-trump-news-diretta"
           }
         ]
       },
       {
-        "id": "mo-maradona",
-        "t": "Morte di Maradona: sei condanne in Argentina, da 3 a 10 anni",
-        "s": "Il tribunale ha condannato sei persone del team medico. Dieci anni al neurochirurgo Luque, nove alla psichiatra Cosachov, otto alla coordinatrice Forlini, tutti per omicidio con dolo eventuale. Pene minori per psicologo e infermieri. È il secondo processo, dopo l’annullamento del primo.",
-        "d": "2026-12-22",
+        "id": "mo-sednaya",
+        "t": "Siria: condannato a morte l'ex comandante della polizia militare di Assad per le torture a Sednaya",
+        "s": "Un tribunale siriano ha condannato Akram Salloum al Abdullah, accusato di aver partecipato alle torture, supervisionato esecuzioni e falsificato certificati di morte nel carcere di Sednaya, dove le vittime sono stimate in oltre 30mila. La sentenza arriva due anni dopo la caduta del regime.",
+        "d": "2026-12-24",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/22/maradona-processo-morte-sentenza/"
+            "url": "https://www.ilpost.it/2026/12/24/comandante-polizia-militare-assad-torture-condanna-morte-sednaya"
+          }
+        ]
+      },
+      {
+        "id": "mo-grecia-predator",
+        "t": "Grecia: nel processo d'appello sullo scandalo Predator nuovi documenti che chiamano in causa i servizi",
+        "s": "Tal Dilian, fondatore di Intellexa, ha consegnato 550 pagine di documenti che coinvolgerebbero i servizi segreti e l'entourage del premier Mitsotakis, che nega responsabilità. In primo grado, a febbraio 2026, quattro persone erano state condannate per reati minori. Il 12 gennaio testimonierà Androulakis.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/24/ritorno-scandalo-intercettazioni-mitsotakis"
+          }
+        ]
+      },
+      {
+        "id": "mo-pakistan-funerale",
+        "t": "Pakistan: bomba a un funerale nel nord-ovest, almeno 12 morti e 30 feriti",
+        "s": "L'esplosione è avvenuta nel villaggio di Qambar Khel, nella provincia di Khyber Pakhtunkhwa. Secondo i primi dati i morti sono almeno 12 e i feriti 30, alcuni in condizioni critiche: il bilancio potrebbe salire. I feriti sono stati portati a Peshawar.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+            "l": "en"
           }
         ]
       }
     ],
     "estero": [
       {
-        "id": "es-kiev-croce-rossa",
-        "t": "Attacchi su Kiev prima della tregua: colpita la Croce Rossa, il Canada convoca l’ambasciatore russo",
-        "s": "I giornali internazionali aprono sui raid russi della vigilia della tregua. Euronews riferisce di un incendio in un ufficio della Croce Rossa e di un edificio diplomatico danneggiato; secondo Al Jazeera, Mosca ha respinto la richiesta di Kiev di estendere la pausa fino all’8 gennaio.",
-        "d": "2026-12-23",
+        "id": "es-sabotaggi-difesa",
+        "t": "Sabotaggi sospetti contro l'industria europea della difesa: incendi ed esplosivi quasi raddoppiati",
+        "s": "Secondo Euronews i sabotaggi attribuiti alla Russia contro i produttori europei di armi sono in forte aumento. L'Estonia ha chiuso valichi di terra dopo attacchi a due aziende. Gli esperti chiedono più sicurezza alle imprese e di trattare i fornitori come infrastrutture critiche.",
+        "d": "2026-12-24",
         "fonti": [
           {
             "n": "Euronews",
-            "url": "https://www.euronews.com/video/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+            "url": "https://www.euronews.com/2026/12/24/can-europe-shield-its-defence-industry-from-russian-sabotage",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-altman-regolatore",
+        "t": "Altman chiede a Washington un regolatore dell'IA: l'Europa ce l'ha già",
+        "s": "Il capo di OpenAI propone un'agenzia federale Usa per l'IA avanzata, con limiti alle capacità e prove di sicurezza. Euronews ricorda che le regole europee sui modelli di uso generale sono applicabili dal 2 agosto 2026, con multe fino a 15 milioni di euro o al 3% del fatturato mondiale.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-somali-boston",
+        "t": "Un giudice di Boston blocca l'espulsione di oltre 4.400 rifugiati somali",
+        "s": "Il giudice federale Myong Joun ha sospeso, almeno fino all'8 gennaio, il piano dell'amministrazione Trump di far lasciare gli Stati Uniti a più di 4.400 rifugiati somali entro il 15 febbraio. Tre associazioni hanno fatto causa, sostenendo che l'espulsione per nazionalità sia illegale.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
             "l": "en"
           }
         ]
@@ -136,19 +202,6 @@
             "l": "en"
           }
         ]
-      },
-      {
-        "id": "es-svizzera-80",
-        "t": "Carenza di diesel: la Svizzera valuta il limite di 80 km/h in autostrada",
-        "s": "Il ministro dell’Economia Parmelin considera la misura la più semplice per risparmiare carburante dopo i problemi di approvvigionamento legati alla guerra con l’Iran. L’Udc si oppone e i Verdi valutano un referendum; le stime sul risparmio e sulla perdita di tempo, circa 25 minuti ogni 100 km, sono discusse.",
-        "d": "2026-12-23",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch",
-            "l": "en"
-          }
-        ]
       }
     ],
     "economia": [
@@ -165,6 +218,18 @@
         ]
       },
       {
+        "id": "ec-cina-usa-tregua",
+        "t": "Stati Uniti e Cina prorogano di sei mesi la tregua commerciale, fino al 10 luglio 2027",
+        "s": "L'accordo, in scadenza il 10 gennaio, resta con dazi ridotti e alcune restrizioni allentate, comprese quelle cinesi sulle terre rare. Intanto il Congresso Usa ha approvato una legge che limita l'export di microchip verso la Cina e Pechino minaccia contromisure.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/24/cina-stati-uniti-tregua-commerciale"
+          }
+        ]
+      },
+      {
         "id": "ec-quota-64",
         "t": "Pensioni: nella manovra Quota 64 in via sperimentale da maggio 2027",
         "s": "Si potrà uscire a 64 anni con 39 anni di contributi per gli uomini e 38 per le donne, con assegno calcolato interamente con il contributivo; la domanda va presentata all’Inps entro il 30 aprile. La rivalutazione resta piena fino a quattro volte il minimo. Il testo attende il Senato.",
@@ -173,6 +238,18 @@
           {
             "n": "Sky TG24",
             "url": "https://tg24.sky.it/economia/approfondimenti/manovra-2027-legge-bilancio-misure"
+          }
+        ]
+      },
+      {
+        "id": "ec-bonus-cyber",
+        "t": "Cybersicurezza: dal 2027 credito d'imposta fino al 15% per le imprese",
+        "s": "La legge di bilancio prevede un credito d'imposta fino al 15% sulle spese per progetti di cybersicurezza, con 16,5 milioni nel triennio 2027-29. Citati anche un contributo a fondo perduto da 60 milioni per le PMI su IA e sicurezza e un voucher da 150 milioni. I limiti li fisserà un decreto del Mimit.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/24/bonus-innovazione-cybersecurity-credito-imposta"
           }
         ]
       },
@@ -188,22 +265,61 @@
             "l": "en"
           }
         ]
-      },
-      {
-        "id": "ec-borse-chip",
-        "t": "Borse europee in rialzo, mentre gli Usa valutano nuovi limiti ai chip verso la Cina",
-        "s": "A metà seduta Francoforte guadagna lo 0,9%, Parigi lo 0,7% e Londra lo 0,6%. Gli investitori scommettono che Trump non firmi nuove restrizioni che includerebbero gli alleati; von der Leyen ha chiesto colloqui con Washington e il petrolio ha perso oltre il 3%.",
-        "d": "2026-12-23",
-        "fonti": [
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/23/european-stocks-rise-despite-us-bid-to-extend-china-chip-curbs-to-allies",
-            "l": "en"
-          }
-        ]
       }
     ],
     "torino": [
+      {
+        "id": "to-facit-sciopero",
+        "t": "Sciopero oggi in tutti i negozi Facit di Torino e provincia",
+        "s": "Filcams-Cgil e Uiltucs hanno proclamato lo sciopero per l'intera giornata del 24 dicembre: contestano ritardi negli stipendi, tredicesima divisa in due tranche (dicembre e gennaio) e problemi di sicurezza. A Novara la tredicesima è stata pagata per intero.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/24/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/vigilia-di-sciopero-alla-facit-di-torino-e-provincia-tredicesima-a-rate-e-stipendi-in-ritardo.html"
+          }
+        ]
+      },
+      {
+        "id": "to-porta-nuova-polfer",
+        "t": "Feste in treno: più controlli della Polfer a Porta Nuova e a bordo",
+        "s": "La Polizia ferroviaria di Piemonte e Valle d'Aosta ha intensificato i controlli nella stazione e sui treni durante le festività. Tra i consigli: sorvegliare i bagagli, restare dietro la linea gialla, usare i sottopassaggi; le segnalazioni anonime si fanno con l'app Youpol.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/24/leggi-notizia/argomenti/cronaca-11/articolo/feste-in-treno-scatta-il-piano-sicurezza-a-porta-nuova-controlli-intensificati-in-stazione-e-a-bor.html"
+          }
+        ]
+      },
+      {
+        "id": "to-corso-regina-controviale",
+        "t": "Corso Regina Margherita: da lunedì il controviale di Rondò Rivella chiude alle auto",
+        "s": "Il controviale sarà aperto solo a pedoni e biciclette; per le auto resta un unico accesso da corso San Maurizio. È una sperimentazione monitorata dai tecnici nei prossimi mesi, con controlli della Polizia Locale agli orari scolastici.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/24/corso-regina-margherita-chiude-controviare-auto"
+          }
+        ]
+      },
+      {
+        "id": "to-spina3",
+        "t": "Spina 3: aggiornato il piano per il comprensorio Vitali, opere per oltre 6,6 milioni",
+        "s": "La Giunta ha approvato il 22 dicembre l'aggiornamento: 5,88 milioni di strade e parco a scomputo degli oneri e circa 800mila euro a carico del privato. Previsti aree giochi, area cani e il rifacimento di via Verolengo e via Borgaro; i collaudi sono obbligatori prima dell'abitazione.",
+        "d": "2026-12-24",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/24/torino-spina-3-piano-vitali"
+          },
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/attualita-31/articolo/spina-3-via-libera-dalla-giunta-al-completamento-del-comprensorio-vitali.html"
+          }
+        ]
+      },
       {
         "id": "to-torino-lione",
         "t": "Torino-Lione: dal Cipess 50,1 milioni per 32 opere compensative in Val di Susa",
@@ -217,30 +333,6 @@
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/viabilita-1/articolo/torino-lione-via-libera-del-cipess-a-501-milioni-di-euro-per-le-opere-compensative-in-val-susa.html"
-          }
-        ]
-      },
-      {
-        "id": "to-spina3",
-        "t": "Spina 3: la Giunta sblocca il completamento del Comprensorio Vitali con una nuova torre",
-        "s": "Approvato l’aggiornamento della convenzione, che tiene conto del subentro della società Recore nella proprietà. Opere di urbanizzazione per oltre 6,6 milioni: verde, area cani, tratti di via Verolengo e via Borgaro, percorsi ciclopedonali e un nuovo semaforo. Devono essere collaudate prima dell’abitabilità.",
-        "d": "2026-12-23",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/attualita-31/articolo/spina-3-via-libera-dalla-giunta-al-completamento-del-comprensorio-vitali.html"
-          }
-        ]
-      },
-      {
-        "id": "to-bonafous",
-        "t": "Complesso Bonafous a Chieri: 300mila euro per trasformarlo in vivaio forestale",
-        "s": "La Giunta ha approvato il progetto di fattibilità finanziato dal ministero dell’Ambiente: recupero delle serre, tetti, irrigazione e spogliatoi. Un secondo intervento da 720mila euro per l’efficienza energetica porterà a un polo di educazione ambientale, per oltre un milione complessivo.",
-        "d": "2026-12-23",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://torinoggi.it/2026/12/23/leggi-notizia/argomenti/attualita-31/articolo/complesso-bonafous-dal-ministero-300-mila-euro-per-il-progetto-del-vivaio-forestale.html"
           }
         ]
       }
@@ -1013,11 +1105,11 @@
   },
   "controlli": [
     {
-      "at": "2026-12-24T05:12+01:00",
-      "edizione": "mattina",
-      "notizie": 68,
-      "note": "Fonti lette (testo integrale, data e ora sulla pagina): Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera (en), Euronews (en; alcune pagine portano l'etichetta «premium» nei metadati ma il testo era completo). Scartate: ANSA (cookie wall con limite di articoli), Il Post sulla manovra (testo tagliato), AGI e TorinoToday (pagine non raggiungibili). Rai News e Wired: ricerca rifiutata. Reuters, BBC, Guardian e altre grandi testate estere: ricerca rifiutata. Nessun articolo trovato su come la stampa estera racconta l'Italia oggi. Eventi, cinema e teatro aggiornati con le pagine di Ideal, Space, Comune e Teatro Stabile; concerti copiati dalla lista precedente (non è lunedì) togliendo quelli passati. Copia locale con HEAD staccato, portata a main senza divergenze."
+      "at": "2026-12-24T13:05+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 76,
+      "note": "Fonti lette (testo integrale, data e ora sulla pagina): Il Post, Fanpage, Sky TG24, Torino Oggi, Quotidiano Piemontese, Al Jazeera (en), Euronews (en; due pagine portano l'etichetta «premium» nei metadati ma il testo era completo). Scartate: ANSA (avviso cookie/abbonamento, lettura non verificabile), AGI (una pagina senza data, due non raggiungibili), TorinoToday (pagine non raggiungibili). Rai News e Wired: ricerca rifiutata; Reuters, BBC, Guardian e altre grandi testate estere non cercate/raggiungibili. Nessun articolo trovato su come la stampa estera racconta l'Italia oggi. Eventi, cinema, teatro e concerti dell'edizione del mattino, ancora validi. Copia locale con HEAD staccato, riallineata a origin/main senza divergenze."
     }
   ],
-  "nota": "Edizione del mattino del 24 dicembre 2026."
+  "nota": "Edizione del pomeriggio del 24 dicembre 2026."
 }
