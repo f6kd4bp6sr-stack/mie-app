@@ -1,7 +1,7 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-23T23:12:00+01:00",
+  "updated": "2026-12-24T01:07:00+01:00",
   "voci": [
     {
       "id": "n20261222-camerasi",
@@ -802,14 +802,14 @@
       "n": "Camera dei deputati",
       "url": "https://www.camera.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-23T01:02:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Senato",
       "url": "https://www.senato.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-17T01:03:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
@@ -823,21 +823,21 @@
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-23T01:02:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-23T01:02:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SINAFI",
       "url": "https://www.sinafi.org/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-14T01:01:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
@@ -928,7 +928,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-23T01:02:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
@@ -984,7 +984,7 @@
       "n": "QuiFinanza",
       "url": "https://quifinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-23T01:02:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
@@ -998,7 +998,7 @@
       "n": "Milano Finanza",
       "url": "https://www.milanofinanza.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-23T01:02:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
@@ -1110,7 +1110,7 @@
       "n": "SIAF",
       "url": "https://www.siafinanzieri.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-12T01:03:00+01:00",
+      "ultimo": "2026-12-24T01:07:00+01:00",
       "esito": "ok"
     },
     {
@@ -1129,11 +1129,6 @@
     }
   ],
   "controlli": [
-    {
-      "at": "2026-12-19T01:03:00+01:00",
-      "notizie": 1,
-      "note": "giro di sabato 19/12: 1 notizia nuova (18/12: emendamento del Governo del 17/12 che istituisce un nuovo fondo per la previdenza dedicata fino a 1.086 milioni l'anno nel 2063, secondo Infodifesa letta due volte, con i comunicati SILF e USIF-SILF-SIAF del 18/12 come seconda fonte; nessun comunicato ufficiale trovato). Parametri invariati (DPR in Gazzetta il 4/12, in vigore da oggi 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: nessun dato nuovo con doppia fonte (BTP 10 anni 4,2% al 17/12, BCE 2,75%, inflazione 5,4%, conti deposito e BBVA). Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata (dati personali non toccati). Copia locale riallineata a origin/main (HEAD staccato) con checkout"
-    },
     {
       "at": "2026-12-20T01:02:00+01:00",
       "notizie": 1,
@@ -1158,6 +1153,11 @@
       "at": "2026-12-23T23:12:00+01:00",
       "notizie": 1,
       "note": "aggiunta a mano, fuori dal giro notturno: voce n20261117-vicebrigadieri (SILF 17/11, con SILF 18/9 e nota 221 del 22/7, SINAFI, USMIA: pagine rilette il 23/12) e nuova ricerca mirata «vicebrigadieri» in NOVITA.md. Nessun atto ufficiale trovato. Resto del file invariato."
+    },
+    {
+      "at": "2026-12-24T01:07:00+01:00",
+      "notizie": 0,
+      "note": "giro di giovedì 24/12: nessuna notizia nuova. Letti SINAFI (ultimo articolo 16/12) e Infodifesa (19/12; nessun articolo del 23-24/12 sul Senato o sulla legge di bilancio); USIF letta (nessuna data più recente del 20/12). Il voto del Senato sulla legge di bilancio non risulta ancora riportato. Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti 4,475%; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni resta 4,26% al 22/12 (il dato 4,29% di QuiFinanza del 23/12 non ha scadenza indicata e manca una seconda fonte); BCE, inflazione, BTP 2 e 5 anni, conti deposito e BBVA senza novità verificabili. Prodotti invariati. Vicebrigadieri: ricerche 1, 2, 3; nessun fatto nuovo (SINAFI: avviso del 26/11 già in voce). Fonti ufficiali non riviste una a una (ricerche mirate); SILF letta solo tramite ricerca (pagina diretta non aperta). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (era in HEAD staccato sullo stesso commit eb3958a, nessuna divergenza)."
     }
   ],
   "mercati": [
