@@ -1,12 +1,12 @@
 {
- "at": "2026-12-24T22:55+01:00",
+ "at": "2026-12-25T22:55+01:00",
  "ok": true,
- "sintesi": "Verifica serale: contenuti, app (84 argomenti, 202 pulsanti) e ufficiale.json in ordine; convocazione dell'11/1 (8:45, ingressi, aule l'8/1, esiti 20/1, voto accettato entro il 21/1) riconfermata dalla pagina UPO; 3 link a campione raggiunti.",
+ "sintesi": "Verifica serale: contenuti, app (84 argomenti, 202 pulsanti) e ufficiale.json in ordine; convocazione dell'11/1 (8:45, ingressi, aule l'8/1, esiti 20/1, voto accettato entro il 21/1) riconfermata dalla pagina UPO; graduatoria del 22/1 ore 16:00 confermata dall'Allegato 3 al D.M. 941 (due letture) e promossa in ufficiale.json; testi regole coerenti; 5 link a campione raggiunti.",
  "corretti": [
-  "Testo regole: «aule pubblicate il giorno prima, l'8 gennaio» corretto in «aule pubblicate l'8 gennaio per l'11»"
+  "ufficiale.json: voce su esiti, accettazione voto e graduatoria 22/1 spostata da in_verifica a voci dopo conferma della fonte MUR ufficiale"
  ],
  "problemi": [
-  "version.json online non verificabile: github.io bloccato dalla rete di questa sessione; copia nel repository 3133f3043a",
-  "il decreto MUR n. 249 non mostra le date nel testo della pagina (solo nel PDF allegato)"
+  "version.json online non verificabile: github.io non restituito dalla ricerca e non raggiungibile da questa sessione; copia nel repository e0bf116605",
+  "nel testo regole «ultime immatricolazioni entro il 12 marzo»: dall'Allegato 5 il 12 marzo è il termine per altri corsi e la pubblicazione CINECA, 10 marzo per gli assegnati d'ufficio ai corsi affini; lasciato invariato"
  ]
 }
