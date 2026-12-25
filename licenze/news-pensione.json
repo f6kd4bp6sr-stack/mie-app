@@ -1,7 +1,7 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-24T01:07:00+01:00",
+  "updated": "2026-12-25T01:02:00+01:00",
   "voci": [
     {
       "id": "n20261222-camerasi",
@@ -809,8 +809,8 @@
       "n": "Senato",
       "url": "https://www.senato.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-24T01:07:00+01:00",
-      "esito": "ok"
+      "ultimo": "2026-12-25T01:02:00+01:00",
+      "esito": "ok (pagina di seduta non leggibile; voto finale sulla legge di bilancio non ancora riportato)"
     },
     {
       "n": "Agenzia delle Entrate",
@@ -928,7 +928,7 @@
       "n": "Infodifesa",
       "url": "https://infodifesa.it/",
       "tipo": "testata",
-      "ultimo": "2026-12-24T01:07:00+01:00",
+      "ultimo": "2026-12-25T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -1130,11 +1130,6 @@
   ],
   "controlli": [
     {
-      "at": "2026-12-20T01:02:00+01:00",
-      "notizie": 1,
-      "note": "giro di domenica 20/12: 1 notizia nuova (19/12: secondo Infodifesa, letta due volte, il fondo da 18,4 miliardi, art. 52-bis, è stato approvato in Commissione Bilancio, voto in Aula atteso il 20/12; nessuna seconda fonte né comunicato ufficiale; sindacati GdF senza comunicati nuovi dopo il 18/12). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni con dati non coincidenti (4,18% chiusura 18/12 SoldiOnline, 4,21% apertura QuiFinanza), resta 4,2% al 17/12; BCE 2,75%, inflazione 5,4%, conti deposito e BBVA senza novità. Prodotti invariati. Messaggio INPS 4153 del 14/12 non leggibile (pagina senza testo). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con checkout"
-    },
-    {
       "at": "2026-12-21T01:01:00+01:00",
       "notizie": 0,
       "note": "giro di lunedì 21/12: nessuna notizia nuova verificata (SILF, USIF e Infodifesa senza comunicati nuovi su previdenza dedicata dopo il 19/12: esito del voto in Aula del 20/12 non riportato; circolare INPS 121 dell'11/12 e messaggio 4153 senza testo leggibile). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BTP 10 anni 4,2% riletto al 18/12 con due fonti (4,19% e 4,21%, in corso di seduta); BCE 2,75%, inflazione 5,4%, BTP 2 e 5 anni, conti deposito e BBVA invariati (Facile.it indica 24 mesi 4,10% Guber Banca, una sola fonte: non entra). Prodotti invariati. Tema fondi non cercato (tolto il 14/11). Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: giro del lunedì fatto. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (HEAD staccato) con checkout"
@@ -1158,6 +1153,11 @@
       "at": "2026-12-24T01:07:00+01:00",
       "notizie": 0,
       "note": "giro di giovedì 24/12: nessuna notizia nuova. Letti SINAFI (ultimo articolo 16/12) e Infodifesa (19/12; nessun articolo del 23-24/12 sul Senato o sulla legge di bilancio); USIF letta (nessuna data più recente del 20/12). Il voto del Senato sulla legge di bilancio non risulta ancora riportato. Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti 4,475%; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni resta 4,26% al 22/12 (il dato 4,29% di QuiFinanza del 23/12 non ha scadenza indicata e manca una seconda fonte); BCE, inflazione, BTP 2 e 5 anni, conti deposito e BBVA senza novità verificabili. Prodotti invariati. Vicebrigadieri: ricerche 1, 2, 3; nessun fatto nuovo (SINAFI: avviso del 26/11 già in voce). Fonti ufficiali non riviste una a una (ricerche mirate); SILF letta solo tramite ricerca (pagina diretta non aperta). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (era in HEAD staccato sullo stesso commit eb3958a, nessuna divergenza)."
+    },
+    {
+      "at": "2026-12-25T01:02:00+01:00",
+      "notizie": 0,
+      "note": "giro di venerdì 25/12: nessuna notizia nuova verificata. Voto del Senato sulla legge di bilancio 2027 non ancora riportato (ultimo fatto: Camera 22/12, 210 sì e 139 no; la pagina di seduta del Senato non è stata letta); Infodifesa riletta (articolo 21/12 sul fondo art. 52-bis, nessun aggiornamento). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti 4,475%; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni resta 4,26% al 22/12 (nessun dato nuovo con due fonti coincidenti); BCE, inflazione, BTP 2 e 5 anni, conti deposito e BBVA senza novità verificabili. Prodotti invariati. Vicebrigadieri: ricerche 4, 5, 1; nessun fatto nuovo. Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main (nessuna divergenza)."
     }
   ],
   "mercati": [
