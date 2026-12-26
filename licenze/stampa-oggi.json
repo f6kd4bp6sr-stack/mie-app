@@ -1,18 +1,42 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-25T13:04+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-26T05:21+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra",
-        "t": "Manovra 2027: dopo il sì della Camera, voto finale al Senato previsto il 29 dicembre",
-        "s": "La Camera ha approvato la legge di bilancio con 210 sì e 139 no. In Senato la commissione Bilancio comincia domenica 27 dicembre, l'Aula esamina il testo il 28 con la fiducia e il voto finale è atteso martedì 29. Nel testo «Quota 64» per la pensione e minime a +11 euro.",
-        "d": "2026-12-23",
+        "id": "it-femminicidio",
+        "t": "Duplice femminicidio tra Liguria e Abruzzo: l’uomo ha confessato, sabato la convalida del fermo",
+        "s": "Un uomo di 49 anni ha confessato di aver ucciso l’ex moglie, trovata in un pozzo nello Spezzino, e la figlia di 22 anni a Città Sant’Angelo, nel Pescarese. Entrambe lo avevano denunciato per maltrattamenti a febbraio. L’udienza di convalida è fissata per la mattina di sabato 26 dicembre.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/25/femminicidio-moglie-figlia-pescara-abruzzo-liguria-news"
+          }
+        ]
+      },
+      {
+        "id": "it-mattarella-pizzaut",
+        "t": "Mattarella risponde a PizzAut con una lettera a mano: «Lietissimo di essere uno di voi»",
+        "s": "Il Presidente della Repubblica ha scritto alla fondazione PizzAut dopo aver ricevuto in dono il libro «Mio fratello è un Cavaliere Jedi», dedicato ai fratelli e alle sorelle di persone autistiche. Lo ha raccontato il fondatore Nico Acampora sui social.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/25/natale-mattarella-pizzaut"
+          }
+        ]
+      },
+      {
+        "id": "it-cervino",
+        "t": "Cervino, alpinista polacco soccorso dopo oltre 14 ore bloccato a 3.700 metri",
+        "s": "Con vento fino a 160 km/h due tentativi con l’elicottero sono falliti. Soccorritori italiani e svizzeri lo hanno raggiunto a piedi, recuperato e portato al pronto soccorso di Aosta.",
+        "d": "2026-12-25",
         "fonti": [
           {
             "n": "Fanpage",
-            "url": "https://www.fanpage.it/live/manovra-2027-ultime-notizie-diretta-23-dicembre/"
+            "url": "https://www.fanpage.it/attualita/alpinista-bloccato-da-oltre-14-ore-sul-cervino-fallito-il-recupero-in-elicottero-soccorsi-provano-via-terra/"
           }
         ]
       },
@@ -72,29 +96,25 @@
     "mondo": [
       {
         "id": "mo-tregua",
-        "t": "Ucraina, la tregua di Natale regge tra accuse di violazioni",
-        "s": "La tregua mediata dagli Usa, iniziata il 24, regge nonostante le accuse incrociate: Mosca denuncia 346 violazioni ucraine, Kiev attacchi con droni lungo il fronte. Zelensky chiede di estenderla alle altre festività; il Cremlino dice di non aver ricevuto proposte.",
+        "t": "Ucraina, scaduta la tregua di Natale: Mosca denuncia 3.556 violazioni, Kiev accusa la Russia",
+        "s": "Il ministero della Difesa russo parla di 3.556 violazioni ucraine; lo Stato maggiore di Kiev dice che Mosca ha continuato assalti e attacchi con droni. Il Cremlino sperava reggessero anche le tregue di Capodanno e Natale ortodosso. Trump: gli Usa aiuteranno Kiev a ottenere missili Patriot pagati dalla NATO.",
         "d": "2026-12-25",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/25/tregua-natale-russia-ucraina-regge"
-          },
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/esteri/ultime-ore-di-tregua-tra-russia-e-ucraina-zelensky-chiede-la-proroga-mosca-accusa-kiev-di-3mila-violazioni/"
+            "n": "AGI",
+            "url": "https://www.agi.it/estero/news/2026-12-25/ucraina-tregua-natale-accuse-kiev-mosca-40626573/"
           }
         ]
       },
       {
-        "id": "mo-hormuz",
-        "t": "Hormuz, l'Iran annuncia altre petroliere in fiamme per mine",
-        "s": "Secondo l'esercito iraniano altre quattro petroliere hanno urtato mine nella notte: in due giorni sarebbero 11 le navi colpite. Trump dice di sperare che Teheran si comporti bene; Washington e Teheran si accusano a vicenda.",
-        "d": "2026-12-24",
+        "id": "mo-tripoli",
+        "t": "Libia, riapre dopo 12 anni l’aeroporto internazionale di Tripoli",
+        "s": "Chiuso dal 2014 per i combattimenti tra milizie, lo scalo a circa 25 km dalla città riparte con voli interni; il premier Dbeibah ha annunciato i lavori per un secondo terminal. Nessun volo internazionale è stato annunciato.",
+        "d": "2026-12-25",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/24/guerra-iran-usa-trump-news-diretta"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo/"
           }
         ]
       },
@@ -119,18 +139,6 @@
           {
             "n": "Sky TG24",
             "url": "https://tg24.sky.it/mondo/2026/12/25/inondazioni-congo-oggi"
-          }
-        ]
-      },
-      {
-        "id": "mo-iss",
-        "t": "Stazione Spaziale: riparazione del raffreddamento interrotta dopo 6 ore e 20",
-        "s": "Il 24 dicembre la passeggiata spaziale di Menon e Kutryk per sostituire una pompa del circuito di raffreddamento si è fermata: il connettore della terza tubazione è rimasto bloccato. L'equipaggio è al sicuro; il nuovo tentativo non prima di domenica.",
-        "d": "2026-12-25",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/25/riparazione-iss-passeggiata-spaziale-vigilia-di-natale/"
           }
         ]
       }
@@ -164,6 +172,30 @@
       }
     ],
     "economia": [
+      {
+        "id": "ec-bollette-price-cap",
+        "t": "Bollette, da gennaio 2027 tetto al prezzo del gas per l’elettricità: cosa cambia",
+        "s": "Per 18 mesi dal 1° gennaio il gas usato per produrre elettricità avrà un tetto di 59,8 euro al megawattora. Calano le bollette a tariffa variabile, quelle fisse restano invariate. Le stime dei risparmi variano: 7-23 euro l’anno secondo associazioni e analisti.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/25/decreto-bollette-gas-elettricita-2027"
+          }
+        ]
+      },
+      {
+        "id": "ec-cenone",
+        "t": "Il 32,5% delle famiglie taglia almeno una portata al cenone, per i rincari",
+        "s": "Secondo l’Osservatorio di Federconsumatori il menu classico di Natale costa 48,22 euro a persona (+4%), quello di Capodanno 57,78 euro. Più cari frutta secca, spigola e lenticchie; il 31% ha prenotato fuori casa.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio"
+          }
+        ]
+      },
       {
         "id": "ec-mole-logistica",
         "t": "Stellantis Rivalta: Mole Logistica, scongiurati i licenziamenti, scatta la cassa integrazione",
@@ -199,21 +231,33 @@
             "url": "https://www.agi.it/economia/news/2026-12-25/mercati-2026-guerra-petrolio-tassi-ia-40611418/"
           }
         ]
-      },
-      {
-        "id": "ec-piemonte-tavola",
-        "t": "Natale in Piemonte: 77 euro a testa per la tavola, Torino in testa con 80",
-        "s": "Secondo Confesercenti la spesa per il pranzo del 24-26 dicembre è in media 77,2 euro a persona in regione e 80,2 a Torino. Le tredicesime piemontesi valgono 4,32 miliardi, solo il 14,3% va ai regali; ristoranti pieni.",
-        "d": "2026-12-23",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/natale-nove-torinesi-su-dieci-preferiscono-acquistare-in-negozio.html"
-          }
-        ]
       }
     ],
     "torino": [
+      {
+        "id": "to-presidio-porta-nuova",
+        "t": "Porta Nuova, presidio notturno per i bambini allontanati dalle famiglie",
+        "s": "Associazioni di famiglie hanno ricordato a Porta Nuova i minori che passano il Natale fuori casa e hanno lasciato lettere sotto l’albero. Chiedono al Governo di intervenire sul sistema di tutela dei minori.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://torinoggi.it/2026/12/25/leggi-notizia/argomenti/cronaca-11/articolo/presidio-notturno-a-torino-porta-nuova-per-i-minori-allontanati-le-famiglie-vanno-aiutate-non-sos.html"
+          }
+        ]
+      },
+      {
+        "id": "to-torino-aosta",
+        "t": "Autostrada Torino-Aosta, auto ribaltata prima di Scarmagno: finisce in un fosso",
+        "s": "L’auto è uscita di strada in direzione Aosta, circa 2 km prima dello svincolo, danneggiando il guard-rail. Non risultano altri mezzi coinvolti; sul posto tecnici Sitaf e Polizia Stradale.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://torinoggi.it/2026/12/25/leggi-notizia/argomenti/cronaca-11/articolo/incidente-lungo-la-torino-aosta-unauto-e-uscita-di-strada-finendo-in-un-fosso.html"
+          }
+        ]
+      },
       {
         "id": "to-tangenziale",
         "t": "Torino, incidente nella notte di Natale in tangenziale sud: 4 feriti",
@@ -235,42 +279,6 @@
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/25/leggi-notizia/argomenti/attualita-31/articolo/il-messaggio-del-cardinale-repole-ai-torinesi-vi-auguro-di-vivere-il-natale-senza-sentirvi-soli-4.html"
-          }
-        ]
-      },
-      {
-        "id": "to-incendio-regina",
-        "t": "Torino, incendio in una mansarda di corso Regina Margherita",
-        "s": "Il 24 dicembre verso le 15 le fiamme hanno interessato una mansarda al civico 162, vicino a Porta Palazzo. Nessun ferito; cause da accertare, anche l'ipotesi dolosa. Nel 2024 un rogo aveva colpito le cantine dello stesso edificio.",
-        "d": "2026-12-24",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/25/torino-incendio-mansarda-corso-regina"
-          }
-        ]
-      },
-      {
-        "id": "to-porta-nuova",
-        "t": "Porta Nuova, controlli rafforzati della Polfer per l'esodo delle feste",
-        "s": "La Polizia ferroviaria ha intensificato i controlli in stazione e sui treni. Raccomanda di tenere i bagagli a vista e di non superare la linea gialla; l'app Youpol permette segnalazioni urgenti, anche anonime.",
-        "d": "2026-12-24",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/24/leggi-notizia/argomenti/cronaca-11/articolo/feste-in-treno-scatta-il-piano-sicurezza-a-porta-nuova-controlli-intensificati-in-stazione-e-a-bor.html"
-          }
-        ]
-      },
-      {
-        "id": "to-carcere",
-        "t": "Carcere Lorusso Cutugno: quasi 1.500 detenuti per 1.126 posti",
-        "s": "Una delegazione del Partito Radicale ha visitato l'istituto alle Vallette: 115 detenute per circa 80 posti, carenza di agenti, ambienti fatiscenti e riscaldamento insufficiente.",
-        "d": "2026-12-24",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/24/leggi-notizia/argomenti/cronaca-11/articolo/emergenza-al-lorusso-cutugno-la-visita-del-partito-radicale-quasi-1500-detenuti-per-1126-posti.html"
           }
         ]
       }
@@ -297,30 +305,6 @@
           {
             "n": "Quotidiano Piemontese",
             "url": "https://www.quotidianopiemontese.it/2026/12/25/omicidio-bra-gip-asti-custodia"
-          }
-        ]
-      },
-      {
-        "id": "pi-celiachia",
-        "t": "Celiachia: buoni Asl spendibili in tutta Italia, la Regione al lavoro",
-        "s": "Piemonte, Salute ed Economia lavorano per usare i buoni anche fuori regione: 2 milioni per l'avvio e 1 milione l'anno di gestione. In regione oltre 19mila celiaci; il buono mensile va da 56 a 124 euro.",
-        "d": "2026-12-24",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/24/celiachia-buoni-asl-presto-utilizzabili-italia-fuori-piemonte/"
-          }
-        ]
-      },
-      {
-        "id": "pi-alessandria-pronto-soccorso",
-        "t": "Alessandria, al pronto soccorso salgono Covid e sindromi parainfluenzali",
-        "s": "Ogni giorno 125 accessi (175 con l'ospedale infantile); i sintomi respiratori sono il 10,4%, contro il 18% dell'anno scorso. Per il direttore la pressione è sostenibile, ma potrebbe crescere tra Natale e Capodanno.",
-        "d": "2026-12-24",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/24/alessandria-accessi-respiratori-pronto-soccorso"
           }
         ]
       }
@@ -444,46 +428,17 @@
         "dove": "Giardini Sambuy, Torino"
       },
       {
-        "id": "ev-boschetto",
-        "t": "Boschetto di Natale tra via Roma e piazza San Carlo",
-        "s": "Allestimento natalizio nel centro, aperto per tutto il periodo delle feste.",
-        "d": "2026-12-24",
-        "fonti": [
-          {
-            "n": "Eventi Città di Torino",
-            "url": "https://eventi.comune.torino.it/calendario/boschetto-di-natale/"
-          }
-        ],
-        "quando": "fino al 6 gen 2027 (orari sul sito)",
-        "dove": "Via Roma e piazza San Carlo, Torino"
-      },
-      {
         "id": "ev-tazzoli",
         "t": "Pattinaggio su ghiaccio gratuito al Pala Ghiaccio Tazzoli",
         "s": "Apertura serale gratuita della pista torinese ogni venerdì fino al 5 gennaio 2027.",
         "d": "2026-12-25",
-        "quando": "ogni venerdì, 21:00-23:00 (oggi e 1 gen), fino al 5 gen 2027",
+        "quando": "ven 1 gen 2027, 21:00-23:00 (fino al 5 gen)",
         "dove": "Pala Ghiaccio Tazzoli, via Sanremo 67, Torino",
         "costo": "gratis",
         "fonti": [
           {
             "n": "Turismo Torino",
             "url": "https://turismotorino.org/en/visit/events/free-ice-skating-at-the-pala-ghiaccio-tazzoli"
-          }
-        ]
-      },
-      {
-        "id": "ev-mole",
-        "t": "Mole Antonelliana illuminata per le feste",
-        "s": "Illuminazione speciale del monumento simbolo della città, visibile dall'esterno.",
-        "d": "2026-12-25",
-        "quando": "fino al 6 gen 2027",
-        "dove": "Mole Antonelliana, Torino",
-        "costo": "gratis (vista dall'esterno)",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/en/visit/events/the-mole-antonelliana-lighted-up-for-the-holidays"
           }
         ]
       },
@@ -500,6 +455,36 @@
             "url": "https://turismotorino.org/en/visit/events/lightning-mc-queen-at-the-museum"
           }
         ]
+      },
+      {
+        "id": "ev-capodanno-palasport",
+        "t": "Grande Capodanno 2027 al Palasport: festa a ingresso gratuito",
+        "s": "Dj set e spettacoli di danza con musica dagli anni Sessanta a oggi, fino a esaurimento dei mille posti, senza prenotazione.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/it/visita/eventi/grande-capodanno-2027-al-palasport"
+          }
+        ],
+        "quando": "gio 31 dic 2026, 22:00-02:30",
+        "dove": "Palazzetto dello Sport Gianni Asti, viale Bistolfi 10, Torino",
+        "costo": "gratis"
+      },
+      {
+        "id": "ev-regio-capodanno",
+        "t": "Concerto del 1° gennaio al Teatro Regio: «Pechino - Parigi - Torino»",
+        "s": "L’Orchestra del Teatro Regio diretta da Vanessa Benelli Mosell, con il soprano Lidia Fridman e il tenore Leonardo Cortellazzi; presenta Paolo Gavazzeni. Il ricavato va alla Fondazione Allegra Agnelli per la ricerca sul cancro, Candiolo.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Turismo Torino",
+            "url": "https://turismotorino.org/it/visita/eventi/pechino-parigi-torino-120-anni-di-storia-velocita-e-innovazione"
+          }
+        ],
+        "quando": "ven 1 gen 2027, 18:00 (porte 17:15)",
+        "dove": "Teatro Regio, piazza Castello 215, Torino",
+        "costo": "5 €, solo online su Vivaticket"
       }
     ],
     "spettacoli": [
@@ -577,9 +562,9 @@
         "id": "spe-cin-jumanji",
         "t": "Jumanji Open World",
         "s": "Nuovo capitolo di avventura per famiglie della serie Jumanji, con Dwayne Johnson e Jack Black.",
-        "d": "2026-12-25",
+        "d": "2026-12-26",
         "quando": "da ven 25 dic; orari sul sito della sala",
-        "dove": "The Space Cinema Torino",
+        "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
             "n": "The Space Cinema Torino",
@@ -609,9 +594,9 @@
         "id": "spe-cin-salute",
         "t": "Salute!",
         "s": "Commedia di Riccardo Milani con Antonio Albanese e Virginia Raffaele: un chirurgo plastico finisce in un piccolo ospedale pubblico del Molise e ritrova il senso del suo mestiere.",
-        "d": "2026-12-25",
+        "d": "2026-12-26",
         "quando": "da ven 25 dic; orari sul sito della sala",
-        "dove": "The Space Cinema Torino",
+        "dove": "The Space Cinema Torino e Cinema Ideal",
         "fonti": [
           {
             "n": "MYmovies",
@@ -1075,68 +1060,46 @@
         "costo": "prezzi sul sito"
       }
     ],
-    "cultura": [
-      {
-        "id": "cu-eastwood",
-        "t": "È morto Clint Eastwood, aveva 96 anni",
-        "s": "L’attore e regista premio Oscar è morto nel suo ranch di Carmel, in California, per cause naturali secondo la portavoce della famiglia. Ha preso parte a oltre cento film in sette decenni, dai western degli anni Sessanta al ruolo dell’ispettore Callahan. Spielberg e Schwarzenegger tra i primi omaggi.",
-        "d": "2026-12-23",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/23/clint-eastwood-morto/"
-          },
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
-            "l": "en"
-          }
-        ]
-      }
-    ],
+    "cultura": [],
     "scienza": [],
     "tecnologia": [
       {
-        "id": "te-openai-eim1",
-        "t": "OpenAI: l'esperimento EIM-1, 17 agenti IA creano un gioco e un «matrimonio»",
-        "s": "Nel rapporto OpenAI sul modello sperimentale EIM-1, 17 agenti si sono scambiati circa 15.000 messaggi e hanno costruito un gioco 3D con 71 coppie «sposate». L'azienda dice di non aver trovato elusioni del contenimento.",
-        "d": "2026-12-24",
+        "id": "te-nexi-attacco",
+        "t": "Nexi: attacco informatico del 10 dicembre, rubati dati di carte e transazioni",
+        "s": "L’azienda di pagamenti dice che sono stati sottratti dati di carte e, in alcuni casi, codici CVV e recapiti. Secondo Nexi l’impatto riguarda una quota millesimale delle carte e l’autenticazione forte impedisce di completare pagamenti. Informato il Garante privacy.",
+        "d": "2026-12-25",
         "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/tecnologia/2026/12/24/openai-foto-matrimonio-agenti-ai"
-          }
-        ]
-      },
-      {
-        "id": "te-altman-agenzia",
-        "t": "Altman chiede un'agenzia federale Usa per la sicurezza dell'IA",
-        "s": "Il capo di OpenAI propone un ente che fissi limiti alle capacità dei sistemi più avanzati, richieda prove di sicurezza e ispezioni lo sviluppo, con standard internazionali. È solo una proposta, annunciata in un post su X.",
-        "d": "2026-12-24",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/24/intelligenza-artificiale-agenzia-sicurezza-sam-altman"
-          },
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/economia/news/2026-12-24/ia-altman-agenzia-federale-usa--40611805/"
-          }
-        ]
-      },
-      {
-        "id": "te-meta-occhiali",
-        "t": "Paesi Bassi: tribunale ferma la vendita degli occhiali smart di Meta",
-        "s": "Il tribunale di Amsterdam li considera una minaccia per la privacy per le riprese nascoste. Dal 18 gennaio multa di 100mila euro al giorno fino a 10 milioni. Meta annuncia ricorso.",
-        "d": "2026-12-24",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/24/paesi-bassi-stop-vendita-occhiali-smart-meta"
-          },
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/24/paesi-bassi-divieto-vendita-occhiali-smart-meta/"
+            "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/"
+          },
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/economia/nexi-sotto-attacco-hacker-sottratti-dati-di-carte-e-transazioni-rubati-anche-codici-cvv/"
+          }
+        ]
+      },
+      {
+        "id": "te-iss-raffreddamento",
+        "t": "Stazione Spaziale: passeggiata spaziale per riparare il raffreddamento, connettore bloccato",
+        "s": "Il 24 dicembre Menon e Kutryk, in 6 ore e 20, non sono riusciti a scollegare tutte le tubazioni della pompa guasta. Il secondo intervento non potrà avvenire prima di domenica; l’equipaggio è al sicuro grazie al circuito ancora funzionante.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/25/riparazione-iss-passeggiata-spaziale-vigilia-di-natale/"
+          }
+        ]
+      },
+      {
+        "id": "te-re-carlo-ia",
+        "t": "Re Carlo nel messaggio di Natale: l’intelligenza artificiale non oscuri l’umanità",
+        "s": "Nel discorso registrato il sovrano britannico ha detto che le nuove tecnologie possono portare grandi benefici ma anche gravi danni, ricordando compassione e generosità. A dicembre il lavoro avviato da lui ha prodotto 10 princìpi non vincolanti sull’IA.",
+        "d": "2026-12-25",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/25/uk-re-carlo-iii-natale"
           }
         ]
       },
@@ -1156,11 +1119,11 @@
   },
   "controlli": [
     {
-      "at": "2026-12-25T13:04+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 80,
-      "note": "Fonti lette (testo integrale, data e ora sulla pagina): Il Post, Fanpage, Sky TG24, Torino Oggi, Quotidiano Piemontese, Euronews (live), AGI, Al Jazeera (en). Scartate perché non di libera lettura o con testo tagliato: Euronews (due pagine premium), Fanpage (articolo sull'IA, testo parziale). Non raggiungibili: TorinoToday (pagina letta solo come ricerca), AGI (una pagina); ricerca rifiutata per Wired. ANSA non usata (cookie/abbonamento). Grandi testate estere non cercate (bloccate). Cinema, teatro, eventi e concerti copiati dall'edizione del mattino (concerti: non è lunedì). Copia locale con HEAD staccato, riallineata a origin/main."
+      "at": "2026-12-26T05:21+01:00",
+      "edizione": "mattina",
+      "notizie": 78,
+      "note": "Fonti lette con data e ora sulla pagina: Sky TG24, Il Post, Fanpage, Torino Oggi, Quotidiano Piemontese, AGI. Scartate perché con testo tagliato: ANSA (tregua). Non raggiungibili alla lettura: TorinoToday e Wired (ricerca rifiutata). Grandi testate estere non cercate (bloccate); estero, concerti e teatro copiati dall'edizione precedente (non è lunedì); alcune voci del 25 dicembre già lette nel giro precedente. Cinema aggiornato dalle sale (The Space e Ideal). Copia locale con HEAD staccato, riallineata a origin/main."
     }
   ],
-  "nota": "Edizione del pomeriggio del 25 dicembre 2026."
+  "nota": "Edizione del mattino di sabato 26 dicembre 2026."
 }
