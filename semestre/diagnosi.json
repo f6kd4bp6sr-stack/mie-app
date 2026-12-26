@@ -1,12 +1,11 @@
 {
- "at": "2026-12-25T22:55+01:00",
+ "at": "2026-12-26T22:50+01:00",
  "ok": true,
- "sintesi": "Verifica serale: contenuti, app (84 argomenti, 202 pulsanti) e ufficiale.json in ordine; convocazione dell'11/1 (8:45, ingressi, aule l'8/1, esiti 20/1, voto accettato entro il 21/1) riconfermata dalla pagina UPO; graduatoria del 22/1 ore 16:00 confermata dall'Allegato 3 al D.M. 941 (due letture) e promossa in ufficiale.json; testi regole coerenti; 5 link a campione raggiunti.",
- "corretti": [
-  "ufficiale.json: voce su esiti, accettazione voto e graduatoria 22/1 spostata da in_verifica a voci dopo conferma della fonte MUR ufficiale"
- ],
+ "sintesi": "Verifica serale: contenuti, app (84 argomenti, 202 pulsanti) e ufficiale.json in ordine; convocazione dell'11/1 (8:45, ingressi, aule l'8/1), esiti 23/12 e 20/1, voto accettato entro il 21/1 riconfermati dalla pagina UPO; date 10/12 e 11/1 riconfermate dal D.D. 249; testi regole coerenti; 4 link a campione raggiunti.",
+ "corretti": [],
  "problemi": [
-  "version.json online non verificabile: github.io non restituito dalla ricerca e non raggiungibile da questa sessione; copia nel repository e0bf116605",
-  "nel testo regole «ultime immatricolazioni entro il 12 marzo»: dall'Allegato 5 il 12 marzo è il termine per altri corsi e la pubblicazione CINECA, 10 marzo per gli assegnati d'ufficio ai corsi affini; lasciato invariato"
+  "version.json online non verificabile: github.io non restituito dalla ricerca e non raggiungibile da questa sessione",
+  "graduatoria del 22/1 non menzionata nella pagina UPO (confermata in precedenza dall'Allegato 3 al D.M. 941); ordine delle tre prove non indicato nella pagina UPO, resta come nel testo dell'app",
+  "pagina UPO: per le misure compensative dell'11/1 compaiono due scadenze (16/12 e 23/12), ormai passate e senza effetto sull'app"
  ]
 }
