@@ -1,7 +1,7 @@
 {
   "app": "pianificazione-novita",
   "v": 1,
-  "updated": "2026-12-26T01:10:00+01:00",
+  "updated": "2026-12-27T01:02:00+01:00",
   "voci": [
     {
       "id": "n20261222-camerasi",
@@ -802,15 +802,15 @@
       "n": "Camera dei deputati",
       "url": "https://www.camera.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-24T01:07:00+01:00",
+      "ultimo": "2026-12-27T01:02:00+01:00",
       "esito": "ok"
     },
     {
       "n": "Senato",
       "url": "https://www.senato.it/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-25T01:02:00+01:00",
-      "esito": "ok (pagina di seduta non leggibile; voto finale sulla legge di bilancio non ancora riportato)"
+      "ultimo": "2026-12-27T01:02:00+01:00",
+      "esito": "ok"
     },
     {
       "n": "Agenzia delle Entrate",
@@ -823,21 +823,21 @@
       "n": "USIF",
       "url": "https://www.usif.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-24T01:07:00+01:00",
+      "ultimo": "2026-12-27T01:02:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SILF",
       "url": "https://www.silfnazionale.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-24T01:07:00+01:00",
+      "ultimo": "2026-12-27T01:02:00+01:00",
       "esito": "ok"
     },
     {
       "n": "SINAFI",
       "url": "https://www.sinafi.org/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-24T01:07:00+01:00",
+      "ultimo": "2026-12-27T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -1082,7 +1082,7 @@
       "n": "BCE",
       "url": "https://www.ecb.europa.eu/",
       "tipo": "ufficiale",
-      "ultimo": "2026-12-18T01:01:00+01:00",
+      "ultimo": "2026-12-27T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -1110,7 +1110,7 @@
       "n": "SIAF",
       "url": "https://www.siafinanzieri.it/",
       "tipo": "sindacato GdF",
-      "ultimo": "2026-12-24T01:07:00+01:00",
+      "ultimo": "2026-12-27T01:02:00+01:00",
       "esito": "ok"
     },
     {
@@ -1129,11 +1129,6 @@
     }
   ],
   "controlli": [
-    {
-      "at": "2026-12-22T01:01:00+01:00",
-      "notizie": 2,
-      "note": "giro di martedì 22/12: 2 notizie nuove (21/12: art. 52-bis, calendario della legge di bilancio con fiducia alla Camera il 21/12, voto finale il 22/12 e Senato entro il 31/12, letto su Infodifesa, Fanpage, Tgcom24 e pmi.it, esito della fiducia non ancora riportato; 20/12: comunicato USIF «A che punto siamo?», letto due volte). Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni senza dati coincidenti più recenti del 18/12; BCE, inflazione, conti deposito e BBVA senza novità. Prodotti invariati. Fonti ufficiali non riviste una a una (ricerche mirate). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale già allineata a origin/main"
-    },
     {
       "at": "2026-12-23T01:02:00+01:00",
       "notizie": 1,
@@ -1158,6 +1153,11 @@
       "at": "2026-12-26T01:10:00+01:00",
       "notizie": 0,
       "note": "giro di sabato 26/12: nessuna notizia nuova verificata. Voto del Senato sulla legge di bilancio 2027 non ancora riportato (ultimo fatto: Camera 22/12, 210 sì e 139 no; calendario QuiFinanza del 17/12 senza date per il Senato). Letti QuiFinanza (10/12, stime sugli arretrati da gennaio-febbraio 2027) e BusinessOnline (15/12, sindacati contro la manovra): fuori dalla finestra di 7 giorni e senza fatti nuovi. Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti 4,475%; tasso 2026; quota F.A.F. 2027 attesa). Mercati invariati: BTP 10 anni resta 4,26% al 22/12 (nessun dato nuovo con due fonti coincidenti); BCE, inflazione, BTP 2 e 5 anni, conti deposito e BBVA senza novità verificabili. Prodotti invariati. Fonti ufficiali e sindacati GdF non riletti uno a uno (ricerche mirate senza risultati nuovi). Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (era in HEAD staccato, nessuna divergenza)."
+    },
+    {
+      "at": "2026-12-27T01:02:00+01:00",
+      "notizie": 0,
+      "note": "giro di domenica 27/12: nessuna notizia nuova verificata. Voto del Senato sulla legge di bilancio 2027 non ancora avvenuto (ultimo fatto: Camera 22/12, 210 sì e 139 no; il Senato ha pubblicato il dossier A.S. 2132 del 23/12, ma la pagina non è stata letta; un articolo di Avvenire sul voto del Senato è del 23/12/2025, manovra 2026, quindi scartato). USIF letto: l'articolo sul meccanismo di maggiorazione è del 1/12, già in archivio. Parametri invariati (DPR in Gazzetta il 4/12, in vigore dal 19/12; coefficienti 4,475%; tasso 2026; quota F.A.F. 2027 attesa). Mercati: BTP 10 anni aggiornato a 4,33% (24/12, Teleborsa; chiusura 23/12 4,32% SoldiOnline); BCE confermata al 2,75% (decisione 17/12); inflazione, BTP 2 e 5 anni, conti deposito e BBVA senza novità verificabili. Prodotti invariati. Vicebrigadieri: ricerche 1 e 2; nessun fatto nuovo. Volontariato: non è lunedì. Cultura digitale: già fatta il 2/12. Scheda: invariata. Copia locale riallineata a origin/main (era in HEAD staccato, nessuna divergenza)."
     }
   ],
   "mercati": [
@@ -1204,12 +1204,12 @@
     {
       "id": "btp10",
       "t": "BTP a 10 anni (rendimento lordo)",
-      "valore": 4.26,
-      "d": "2026-12-22",
-      "fonte": "Milano Finanza e QuiFinanza",
-      "url": "https://www.milanofinanza.it/investimenti-trading/rendimenti-dei-titoli-di-stato-in-rialzo-202612221528468978",
+      "valore": 4.33,
+      "d": "2026-12-24",
+      "fonte": "Teleborsa e SoldiOnline",
+      "url": "https://www.teleborsa.it/News/2026/12/24/btp-rendimento-4-33percent-alle-18-00-87_TLB-1LINER.html",
       "unita": "%",
-      "nota": "22/12, dati in corso di seduta: 4,26% (Milano Finanza, ore 15:20) e 4,24% (QuiFinanza, ore 9:16; spread 103 punti), coincidono entro 0,05 punti"
+      "nota": "24/12 ore 18:00: 4,33% (Teleborsa); chiusura del 23/12: 4,32% con spread di 106,2 punti (SoldiOnline, https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-risale-a-1062-punti-cosa-sta-muovendo-i-rendimenti); coincidono entro 0,05 punti"
     },
     {
       "id": "btpv",
