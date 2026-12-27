@@ -1,25 +1,41 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-26T13:05+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-27T05:11+01:00",
   "sezioni": {
     "italia": [
       {
-        "id": "it-femminicidio-convalida",
-        "t": "Duplice femminicidio: il gip convalida il fermo del 49enne",
-        "s": "Il giudice ha convalidato il fermo dell'uomo accusato di aver ucciso l'ex moglie, il 21 dicembre nello Spezzino, e la figlia di 22 anni, il 23 in Abruzzo. Entrambe lo avevano denunciato per maltrattamenti a febbraio. L'autopsia sulla donna è fissata per il 30 dicembre.",
+        "id": "it-decreto-ucraina",
+        "t": "Decreto aiuti all'Ucraina: la Lega frena sulle armi, martedì l'ultimo Consiglio dei ministri dell'anno",
+        "s": "Il governo deve rinnovare il decreto sugli aiuti, anche militari, a Kiev. Salvini chiede di non inviare nuove armi fino a fine legislatura, Tajani sostiene il testo senza condizioni e Meloni si dice fiduciosa in una sintesi della maggioranza.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html"
+          }
+        ]
+      },
+      {
+        "id": "it-manovra",
+        "t": "Manovra 2027: corsa finale in Parlamento, legge entro il 31 dicembre",
+        "s": "La legge di bilancio deve essere approvata entro il 31 dicembre per evitare l'esercizio provvisorio. Ha già avuto il sì della Camera (210 favorevoli, 139 contrari) e attende il voto definitivo del Senato; l'ultimo Consiglio dei ministri dell'anno è il 29 dicembre.",
         "d": "2026-12-26",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/26/femminicidio-moglie-figlia-fermo-el-haouz"
+            "url": "https://tg24.sky.it/politica/video/2026/12/26/rush-finale-per-la-manovra-e-il-29-ultimo-cdm-1149771"
+          },
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-alla-camera-22-dicembre/"
           }
         ]
       },
       {
         "id": "it-valanghe",
-        "t": "Neve record sulle Alpi: in Alto Adige pericolo valanghe forte, grado 4",
-        "s": "Dopo le nevicate di Natale (137 cm a Casere, in Valle Aurina) il bollettino segnala grado 4 su 5 sopra i 2.000 metri; chiusi i passi Gardena e Sella. Su tutto l'arco alpino il pericolo va da moderato a forte; il rischio dovrebbe calare nei prossimi giorni.",
+        "t": "Neve record in Alto Adige: pericolo valanghe forte, chiusi i passi Gardena e Sella",
+        "s": "Dopo le nevicate di Natale (137 cm a Casere, mai tanta neve a Natale dal 1981) il bollettino segnala grado 4 su 5 sopra i 2.000 metri. Per domenica 27 il pericolo scende a grado 3 (marcato) in molte zone.",
         "d": "2026-12-26",
         "fonti": [
           {
@@ -31,32 +47,20 @@
             "url": "https://www.fanpage.it/attualita/valanghe-allerta-26-dicembre-per-pericolo-forte-in-alto-adige-le-zone-interessate/"
           },
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/lombardia/notizie/2026/12/26/meteo-pericolo-valanghe-su-tutto-larco-alpino-dopo-le-intense-nevicate_3c3da4c4-e38e-44e8-8632-5f262a1cbde5.html"
+            "n": "Sky TG24 (Alpi)",
+            "url": "https://tg24.sky.it/cronaca/2026/12/26/meteo-montagna-neve-caldo-rischio-valanghe-alpi"
           }
         ]
       },
       {
-        "id": "it-maracalagonis",
-        "t": "Incendio nella notte a Maracalagonis (Cagliari): morti due genitori e il figlio di 8 anni",
-        "s": "Le tre vittime sono morte intossicate dal fumo nella loro casa. L'allarme è arrivato verso le 2 dall'interno dell'abitazione; le cause del rogo non sono ancora note.",
+        "id": "it-mance-sicilia",
+        "t": "Sicilia: 343,7 milioni di piccoli contributi a comuni e parrocchie nel bilancio regionale",
+        "s": "Più di 1.700 contributi per strade, associazioni e tetti di chiese, di cui 52,8 milioni a enti ecclesiastici secondo la deputata Pd Chinnici, che li critica. La legge di bilancio statale destina 183,2 milioni a tutta l'Italia in tre anni.",
         "d": "2026-12-26",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/26/tre-persone-morte-incendio-cagliari-papa-mamma-figlio"
-          }
-        ]
-      },
-      {
-        "id": "it-stmoritz",
-        "t": "Cede il ghiaccio del lago di St. Moritz: una decina di turisti italiani in acqua",
-        "s": "Secondo le autorità tutti sono stati portati a riva dai soccorritori; alcuni, con ferite lievi, sono stati trasferiti all'ospedale di Samedan.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/video/2026/12/26/cede-ghiaccio-del-lago-di-st-moritz-alcuni-italiani-feriti-1149720"
+            "url": "https://www.ilpost.it/2026/12/26/contributi-mance-sicilia-comuni-parrocchie/"
           }
         ]
       }
@@ -64,29 +68,53 @@
     "mondo": [
       {
         "id": "mo-kyiv",
-        "t": "Ucraina, finita la tregua di Natale: la Russia riprende gli attacchi su Kiev",
-        "s": "Dopo la scadenza della tregua, missili russi hanno colpito Kiev: un morto e 13 feriti secondo i media ucraini, senza acqua parte della città dopo il colpo a un impianto. Mosca dice di aver attaccato la centrale termoelettrica di Darnytska.",
+        "t": "Ucraina, finita la tregua di Natale: la Russia colpisce di nuovo Kiev",
+        "s": "Dopo la scadenza della tregua di 48 ore, missili russi hanno colpito Kiev: almeno un morto e oltre dieci feriti, mezza città senz'acqua. Sono previste altre due tregue di 48 ore dal 30 dicembre e dal 5 gennaio; Kiev ne chiedeva il prolungamento, Mosca ha rifiutato.",
         "d": "2026-12-26",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/26/attacco-fine-tregua-natale-kyiv-ucraina"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/conclusa-la-tregua-di-natale-tra-la-russia-e-lucraina-bombardata-kiev_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
           },
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_a8465749-8a58-48b9-8d64-718e39db454b.html"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/26/attacco-fine-tregua-natale-kyiv-ucraina"
           }
         ]
       },
       {
-        "id": "mo-finlandia",
-        "t": "Finlandia: missile russo abbattuto il 23 dicembre, sospetto sconfinamento di un aereo",
-        "s": "Un missile da crociera russo è stato abbattuto dopo mezz'ora in territorio finlandese; venerdì sera un aereo militare russo sarebbe entrato nello spazio aereo sul golfo di Finlandia. Convocato l'ambasciatore russo; il presidente Stubb non vede finora attacchi intenzionali.",
+        "id": "mo-cuba",
+        "t": "Cuba si prepara a un possibile attacco degli Stati Uniti",
+        "s": "L'esercito cubano ha aggiornato i piani contro eventuali raid aerei mentre gli Usa rafforzano la presenza militare vicino a Guantanamo. Díaz-Canel promette «un inferno in terra» a chi attaccasse; Trump dice di valutare l'uso della forza, senza decisioni annunciate.",
         "d": "2026-12-26",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/26/sconfinamenti-russi-finlandia-natale/"
+            "url": "https://www.ilpost.it/2026/12/26/cuba-preparazione-operazione-militare-stati-uniti/"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_fd29c1fb-1f55-49f1-9e4e-9b6ee420599d.html"
+          },
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/estero/news/2026-12-26/tensione-cuba-usa-muovono-aerei-40653779/"
+          }
+        ]
+      },
+      {
+        "id": "mo-israele",
+        "t": "Israele: scontri a Tel Aviv e ultimatum a Hamas fino al 15 aprile",
+        "s": "Alla manifestazione antigovernativa di Tel Aviv 67 feriti e 29 arresti, secondo i media israeliani citati dall'ANSA. Il governo Eisenkot ha fissato al 15 aprile il termine per smantellare Hamas; nuovi raid su Gaza hanno ucciso almeno 11 persone.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
+          },
+          {
+            "n": "ANSA (polizia)",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html"
           }
         ]
       },
@@ -103,31 +131,58 @@
         ]
       },
       {
-        "id": "mo-hormuz",
-        "t": "Medio Oriente: Teheran nega negoziati seri con gli Usa, tensione a Hormuz",
-        "s": "Secondo l'Iran non ci sono trattative serie sul cessate il fuoco; i Pasdaran dicono che quattro petroliere sono saltate su mine nello Stretto. Per i media israeliani Israele ha fissato al 15 aprile il termine per il disarmo di Hamas.",
+        "id": "mo-finlandia",
+        "t": "Finlandia: missile russo abbattuto il 23 dicembre, sospetto sconfinamento di un aereo",
+        "s": "Un missile da crociera russo è stato abbattuto dopo mezz'ora in territorio finlandese; venerdì sera un aereo militare russo sarebbe entrato nello spazio aereo sul golfo di Finlandia. Convocato l'ambasciatore russo; il presidente Stubb non vede finora attacchi intenzionali.",
         "d": "2026-12-26",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/26/guerra-iran-usa-trump-news-diretta"
-          }
-        ]
-      },
-      {
-        "id": "mo-cuba",
-        "t": "Cuba, una nave da guerra Usa al largo dell'isola: Trump decide nelle prossime settimane",
-        "s": "Il Comando Sud parla di esercitazioni nei Caraibi. Trump dice che si valuterà un'azione militare; la Cina chiede a Washington di cessare minacce, blocco e sanzioni.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/estero/news/2026-12-26/cuba-nave-guerra-usa-trump-40639585/"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/26/sconfinamenti-russi-finlandia-natale/"
           }
         ]
       }
     ],
     "estero": [
+      {
+        "id": "es-aj-gaza",
+        "t": "Al Jazeera: a Gaza almeno 11 morti nei raid israeliani, tra cui un bambino",
+        "s": "Per Al Jazeera, dal cessate il fuoco di ottobre 2025 i palestinesi uccisi sono almeno 1.833, per un totale di 74.982 dall'inizio della guerra secondo il ministero della Salute di Gaza. L'esercito israeliano parla di due «terroristi» che avrebbero superato la «linea gialla».",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-aj-cuba",
+        "t": "Al Jazeera: i quattro scenari di un'azione Usa contro Cuba",
+        "s": "Dal blocco navale agli attacchi mirati, fino a un'operazione per catturare i leader; l'invasione su larga scala è giudicata la meno probabile perché richiederebbe oltre 100mila uomini. Cuba prevede un calo del Pil del 12% dopo lo stop al petrolio venezuelano.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-cbs-cuba",
+        "t": "CBS: esercitazioni Usa vicino a Guantánamo, un dispiegamento «non normale»",
+        "s": "Fonti militari confermano esercitazioni di intercettazione marittima e recupero di personale, con centinaia di militari già presenti. Il dispiegamento è più limitato di quello di gennaio, prima della cattura di Maduro; Mike Waltz dice che non è previsto un intervento imminente.",
+        "d": "2026-12-23",
+        "fonti": [
+          {
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "es-aj-kyiv",
         "t": "Al Jazeera: dopo la tregua di Natale missili su Kiev, Putin non la prolunga",
@@ -137,19 +192,6 @@
           {
             "n": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-aj-hormuz",
-        "t": "Al Jazeera: Bessent smentisce l'Iran sulle petroliere colpite da mine",
-        "s": "Per Teheran gli incidenti a Hormuz salgono a 14 in due giorni; il segretario al Tesoro Usa li definisce falsi. L'India segnala una petroliera attaccata al largo dell'Oman: tre indiani feriti e due dispersi.",
-        "d": "2026-12-25",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
             "l": "en"
           }
         ]
@@ -169,14 +211,26 @@
         ]
       },
       {
-        "id": "ec-vini",
-        "t": "Vini pregiati: nel 2026 prezzi in ripresa dopo tre anni di ribassi",
-        "s": "Secondo l'indice Liv-ex Fine Wine 100 i prezzi salgono dell'1,6% nei primi 11 mesi, il miglior dato dal 2022, trainati da champagne d'annata e Borgogna. Il consumo mondiale di vino resta ai minimi dal 1957.",
-        "d": "2026-12-26",
+        "id": "ec-bollette-price-cap",
+        "t": "Bollette, da gennaio 2027 tetto al prezzo del gas per l’elettricità: cosa cambia",
+        "s": "Per 18 mesi dal 1° gennaio il gas usato per produrre elettricità avrà un tetto di 59,8 euro al megawattora. Calano le bollette a tariffa variabile, quelle fisse restano invariate. Le stime dei risparmi variano: 7-23 euro l’anno secondo associazioni e analisti.",
+        "d": "2026-12-25",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/26/vini-pregiati-prezzi-mercato-ripresa"
+            "url": "https://tg24.sky.it/economia/2026/12/25/decreto-bollette-gas-elettricita-2027"
+          }
+        ]
+      },
+      {
+        "id": "ec-ex-ilva",
+        "t": "Ex Ilva, il primo Natale senza produzione in oltre 60 anni",
+        "s": "Secondo AGI i lavoratori in cassa integrazione sono 8.622, di cui 6.800 a Taranto. Il 29 gennaio il Mimit verifica l'offerta Arvedi: 4.100 occupati a pieno regime, con un primo forno elettrico dal 2030.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/economia/news/2026-12-26/ex-ilva-natale-impianti-spenti-40644501/"
           }
         ]
       },
@@ -193,14 +247,14 @@
         ]
       },
       {
-        "id": "ec-bollette-price-cap",
-        "t": "Bollette, da gennaio 2027 tetto al prezzo del gas per l’elettricità: cosa cambia",
-        "s": "Per 18 mesi dal 1° gennaio il gas usato per produrre elettricità avrà un tetto di 59,8 euro al megawattora. Calano le bollette a tariffa variabile, quelle fisse restano invariate. Le stime dei risparmi variano: 7-23 euro l’anno secondo associazioni e analisti.",
-        "d": "2026-12-25",
+        "id": "ec-vini",
+        "t": "Vini pregiati: nel 2026 prezzi in ripresa dopo tre anni di ribassi",
+        "s": "Secondo l'indice Liv-ex Fine Wine 100 i prezzi salgono dell'1,6% nei primi 11 mesi, il miglior dato dal 2022, trainati da champagne d'annata e Borgogna. Il consumo mondiale di vino resta ai minimi dal 1957.",
+        "d": "2026-12-26",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/25/decreto-bollette-gas-elettricita-2027"
+            "url": "https://tg24.sky.it/economia/2026/12/26/vini-pregiati-prezzi-mercato-ripresa"
           }
         ]
       },
@@ -219,37 +273,45 @@
     ],
     "torino": [
       {
-        "id": "to-treni-bardonecchia",
-        "t": "Treni Torino-Bardonecchia: da oggi nuovi orari e due corse sospese",
-        "s": "Dal 26 dicembre al 12 giugno 2027 cambiano gli orari della linea Sfm3. I treni da Bardonecchia delle 9:20 e delle 10:20 non circolano oggi; dall'11 gennaio due bus feriali sostituiranno alcune corse tra Salbertrand e Bardonecchia.",
-        "d": "2026-12-26",
+        "id": "to-biblioteca",
+        "t": "Biblioteca Centrale di Torino aperta oggi dalle 9 alle 19 con «Leggere le stelle»",
+        "s": "Laboratori e giochi per bambini, area scientifica a ingresso libero nel pomeriggio e, dalle 10 alle 18, visite guidate gratuite e senza prenotazione all'edificio, curate dalla Pier Luigi Nervi Foundation. Il gioco letterario delle 15 richiede la prenotazione.",
+        "d": "2026-12-27",
         "fonti": [
           {
-            "n": "L'Agenda News",
-            "url": "https://www.lagendanews.com/treni-torino-bardonecchia-nuovi-orari-26-dicembre/"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/22/biblioteca-centrale-torino-domenica-27-dicembre-aperta-tutto-il-giorno_d804bbd3-a2b1-4f78-aa20-b540f1d99555.html"
           }
         ]
       },
       {
-        "id": "to-mandibola",
-        "t": "Alle Molinette una mandibola in titanio su misura per un 18enne",
-        "s": "L'équipe di Chirurgia maxillo-facciale guidata da Guglielmo Ramieri ha operato per circa otto ore un ragazzo con una rarissima malformazione cranio-facciale. La protesi è stata progettata in 3D con i medici dell'IRCCS San Gerardo di Monza.",
+        "id": "to-barriera-controlli",
+        "t": "Barriera di Milano: controlli della Polizia, due arresti e bar multato per 33mila euro",
+        "s": "Fermate 108 persone: 2 arresti, 3 denunce e 17 allontanamenti dalla «zona rossa» di parco Sempione. Alla titolare di un bar di corso Vigevano contestati apparecchi da gioco irregolari e una sanzione da 33.000 euro.",
         "d": "2026-12-26",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/sanita-5/articolo/alle-molinette-una-mandibola-in-titanio-su-misura-per-un-18enne-con-una-rarissima-malformazione.html"
-          },
+            "url": "https://torinoggi.it/2026/12/26/leggi-notizia/argomenti/cronaca-11/articolo/slot-irregolari-in-barriera-denuncia-e-multa-da-33mila-euro-a-un-bar-di-corso-vigevano.html"
+          }
+        ]
+      },
+      {
+        "id": "to-tombini",
+        "t": "Tombini a Torino: oltre 159mila caditoie e 55mila interventi Smat nel 2025",
+        "s": "Foglie, rifiuti, radici e furti di griglie in ghisa sono le cause principali delle ostruzioni. Nella Circoscrizione 4 tra gennaio e novembre 2026 ci sono stati 2.788 interventi; per segnalare problemi c'è il numero verde 800.060060.",
+        "d": "2026-12-26",
+        "fonti": [
           {
-            "n": "TorinoToday",
-            "url": "https://www.torinotoday.it/benessere/salute/ricostruita-mandibola-bocca-volto-Molinette.html"
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/attualita-31/articolo/furti-di-ghisa-maleducazione-e-maltempo-ecco-i-problemi-dei-nostri-tombini.html"
           }
         ]
       },
       {
         "id": "to-barriera-fuochi",
         "t": "Barriera di Milano: fuochi d'artificio in strada la notte di Natale",
-        "s": "In corso Giulio Cesare un gruppo ha sparato fuochi in mezzo alla strada; in un altro video una tovaglia sul balcone prende fuoco ed è spenta subito. Il consigliere Garcea (Forza Italia) critica l'Amministrazione comunale.",
+        "s": "Un video diffuso dal consigliere di Forza Italia Domenico Garcea mostra petardi lanciati in corso Giulio Cesare e una tovaglia in fiamme su un balcone, spenta dagli occupanti. Garcea critica l'Amministrazione comunale; il Comune non è citato nell'articolo.",
         "d": "2026-12-26",
         "fonti": [
           {
@@ -257,30 +319,30 @@
             "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/cronaca-11/articolo/caos-in-barriera-fuochi-dartificio-sparati-in-strada-fiamme-su-un-balcone.html"
           }
         ]
-      },
-      {
-        "id": "to-mostra-babbo-natale",
-        "t": "«Caro Babbo Natale…»: mostra gratuita sugli anni '80 e '90 in corso Bramante",
-        "s": "Fino al 26 febbraio 2027 la Fondazione Giubileo per la Cultura ospita la mostra a ingresso gratuito, con prenotazione via email a info@fondazionegiubileo.it. Sede: corso Bramante 58/7, Torino.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/eventi-11/articolo/caro-babbo-natale-a-torino-la-mostra-gratuita-che-riporta-negli-anni-80-e-90.html"
-          }
-        ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-foehn",
-        "t": "Natale col foehn in Piemonte: 25,1 °C a Domodossola, 16,5 °C a Torino",
-        "s": "Torino ha registrato il secondo valore più alto per Natale dal 1753, a pari merito con il 1988 (il record è del 2019, 17,5 °C). Secondo il meteorologo Vuolo 15 stazioni hanno superato il massimo di dicembre, dati in attesa di validazione.",
+        "id": "pi-caldo",
+        "t": "Caldo anomalo sui monti piemontesi: 16 gradi ai rifugi, zero termico verso i 4.000 metri",
+        "s": "Per l'anticiclone subtropicale, a Santo Stefano 16 gradi ai rifugi Jervis (Bobbio Pellice) e Chionea (Ormea), 15,1 a Pragelato e 11,3 a Sestriere. In pianura invece nebbia e 3-5 gradi; a Ceresole Reale chiusa la pista di fondo.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/26/caldo-anomalo-sulle-montagne-del-piemonte-i-rifugi-a-16-gradi_b4b322b2-261b-4e90-a831-18b5ae99bd0b.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-valanghe",
+        "t": "Valanghe in Piemonte: pericolo marcato (grado 3) sopra i 2.300 metri",
+        "s": "Il bollettino Aineva indica grado 3 sulle Alpi Lepontine Nord e sulle Pennine di confine, per accumuli instabili di neve ventata. Nelle altre zone alpine il pericolo è debole o moderato; si consiglia di consultare il bollettino e portare Artva, pala e sonda.",
         "d": "2026-12-26",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/26/foehn-natale-2026-piemonte-record-temperature"
+            "url": "https://quotidianopiemontese.it/2026/12/26/pericolo-valanghe-piemonte-rischio-marcato"
           }
         ]
       },
@@ -343,22 +405,6 @@
         "dove": "Palazzo Madama, piazza Castello, Torino"
       },
       {
-        "id": "ev-tiepolo",
-        "t": "I disegni dei Tiepolo, padre e figlio, ai Musei Reali",
-        "s": "Mostra sull'opera grafica di Giambattista e Giandomenico Tiepolo.",
-        "d": "2026-12-22",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/en/visit/events/di-padre-in-figlio-l-universo-grafico-di-giambattista-e-giandomenico-tiepolo",
-            "l": "en"
-          }
-        ],
-        "quando": "fino al 17 gen 2027, 9-19, chiuso il mercoledì",
-        "dove": "Galleria Sabauda, Musei Reali, Torino",
-        "costo": "15 €; gratis under 18"
-      },
-      {
         "id": "ev-reggia",
         "t": "Sere di Natale alla Reggia di Venaria",
         "s": "Visite serali al Piano nobile e alla mostra «Atelier dei Moderni».",
@@ -388,20 +434,6 @@
         "dove": "Palazzo Barolo, via delle Orfane 7, Torino"
       },
       {
-        "id": "ev-giaveno-luci",
-        "t": "Festival delle Luci a Giaveno",
-        "s": "Concerti, mercatini e appuntamenti nel centro storico di Giaveno durante le feste, con orari diversi per ogni evento.",
-        "d": "2026-12-22",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/it/visita/eventi/festival-delle-luci-2026"
-          }
-        ],
-        "quando": "fino al 6 gen 2027 (orari di ogni appuntamento sul sito)",
-        "dove": "Centro storico, Giaveno"
-      },
-      {
         "id": "ev-presepe-luzzati",
         "t": "Presepe di Emanuele Luzzati ai Giardini Sambuy",
         "s": "Il presepe d’autore resta allestito nei giardini per tutte le feste.",
@@ -427,20 +459,6 @@
           {
             "n": "Turismo Torino",
             "url": "https://turismotorino.org/en/visit/events/free-ice-skating-at-the-pala-ghiaccio-tazzoli"
-          }
-        ]
-      },
-      {
-        "id": "ev-mauto",
-        "t": "Lightning McQueen al Museo dell'Automobile",
-        "s": "Mostra dedicata al protagonista di «Cars», adatta alle famiglie con bambini.",
-        "d": "2026-12-25",
-        "quando": "fino al 31 gen 2027, apertura settimanale (orari sul sito)",
-        "dove": "MAUTO, Torino",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/en/visit/events/lightning-mc-queen-at-the-museum"
           }
         ]
       },
@@ -473,6 +491,36 @@
         "quando": "ven 1 gen 2027, 18:00 (porte 17:15)",
         "dove": "Teatro Regio, piazza Castello 215, Torino",
         "costo": "5 €, solo online su Vivaticket"
+      },
+      {
+        "id": "ev-capodanno-inalpi",
+        "t": "«La prima notte del '27»: concerto di Capodanno con Emma e Ditonellapiaga",
+        "s": "Concerto gratuito all'Inalpi Arena con Ditonellapiaga in apertura, poi Emma, il countdown e il dj set di Ema Stokholma. Prenotazione obbligatoria con cauzione di 5 €, rimborsata entro il 31 gennaio a chi partecipa; fino a 4 biglietti.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "Comune di Torino",
+            "url": "https://www.comune.torino.it/vivere-comune/eventi/prima-notte-27-capodanno-2027"
+          }
+        ],
+        "quando": "gio 31 dic 2026, serata fino a mezzanotte e oltre (orari sul sito)",
+        "dove": "Inalpi Arena, corso Sebastopoli 123, Torino",
+        "costo": "gratis con prenotazione (cauzione 5 €)"
+      },
+      {
+        "id": "ev-caro-babbo-natale",
+        "t": "«Caro Babbo Natale…»: mostra di giocattoli degli anni '80 e '90",
+        "s": "Giocattoli da collezioni private, tra Barbie, Masters of the Universe, Game Boy e console Nintendo. Ingresso gratuito con prenotazione obbligatoria via e-mail a info@fondazionegiubileo.it.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/eventi-11/articolo/caro-babbo-natale-a-torino-la-mostra-gratuita-che-riporta-negli-anni-80-e-90.html"
+          }
+        ],
+        "quando": "fino al 26 feb 2027 (orari su prenotazione)",
+        "dove": "Giubileo Incontri, corso Bramante 58/7, Torino",
+        "costo": "gratis con prenotazione"
       }
     ],
     "spettacoli": [
@@ -633,6 +681,20 @@
         ],
         "quando": "dal 26 dic al 6 gen 2027: sab 26 ore 19:30; dom 27 ore 16:00; mar 29 ore 19:30; mer 30 ore 20:45; gio 31 ore 20:30; ven 1 gen ore 20:45; sab 2 ore 19:30; dom 3 ore 16:00; mar 5 ore 19:30; mer 6 ore 16:00",
         "dove": "Teatro Carignano, Torino"
+      },
+      {
+        "id": "spe-tea-brachetti",
+        "t": "Arturo Brachetti in «Solo» al Teatro Alfieri",
+        "s": "Spettacolo di Arturo Brachetti in cartellone al Teatro Alfieri durante le festività; gli orari cambiano da un giorno all'altro e vanno controllati sul sito del teatro.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/26/amp/argomenti/eventi-11/articolo/cosa-fare-fino-a-domenica-27-dicembre.html"
+          }
+        ],
+        "quando": "dal 26 dic al 6 gen 2027 (orari variabili, sul sito)",
+        "dove": "Teatro Alfieri, Torino"
       }
     ],
     "concerti": [
@@ -1052,6 +1114,38 @@
     "scienza": [],
     "tecnologia": [
       {
+        "id": "te-nexi-attacco",
+        "t": "Nexi: attacco informatico del 10 dicembre, rubati dati di carte e transazioni",
+        "s": "Nexi dice che l'accesso non autorizzato del 10 dicembre ha riguardato dati di circa 42mila transazioni (0,0001% di quelle annuali), in alcuni casi con CVV e recapiti. Secondo l'azienda, con l'autenticazione forte i dati rubati non bastano a completare i pagamenti.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/26/attacco-hacker-nexi-rischi-utenti"
+          },
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/economia/news/2026-12-25/nexi-hacker-dati-rubati-transazioni-40634585/"
+          },
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/"
+          }
+        ]
+      },
+      {
+        "id": "te-cybersicurezza-2027",
+        "t": "Cybersicurezza: un esperto prevede che nel 2027 cresca la sfiducia nel digitale",
+        "s": "Alessandro Curioni (Università Cattolica) cita il caso Nexi e i timori di guerra ibrida alimentata dall'IA e avverte sugli agenti IA autonomi. Consiglia di riagganciare e richiamare la banca se ci contatta per un problema.",
+        "d": "2026-12-26",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_91429724-5bbb-4d7c-99d1-37580ce38c5a.html"
+          }
+        ]
+      },
+      {
         "id": "te-banca-generali",
         "t": "Banca Generali, segnalazioni di problemi con app e home banking",
         "s": "Su Downdetector le segnalazioni, meno di 300, sono salite il 26 dicembre: il 60% riguarda l'accesso all'home banking. Al momento dell'articolo la banca non aveva diffuso comunicazioni.",
@@ -1074,44 +1168,16 @@
             "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html"
           }
         ]
-      },
-      {
-        "id": "te-nexi-attacco",
-        "t": "Nexi: attacco informatico del 10 dicembre, rubati dati di carte e transazioni",
-        "s": "L’azienda di pagamenti dice che sono stati sottratti dati di carte e, in alcuni casi, codici CVV e recapiti. Secondo Nexi l’impatto riguarda una quota millesimale delle carte e l’autenticazione forte impedisce di completare pagamenti. Informato il Garante privacy.",
-        "d": "2026-12-25",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/"
-          },
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/economia/nexi-sotto-attacco-hacker-sottratti-dati-di-carte-e-transazioni-rubati-anche-codici-cvv/"
-          }
-        ]
-      },
-      {
-        "id": "te-re-carlo-ia",
-        "t": "Re Carlo nel messaggio di Natale: l’intelligenza artificiale non oscuri l’umanità",
-        "s": "Nel discorso registrato il sovrano britannico ha detto che le nuove tecnologie possono portare grandi benefici ma anche gravi danni, ricordando compassione e generosità. A dicembre il lavoro avviato da lui ha prodotto 10 princìpi non vincolanti sull’IA.",
-        "d": "2026-12-25",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/25/uk-re-carlo-iii-natale"
-          }
-        ]
       }
     ]
   },
   "controlli": [
     {
-      "at": "2026-12-26T13:05+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 76,
-      "note": "Fonti lette con data e ora sulla pagina: ANSA, Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, L'Agenda News, Al Jazeera, AGI (alcune pagine). Non raggiungibili alla lettura: pagine AGI (Cagliari, femminicidio, regali di Natale), TorinoToday (movida); ricerca rifiutata per Rai News e Wired. Euronews non usato (pagina contrassegnata premium). Grandi testate estere bloccate o non cercate. Eventi, cinema, teatro e concerti copiati dall'edizione del mattino (non è lunedì), nessun concerto passato. Copia locale con HEAD staccato, riallineata a origin/main."
+      "at": "2026-12-27T05:11+01:00",
+      "edizione": "mattina",
+      "notizie": 80,
+      "note": "Fonti lette con data e ora sulla pagina: ANSA, Il Post, Sky TG24, Fanpage, AGI, Torino Oggi, Quotidiano Piemontese, Al Jazeera, CBS News, Comune di Torino, turismotorino.org. Euronews non usato (articolo contrassegnato premium). Grandi testate estere (Reuters, BBC, Guardian, Le Monde, El País, Spiegel) non raggiungibili dalla ricerca; non trovato come la stampa estera racconta l'Italia. Rai News, Wired, TorinoToday: ricerca rifiutata o senza articoli utili. Lampedusa non inclusa (articoli non rilevanti nelle ultime 24 ore). Alcune notizie (mondo, economia, tecnologia) riprese dall'edizione di ieri, già verificate e ancora al centro della giornata. Concerti copiati dall'edizione precedente (non è lunedì), nessuno già passato; cinema e teatro dall'edizione precedente con aggiunta di Brachetti. Copia locale già allineata a origin/main, nessun riallineamento necessario."
     }
   ],
-  "nota": "Edizione del pomeriggio di sabato 26 dicembre 2026."
+  "nota": "Edizione del mattino di domenica 27 dicembre 2026."
 }
