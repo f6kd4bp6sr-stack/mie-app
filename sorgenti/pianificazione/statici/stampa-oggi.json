@@ -1,9 +1,73 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-27T05:11+01:00",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-27T13:10+01:00",
   "sezioni": {
     "italia": [
+      {
+        "id": "it-termini",
+        "t": "Roma, studente di 19 anni accoltellato e rapinato a Termini: fermato un terzo uomo",
+        "s": "Il giovane è stato accerchiato da un gruppo vicino alla stazione. In due erano già stati fermati dai carabinieri; nella notte è toccato a un egiziano di 21 anni. La vittima è ricoverata ma non è in pericolo di vita; si cercano altri componenti del gruppo.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/studente-19enne-accoltellato-a-termini-fermato-anche-un-21enne_c181321e-9de5-4837-90dc-55482e2a8ef0.html"
+          },
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/27/roma-studente-accoltellato-termini-news"
+          }
+        ]
+      },
+      {
+        "id": "it-manovra-senato",
+        "t": "Manovra 2027 al Senato lunedì 28: fringe benefit a 2.000 euro per gli under 30",
+        "s": "Dopo il sì della Camera, il testo va approvato entro il 31 dicembre per evitare l’esercizio provvisorio. Prevede esenzione fino a 2.000 euro per i dipendenti under 30 senza figli, sconto Irpef e sgravi contributivi per nuove assunzioni.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/politica/manovra-2027-fringe-benefit-per-i-giovani-lavoratori-cosa-cambia-da-gennaio/"
+          }
+        ]
+      },
+      {
+        "id": "it-valanga-ultimo",
+        "t": "Val d’Ultimo, scialpinista di 53 anni travolto da una valanga muore in ospedale",
+        "s": "L’uomo era uscito fuoripista sabato in zona Monte Gioveretto, con pericolo valanghe di grado 3 su 5. Ritrovato sotto circa un metro di neve, è morto poco dopo il ricovero a Bolzano.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/27/alto-adige-morto-scialpinista-valanga"
+          }
+        ]
+      },
+      {
+        "id": "it-pietracatella",
+        "t": "Pietracatella, a un anno dalla morte di madre e figlia avvelenate nessun responsabile",
+        "s": "La Procura di Larino ipotizza un duplice omicidio volontario. Le analisi del Robert Koch-Institut non hanno chiarito le circostanze; il consulente della Procura non esclude un contatto con la sostanza fuori casa.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/27/giallo-ricina-pietracatella-un-anno-dopo"
+          }
+        ]
+      },
+      {
+        "id": "it-colnago",
+        "t": "È morto a 94 anni Ernesto Colnago, costruttore di biciclette da corsa",
+        "s": "Aveva iniziato a 13 anni in una bottega. Ha costruito bici per Merckx, Saronni e Pogačar e con Enzo Ferrari realizzò negli anni Ottanta il primo telaio in carbonio monoscocca.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/sport/ciclismo/e-morto-ernesto-colnago-ha-fatto-correre-merckx-e-pogacar-con-enzo-ferrari-invento-il-telaio-in-carbonio/"
+          }
+        ]
+      },
       {
         "id": "it-decreto-ucraina",
         "t": "Decreto aiuti all'Ucraina: la Lega frena sulle armi, martedì l'ultimo Consiglio dei ministri dell'anno",
@@ -13,22 +77,6 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html"
-          }
-        ]
-      },
-      {
-        "id": "it-manovra",
-        "t": "Manovra 2027: corsa finale in Parlamento, legge entro il 31 dicembre",
-        "s": "La legge di bilancio deve essere approvata entro il 31 dicembre per evitare l'esercizio provvisorio. Ha già avuto il sì della Camera (210 favorevoli, 139 contrari) e attende il voto definitivo del Senato; l'ultimo Consiglio dei ministri dell'anno è il 29 dicembre.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/politica/video/2026/12/26/rush-finale-per-la-manovra-e-il-29-ultimo-cdm-1149771"
-          },
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-alla-camera-22-dicembre/"
           }
         ]
       },
@@ -67,27 +115,31 @@
     ],
     "mondo": [
       {
-        "id": "mo-kyiv",
-        "t": "Ucraina, finita la tregua di Natale: la Russia colpisce di nuovo Kiev",
-        "s": "Dopo la scadenza della tregua di 48 ore, missili russi hanno colpito Kiev: almeno un morto e oltre dieci feriti, mezza città senz'acqua. Sono previste altre due tregue di 48 ore dal 30 dicembre e dal 5 gennaio; Kiev ne chiedeva il prolungamento, Mosca ha rifiutato.",
-        "d": "2026-12-26",
+        "id": "mo-israele",
+        "t": "Israele: proteste a Tel Aviv contro il governo Eisenkot, ultimatum a Hamas al 15 aprile",
+        "s": "Migliaia di sostenitori di Netanyahu in piazza; i bilanci di feriti e arresti variano tra le fonti (da 70 a oltre 120 feriti). Il governo ha fissato al 15 aprile il termine per lo smantellamento di Hamas, altrimenti l’esercito è pronto a riprendere i combattimenti.",
+        "d": "2026-12-27",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/conclusa-la-tregua-di-natale-tra-la-russia-e-lucraina-bombardata-kiev_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/27/israele-proteste-anti-eisenkot"
           },
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/26/attacco-fine-tregua-natale-kyiv-ucraina"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
           }
         ]
       },
       {
         "id": "mo-cuba",
-        "t": "Cuba si prepara a un possibile attacco degli Stati Uniti",
-        "s": "L'esercito cubano ha aggiornato i piani contro eventuali raid aerei mentre gli Usa rafforzano la presenza militare vicino a Guantanamo. Díaz-Canel promette «un inferno in terra» a chi attaccasse; Trump dice di valutare l'uso della forza, senza decisioni annunciate.",
-        "d": "2026-12-26",
+        "t": "Cuba: nave da guerra Usa avvistata al largo, L’Avana: «Non ci arrenderemo»",
+        "s": "Una nave statunitense con soldati ed elicotteri è stata vista vicino all’isola. Secondo diversi media Trump valuterebbe un’offensiva attorno al 3 gennaio, ma sarebbe indeciso; Díaz-Canel avverte che un attacco scatenerebbe «un inferno».",
+        "d": "2026-12-27",
         "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/27/cuba-oggi-trump"
+          },
           {
             "n": "Il Post",
             "url": "https://www.ilpost.it/2026/12/26/cuba-preparazione-operazione-militare-stati-uniti/"
@@ -103,18 +155,34 @@
         ]
       },
       {
-        "id": "mo-israele",
-        "t": "Israele: scontri a Tel Aviv e ultimatum a Hamas fino al 15 aprile",
-        "s": "Alla manifestazione antigovernativa di Tel Aviv 67 feriti e 29 arresti, secondo i media israeliani citati dall'ANSA. Il governo Eisenkot ha fissato al 15 aprile il termine per smantellare Hamas; nuovi raid su Gaza hanno ucciso almeno 11 persone.",
+        "id": "mo-serbia",
+        "t": "Serbia al voto per le presidenziali: favorito il candidato del movimento studentesco",
+        "s": "Si vota oggi, seggi aperti fino alle 20. Radomir Saičić, sostenuto dagli studenti, è dato oltre il 70% dai sondaggi; il partito dell’ex presidente Vučić boicotta il voto. Il ruolo del presidente è soprattutto cerimoniale.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/27/presidenziali-serbia-2026"
+          }
+        ]
+      },
+      {
+        "id": "mo-kyiv",
+        "t": "Ucraina: finita la tregua di Natale, Zelensky teme un attacco massiccio prima di Capodanno",
+        "s": "La Russia ha ripreso i bombardamenti su Kiev dopo la tregua di 48 ore: 11 missili balistici e decine di droni, un morto e circa 3.000 palazzi senza riscaldamento. Zelensky, citando l’intelligence, prevede un nuovo attacco.",
         "d": "2026-12-27",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/conclusa-la-tregua-di-natale-tra-la-russia-e-lucraina-bombardata-kiev_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
           },
           {
-            "n": "ANSA (polizia)",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/26/attacco-fine-tregua-natale-kyiv-ucraina"
+          },
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/27/zelensky-attacco-russia-capodanno"
           }
         ]
       },
@@ -145,14 +213,27 @@
     ],
     "estero": [
       {
-        "id": "es-aj-gaza",
-        "t": "Al Jazeera: a Gaza almeno 11 morti nei raid israeliani, tra cui un bambino",
-        "s": "Per Al Jazeera, dal cessate il fuoco di ottobre 2025 i palestinesi uccisi sono almeno 1.833, per un totale di 74.982 dall'inizio della guerra secondo il ministero della Salute di Gaza. L'esercito israeliano parla di due «terroristi» che avrebbero superato la «linea gialla».",
-        "d": "2026-12-26",
+        "id": "es-aj-israele",
+        "t": "Al Jazeera: Netanyahu porta in piazza migliaia di persone contro il governo Eisenkot",
+        "s": "Al comizio di Tel Aviv, con oltre 2.000 agenti schierati, ci sono stati scontri; i dati della polizia su feriti e arresti non coincidono nella stessa pagina. Eisenkot convoca il Consiglio di sicurezza nazionale sull’incitamento alla violenza.",
+        "d": "2026-12-27",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+            "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-aj-cuba-nafta",
+        "t": "Al Jazeera: la Repubblica Dominicana sequestra gasolio diretto a Cuba",
+        "s": "Con il sostegno Usa sono stati confiscati circa 265.700 litri su una nave battente bandiera delle Comore. Trump ha detto che deciderà «nelle prossime due settimane» se serva un’azione militare contro l’isola.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
             "l": "en"
           }
         ]
@@ -171,14 +252,14 @@
         ]
       },
       {
-        "id": "es-cbs-cuba",
-        "t": "CBS: esercitazioni Usa vicino a Guantánamo, un dispiegamento «non normale»",
-        "s": "Fonti militari confermano esercitazioni di intercettazione marittima e recupero di personale, con centinaia di militari già presenti. Il dispiegamento è più limitato di quello di gennaio, prima della cattura di Maduro; Mike Waltz dice che non è previsto un intervento imminente.",
-        "d": "2026-12-23",
+        "id": "es-aj-gaza",
+        "t": "Al Jazeera: a Gaza almeno 11 morti nei raid israeliani, tra cui un bambino",
+        "s": "Per Al Jazeera, dal cessate il fuoco di ottobre 2025 i palestinesi uccisi sono almeno 1.833, per un totale di 74.982 dall'inizio della guerra secondo il ministero della Salute di Gaza. L'esercito israeliano parla di due «terroristi» che avrebbero superato la «linea gialla».",
+        "d": "2026-12-26",
         "fonti": [
           {
-            "n": "CBS News",
-            "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
             "l": "en"
           }
         ]
@@ -199,14 +280,26 @@
     ],
     "economia": [
       {
-        "id": "ec-cgia",
-        "t": "Cgia: calano le imprese in difficoltà, ma il problema dell'usura non è superato",
-        "s": "Le imprese in sofferenza sono circa 115.600 a fine giugno 2026, il 5,3% in meno su un anno. I prestiti alle imprese salgono a 683,5 miliardi, ma quelli alle più piccole continuano a calare. Le denunce di usura sono 148 nel 2025, contro 460 nel 2013.",
-        "d": "2026-12-26",
+        "id": "ec-saldi",
+        "t": "Saldi invernali 2027: in Piemonte e quasi ovunque partono il 5 gennaio",
+        "s": "In Piemonte durano otto settimane; la Valle d’Aosta anticipa al 2 gennaio, mentre in Trentino i commercianti scelgono il periodo, per un massimo di 60 giorni.",
+        "d": "2026-12-27",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html"
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/27/saldi-2027-calendario-date"
+          }
+        ]
+      },
+      {
+        "id": "ec-lotteria",
+        "t": "Lotteria Italia: biglietti venduti in calo, verso meno di 9 milioni",
+        "s": "Le prime proiezioni indicano un calo del 6-8% rispetto ai circa 9,6 milioni dello scorso anno. L’estrazione è il 6 gennaio 2027; i tagliandi digitali si comprano fino alle 8:00 del 5 gennaio.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/27/lotteria-italia-2027-biglietti-venduti"
           }
         ]
       },
@@ -235,30 +328,6 @@
         ]
       },
       {
-        "id": "ec-giappone",
-        "t": "Giappone, bilancio 2027 record da 151.700 miliardi di yen",
-        "s": "Il governo di Sanae Takaichi stanzia un record di 13.400 miliardi di yen per la Difesa. Le entrate fiscali attese salgono a 99.800 miliardi di yen, grazie soprattutto agli utili delle imprese.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/economia/news/2026-12-26/giappone-bilancio-record-spese-militari-40629007/"
-          }
-        ]
-      },
-      {
-        "id": "ec-vini",
-        "t": "Vini pregiati: nel 2026 prezzi in ripresa dopo tre anni di ribassi",
-        "s": "Secondo l'indice Liv-ex Fine Wine 100 i prezzi salgono dell'1,6% nei primi 11 mesi, il miglior dato dal 2022, trainati da champagne d'annata e Borgogna. Il consumo mondiale di vino resta ai minimi dal 1957.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/26/vini-pregiati-prezzi-mercato-ripresa"
-          }
-        ]
-      },
-      {
         "id": "ec-mole-logistica",
         "t": "Stellantis Rivalta: Mole Logistica, scongiurati i licenziamenti, scatta la cassa integrazione",
         "s": "Dopo l'incontro in Regione del 23 dicembre i lavoratori dell'appalto Ricambi-logistica Mopar non saranno licenziati il 31 dicembre: si apre la cassa integrazione. Chiedono l'internalizzazione in Stellantis e presidiano la Porta 2.",
@@ -273,6 +342,18 @@
     ],
     "torino": [
       {
+        "id": "to-carpooling",
+        "t": "Carpooling a Torino: oltre 37mila viaggi condivisi e 20mila euro di incentivi",
+        "s": "Il progetto, avviato a settembre 2025 con fondi europei Alcotra, coinvolge 17 community aziendali e 104 sedi nel Torinese. Stimate circa 40,6 tonnellate di CO₂ evitate.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/27/leggi-notizia/argomenti/viabilita-1/articolo/mobilita-sostenibile-il-carpooling-a-torino-diventa-un-modello-oltre-37mila-viaggi-e-20mila-euro.html"
+          }
+        ]
+      },
+      {
         "id": "to-biblioteca",
         "t": "Biblioteca Centrale di Torino aperta oggi dalle 9 alle 19 con «Leggere le stelle»",
         "s": "Laboratori e giochi per bambini, area scientifica a ingresso libero nel pomeriggio e, dalle 10 alle 18, visite guidate gratuite e senza prenotazione all'edificio, curate dalla Pier Luigi Nervi Foundation. Il gioco letterario delle 15 richiede la prenotazione.",
@@ -281,6 +362,18 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/piemonte/notizie/2026/12/22/biblioteca-centrale-torino-domenica-27-dicembre-aperta-tutto-il-giorno_d804bbd3-a2b1-4f78-aa20-b540f1d99555.html"
+          }
+        ]
+      },
+      {
+        "id": "to-corso-corsica",
+        "t": "Corso Corsica: piantati 31 nuovi alberi tra via Spazzapan e corso Giambone",
+        "s": "Sostituiscono quelli seccati negli ultimi anni. Lo ha annunciato il presidente della Circoscrizione 8, che sottolinea l’importanza della cura delle giovani piante.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/27/leggi-notizia/argomenti/attualita-31/articolo/corso-corsica-ritrova-il-suo-filare-verde-piantati-31-nuovi-alberi-tra-via-spazzapan-e-corso-giambo.html"
           }
         ]
       },
@@ -307,21 +400,21 @@
             "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/attualita-31/articolo/furti-di-ghisa-maleducazione-e-maltempo-ecco-i-problemi-dei-nostri-tombini.html"
           }
         ]
-      },
-      {
-        "id": "to-barriera-fuochi",
-        "t": "Barriera di Milano: fuochi d'artificio in strada la notte di Natale",
-        "s": "Un video diffuso dal consigliere di Forza Italia Domenico Garcea mostra petardi lanciati in corso Giulio Cesare e una tovaglia in fiamme su un balcone, spenta dagli occupanti. Garcea critica l'Amministrazione comunale; il Comune non è citato nell'articolo.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/cronaca-11/articolo/caos-in-barriera-fuochi-dartificio-sparati-in-strada-fiamme-su-un-balcone.html"
-          }
-        ]
       }
     ],
     "piemonte": [
+      {
+        "id": "pi-alpe-mera",
+        "t": "Alpe di Mera riparte con la nuova cabinovia Scopello-Mera, ma apertura parziale",
+        "s": "L’impianto da oltre 23 milioni di euro sale in circa otto minuti, contro i venti della vecchia linea. Poca neve naturale e temperature alte limitano le piste aperte.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://quotidianopiemontese.it/2026/12/27/alpe-di-mera-riparte-stagione-sciistica-nuova-cabinovia-scopello-mera"
+          }
+        ]
+      },
       {
         "id": "pi-caldo",
         "t": "Caldo anomalo sui monti piemontesi: 16 gradi ai rifugi, zero termico verso i 4.000 metri",
@@ -331,6 +424,10 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/piemonte/notizie/2026/12/26/caldo-anomalo-sulle-montagne-del-piemonte-i-rifugi-a-16-gradi_b4b322b2-261b-4e90-a831-18b5ae99bd0b.html"
+          },
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/cronaca-11/articolo/santo-stefano-primaverile-sulle-montagne-torinesi-oltre-16-al-rifugio-jervis-piu-di-15-a-prag.html"
           }
         ]
       },
@@ -343,18 +440,6 @@
           {
             "n": "Quotidiano Piemontese",
             "url": "https://quotidianopiemontese.it/2026/12/26/pericolo-valanghe-piemonte-rischio-marcato"
-          }
-        ]
-      },
-      {
-        "id": "pi-sala-biellese",
-        "t": "Sala Biellese, incidente la sera di Natale: ferita lieve una 23enne",
-        "s": "La giovane, residente nel Torinese, è uscita di strada senza altri veicoli coinvolti verso le 21 ed è stata portata all'ospedale di Ivrea. Sul posto 118 e Carabinieri per i rilievi.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/26/leggi-notizia/argomenti/cronaca-11/articolo/incidente-nel-biellese-la-sera-di-natale-ferita-una-23enne-torinese.html"
           }
         ]
       }
@@ -1114,6 +1199,18 @@
     "scienza": [],
     "tecnologia": [
       {
+        "id": "te-coreweave",
+        "t": "CoreWeave, la società poco nota che fornisce calcolo all’IA, è tra i timori di una bolla",
+        "s": "Secondo il New York Times controlla fino a un quinto della capacità di calcolo per l’IA negli Usa. Ha circa 47 miliardi di dollari di debito e contratti di affitto più lunghi di quelli dei clienti.",
+        "d": "2026-12-27",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/27/coreweave-modello-rischio"
+          }
+        ]
+      },
+      {
         "id": "te-nexi-attacco",
         "t": "Nexi: attacco informatico del 10 dicembre, rubati dati di carte e transazioni",
         "s": "Nexi dice che l'accesso non autorizzato del 10 dicembre ha riguardato dati di circa 42mila transazioni (0,0001% di quelle annuali), in alcuni casi con CVV e recapiti. Secondo l'azienda, con l'autenticazione forte i dati rubati non bastano a completare i pagamenti.",
@@ -1130,18 +1227,6 @@
           {
             "n": "Il Post",
             "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/"
-          }
-        ]
-      },
-      {
-        "id": "te-cybersicurezza-2027",
-        "t": "Cybersicurezza: un esperto prevede che nel 2027 cresca la sfiducia nel digitale",
-        "s": "Alessandro Curioni (Università Cattolica) cita il caso Nexi e i timori di guerra ibrida alimentata dall'IA e avverte sugli agenti IA autonomi. Consiglia di riagganciare e richiamare la banca se ci contatta per un problema.",
-        "d": "2026-12-26",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_91429724-5bbb-4d7c-99d1-37580ce38c5a.html"
           }
         ]
       },
@@ -1173,11 +1258,11 @@
   },
   "controlli": [
     {
-      "at": "2026-12-27T05:11+01:00",
-      "edizione": "mattina",
-      "notizie": 80,
-      "note": "Fonti lette con data e ora sulla pagina: ANSA, Il Post, Sky TG24, Fanpage, AGI, Torino Oggi, Quotidiano Piemontese, Al Jazeera, CBS News, Comune di Torino, turismotorino.org. Euronews non usato (articolo contrassegnato premium). Grandi testate estere (Reuters, BBC, Guardian, Le Monde, El País, Spiegel) non raggiungibili dalla ricerca; non trovato come la stampa estera racconta l'Italia. Rai News, Wired, TorinoToday: ricerca rifiutata o senza articoli utili. Lampedusa non inclusa (articoli non rilevanti nelle ultime 24 ore). Alcune notizie (mondo, economia, tecnologia) riprese dall'edizione di ieri, già verificate e ancora al centro della giornata. Concerti copiati dall'edizione precedente (non è lunedì), nessuno già passato; cinema e teatro dall'edizione precedente con aggiunta di Brachetti. Copia locale già allineata a origin/main, nessun riallineamento necessario."
+      "at": "2026-12-27T13:10+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 86,
+      "note": "Fonti lette con data e ora sulla pagina: ANSA, Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. AGI, Rai News, Wired e TorinoToday: lettura o ricerca non riuscita. Grandi testate estere (Reuters, BBC, Guardian, Le Monde, El País, Spiegel) non raggiungibili; non trovato come la stampa estera racconta l'Italia. Pietracatella: scartato articolo Fanpage del 1 dicembre, usato Sky TG24 del 27. Eventi, cinema, teatro e concerti ripresi dall'edizione del mattino (domenica, non è lunedì), nessuno già passato. Copia locale riallineata a origin/main (HEAD staccato)."
     }
   ],
-  "nota": "Edizione del mattino di domenica 27 dicembre 2026."
+  "nota": "Edizione del pomeriggio di domenica 27 dicembre 2026."
 }
