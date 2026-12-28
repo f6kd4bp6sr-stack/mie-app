@@ -726,6 +726,14 @@ function storieCard(A){
   return h;
 }
 
+/* 🎨 I miei quaderni di disegno (dal 28/12/2026): solo quanti disegni ha finito in ogni quaderno, nessun premio e nessuna percentuale. */
+function quaderniCard(A){
+  const Q=(A.D||{})["disegno-quad"];if(!Q||typeof Q!=="object")return "";
+  const N={kawaii:"Kawaii",animali:"Animali",neon:"Neon",pixel:"Pixel art",mare:"A matita: il mare",natura:"A matita: la natura"};
+  const r=Object.keys(N).filter(k=>Q[k]&&typeof Q[k]==="object").map(k=>[N[k],+Q[k].f||0,+Q[k].t||0]),f=r.reduce((s,x)=>s+x[1],0);if(!f)return "";
+  return `<h2>🎨 Disegno: i miei quaderni</h2><div class="kpi"><div><b>${f}</b><span>${f===1?"disegno finito":"disegni finiti"}</span></div><div><b>${r.filter(x=>x[1]).length}</b><span>quaderni usati su ${r.length}</span></div></div><p class="lbl" style="margin-top:8px">${r.map(x=>esc(x[0])+": "+x[1]+" di "+x[2]).join(" · ")}</p>`;
+}
+
 /* 🌸 Il mio corpo che cresce (dal 17/11/2026): solo schede lette, kit e storia a scelte. Il calendario del ciclo resta sull'iPad della bambina e qui non arriva (scelta del genitore). */
 function corpoCard(A){
   const D=A.D||{},L=D["corpo-letto"]&&typeof D["corpo-letto"]==="object"?D["corpo-letto"]:{},K=D["corpo-kit"]&&typeof D["corpo-kit"]==="object"?D["corpo-kit"]:{},S=D["corpo-scena"]||{};
@@ -876,6 +884,7 @@ function render(pack,hist){
   ${truccoCard(A)}
   ${corpoCard(A)}
   ${storieCard(A)}
+  ${quaderniCard(A)}
   ${prev?`<p class="lbl" style="margin:8px 4px">Confronto con la copia ${"del "}${fmt(prev.d)}: matematica ${now.math-prev.math>=0?"+":""}${now.math-prev.math} esercizi, scienze ${now.sci-prev.sci>=0?"+":""}${now.sci-prev.sci} argomenti, diario ${now.diary-prev.diary>=0?"+":""}${now.diary-prev.diary} pagine.</p>`:""}
   <details class="more"><summary>ℹ️ Come leggere questi dati</summary><div class="note">${A.prog?"Le percentuali di risposte giuste vengono dal registro delle risposte di «Il mio mondo».":"Le carenze si basano sulle tabelline, sui livelli e sulla costanza: le risposte dei quiz arriveranno quando l’app le invia."} Qui compare solo quello che ha già usato: materie e giochi mai aperti non sono elencati. I numeri «x/y» delle sfide indicano quante domande diverse sono già uscite rispetto al totale disponibile.</div></details>`;
   tidySubjects(out);
@@ -1500,7 +1509,7 @@ window.__analyze=analyze; window.__normalize=normalize;
 
 })();
 </script>
-<script>window.APP_VERSION="113a9315fb";window.APP_BUILD="2026-12-24T00:13+02:00";</script>
+<script>window.APP_VERSION="e73321f8ed";window.APP_BUILD="2026-12-28T22:38+02:00";</script>
 <script>
 /* 👆 Safari su iPad applica :active (riscontro alla pressione) solo se la pagina ascolta il tocco */
 document.addEventListener("touchstart",function(){},{passive:true});
