@@ -729,7 +729,7 @@ function storieCard(A){
 /* 🎨 I miei quaderni di disegno (dal 28/12/2026): solo quanti disegni ha finito in ogni quaderno, nessun premio e nessuna percentuale. */
 function quaderniCard(A){
   const Q=(A.D||{})["disegno-quad"];if(!Q||typeof Q!=="object")return "";
-  const N={kawaii:"Kawaii",animali:"Animali",neon:"Neon",pixel:"Pixel art",mare:"A matita: il mare",natura:"A matita: la natura"};
+  const N={kawaii:"Kawaii",animali:"Animali",neon:"Neon",pixel:"Pixel art",mare:"A matita: il mare",natura:"A matita: la natura",animalim:"A matita: gli animali",fiori:"A matita: i fiori",paesaggi:"A matita: i paesaggi"};
   const r=Object.keys(N).filter(k=>Q[k]&&typeof Q[k]==="object").map(k=>[N[k],+Q[k].f||0,+Q[k].t||0]),f=r.reduce((s,x)=>s+x[1],0);if(!f)return "";
   return `<h2>🎨 Disegno: i miei quaderni</h2><div class="kpi"><div><b>${f}</b><span>${f===1?"disegno finito":"disegni finiti"}</span></div><div><b>${r.filter(x=>x[1]).length}</b><span>quaderni usati su ${r.length}</span></div></div><p class="lbl" style="margin-top:8px">${r.map(x=>esc(x[0])+": "+x[1]+" di "+x[2]).join(" · ")}</p>`;
 }
@@ -1509,7 +1509,7 @@ window.__analyze=analyze; window.__normalize=normalize;
 
 })();
 </script>
-<script>window.APP_VERSION="e73321f8ed";window.APP_BUILD="2026-12-28T22:38+02:00";</script>
+<script>window.APP_VERSION="b6cd287b71";window.APP_BUILD="2026-12-29T01:04+02:00";</script>
 <script>
 /* 👆 Safari su iPad applica :active (riscontro alla pressione) solo se la pagina ascolta il tocco */
 document.addEventListener("touchstart",function(){},{passive:true});
