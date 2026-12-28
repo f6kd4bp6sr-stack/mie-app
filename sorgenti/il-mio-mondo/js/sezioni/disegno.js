@@ -227,11 +227,11 @@ async function dsEditor(o) {
 /* la cornice intorno al foglio: completa (strumenti e livelli) o semplice (quaderni). Il foglio resta lo stesso. */
 function dsChrome() {
   const ov = DS.ov, fin = DS.quad ? '✓ Ho finito' : '💾 Nel museo';
-  ov.className = 'ds-ed' + (DS.simple ? ' ds-simple' : '') + (DS.neon ? ' ds-neon' : '');
+  ov.className = 'ds-ed' + (DS.simple ? ' ds-simple' : '') + (DS.neon ? ' ds-neon' : '') + (dsMat() ? ' ds-mat' : '');
   const head = '<button type="button" class="ds-ib" id="de-x" aria-label="Chiudi">✕</button><b class="ds-ttl" id="de-ttl"></b>';
   const penb = '<button type="button" class="ds-ib ds-penb" id="de-penb" hidden></button>';
   ov.innerHTML = '<div class="ds-top">' + head + (DS.simple
-    ? '<label class="ds-size"><span>Spessore</span><input type="range" id="de-w" min="2" max="40" value="' + DS.w + '"><i class="ds-dotw"><i id="de-dot"></i></i></label>' + (DS.quad && !DS.game ? '<button type="button" class="ds-ib" id="de-gd"></button>' : '') + penb
+    ? '<label class="ds-size"><span>Spessore</span><input type="range" id="de-w" min="2" max="40" value="' + DS.w + '"><i class="ds-dotw"><i id="de-dot"></i></i></label>' + (dsMat() && !DS.game ? '<button type="button" class="ds-ib" id="de-mod" aria-pressed="false">🖼️ Modello</button>' : '') + (DS.quad && !DS.game ? '<button type="button" class="ds-ib" id="de-gd"></button>' : '') + penb
     : penb + '<button type="button" class="ds-ib" id="de-un" aria-label="Annulla">↶</button><button type="button" class="ds-ib" id="de-re" aria-label="Ripeti">↷</button><button type="button" class="ds-ib go" id="de-sv">' + fin + '</button>') + '</div>' +
     '<div class="ds-body"><div class="' + (DS.simple ? 'ds-left' : 'ds-tools') + '" id="de-tools"></div><div class="ds-stage" id="de-stage"></div>' + (DS.simple ? '<div class="ds-pop" id="de-pop" hidden></div>' : '<div class="ds-side" id="de-side"></div>') + '</div>' +
     '<p class="ds-penhelp" id="de-help" hidden></p>' + (DS.simple ? '<div class="ds-bar" id="de-bar"></div>' : '<div class="ds-lez" id="de-lez" hidden></div>');
@@ -240,6 +240,12 @@ function dsChrome() {
   $('de-penb').onclick = () => { DS.pen = !DS.pen; const s = dsState(); s.opts.pen = DS.pen ? 1 : 0; dsSave(s); dsPenUI(); };
   if (DS.simple) {
     $('de-w').oninput = e => { DS.w = +e.target.value; dsDotSize(); };
+    if ($('de-mod')) $('de-mod').onclick = () => {   /* il disegno finito, in piccolo: si chiude toccandolo */
+      const b = $('de-mod'), im = $('de-modi');
+      if (im) { im.remove(); b.setAttribute('aria-pressed', 'false'); return; }
+      const n = document.createElement('button'); n.type = 'button'; n.id = 'de-modi'; n.className = 'ds-modi'; n.setAttribute('aria-label', 'Il modello: tocca per chiudere'); n.innerHTML = dqImg(DS.quad); n.onclick = () => b.onclick();
+      ov.querySelector('.ds-body').appendChild(n); b.setAttribute('aria-pressed', 'true');
+    };
     if ($('de-gd')) $('de-gd').onclick = () => { DS.guide = !DS.guide; dsLeft(); dsGuide(); };
   } else {
     $('de-un').onclick = () => dsUndo(); $('de-re').onclick = () => dsRedo();
@@ -251,10 +257,12 @@ function dsChrome() {
 const DS_NEON = ['#39ff14', '#ff2bd6', '#00e5ff', '#ffe600', '#ff7a00'];
 const DS_STRUM = { matita: ['✏️', 'Matita'], pennarello: ['🖊️', 'Pennarello'], neon: ['🌟', 'Neon'] };
 function dsDotSize() { const d = $('de-dot'); if (!d) return; const px = Math.max(3, Math.min(34, DS.w * (DS.sc || 0.7))); d.style.width = d.style.height = px + 'px'; d.style.background = DS.col; }
+/* quaderni «A matita»: niente secchiello, al suo posto lo sfumino per le ombre */
+const dsMat = () => !!(DS.quad && DS.quad.tipo === 'matita');
 function dsLeft() {
   const box = $('de-tools'), b = (id, ic, n, on) => '<button type="button" class="ds-big' + (on ? ' on' : '') + '" id="' + id + '" aria-pressed="' + !!on + '"><span>' + ic + '</span><small>' + n + '</small></button>';
   const st = DS_STRUM[DS.stroke];
-  box.innerHTML = b('de-str', st[0], st[1], DS.tool === DS.stroke) + b('de-gom', '🧽', 'Gomma', DS.tool === 'gomma') + (DS.neon ? '' : b('de-sec', '🪣', 'Secchiello', DS.tool === 'secchiello')) +
+  box.innerHTML = b('de-str', st[0], st[1], DS.tool === DS.stroke) + b('de-gom', '🧽', 'Gomma', DS.tool === 'gomma') + (DS.neon ? '' : dsMat() ? b('de-sfu', '👆', 'Sfumino', DS.tool === 'sfumino') : b('de-sec', '🪣', 'Secchiello', DS.tool === 'secchiello')) +
     b('de-col', '<i class="ds-cur" style="background:' + DS.col + '"></i>', 'Colori', false) + (DS.neon ? '' : b('de-goc', '<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 4C11 11 8 15.500 8 20a8 8 0 0 0 16 0C24 15.500 21 11 16 4Z" fill="' + DS.col + '" stroke="#8a8fa3" stroke-width="2"/></svg>', 'Contagocce', DS.tool === 'goccia')) +
     (DS.game ? '' : '<button type="button" class="ds-big more" id="de-more"><span>🧰</span><small>Più strumenti</small></button>');
   const set = t => { DS.tool = t; $('de-pop').hidden = true; dsLeft(); dsPenUI(); };
@@ -262,6 +270,7 @@ function dsLeft() {
   $('de-str').onclick = () => { if (DS.tool === DS.stroke && !DS.neon) { DS.stroke = DS.stroke === 'matita' ? 'pennarello' : 'matita'; toastV2(DS.stroke === 'matita' ? '✏️ Ora è una matita' : '🖊️ Ora è un pennarello'); } set(DS.stroke); };
   $('de-gom').onclick = () => set('gomma');
   if ($('de-sec')) $('de-sec').onclick = () => set('secchiello');
+  if ($('de-sfu')) $('de-sfu').onclick = () => { set('sfumino'); toastV2('👆 Passa sulle ombre: i tratti diventano morbidi'); };
   if ($('de-goc')) $('de-goc').onclick = () => { set('goccia'); toastV2('Tocca il colore che vuoi riprendere'); };
   $('de-col').onclick = () => dsPop();
   if ($('de-more')) $('de-more').onclick = () => { DS.simple = false; dsChrome(); dsDirty(); };
@@ -616,8 +625,13 @@ function dsLesson() {
 function dsGuideHtml(prims, cls, color, w) {
   /* w = spessore consigliato del passo: la guida lo mostra (linea più grossa o più fine) */
   const sw = 'stroke="' + color + '"' + (w ? ' style="stroke-width:' + (cls === 'ds-g' ? Math.max(3, Math.min(30, w * 0.9)) : Math.max(2, Math.min(18, w * 0.55))) + (cls === 'ds-g' && w > 14 ? ';stroke-dasharray:26 18' : '') + '"' : '');
-  return prims.map(g => {
+  return prims.map((g, i) => {
     const k = g[0];
+    if (k === 'omb') {   /* zona da ombreggiare: velo e tratti nella direzione giusta, più fitti dove l'ombra è più scura */
+      if (cls !== 'ds-g') return '';
+      const id = 'ds-om' + i, pas = [0, 30, 21, 13][g[2]] || 21;
+      return '<pattern id="' + id + '" width="' + pas + '" height="' + pas + '" patternUnits="userSpaceOnUse" patternTransform="rotate(' + (+g[3] || 0) + ')"><line x1="0" y1="' + pas / 2 + '" x2="' + pas + '" y2="' + pas / 2 + '" stroke="' + color + '" stroke-width="3" opacity=".55"/></pattern><path d="' + g[1] + '" fill="' + color + '" opacity=".08"/><path class="ds-om" d="' + g[1] + '" fill="url(#' + id + ')"/>';
+    }
     if (k === 'l') return '<line class="' + cls + '" ' + sw + ' x1="' + g[1] + '" y1="' + g[2] + '" x2="' + g[3] + '" y2="' + g[4] + '"/>';
     if (k === 'c') return '<circle class="' + cls + '" ' + sw + ' cx="' + g[1] + '" cy="' + g[2] + '" r="' + g[3] + '"/>';
     if (k === 'e') return '<ellipse class="' + cls + '" ' + sw + ' cx="' + g[1] + '" cy="' + g[2] + '" rx="' + g[3] + '" ry="' + g[4] + '"/>';
@@ -638,7 +652,7 @@ function dsGuide(anim) {
     h += P.passi.slice(0, DS.step).map(s => dsGuideHtml(s.g || [], 'ds-gp', gp, s.w || P.w)).join('') + dsGuideHtml(P.passi[DS.step].g || [], 'ds-g', gc, P.passi[DS.step].w || P.w);
   }
   G.innerHTML = h;
-  if (anim) G.querySelectorAll('.ds-g').forEach((e, i) => { try { const len = e.getTotalLength(); e.style.strokeDasharray = len; e.style.strokeDashoffset = len; e.getBoundingClientRect(); e.style.transition = 'stroke-dashoffset 1.1s ease ' + (i * 0.9) + 's'; e.style.strokeDashoffset = 0; setTimeout(() => { e.style.transition = ''; e.style.strokeDasharray = ''; e.style.strokeDashoffset = ''; }, 1200 + i * 900); } catch (x) {} });
+  if (anim) G.querySelectorAll('.ds-g').forEach((e, j, all) => { try { const i = j * Math.min(1, 7 / all.length); /* con tante linee il ricalco animato resta sotto gli 8 secondi */ const len = e.getTotalLength(); e.style.strokeDasharray = len; e.style.strokeDashoffset = len; e.getBoundingClientRect(); e.style.transition = 'stroke-dashoffset 1.1s ease ' + (i * 0.9) + 's'; e.style.strokeDashoffset = 0; setTimeout(() => { e.style.transition = ''; e.style.strokeDasharray = ''; e.style.strokeDashoffset = ''; }, 1200 + i * 900); } catch (x) {} });
 }
 function dsFlatten(maxW) {
   const W = DS.layers[0] ? DS.layers[0].c.width : DS_W * DS_S, H = DS.layers[0] ? DS.layers[0].c.height : DS_H * DS_S, k = maxW ? Math.min(1, maxW / W) : 1;

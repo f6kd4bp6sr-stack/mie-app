@@ -29,7 +29,7 @@ def punti(g):
     if k == 'c': return [(g[1] - g[3], g[2] - g[3]), (g[1] + g[3], g[2] + g[3])]
     if k == 'e': return [(g[1] - g[3], g[2] - g[4]), (g[1] + g[3], g[2] + g[4])]
     if k == 'r': return [(g[1], g[2]), (g[1] + g[3], g[2] + g[4])]
-    if k in ('dot', 'txt'): return [(g[1], g[2])]
+    if k in ('dot', 'txt', 'sun'): return [(g[1], g[2])]
     out, cur, start, ctrl = [], (0.0, 0.0), (0.0, 0.0), None
     for cmd, args in re.findall(r'([A-Za-z])([^A-Za-z]*)', g[1]):
         if cmd not in 'MLQCTSAZ': raise ValueError('nei tracciati si usano solo comandi assoluti (M L Q C T S A Z), trovato «%s»' % cmd)
@@ -59,17 +59,17 @@ def punti(g):
 
 def controlla_quaderni(f, err, warn):
     import subprocess
-    js = "const vm=require('vm'),fs=require('fs');process.stdout.write(JSON.stringify(vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8')+';({DIS_QUAD,DQ_KAWAII,DQ_ANIMALI,DQ_NEON,DQ_PIXEL})')))"
+    js = "const vm=require('vm'),fs=require('fs');process.stdout.write(JSON.stringify(vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8')+';({DIS_QUAD,DQ_KAWAII,DQ_ANIMALI,DQ_NEON,DQ_PIXEL,DQ_MARE,DQ_NATURA})')))"
     try: r = subprocess.run(['node', '-e', js, f], capture_output=True, text=True, timeout=30)
     except FileNotFoundError: warn.append('quaderni: node non disponibile, controllo saltato'); return
     if r.returncode: err.append('quaderni: il file non si legge (%s)' % (r.stderr.strip().splitlines() or ['?'])[-1]); return
     Q = json.loads(r.stdout)
-    liste = {'kawaii': ('DQ_KAWAII', 'qk', 'passi'), 'animali': ('DQ_ANIMALI', 'qa', 'passi'), 'neon': ('DQ_NEON', 'qn', 'neon'), 'pixel': ('DQ_PIXEL', 'qp', 'pixel')}
+    liste = {'kawaii': ('DQ_KAWAII', 'qk', 'passi'), 'animali': ('DQ_ANIMALI', 'qa', 'passi'), 'neon': ('DQ_NEON', 'qn', 'neon'), 'pixel': ('DQ_PIXEL', 'qp', 'pixel'), 'mare': ('DQ_MARE', 'qm', 'matita'), 'natura': ('DQ_NATURA', 'qt', 'matita')}
     for q in Q['DIS_QUAD']:
         for k in ('id', 'ic', 'nome', 'sotto', 'tipo', 'colore'):
             if not q.get(k): err.append(f'quaderni [{q.get("id")}]: manca «{k}»')
         if q.get('id') not in liste or liste[q['id']][2] != q.get('tipo'): err.append(f'quaderni [{q.get("id")}]: quaderno o tipo sconosciuto')
-    visti, arita = set(), {'l': 5, 'c': 4, 'e': 5, 'r': 5, 'p': 2, 'dot': 5, 'txt': 4}
+    visti, arita = set(), {'l': 5, 'c': 4, 'e': 5, 'r': 5, 'p': 2, 'dot': 5, 'txt': 4, 'omb': 4, 'sun': 3}
     for qid, (nome, pre, tipo) in liste.items():
         for d in Q[nome]:
             w = f'quaderni [{d.get("id", "?")}]'
@@ -104,6 +104,15 @@ def controlla_quaderni(f, err, warn):
             if ndot > 8: err.append(f'{w}: al massimo 8 pallini di colore')
             ha = any(g and g[0] == 'dot' for g in P[-1].get('g', []))
             if tipo == 'passi' and not ha: err.append(f'{w}: l\'ultimo passo deve avere i «dot»')
+            ombre = [(i, g) for i, p in enumerate(P) for g in p.get('g', []) if g and g[0] == 'omb']
+            if tipo == 'matita':
+                if d.get('tipo') != 'matita' or d.get('q') != qid: err.append(f'{w}: servono «tipo: matita» e «q: {qid}»')
+                if ndot: err.append(f'{w}: a matita niente pallini di colore')
+                if not 1 <= len(ombre) <= 6 or ombre[-1][0] != len(P) - 1: err.append(f'{w}: da 1 a 6 ombre, e l\'ultimo passo deve averne una')
+                if sum(g[0] == 'sun' for p in P for g in p['g']) != 1: err.append(f'{w}: serve una sola luce («sun»)')
+                for i, g in ombre:
+                    if g[2] not in (1, 2, 3) or g[1].count('M') != g[1].count('Z') or not g[1].strip().endswith('Z'): err.append(f'{w}: passo {i + 1}: ombra con tono sbagliato o tracciato aperto')
+            elif ombre: err.append(f'{w}: «omb» è solo per i quaderni a matita')
             if tipo == 'neon' and ndot: err.append(f'{w}: il neon non ha passi di colore')
 
 

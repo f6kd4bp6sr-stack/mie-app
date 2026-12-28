@@ -160,13 +160,14 @@ body.v2 .btn.ds-go, body.v2 .ds-page .btn:not(.ghost), body.v2 .ds-ed .btn:not(.
 .ds-tag b { font-size: 16px; } .ds-tag small { font-size: 14px; color: #5a4a2c; }
 
 /* quaderni: bacheca, schede, giochi */
-.dq-board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 16px; padding: 24px 16px; border-radius: 20px; background: color-mix(in srgb, #b98a55 20%, var(--surface)); }
+.dq-board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 16px; padding: 24px 16px; border-radius: 20px; background: color-mix(in srgb, #b98a55 20%, var(--surface)); }
 .dq-book { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 24px 12px 12px; border: 0; border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; box-shadow: var(--ds-s1); }
 .dq-book::before, .dq-book::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: 14px; background: color-mix(in srgb, var(--qc) 28%, var(--surface)); transform: rotate(-4deg); box-shadow: var(--ds-s1); }
 .dq-book::after { background: color-mix(in srgb, var(--qc) 14%, var(--surface)); transform: rotate(3deg); }
 .dq-pin { position: absolute; top: -10px; left: 50%; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff 0 12%, var(--qc) 30%); box-shadow: var(--ds-s1); }
 .dq-img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; border-radius: 8px; }
 .dq-img.neon { background: #07070f; }
+.dq-board .dq-img { aspect-ratio: 16 / 9; }
 .dq-img.vuoto { display: grid; place-items: center; font-size: 48px; }
 .dq-book b, .dq-sheet b { font-family: var(--font-display); font-size: 19px; line-height: 1.2; text-align: center; }
 .dq-book small { font-size: 16px; font-weight: 700; color: var(--ink-soft); }
@@ -231,6 +232,8 @@ body.v2 .btn.ds-go, body.v2 .ds-page .btn:not(.ghost), body.v2 .ds-ed .btn:not(.
 .ds-big.more { margin-top: auto; }
 .ds-cur { display: block; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--line); }
 .ds-body { position: relative; }
+.ds-mat .ds-guide .ds-g { stroke-dasharray: 10 9; }
+.ds-modi { position: absolute; right: 8px; top: 8px; z-index: 2; width: 260px; padding: 6px; border: 2px solid var(--line); border-radius: 14px; background: #fff; box-shadow: var(--ds-s2); cursor: pointer; animation: ds-in .2s ease-out; }
 .ds-pop { position: absolute; left: 112px; top: 8px; z-index: 3; display: grid; grid-template-columns: repeat(5, 60px); gap: 12px; padding: 16px; border-radius: 20px; background: var(--surface); box-shadow: var(--ds-s2); }
 .ds-pop .ds-sw { width: 60px; height: 60px; }
 .ds-pop.neon .ds-sw { box-shadow: 0 0 12px rgba(127, 127, 255, .5); }

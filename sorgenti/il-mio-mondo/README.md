@@ -58,7 +58,7 @@ Si salva solo `scopi-visti` (quali esempi sono stati aperti); va anche in Progre
 - `js/sezioni/disegno.js`: riquadro «💡 Come si disegna, e perché» (`DS_COME`, `dsComeHtml`) in Disegno e in Impara; riga di aiuto sotto «Spessore» (`DS_AIUTO`, `dsAiutoW`).
 
 ## 📒 I miei quaderni e nuova grafica di Disegno (28/12/2026)
-- Quattro quaderni dentro Disegno (Kawaii 8, Animali 8, Neon 4, Pixel art 12), due giochi. **Nessun premio** (scelta del proprietario): niente stelle, punti, livelli; i disegni dei quaderni vanno nella «Sala dei quaderni» e non fanno crescere il museo.
+- Sei quaderni dentro Disegno (Kawaii 8, Animali 8, Neon 4, Pixel art 12, A matita: il mare 8, A matita: la natura 8), due giochi (i disegni a matita non entrano nel gioco a tempo). A matita: niente secchiello, c'è lo sfumino; zone d'ombra nella guida e tasto «Modello». **Nessun premio** (scelta del proprietario): niente stelle, punti, livelli; i disegni dei quaderni vanno nella «Sala dei quaderni» e non fanno crescere il museo.
 - Apple Pencil: quando tocca il foglio dito e palmo non disegnano («✏️ Solo Pencil», `opts.pen`); matita con pressione e inclinazione, pastello con pressione, acquerello più intenso; pennarello e neon quasi costanti. **Non ancora provata con una Pencil vera.**
 - Dati nuovi, facoltativi: `disegno.quad` (disegni finiti), `disegno-quad` (riepilogo fatti/totale), bozze `bozza-q-<id>` in `mondo-disegni`. `disegno-quad` è nel QR per i genitori; per l'invio automatico va aggiunto all'elenco `KEEP` di `mondo-sync.js` (in Pianificazione).
 

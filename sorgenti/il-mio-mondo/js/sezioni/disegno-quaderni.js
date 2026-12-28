@@ -6,12 +6,13 @@
      store 'disegno'      → quad: { id: 1 } per i disegni finiti
      store 'disegno-quad' → riepilogo per i genitori: { quaderno: { f: fatti, t: totale } }
      IndexedDB 'mondo-disegni' → 'bozza-q-<id>' (una bozza per disegno) */
-const dqLists = () => ({ kawaii: DQ_KAWAII, animali: DQ_ANIMALI, neon: DQ_NEON, pixel: DQ_PIXEL });
+const dqLists = () => ({ kawaii: DQ_KAWAII, animali: DQ_ANIMALI, neon: DQ_NEON, pixel: DQ_PIXEL, mare: DQ_MARE, natura: DQ_NATURA });
 const dqList = q => dqLists()[q] || [];
 const dqAll = () => DIS_QUAD.reduce((a, q) => a.concat(dqList(q.id)), []);
 const dqFind = id => dqAll().find(d => d.id === id) || null;
 const dqBook = d => DIS_QUAD.find(q => dqList(q.id).includes(d)) || DIS_QUAD[0];
 const dqIsPix = d => !!d.righe;
+const dqIsMat = d => d.tipo === 'matita';   /* disegni dal vero, a matita, con le ombre: troppo lunghi per i giochi a tempo e «manca una parte» */
 const dqDone = (s, id) => !!(s.quad && s.quad[id]);
 let dqSel = 'kawaii';
 
@@ -23,6 +24,14 @@ function dqSummary(s) {
 
 /* ---------- anteprime: disegnate dai dati (mai immagini esterne) ---------- */
 const dqCache = {};
+/* ombra a matita: velo grigio e tratti paralleli irregolari (sempre uguali: niente casualità), tagliati dentro la zona */
+function dqShade(x, g) {
+  const t = g[2], P = new Path2D(g[1]), pas = [0, 9, 7, 5][t], col = ['', '#b4b4b4', '#828282', '#474747'][t], r = (+g[3] || 0) * Math.PI / 180;
+  x.save(); x.clip(P); x.fillStyle = ['', '#efefef', '#d8d8d8', '#a0a0a0'][t]; x.fillRect(0, 0, DS_W, DS_H);
+  x.translate(DS_W / 2, DS_H / 2); x.rotate(r); x.strokeStyle = col; x.lineWidth = 3;
+  x.beginPath(); for (let y = -760, n = 0; y < 760; y += pas, n++) { const j = Math.sin(n * 12.9) * 1.6; x.moveTo(-760, y + j); x.lineTo(760, y - j); } x.stroke();
+  x.restore();
+}
 function dqPrim(x, g) {
   const k = g[0];
   if (k === 'p') return x.stroke(new Path2D(g[1]));
@@ -84,7 +93,7 @@ function dqThumb(d, o) {
   o = o || {}; const key = d.id + '|' + (o.line ? 1 : 0) + '|' + o.skip + '|' + o.mark;
   if (dqCache[key]) return dqCache[key];
   if (dqIsPix(d)) return (dqCache[key] = dqPixImage(d, dqTarget(d), 360).toDataURL('image/png'));
-  const W = 400, H = 300, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d', { willReadFrequently: true });
+  const W = dqIsMat(d) ? 640 : 400, H = W * 0.75, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d', { willReadFrequently: true });
   x.fillStyle = d.neon ? '#07070f' : '#fff'; x.fillRect(0, 0, W, H); x.lineCap = x.lineJoin = 'round';
   x.save(); x.scale(W / DS_W, H / DS_H);
   const P = dqPrims(d), w = d.w || 8;
@@ -92,7 +101,8 @@ function dqThumb(d, o) {
     const col = dsCol(d.col);
     [[w * 3.4, 0.22, col], [w * 1.9, 0.5, col], [w * 0.8, 1, '#fff']].forEach(v => { x.lineWidth = v[0]; x.globalAlpha = v[1]; x.strokeStyle = v[2]; P.forEach((g, i) => { if (i !== o.skip) dqPrim(x, g); }); });
   } else {
-    x.lineWidth = Math.max(9, w * 1.2); x.strokeStyle = '#222222';
+    if (dqIsMat(d) && !o.line) d.passi.forEach(p => (p.g || []).forEach(g => { if (g[0] === 'omb') dqShade(x, g); }));
+    x.lineWidth = dqIsMat(d) ? 6 : Math.max(9, w * 1.2); x.strokeStyle = dqIsMat(d) ? '#3a3a3a' : '#222222';
     P.forEach((g, i) => { if (i !== o.skip) dqPrim(x, g); });
   }
   x.restore();
@@ -279,7 +289,7 @@ async function dqPixFinish() {
 /* ================= ⏱️ disegno a tempo ================= */
 let dqLast = '';
 function dqTimeAsk() {
-  const L = dqAll().filter(d => !dqIsPix(d) && !d.neon);
+  const L = dqAll().filter(d => !dqIsPix(d) && !d.neon && !dqIsMat(d));
   if (!L.length) return toastV2('Non ci sono ancora disegni per questo gioco');
   openModal('<div style="font-size:46px">⏱️</div><div class="big" style="font-size:26px">Disegno a tempo</div><p>Guardi un disegno per 5 secondi, poi lo rifai come lo ricordi. Ti puoi fermare quando vuoi.</p><p>Quanto tempo vuoi per disegnare?</p><div class="row center">' +
     [1, 2, 3].map(m => '<button type="button" class="btn ' + (m === 2 ? 'ds-go' : 'ghost') + '" data-min="' + m + '"' + (m === 2 ? ' data-focus' : '') + '>' + m + (m === 1 ? ' minuto' : ' minuti') + '</button>').join('') + '</div><div class="row center"><button type="button" class="btn ghost" id="dqt-no">Non ora</button></div>', ['#c2410c', '#ffedd5']);
@@ -287,7 +297,7 @@ function dqTimeAsk() {
   $('modal-box').querySelectorAll('[data-min]').forEach(b => b.onclick = () => { closeModal(); dqTimeShow(+b.dataset.min * 60); });
 }
 function dqTimeShow(sec) {
-  const L = dqAll().filter(d => !dqIsPix(d) && !d.neon), others = L.filter(d => d.id !== dqLast), d = pick(others.length ? others : L); dqLast = d.id;
+  const L = dqAll().filter(d => !dqIsPix(d) && !d.neon && !dqIsMat(d)), others = L.filter(d => d.id !== dqLast), d = pick(others.length ? others : L); dqLast = d.id;
   const o = document.createElement('div'); o.className = 'dq-full'; o.id = 'dq-show';
   o.innerHTML = '<button type="button" class="ds-ib" id="dqs-x" aria-label="Chiudi">✕</button><h2>Guarda bene: ' + esc(d.n) + '</h2>' + dqImg(d) + '<p class="dq-count" id="dqs-n">5</p>';
   document.body.appendChild(o); document.body.classList.add('ds-open');
@@ -341,7 +351,7 @@ async function dqRound(last) {
     const items = shuffle(shuffle(dqList(q.id)).slice(0, 5).map(d => ({ src: dqThumb(d), neon: d.neon })).concat([{ src: dqThumb(x), neon: x.neon, bad: true }]));
     return { id: x.id, items, why: '«' + x.n + '» viene dal quaderno ' + other.nome + '. Gli altri cinque vengono dal quaderno ' + q.nome + '.' };
   }
-  for (const d of shuffle(dqAll().filter(d => !dqIsPix(d) && d.id !== last))) {
+  for (const d of shuffle(dqAll().filter(d => !dqIsPix(d) && !dqIsMat(d) && d.id !== last))) {
     const k = await dqMissing(d); if (k < 0) continue;
     const same = { src: dqThumb(d, { line: true }), neon: d.neon };
     const items = shuffle([same, same, same, same, same, { src: dqThumb(d, { line: true, skip: k }), neon: d.neon, bad: true, show: dqThumb(d, { line: true, mark: k }) }]);
