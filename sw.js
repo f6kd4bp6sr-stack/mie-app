@@ -1,5 +1,5 @@
-// Il mio mondo: funziona anche senza internet. Versione 3cba4f7929
-const CACHE = 'mondo-3cba4f7929';
+// Il mio mondo: funziona anche senza internet. Versione 7c314cc679
+const CACHE = 'mondo-7c314cc679';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icona-c2-180.png', './icona-c2-192.png', './icona-c2-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 const SCOPE = new URL(self.registration.scope).pathname;

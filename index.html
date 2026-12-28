@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<script>window.APP_VERSION="3cba4f7929";</script>
+<script>window.APP_VERSION="7c314cc679";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://f6kd4bp6sr-stack.github.io; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://api.github.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src https://www.youtube-nocookie.com">
 <meta name="robots" content="noindex, nofollow, noarchive">
@@ -1264,14 +1264,13 @@
   .ds-idea p { margin: 0; flex: 1 1 220px; font-weight: 700; }
   /* impara */
   .ds-fase { margin-bottom: 14px; }
-  .ds-fase.chiusa { opacity: .6; }
   .ds-fh { display: flex; gap: 12px; align-items: center; }
   .ds-fh small { display: block; color: var(--ink-soft); font-weight: 700; }
   .ds-fi { font-size: 34px; }
   .ds-ft { margin: 8px 0 10px; font-weight: 600; }
   .ds-plist { display: grid; gap: 8px; }
   .ds-proj { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--surface-2, #f4f6f8); border: 2px solid var(--line); border-radius: 16px; padding: 10px 12px; cursor: pointer; }
-  .ds-proj:disabled { cursor: default; opacity: .55; }
+  .ds-proj:disabled { cursor: default; }
   .ds-proj.me { border-color: var(--v2-orange, #ff9a3c); box-shadow: 0 3px 0 color-mix(in srgb, var(--v2-orange, #ff9a3c) 60%, transparent); }
   .ds-proj.ok .ds-ps { color: var(--v2-green, #58c46b); }
   .ds-pi { font-size: 28px; width: 36px; text-align: center; }
@@ -1345,7 +1344,7 @@
   .ds-ref { width: 120px; border: 4px solid #8b5a2b; border-radius: 3px; background: #fff; }
   @media (max-width: 820px) {
     .ds-side { width: 190px; }
-    .ds-tb { width: 54px; } .ds-tb small { display: none; }
+    .ds-tools { grid-template-columns: 56px 56px; } .ds-tb { width: 56px; } .ds-tb small { display: none; }
   }
   @media (max-width: 600px) {
     .ds-body { flex-direction: column; }
@@ -1372,6 +1371,166 @@
   .ds-ce { display: inline-block; font-size: 13px; font-weight: 900; border-radius: 9px; padding: 1px 8px; margin-right: 4px; color: #1d2433; }
   .ds-ce.a { background: #bfe3ff; } .ds-ce.b { background: #d6f2c4; }
   .ds-aiuto { display: block; font-size: 13px; font-weight: 700; line-height: 1.3; color: var(--ink-soft); }
+
+/* ================= grafica di Disegno (28/12/2026) =================
+   Spazi 4/8/12/16/24/32 · raggi: schede 20, comandi 14, pallini tondi · due ombre (--ds-s1 ferma, --ds-s2 sollevata). */
+.ds-page, .ds-ed, .dq-full { --ink-soft: #5b6072; --ds-s1: 0 2px 8px rgba(30, 30, 60, .10); --ds-s2: 0 8px 24px rgba(30, 30, 60, .18); --ds-go: #1d7a38; --ds-acc: #c2410c; }
+@media (prefers-color-scheme: dark) { body.v2 .ds-page, body.v2 .ds-ed, body.v2 .dq-full { --ink-soft: #aeb6c8; --ds-s1: 0 2px 8px rgba(0, 0, 0, .35); --ds-s2: 0 8px 24px rgba(0, 0, 0, .55); --ds-acc: #fb923c; } }
+#p-disegno .sez-img { display: none; }
+.ds-page .v2-h1 { margin: 8px 0 12px; }
+.ds-page .v2-sub { font-size: 17px; margin: 0 0 16px; }
+.ds-page .v2-back { min-height: 44px; }
+.ds-page .card { border-radius: 20px; }
+body.v2 .ds-page .btn, body.v2 .ds-go { border-radius: 14px; min-height: 48px; }
+body.v2 .btn.ds-go, body.v2 .ds-page .btn:not(.ghost), body.v2 .ds-ed .btn:not(.ghost) { --bc: #1d7a38; }
+.ds-page button, .ds-ed button, .dq-full button { transition: transform .12s ease-out; }
+.ds-page button:active, .ds-ed button:active, .dq-full button:active { transform: scale(.97); transition: none; }
+.ds-page button:focus-visible, .ds-ed button:focus-visible, .ds-ed input:focus-visible, .dq-full button:focus-visible, .ds-page summary:focus-visible { outline: 3px solid var(--v2-blue, #3fa9f5); outline-offset: 2px; }
+
+/* le quattro porte */
+.ds-doors { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: repeat(3, auto); gap: 16px; }
+.ds-door { display: flex; align-items: center; gap: 16px; min-height: 120px; padding: 12px 16px; border: 2px solid var(--line); border-radius: 20px; background: var(--surface); color: var(--ink); font: inherit; text-align: left; cursor: pointer; box-shadow: var(--ds-s1); }
+.ds-door > svg { width: 132px; height: auto; flex: none; }
+.ds-door b { display: block; font-family: var(--font-display); font-size: 22px; line-height: 1.2; }
+.ds-door small { display: block; font-size: 16px; font-weight: 700; color: var(--ink-soft); }
+.ds-door.big { grid-row: span 3; flex-direction: column; justify-content: center; text-align: center; border-color: color-mix(in srgb, #7c3aed 45%, var(--line)); background: color-mix(in srgb, #7c3aed 7%, var(--surface)); box-shadow: var(--ds-s2); }
+.ds-door.big > svg { width: min(340px, 80%); }
+.ds-door.big b { font-size: 30px; } .ds-door.big small { font-size: 18px; }
+@media (max-width: 760px) { .ds-doors { grid-template-columns: minmax(0, 1fr); } .ds-door.big { grid-row: auto; } }
+.ds-idea { margin-top: 24px; padding: 12px 16px; } .ds-idea p { font-size: 17px; }
+
+/* percorso, schede, museo, «come si disegna» */
+.ds-fase { margin-bottom: 16px; padding: 16px; } .ds-fase.chiusa { opacity: 1; background: var(--surface-2); }
+.ds-fh b { font-family: var(--font-display); font-size: 20px; }
+.ds-fh small, .ds-ft { font-size: 16px; }
+.ds-ft { margin: 8px 0 12px; }
+.ds-plist { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.ds-proj { min-height: 72px; border-radius: 14px; background: var(--surface); box-shadow: var(--ds-s1); padding: 8px 12px; }
+.ds-proj:disabled { opacity: 1; box-shadow: none; background: var(--surface-2); }
+.ds-proj.me { box-shadow: var(--ds-s2); border-color: var(--ds-acc); }
+.ds-pt b { font-size: 17px; } .ds-pt small { font-size: 14px; line-height: 1.35; }
+.ds-proj.ok .ds-ps { color: var(--ds-go); }
+.ds-come { margin-top: 16px; padding: 12px 16px; } .ds-come summary small { font-size: 16px; } .ds-cc { border-radius: 14px; } .ds-cc p { font-size: 16px; }
+.ds-hall { padding: 16px; } .ds-hall small { font-size: 16px; }
+.ds-sale { gap: 16px; margin-top: 16px; }
+.ds-sala { border-radius: 20px; padding: 16px; box-shadow: var(--ds-s1); } .ds-sala b { font-size: 17px; } .ds-sala small { font-size: 14px; color: #5a4a2c; }
+.ds-sala.chiusa { box-shadow: none; } .ds-sala.chiusa small { color: var(--ink-soft); }
+.ds-wall { gap: 24px; padding: 24px; border-radius: 20px; }
+.ds-frame img { object-fit: contain; box-shadow: inset 0 0 0 3px #5e3b18, var(--ds-s2); }
+.ds-tag b { font-size: 16px; } .ds-tag small { font-size: 14px; color: #5a4a2c; }
+
+/* quaderni: bacheca, schede, giochi */
+.dq-board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 16px; padding: 24px 16px; border-radius: 20px; background: color-mix(in srgb, #b98a55 20%, var(--surface)); }
+.dq-book { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 24px 12px 12px; border: 0; border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; box-shadow: var(--ds-s1); }
+.dq-book::before, .dq-book::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: 14px; background: color-mix(in srgb, var(--qc) 28%, var(--surface)); transform: rotate(-4deg); box-shadow: var(--ds-s1); }
+.dq-book::after { background: color-mix(in srgb, var(--qc) 14%, var(--surface)); transform: rotate(3deg); }
+.dq-pin { position: absolute; top: -10px; left: 50%; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff 0 12%, var(--qc) 30%); box-shadow: var(--ds-s1); }
+.dq-img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; border-radius: 8px; }
+.dq-img.neon { background: #07070f; }
+.dq-img.vuoto { display: grid; place-items: center; font-size: 48px; }
+.dq-book b, .dq-sheet b { font-family: var(--font-display); font-size: 19px; line-height: 1.2; text-align: center; }
+.dq-book small { font-size: 16px; font-weight: 700; color: var(--ink-soft); }
+.dq-h2 { font-family: var(--font-display); font-size: 22px; margin: 32px 0 12px; }
+.dq-games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.dq-games .ds-door { min-height: 96px; } .dq-gi { font-size: 48px; }
+.dq-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px 16px; padding-top: 12px; }
+.dq-sheet { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 16px 8px 12px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; box-shadow: var(--ds-s1); }
+.dq-sheet b { font-size: 17px; }
+.dq-tape { position: absolute; top: -10px; left: 50%; width: 64px; height: 20px; margin-left: -32px; background: color-mix(in srgb, var(--qc, #d97706) 45%, transparent); transform: rotate(-3deg); }
+.dq-ok { position: absolute; top: -8px; right: -8px; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #1d7a38; color: #fff; font-size: 22px; font-weight: 900; box-shadow: var(--ds-s1); }
+.dq-six { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 860px; margin: 0 auto; }
+.dq-six .dq-sheet { padding: 8px; } .dq-six .dq-img { aspect-ratio: 16 / 10; }
+.dq-sheet.found { border-color: var(--ds-go); box-shadow: 0 0 0 4px var(--ds-go); }
+.dq-say { display: flex; align-items: center; justify-content: center; gap: 16px; min-height: 64px; margin-top: 12px; font-size: 19px; }
+.dq-say p { margin: 0; }
+.dq-end { text-align: center; font-size: 19px; }
+.dq-mimg { width: 200px; margin: 0 auto 12px; }
+.dq-full { position: fixed; inset: 0; z-index: 65; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; background: var(--surface-2, #f4f6f8); color: var(--ink); }
+.dq-full h2 { font-family: var(--font-display); font-size: 30px; margin: 0; text-align: center; }
+.dq-full > .dq-img { width: min(640px, 80vw, 72vh); box-shadow: var(--ds-s2); }
+.dq-full > .ds-ib { position: absolute; top: 12px; left: 12px; }
+.dq-count { font-family: var(--font-display); font-size: 56px; margin: 0; line-height: 1; }
+.dq-pair { display: flex; gap: 24px; justify-content: center; width: 100%; }
+.dq-pair figure { margin: 0; width: min(480px, 44vw); text-align: center; font-size: 18px; font-weight: 800; }
+.dq-pair .dq-img { box-shadow: var(--ds-s2); margin-bottom: 8px; }
+
+/* la tela: cornice */
+.ds-top { gap: 8px; min-height: 64px; padding-left: 12px; padding-right: 12px; }
+.ds-ttl { font-size: 18px; font-family: var(--font-display); }
+.ds-ib { min-width: 48px; height: 48px; padding: 0 12px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
+.ds-ib.go { background: var(--ds-go); border-color: var(--ds-go); color: #fff; }
+.ds-tools { display: grid; grid-template-columns: repeat(2, 72px); grid-auto-rows: minmax(58px, max-content); align-content: start; gap: 4px; padding: 8px; }
+.ds-tb { width: 72px; min-height: 58px; justify-content: center; border-radius: 14px; } .ds-tb span { font-size: 26px; } .ds-tb small { font-size: 13px; }
+.ds-tb.on, .ds-big.on { border-color: var(--ds-acc); background: color-mix(in srgb, var(--ds-acc) 14%, transparent); }
+.ds-stage { flex-direction: column; padding: 8px; }
+.ds-stack { flex: none; border-radius: 8px; box-shadow: var(--ds-s2); -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.ds-stack *, .dp-cv { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.ds-neon .ds-paper { background: #07070f; }
+.ds-neon .ds-guide .ds-g { opacity: .7; stroke-width: 3; } .ds-neon .ds-guide .ds-gp { opacity: .4; stroke-width: 2; }
+.ds-neon .ds-guide text { fill: #fff; stroke: #07070f; }
+.ds-hover { position: absolute; left: 0; top: 0; border: 2px solid rgba(100, 110, 130, .7); border-radius: 50%; box-sizing: border-box; pointer-events: none; }
+.ds-penhelp { margin: 0; padding: 4px 16px; text-align: center; font-size: 14px; font-weight: 800; color: var(--ink-soft); background: var(--surface); }
+.ds-side { width: 256px; padding: 12px; gap: 16px; }
+.ds-pal { gap: 8px; grid-template-columns: repeat(4, 1fr); } .ds-sw { min-width: 44px; min-height: 44px; }
+.ds-sw.on { border-color: var(--ink); box-shadow: 0 0 0 3px var(--ds-acc); }
+.ds-rng, .ds-op { font-size: 16px; } .ds-rng input, .ds-op input, .ds-size input { height: 44px; margin: 0; }
+.ds-rng > span { display: flex; align-items: center; justify-content: space-between; }
+.ds-dotw { display: inline-grid; place-items: center; width: 40px; height: 40px; flex: none; } .ds-dotw i { display: block; border-radius: 50%; box-shadow: 0 0 0 2px var(--ink-soft); }
+.ds-aiuto { font-size: 13px; }
+.ds-lay { gap: 8px; padding-top: 12px; } .ds-lay > b { font-size: 16px; }
+.ds-ln, .ds-lv { min-height: 44px; } .ds-lv { min-width: 44px; }
+.ds-lrow .btn { min-height: 44px; }
+.ds-lez { padding-left: 16px; padding-right: 16px; } .ds-lt p { font-size: 17px; line-height: 1.35; } .ds-lt small { font-size: 14px; }
+.ds-lb .btn { min-height: 48px; }
+
+/* la tela semplice e la pixel art */
+.ds-size { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 800; } .ds-size input { width: 160px; }
+.ds-left, .dp-left { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 104px; flex: none; padding: 8px; background: var(--surface); border-right: 2px solid var(--line); overflow-y: auto; }
+.ds-big { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 88px; min-height: 68px; flex: none; padding: 4px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
+.ds-big span { font-size: 28px; line-height: 1.1; } .ds-big small { font-size: 14px; font-weight: 800; line-height: 1.15; }
+.ds-big.more { margin-top: auto; }
+.ds-cur { display: block; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--line); }
+.ds-body { position: relative; }
+.ds-pop { position: absolute; left: 112px; top: 8px; z-index: 3; display: grid; grid-template-columns: repeat(5, 60px); gap: 12px; padding: 16px; border-radius: 20px; background: var(--surface); box-shadow: var(--ds-s2); }
+.ds-pop .ds-sw { width: 60px; height: 60px; }
+.ds-pop.neon .ds-sw { box-shadow: 0 0 12px rgba(127, 127, 255, .5); }
+.ds-bar { display: flex; align-items: center; gap: 12px; padding: 8px 12px max(8px, env(safe-area-inset-bottom)); min-height: 108px; background: var(--surface); border-top: 2px solid var(--line); }
+.ds-bb { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 64px; flex: none; padding: 0 20px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; font-size: 17px; font-weight: 900; cursor: pointer; }
+.ds-bb span { font-size: 26px; }
+.ds-bb.undo { min-width: 140px; background: var(--surface-2); }
+.ds-bb.nav { width: 64px; padding: 0; font-size: 20px; }
+.ds-bb.go, .ds-bb.next { background: var(--ds-go); border-color: var(--ds-go); color: #fff; }
+.ds-bb:disabled { opacity: .4; }
+.ds-step { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 12px; }
+.ds-step b { font-family: var(--font-display); font-size: 19px; }
+.ds-step p { margin: 0; font-size: 17px; font-weight: 700; line-height: 1.35; }
+.ds-clessidra { width: 40px; flex: none; } .ds-clessidra svg { display: block; width: 100%; }
+.ds-clessidra .su { transform-origin: 20px 26px; } .ds-clessidra .giu { transform-origin: 20px 50px; }
+.dp-left { width: 112px; }
+.dp-pal { display: flex; flex-direction: column; gap: 8px; }
+.dp-sw { display: flex; align-items: center; justify-content: center; gap: 8px; width: 88px; min-height: 56px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
+.dp-sw i { width: 36px; height: 36px; border-radius: 8px; border: 2px solid var(--line); } .dp-sw b { font-size: 20px; }
+.dp-sw.on { border-color: var(--ds-acc); box-shadow: 0 0 0 3px var(--ds-acc); }
+.dp .dp-left .ds-big { min-height: 60px; }
+.dp .ds-stage { padding: 12px; }
+.dp-cv { display: block; background: #fff; touch-action: none; box-shadow: var(--ds-s2); }
+.dp-model { width: 216px; flex: none; padding: 12px; text-align: center; font-size: 16px; background: var(--surface); border-left: 2px solid var(--line); }
+.dp-model img { display: block; width: 100%; margin-top: 8px; border: 2px solid var(--line); border-radius: 8px; image-rendering: pixelated; }
+.dp-mode { display: flex; gap: 4px; padding: 4px; border-radius: 14px; background: var(--surface-2); }
+.dp-mode button { min-height: 44px; padding: 0 16px; border: 0; border-radius: 10px; background: none; color: var(--ink); font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
+.dp-mode button[aria-pressed="true"] { background: var(--surface); box-shadow: var(--ds-s1); outline: 2px solid currentColor; outline-offset: -2px; }
+.ds-penb[aria-pressed="true"] { border-color: var(--ds-acc); }
+@media (max-width: 1000px) { .dq-board, .dq-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ds-size span { display: none; } .ds-size input { width: 110px; } }
+@media (max-width: 700px) { .dq-board, .dq-grid, .dq-games { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dq-six { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dp-model { width: 120px; } .ds-bar { flex-wrap: wrap; } .ds-pop { grid-template-columns: repeat(4, 52px); } .ds-pop .ds-sw { width: 52px; height: 52px; } }
+/* movimenti brevi, solo opacità e spostamento; uno solo spegne tutto */
+.ds-page > .ds-doors, .ds-page > .dq-board, .ds-page > .dq-grid, .ds-pop, .dq-full { animation: ds-in .2s ease-out; }
+.dq-sheet.no { animation: ds-no .25s ease-in-out; }
+@keyframes ds-in { from { opacity: 0; transform: translateY(8px); } }
+@keyframes ds-no { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@media (prefers-reduced-motion: reduce) { .ds-page *, .ds-ed, .ds-ed *, .dq-full, .dq-full * { animation: none !important; transition: none !important; } }
+/* sale del museo: il fondo è chiaro anche col tema scuro, quindi il testo resta scuro */
+.ds-page .ds-sala:not(.chiusa) { color: #3a2e1c; }
+.ds-side .btn { min-height: 44px; }
   /* =================== 🗺️ SPIEGAZIONE CON LA MAPPA =================== */
   .sp-ov, .mp-ed { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; background: var(--bg, #f6f4ef); color: var(--ink); overflow: hidden; }
   .sp-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: max(10px, env(safe-area-inset-top)) 16px 10px; background: var(--surface, #fff); border-bottom: 2px solid var(--line); }
@@ -12005,10 +12164,206 @@ const DIS_PROG = [
 /* idee per la tela libera */
 const DIS_IDEE = ['un drago che vola sopra la città', 'la tua colazione preferita', 'un animale che non esiste, metà gatto e metà pesce', 'la vista dalla tua finestra', 'un albero nelle quattro stagioni', 'il tuo zaino e quello che c’è dentro', 'una casa sull’albero', 'un mostriciattolo simpatico', 'un paesaggio con un tramonto', 'il ritratto di qualcuno che ti vuole bene', 'una pianta del giardino, guardandola dal vero', 'una città nel futuro', 'il fondo del mare', 'la tua mano, guardandola mentre la disegni', 'tre frutti su un tavolo con le loro ombre'];
 
+/* ================= 📒 I MIEI QUADERNI (dentro Disegno) =================
+   Contenuti dei quaderni. Il motore è in js/sezioni/disegno-quaderni.js, il controllo in tools/controlla.py.
+   - DIS_QUAD: i quaderni, nell'ordine della bacheca (tipo: 'passi' | 'neon' | 'pixel').
+   - passi e neon: foglio 1200 × 900, stesse primitive di DIS_PROG (vedi data/domande/disegno.js).
+     Gli id (qk.. Kawaii, qa.. Animali, qn.. Neon, qp.. Pixel art) non si cambiano mai.
+   - pixel: w, h, pal { lettera: colore } e righe (h stringhe lunghe w, '.' = casella vuota).
+   - neri (facoltativo): [[cx,cy,rx,ry]] zone che lei colora di nero con la matita (occhi, nasi); si usano solo nelle anteprime a colori.
+   Ogni array sta fra due commenti segnaposto, così si può sostituire in blocco. */
+const DIS_QUAD = [
+  { id: 'kawaii', ic: '🍓', nome: 'Kawaii', sotto: 'Cose tonde con la faccina', tipo: 'passi', colore: '#e0568b' },
+  { id: 'animali', ic: '🐾', nome: 'Animali', sotto: 'Un passo dopo l’altro', tipo: 'passi', colore: '#d97706' },
+  { id: 'neon', ic: '💡', nome: 'Neon', sotto: 'Linee che brillano nel buio', tipo: 'neon', colore: '#7c3aed' },
+  { id: 'pixel', ic: '👾', nome: 'Pixel art', sotto: 'Una casella alla volta', tipo: 'pixel', colore: '#0f766e' }
+];
+const DQ_KAWAII = /*@DQ_KAWAII*/ [
+  {"id":"qk01","q":"kawaii","ic":"🍉","n":"La fetta di anguria","tool":"pennarello","col":"nero","w":8,"impara":"partire da un triangolo con la punta tonda","passi":[
+    {"t":"Disegna la fetta: due linee lunghe che salgono e si incontrano in alto con una punta tonda. In basso uniscile con una curva leggera.","g":[["p","M230 640 L548 170 Q600 95 652 170 L970 640"],["p","M230 640 Q600 750 970 640"]]},
+    {"t":"Aggiungi la buccia con due curve sempre più panciute, che partono e arrivano negli stessi due angoli. Se le linee si toccano bene, il colore non scapperà.","g":[["p","M230 640 C300 806 900 806 970 640"],["p","M230 640 C250 910 950 910 970 640"]]},
+    {"t":"Fai la faccina nella parte larga: due occhi tondi ben distanti e un sorriso piccolo in mezzo.","g":[["e",515,505,30,35],["e",685,505,30,35],["p","M568 531 Q600 571 632 531"]]},
+    {"t":"Aggiungi le guance, due ovali sotto gli occhi e un po’ più in fuori.","g":[["e",435,557,40,27],["e",765,557,40,27]]},
+    {"t":"Metti i semini intorno alla faccina: piccole gocce strette. Ripassale finché diventano nere.","g":[["e",600,260,4,12],["e",525,345,4,12],["e",675,345,4,12],["e",600,400,4,12],["e",440,440,4,12],["e",760,440,4,12]]},
+    {"t":"Ora colora con il secchiello: rosso la polpa, due verdi per la buccia, nero gli occhi e rosa le guance. Cambia colore prima di toccare.","g":[["dot",600,640,"#d62828","polpa"],["dot",600,730,"#9bd770","buccia"],["dot",600,803,"#2e9e44","buccia"],["dot",515,505,"#222222","occhi"],["dot",685,505,"#222222",""],["dot",435,557,"#f4a6c1","guance"],["dot",765,557,"#f4a6c1",""]],"tool":"secchiello","col":"rosso"}
+  ]},
+  {"id":"qk02","q":"kawaii","ic":"🌧️","n":"La nuvoletta con le gocce","tool":"pennarello","col":"nero","w":8,"impara":"fare un contorno con tante gobbe tonde","passi":[
+    {"t":"Comincia dalla parte di sopra della nuvola: cinque gobbe tonde, con la più grande al centro. Parti da sinistra in basso e arriva a destra in basso.","g":[["p","M340 540 C225 540 180 470 200 410 C215 355 260 330 320 335 C300 250 385 195 470 240 C490 90 710 90 730 240 C815 195 900 250 880 335 C940 330 985 355 1000 410 C1020 470 975 540 860 540"]]},
+    {"t":"Chiudi la nuvola di sotto con quattro piccole curve in fila, tutte uguali. Partono e arrivano dove finisce la linea di prima.","g":[["p","M340 540 Q405 597 470 540 Q535 597 600 540 Q665 597 730 540 Q795 597 860 540"]]},
+    {"t":"Disegna la faccina: due occhi distanti, un sorriso piccolo e due guance ovali.","g":[["e",508,365,30,35],["e",692,365,30,35],["p","M568 391 Q600 431 632 391"],["e",422,417,40,27],["e",778,417,40,27]]},
+    {"t":"Sotto la nuvola fai tre gocce: a punta in alto e tonde in basso. Quella in mezzo scende un po’ di più.","g":[["p","M410 630 C425.6 674.5 462 708.6 462 743 C462 771.7 438.7 795 410 795 C381.3 795 358 771.7 358 743 C358 708.6 394.4 674.5 410 630 Z"],["p","M600 665 C615.6 709.5 652 743.6 652 778 C652 806.7 628.7 830 600 830 C571.3 830 548 806.7 548 778 C548 743.6 584.4 709.5 600 665 Z"],["p","M790 630 C805.6 674.5 842 708.6 842 743 C842 771.7 818.7 795 790 795 C761.3 795 738 771.7 738 743 C738 708.6 774.4 674.5 790 630 Z"]]},
+    {"t":"Ora colora con il secchiello: celestino la nuvola, azzurro le gocce, nero gli occhi e rosa le guance.","g":[["dot",600,250,"#cfe8fb","nuvola"],["dot",410,743,"#7cc4f2","gocce"],["dot",600,778,"#7cc4f2",""],["dot",790,743,"#7cc4f2",""],["dot",508,365,"#222222","occhi"],["dot",692,365,"#222222",""],["dot",422,417,"#f4a6c1","guance"],["dot",778,417,"#f4a6c1",""]],"tool":"secchiello","col":"celestino"}
+  ]},
+  {"id":"qk03","q":"kawaii","ic":"☕","n":"La tazza di cioccolata","tool":"pennarello","col":"nero","w":8,"impara":"disegnare l’apertura della tazza come un ovale","passi":[
+    {"t":"Disegna l’apertura: un ovale largo. Poi fanne un altro più piccolo dentro: è la cioccolata vista un po’ dall’alto.","g":[["e",590.2,352.5,219.4,60.4],["e",590.2,359.3,183.3,40.9]]},
+    {"t":"Dai due lati dell’ovale grande fai scendere la tazza e chiudila in basso con una curva.","g":[["p","M 370.9 352.5 C 370.9 586.5 395.2 693.8 468.4 747.4 Q 590.2 786.4 712.1 747.4 C 785.2 693.8 809.6 586.5 809.6 352.5"]]},
+    {"t":"A destra aggiungi il manico: una curva grande e una più piccola dentro. Tutte e due partono dalla tazza e ci tornano.","g":[["p","M 808.8 420.8 C 970.5 386.6 990 635.2 774.3 662.5"],["p","M 806.6 477.3 C 877.9 454.9 887.6 586.5 790.9 606"]]},
+    {"t":"Fai la faccina sulla tazza: due occhi, un sorriso e due guance.","g":[["e",506.4,503.6,29.2,34.1],["e",674.1,503.6,29.2,34.1],["p","M 559 529 Q 590.2 568 621.5 529"],["e",436.2,562.1,39,26.3],["e",744.3,562.1,39,26.3]]},
+    {"t":"Sotto metti il piattino, una curva larga da un lato all’altro della tazza. Sopra, due fili di fumo: la cioccolata è calda.","g":[["p","M 468.4 747.4 C 341.6 747.4 268.5 766.9 268.5 786.4 C 268.5 825.4 419.6 842 590.2 842 C 760.9 842 912 825.4 912 786.4 C 912 766.9 838.9 747.4 712.1 747.4"],["p","M 526.9 255 C 492.8 220.9 492.8 196.5 526.9 167.2 C 561 138 561 113.6 531.8 89.2"],["p","M 653.6 255 C 619.5 220.9 619.5 196.5 653.6 167.2 C 687.8 138 687.8 113.6 658.5 89.2"]]},
+    {"t":"Ora colora con il secchiello: marrone la cioccolata, azzurro tazza e manico, celestino il piattino, nero gli occhi e rosa le guance.","g":[["dot",590.2,362.2,"#8b5a2b","cioccolata"],["dot",590.2,645,"#7cc4f2","tazza"],["dot",900.3,510.4,"#7cc4f2","manico"],["dot",590.2,805.9,"#cfe8fb","piattino"],["dot",506.4,503.6,"#222222","occhi"],["dot",674.1,503.6,"#222222",""],["dot",436.2,562.1,"#f4a6c1","guance"],["dot",744.3,562.1,"#f4a6c1",""]],"tool":"secchiello","col":"marrone"}
+  ]},
+  {"id":"qk04","q":"kawaii","ic":"🍦","n":"Il gelato nel cono","tool":"pennarello","col":"nero","w":8,"impara":"mettere le forme una sopra l’altra, dal basso in alto","passi":[
+    {"t":"Comincia dal cono: due linee dritte che si incontrano in basso a punta. Dentro fai tre trattini obliqui e paralleli, come le righe della cialda, senza toccare i lati.","g":[["p","M 424.7 542.5 L 600 815.2 L 775.3 542.5"],["l",536.7,649.7,575.6,610.7],["l",565.9,691.6,634.1,623.4],["l",624.4,701.3,663.3,662.3]]},
+    {"t":"Sopra il cono fai la pallina grande: sotto un bordo a onde, che sembra gelato che cola, e ai lati due curve tonde.","g":[["p","M 424.7 542.5 Q 461.7 601 507.5 562 Q 553.2 613.6 600 562 Q 646.8 613.6 692.5 562 Q 738.3 601 775.3 542.5"],["p","M 424.7 542.5 C 327.3 527.9 332.2 357.5 453.9 338"],["p","M 775.3 542.5 C 872.7 527.9 867.8 357.5 746.1 338"]]},
+    {"t":"Chiudi la pallina grande con un altro bordo a onde e disegna sopra la pallina piccola, tonda come una cupola.","g":[["p","M 453.9 338 Q 502.6 391.6 551.3 352.6 Q 600 401.3 648.7 352.6 Q 697.4 391.6 746.1 338"],["p","M 453.9 338 C 390.6 118.8 809.4 118.8 746.1 338"]]},
+    {"t":"In cima metti la ciliegina: un cerchio quasi intero appoggiato sul gelato, con il gambo.","g":[["p","M 570.8 175.6 C 527 157.8 531.8 81.8 600 81.8 C 668.2 81.8 673 157.8 629.2 175.6"],["p","M 602.9 81.8 Q 607.8 60.4 648.7 57.5"]]},
+    {"t":"Fai la faccina sulla pallina grande: occhi, sorriso e guance.","g":[["e",517.2,440.3,29.2,34.1],["e",682.8,440.3,29.2,34.1],["p","M 568.8 465.6 Q 600 504.5 631.2 465.6"],["e",441.2,489,39,26.3],["e",758.8,489,39,26.3]]},
+    {"t":"Ora colora con il secchiello: arancione il cono, giallo e rosa il gelato, rosso la ciliegina, nero gli occhi e rosa le guance.","g":[["dot",600,761.7,"#f28c1b","cono"],["dot",600,523,"#f6d000","vaniglia"],["dot",600,264.9,"#f4a6c1","fragola"],["dot",600,133.4,"#d62828","ciliegina"],["dot",517.2,440.3,"#222222","occhi"],["dot",682.8,440.3,"#222222",""],["dot",441.2,489,"#f4a6c1","guance"],["dot",758.8,489,"#f4a6c1",""]],"tool":"secchiello","col":"arancione"}
+  ]},
+  {"id":"qk05","q":"kawaii","ic":"🍄","n":"Il fungo","tool":"pennarello","col":"nero","w":8,"impara":"unire un cappello largo a un gambo tondo","passi":[
+    {"t":"Disegna il cappello: una grande cupola tonda, chiusa sotto da una linea un po’ curva.","g":[["p","M250 455 C235 230 400 105 600 105 C800 105 965 230 950 455 Q948 500 900 500 Q600 432 300 500 Q252 500 250 455 Z"]]},
+    {"t":"Sotto il cappello fai il gambo: parte dalla linea di sotto, si allarga un po’ e si chiude tondo in basso.","g":[["p","M435 476.3 C430 580 370 670 385 760 C398 830 470 845 600 845 C730 845 802 830 815 760 C830 670 770 580 765 476.3"]]},
+    {"t":"Metti i pallini sul cappello: alcuni grandi e altri piccoli. Lasciali staccati dal bordo.","g":[["c",600,215,58],["c",420,300,46],["c",780,300,46],["c",600,370,38],["c",312,415,27],["c",888,415,27]]},
+    {"t":"Disegna la faccina sul gambo: occhi, sorriso e guance.","g":[["e",528,615,29,34],["e",672,615,29,34],["p","M568 641 Q600 681 632 641"],["e",465,675,40,27],["e",735,675,40,27]]},
+    {"t":"Ai lati del gambo fai due ciuffi d’erba con le punte all’insù.","g":[["p","M255 845 Q262 815 248 790 Q282 805 290 830 Q300 790 308 770 Q322 800 314 830 Q330 805 355 795 Q340 820 345 845"],["p","M855 845 Q862 815 848 790 Q882 805 890 830 Q900 790 908 770 Q922 800 914 830 Q930 805 955 795 Q940 820 945 845"]]},
+    {"t":"Ora colora con il secchiello: rosso il cappello, nero gli occhi e rosa le guance. I pallini e il gambo restano bianchi.","g":[["dot",500,200,"#d62828","cappello"],["dot",528,615,"#222222","occhi"],["dot",672,615,"#222222",""],["dot",465,675,"#f4a6c1","guance"],["dot",735,675,"#f4a6c1",""]],"tool":"secchiello","col":"rosso"}
+  ]},
+  {"id":"qk06","q":"kawaii","ic":"⭐","n":"La stella con la faccina","tool":"pennarello","col":"nero","w":8,"impara":"fare una forma con cinque punte, metà alla volta","passi":[
+    {"t":"Disegna la metà destra della stella: parti dalla punta in alto e vai fino in basso, al centro. Sono mezza punta in alto e due punte intere, un po’ tonde.","g":[["p","M600 108.7 Q610.5 108.7 621 127.4 L723.4 310.1 L928.8 351.1 Q970.9 359.5 941.8 391 L799.7 544.9 L824.2 752.9 Q829.2 795.5 790.3 777.6 L600 690"]]},
+    {"t":"Ora la metà sinistra, uguale all’altra: parti di nuovo dalla punta in alto e arriva nello stesso punto in basso.","g":[["p","M 600 108.7 Q 589.5 108.7 579 127.4 L 476.6 310.1 L 271.2 351.1 Q 229.1 359.5 258.2 391 L 400.3 544.9 L 375.8 752.9 Q 370.8 795.5 409.7 777.6 L 600 690"]]},
+    {"t":"Fai la faccina al centro: due occhi distanti, un sorriso e due guance.","g":[["e",525,460,30,35],["e",675,460,30,35],["p","M568 486 Q600 526 632 486"],["e",452,522,40,27],["e",748,522,40,27]]},
+    {"t":"Intorno aggiungi quattro luccichii: ognuno ha quattro punte con i lati curvi verso dentro. Due grandi in alto e due piccoli in basso.","g":[["p","M180 108 Q180 200 272 200 Q180 200 180 292 Q180 200 88 200 Q180 200 180 108 Z"],["p","M1020 108 Q1020 200 1112 200 Q1020 200 1020 292 Q1020 200 928 200 Q1020 200 1020 108 Z"],["p","M215 680 Q215 735 270 735 Q215 735 215 790 Q215 735 160 735 Q215 735 215 680 Z"],["p","M985 680 Q985 735 1040 735 Q985 735 985 790 Q985 735 930 735 Q985 735 985 680 Z"]]},
+    {"t":"Ora colora con il secchiello: giallo la stella, arancione i due luccichii grandi, nero gli occhi e rosa le guance.","g":[["dot",600,250,"#f6d000","stella"],["dot",180,200,"#f28c1b","luccichii"],["dot",1020,200,"#f28c1b",""],["dot",525,460,"#222222","occhi"],["dot",675,460,"#222222",""],["dot",452,522,"#f4a6c1","guance"],["dot",748,522,"#f4a6c1",""]],"tool":"secchiello","col":"giallo"}
+  ]},
+  {"id":"qk07","q":"kawaii","ic":"🧁","n":"La tortina","tool":"pennarello","col":"nero","w":8,"impara":"costruire una tortina a strati: sotto il pirottino, sopra la glassa","passi":[
+    {"t":"Disegna il pirottino, la carta della tortina: in alto largo e in basso più stretto, con gli angoli in fondo arrotondati. Lascia aperto il lato di sopra.","g":[["p","M 332.2 542.5 L 429.6 795.8 Q 438.3 820.1 465.6 820.1 L 734.4 820.1 Q 761.7 820.1 770.5 795.8 L 867.8 542.5"]]},
+    {"t":"Chiudi il pirottino con un bordo a onde: è la glassa che scende. Le onde partono e arrivano sui due angoli in alto.","g":[["p","M 332.2 542.5 Q 385.7 596.1 439.3 542.5 Q 492.9 596.1 546.4 542.5 Q 600 596.1 653.6 542.5 Q 707.1 596.1 760.7 542.5 Q 814.3 596.1 867.8 542.5"]]},
+    {"t":"Sopra fai la glassa a gobbe tonde, sempre più strette mentre sali. Parti dall’angolo sinistro e arriva a quello destro.","g":[["p","M 332.2 542.5 C 249.4 542.5 249.4 420.8 376 420.8 C 322.4 333.1 390.6 274.7 481.2 294.2 C 452 221.1 507.5 172.4 566.9 185.1 Q 600 206.5 633.1 185.1 C 692.5 172.4 748 221.1 718.8 294.2 C 809.4 274.7 877.6 333.1 824 420.8 C 950.6 420.8 950.6 542.5 867.8 542.5"]]},
+    {"t":"In cima la ciliegina con il gambo. Sulla glassa fai due curve per il ricciolo e tanti zuccherini corti.","g":[["p","M 566.9 185.1 C 529.9 157.8 541.6 91.6 600 91.6 C 658.4 91.6 670.1 157.8 633.1 185.1"],["p","M 602.9 91.6 Q 609.7 65.3 653.6 62.3"],["p","M 376 420.8 Q 531.8 484.1 731.5 425.6"],["p","M 718.8 294.2 Q 619.5 357.5 488 342.9"],["l",527,253.3,551.3,266.9],["l",653.6,266.9,679.9,255.2],["l",590.3,294.2,611.7,279.6],["l",424.7,372.1,446.1,357.5],["l",755.8,357.5,777.3,374],["l",575.6,386.7,600,396.4],["l",341.9,484.1,361.4,467.5],["l",838.6,467.5,861,483.1],["l",502.6,493.8,526,503.6],["l",677.9,498.7,699.3,487]]},
+    {"t":"Disegna la faccina sul pirottino: occhi, sorriso e guance.","g":[["e",517.2,644.8,29.2,34.1],["e",682.8,644.8,29.2,34.1],["p","M 568.8 670.1 Q 600 709.1 631.2 670.1"],["e",452,700.3,39,26.3],["e",748,700.3,39,26.3]]},
+    {"t":"Ora colora con il secchiello: rosa la glassa, azzurro il pirottino, rosso la ciliegina, nero gli occhi e rosa le guance.","g":[["dot",600,240.6,"#f4a6c1","glassa"],["dot",600,766.5,"#7cc4f2","pirottino"],["dot",600,148.1,"#d62828","ciliegina"],["dot",517.2,644.8,"#222222","occhi"],["dot",682.8,644.8,"#222222",""],["dot",452,700.3,"#f4a6c1","guance"],["dot",748,700.3,"#f4a6c1",""]],"tool":"secchiello","col":"rosa"}
+  ]},
+  {"id":"qk08","q":"kawaii","ic":"🍓","n":"La fragola","tool":"pennarello","col":"nero","w":8,"impara":"disegnare le foglie a punta sopra un frutto a cuore","passi":[
+    {"t":"Comincia dal ciuffo di foglie in alto: una corona di foglie a punta, tre che scendono e due che si aprono ai lati. Chiudila tornando dove sei partita.","g":[["p","M600 205 Q540 160 400 215 Q440 268 505 272 Q465 310 465 368 Q532 350 562 305 Q568 355 600 388 Q632 355 638 305 Q668 350 735 368 Q735 310 695 272 Q760 268 800 215 Q660 160 600 205 Z"]]},
+    {"t":"Sopra le foglie aggiungi il gambo: corto e un po’ storto, chiuso in cima.","g":[["p","M576 192.1 Q570 125 610 88 L664 116 Q634 148 624 192.1"]]},
+    {"t":"Ora la fragola: parti dalle foglie a sinistra, fai una spalla tonda, scendi fino in fondo e risali dall’altra parte.","g":[["p","M505 272 C440 290 290 282 278 440 C292 625 480 835 600 835 C720 835 908 625 922 440 C910 282 760 290 695 272"]]},
+    {"t":"Disegna la faccina: occhi distanti, sorriso piccolo e guance.","g":[["e",512,505,30,35],["e",688,505,30,35],["p","M568 531 Q600 571 632 531"],["e",430,563,40,27],["e",770,563,40,27]]},
+    {"t":"Metti i semini tutto intorno alla faccina, come piccole gocce. Ripassali finché diventano neri.","g":[["e",375,420,4,12],["e",825,420,4,12],["e",600,450,4,12],["e",400,635,4,12],["e",800,635,4,12],["e",490,665,4,12],["e",710,665,4,12],["e",600,630,4,12],["e",545,735,4,12],["e",655,735,4,12]]},
+    {"t":"Ora colora con il secchiello: rosso la fragola, verde le foglie e il gambo, nero gli occhi e rosa le guance.","g":[["dot",320,440,"#d62828","fragola"],["dot",600,260,"#2e9e44","foglie"],["dot",608,142,"#2e9e44","gambo"],["dot",512,505,"#222222","occhi"],["dot",688,505,"#222222",""],["dot",430,563,"#f4a6c1","guance"],["dot",770,563,"#f4a6c1",""]],"tool":"secchiello","col":"rosso"}
+  ]}
+] /*@/DQ_KAWAII*/;
+const DQ_ANIMALI = /*@DQ_ANIMALI*/ [
+  {"id":"qa01","q":"animali","ic":"🐥","n":"Il pulcino","tool":"pennarello","col":"nero","w":8,"impara":"costruire un animale con due forme tonde una sopra l’altra","neri":[[515,305,20,20],[685,305,20,20]],"passi":[
+    {"t":"Comincia dalla testa: un cerchio grande in alto, al centro del foglio. Lascia tanto spazio sotto per il corpo.","g":[["c",600,320,175]]},
+    {"t":"Ora il corpo: una pancia larga e tonda che parte dalla testa a sinistra, scende e torna alla testa a destra. Non passare dentro la testa.","g":[["p","M 464.4 430.7 A 235 195 0 1 0 735.6 430.7"]]},
+    {"t":"Disegna le due ali, una per parte, con due punte tonde in basso come piccole piume.","g":[["p","M 405 530 C 460 530 528 575 538 645 C 543 692 503 692 483 672 C 473 705 428 698 420 668 C 385 672 372 610 405 530 Z"],["p","M 795 530 C 740 530 672 575 662 645 C 657 692 697 692 717 672 C 727 705 772 698 780 668 C 815 672 828 610 795 530 Z"]]},
+    {"t":"Il becco è un rombo morbido in mezzo al viso. Il pulcino rompe il guscio dell’uovo aiutandosi con il becco.","g":[["p","M 600 345 Q 640 352 678 392 Q 640 435 600 450 Q 560 435 522 392 Q 560 352 600 345 Z"]]},
+    {"t":"Fai due occhi tondi, ben distanti, e riempili di nero. Poi due trattini per ogni guancia e un ciuffetto di piume sulla testa.","g":[["c",515,305,20],["c",685,305,20],["l",472,372,462,392],["l",494,376,484,396],["l",706,376,716,396],["l",728,372,738,392],["p","M 600 145 C 590 110 560 95 535 105"],["p","M 600 145 C 600 105 615 75 645 70"],["p","M 600 145 C 625 120 650 115 672 126"]]},
+    {"t":"Per ultime le zampe: ognuna ha tre dita tonde che spuntano sotto la pancia.","g":[["p","M 525 779 C 520 795 505 795 490 808 C 465 830 490 850 515 836 C 520 861 555 861 562 838 C 585 854 612 832 590 810 C 575 796 568 795 566 783"],["p","M 675 779 C 680 795 695 795 710 808 C 735 830 710 850 685 836 C 680 861 645 861 638 838 C 615 854 588 832 610 810 C 625 796 632 795 634 783"]]},
+    {"t":"Colora con il secchiello: testa e pancia gialle, ali, becco e zampe arancioni. I pulcini appena nati hanno un piumino morbido, spesso giallo.","g":[["dot",600,220,"#f6d000","testa"],["dot",600,700,"#f6d000","pancia"],["dot",455,610,"#f28c1b","ala"],["dot",745,610,"#f28c1b",""],["dot",600,395,"#f28c1b","becco"],["dot",538,824,"#f28c1b","zampa"],["dot",662,824,"#f28c1b",""]],"tool":"secchiello","col":"giallo"}
+  ]},
+  {"id":"qa02","q":"animali","ic":"🐱","n":"Il gatto seduto","tool":"pennarello","col":"nero","w":8,"impara":"disegnare un animale di fronte, uguale a destra e a sinistra","neri":[[515,325,20,20],[685,325,20,20]],"passi":[
+    {"t":"La testa è larga e tonda, con due orecchie a punta che fanno parte della stessa linea. Fai una metà, poi l’altra uguale.","g":[["p","M 600 170 Q 565 170 535 178 Q 490 120 425 82 Q 405 160 425 235 C 395 280 385 340 410 390 C 450 462 520 490 600 490"],["p","M 600 170 Q 635 170 665 178 Q 710 120 775 82 Q 795 160 775 235 C 805 280 815 340 790 390 C 750 462 680 490 600 490"]]},
+    {"t":"Il corpo parte sotto il mento e si allarga come una campana. In fondo è quasi piatto, perché il gatto è seduto.","g":[["p","M 490 467 C 430 540 395 640 395 720 C 395 795 440 825 510 825 L 600 825"],["p","M 710 467 C 770 540 805 640 805 720 C 805 795 760 825 690 825 L 600 825"]]},
+    {"t":"La coda esce dal fianco, sale e finisce tonda. Il gatto la usa anche per tenersi in equilibrio.","g":[["p","M 800 664.8 C 850 735 905 700 885 620 C 865 545 880 490 935 495 C 985 500 990 570 990 620 C 995 760 900 835 760 802"]]},
+    {"t":"Disegna le zampe davanti: due righe dritte che scendono e girano in fondo. Aggiungi le piccole righe delle dita.","g":[["p","M 520 610 Q 530 700 528 790 Q 530 825 562 825"],["p","M 680 610 Q 670 700 672 790 Q 670 825 638 825"],["p","M 600 640 L 600 825"],["p","M 553 800 L 553 822"],["p","M 647 800 L 647 822"],["p","M 575 800 L 575 822"],["p","M 625 800 L 625 822"]]},
+    {"t":"Ora il muso: due occhi tondi (riempili di nero), un naso a triangolo, la bocca a due curve e due baffi per parte. Con i baffi il gatto sente le cose vicine.","g":[["c",515,325,20],["c",685,325,20],["p","M 578 378 Q 600 370 622 378 Q 615 396 600 402 Q 585 396 578 378 Z"],["p","M 600 402 Q 598 432 565 428"],["p","M 600 402 Q 602 432 635 428"],["p","M 470 385 Q 410 375 345 362"],["p","M 470 410 Q 410 415 350 430"],["p","M 730 385 Q 790 375 855 362"],["p","M 730 410 Q 790 415 850 430"]]},
+    {"t":"Dentro le orecchie fai due triangoli più piccoli. Sulla fronte aggiungi tre strisce.","g":[["p","M 438 208 Q 428 150 438 112 Q 480 138 516 178 Q 478 188 438 208 Z"],["p","M 762 208 Q 772 150 762 112 Q 720 138 684 178 Q 722 188 762 208 Z"],["p","M 600 200 L 600 250"],["p","M 560 205 Q 565 225 570 240"],["p","M 640 205 Q 635 225 630 240"]]},
+    {"t":"Colora con il secchiello: testa, corpo e coda arancioni, l’interno delle orecchie rosa. Le zampe fanno parte del corpo.","g":[["dot",600,280,"#f28c1b","testa"],["dot",455,700,"#f28c1b","corpo"],["dot",940,620,"#f28c1b","coda"],["dot",462,162,"#f4a6c1","orecchio"],["dot",738,162,"#f4a6c1",""]],"tool":"secchiello","col":"arancione"}
+  ]},
+  {"id":"qa03","q":"animali","ic":"🧸","n":"L’orsetto","tool":"pennarello","col":"nero","w":8,"impara":"mettere insieme cerchi grandi e piccoli per fare un animale morbido","neri":[[522,258,20,20],[678,258,20,20]],"passi":[
+    {"t":"Fai la testa: un grande ovale quasi tondo. Sopra aggiungi due orecchie tonde, fuori dalla testa, con una piccola curva dentro.","g":[["e",600,295,175,165],["p","M 431.2 251.5 A 86 86 0 1 1 534 142.2"],["p","M 768.8 251.5 A 86 86 0 1 0 666 142.2"],["p","M 450 195 C 440 172 448 152 466 148 C 478 146 486 149 492 154"],["p","M 750 195 C 760 172 752 152 734 148 C 722 146 714 149 708 154"]]},
+    {"t":"Disegna i due piedi: due cerchi grandi in basso, lontani uno dall’altro, con lo spazio per la pancia in mezzo.","g":[["c",465,745,98],["c",735,745,98]]},
+    {"t":"Unisci testa e piedi con il corpo: due linee curve ai lati e una sotto, tra un piede e l’altro.","g":[["p","M 515.9 439.6 A 185 180 0 0 0 426.4 662.2"],["p","M 684.1 439.6 A 185 180 0 0 1 773.6 662.2"],["p","M 557.3 775.2 A 185 180 0 0 0 642.7 775.2"]]},
+    {"t":"Le braccia partono dalle spalle, fanno una curva tonda verso fuori e tornano sul fianco.","g":[["p","M 454.2 489.2 C 370 480 320 575 345 625 C 368 668 410 650 416.8 625.1"],["p","M 745.8 489.2 C 830 480 880 575 855 625 C 832 668 790 650 783.2 625.1"]]},
+    {"t":"Il muso è un ovale in basso sulla testa. Dentro metti il naso e la bocca; sopra, due occhi tondi: riempili di nero. Gli orsi hanno un olfatto finissimo.","g":[["e",600,368,92,68],["p","M 570 332 Q 600 320 630 332 Q 622 360 600 364 Q 578 360 570 332 Z"],["l",600,342,600,355],["p","M 600 364 L 600 388 Q 580 408 558 390"],["p","M 600 388 Q 620 408 642 390"],["c",522,258,20],["c",678,258,20]]},
+    {"t":"Per finire un ovale sulla pancia e, sotto ogni piede, un cuscinetto ovale.","g":[["e",600,595,88,100],["e",462,763,46,40],["e",738,763,46,40]]},
+    {"t":"Colora di marrone testa, orecchie, corpo, braccia e piedi. Il muso, la pancia e i cuscinetti restano chiari.","g":[["dot",600,185,"#8b5a2b","testa"],["dot",420,145,"#8b5a2b","orecchio"],["dot",780,145,"#8b5a2b",""],["dot",480,560,"#8b5a2b","corpo"],["dot",378,590,"#8b5a2b","braccio"],["dot",822,590,"#8b5a2b",""],["dot",465,686,"#8b5a2b","piede"],["dot",735,686,"#8b5a2b",""]],"tool":"secchiello","col":"marrone"}
+  ]},
+  {"id":"qa04","q":"animali","ic":"🐠","n":"Il pesciolino","tool":"pennarello","col":"nero","w":8,"impara":"unire curve lunghe per fare un corpo che sembra nuotare","neri":[[828,390,20,20]],"passi":[
+    {"t":"Il corpo è come una grossa mandorla: una curva in alto e una in basso, che si incontrano a punta a sinistra e a destra.","g":[["p","M 330 450 C 420 130 850 100 960 450 C 850 800 420 770 330 450 Z"]]},
+    {"t":"A sinistra disegna la coda, aperta come un ventaglio. Il pesce la muove di qua e di là per andare avanti.","g":[["p","M 330 450 C 290 380 215 280 140 250 Q 185 340 210 450 Q 185 560 140 650 C 215 620 290 520 330 450 Z"]]},
+    {"t":"Aggiungi due pinne: una grande sopra il corpo e una più piccola sotto.","g":[["p","M 464.3 256 C 460 130 560 80 700 85 Q 660 130 732.2 210.7"],["p","M 485 657.3 C 470 790 540 830 645 825 Q 620 770 677.2 699.9"]]},
+    {"t":"Una curva dall’alto al basso separa la testa dal resto: lì ci sono le branchie, con cui il pesce respira nell’acqua.","g":[["p","M 820.9 252.5 Q 615 450 820.9 647.5"]]},
+    {"t":"Nella testa fai un occhio grande con dentro un cerchio piccolo, la pupilla: riempila di nero. Sotto, una bocca che sorride.","g":[["c",815,385,58],["c",828,390,20],["p","M 950 485 Q 905 530 850 515"]]},
+    {"t":"Per finire le scaglie sul corpo, le righe nella coda e qualche bolla. Con la mano leggera: sono i dettagli.","g":[["p","M 510 360 Q 555 392 510 425"],["p","M 510 475 Q 555 508 510 540"],["p","M 590 300 Q 635 332 590 365"],["p","M 590 418 Q 635 450 590 483"],["p","M 590 535 Q 635 568 590 600"],["p","M 230 405 L 190 372"],["p","M 242 450 L 205 450"],["p","M 230 495 L 190 528"],["c",1030,350,22],["c",1085,250,30],["c",1040,140,40]]},
+    {"t":"Colora con il secchiello: il corpo arancione, la testa gialla, la coda e le pinne rosse. Le bolle restano chiare.","g":[["dot",450,450,"#f28c1b","corpo"],["dot",800,570,"#f6d000","muso"],["dot",232,370,"#d62828","coda"],["dot",560,160,"#d62828","pinna"],["dot",560,768,"#d62828","pinna"]],"tool":"secchiello","col":"arancione"}
+  ]},
+  {"id":"qa05","q":"animali","ic":"🐝","n":"L’ape","tool":"pennarello","col":"nero","w":8,"impara":"disegnare strisce curve che seguono un corpo tondo","neri":[[785,430,20,20],[895,430,20,20]],"passi":[
+    {"t":"Prima la testa, un cerchio a destra. Poi il corpo, un grande ovale che parte dalla testa, gira a sinistra e ritorna alla testa.","g":[["c",815,455,160],["p","M 777.6 610.6 A 270 200 0 1 1 676.7 374.5"]]},
+    {"t":"Disegna tre righe curve dall’alto al basso del corpo. Seguono la forma tonda, così l’ape sembra cicciotta.","g":[["p","M 385 369 Q 337 540 385 711"],["p","M 490 341.7 Q 442 540 490 738.3"],["p","M 595 346.8 Q 547 540 595 733.2"]]},
+    {"t":"Sopra il corpo metti due ali grandi e tonde. L’ape ha due paia di ali: qui ne vedi una per paio.","g":[["p","M 400 362.7 C 300 280 230 140 330 105 C 430 80 500 230 500 340.9"],["p","M 500 340.9 C 515 260 540 100 625 110 C 730 130 690 270 625 354.2"]]},
+    {"t":"Dietro aggiungi il pungiglione, a punta. Sulla testa due antenne con la pallina: con le antenne l’ape sente gli odori.","g":[["p","M 260.9 498.4 Q 190 530 150 545 Q 195 570 260.9 581.6"],["p","M 822 295 Q 815 210 780 160"],["p","M 880 305 Q 905 225 965 200"],["c",773,149,13],["c",978,195,13]]},
+    {"t":"Ora il viso: due occhi tondi (riempili di nero), un sorriso e una guancia. Sotto il corpo fai le zampette.","g":[["c",785,430,20],["c",895,430,20],["p","M 800 500 Q 840 545 885 500"],["l",740,490,728,510],["l",760,495,750,517],["p","M 420 728 Q 410 775 380 790"],["p","M 520 740 Q 520 790 495 810"],["p","M 620 728 Q 630 780 610 800"]]},
+    {"t":"Colora testa e corpo di giallo, due strisce di nero e le ali di celestino. Le api visitano i fiori per raccogliere nettare e polline.","g":[["dot",815,360,"#f6d000","testa"],["dot",308,540,"#f6d000",""],["dot",413,540,"#222222","striscia"],["dot",519,540,"#f6d000",""],["dot",618,570,"#222222","striscia"],["dot",335,170,"#cfe8fb","ala"],["dot",610,180,"#cfe8fb","ala"]],"tool":"secchiello","col":"giallo"}
+  ]},
+  {"id":"qa06","q":"animali","ic":"🐶","n":"Il cagnolino","tool":"pennarello","col":"nero","w":8,"impara":"disegnare forme che stanno davanti e forme che pendono ai lati","neri":[[600,375,27,15],[522,288,20,20],[678,288,20,20]],"passi":[
+    {"t":"Comincia dalle orecchie: due forme lunghe e morbide che pendono, larghe in basso. Lascia in mezzo lo spazio per la testa.","g":[["p","M 500 165 C 420 140 345 215 325 320 C 305 420 345 490 405 470 C 455 450 455 370 475 300 C 485 250 490 205 500 165 Z"],["p","M 700 165 C 780 140 855 215 875 320 C 895 420 855 490 795 470 C 745 450 745 370 725 300 C 715 250 710 205 700 165 Z"]]},
+    {"t":"Chiudi la testa: un arco in alto da un orecchio all’altro e due guance che si uniscono sotto, nel mento.","g":[["p","M 500 165 Q 600 120 700 165"],["p","M 457 380.3 C 450 465 505 528 600 528"],["p","M 743 380.3 C 750 465 695 528 600 528"]]},
+    {"t":"Il corpo scende dal mento e si allarga. Poi disegna le due zampe davanti, tonde, e unisci le zampe con una riga.","g":[["p","M 487.3 482.7 C 440 560 415 640 415 720 C 415 780 430 800 450 808"],["p","M 712.7 482.7 C 760 560 785 640 785 720 C 785 780 770 800 750 808"],["p","M 450 808 C 445 770 490 755 520 760 C 560 765 580 790 575 815 C 570 842 540 842 510 842 C 470 842 450 835 450 808 Z"],["p","M 750 808 C 755 770 710 755 680 760 C 640 765 620 790 625 815 C 630 842 660 842 690 842 C 730 842 750 835 750 808 Z"],["p","M 575 815 Q 600 822 625 815"]]},
+    {"t":"Il muso è un ovale grande, aperto sotto. Dentro fai il naso, un ovale da riempire di nero, e la bocca; sotto, la linguetta. Il cane ha un naso molto più bravo del nostro a sentire gli odori.","g":[["p","M 567 474 A 95 68 0 1 1 633 474"],["e",600,375,27,15],["l",600,390,600,425],["p","M 600 425 Q 575 448 548 425"],["p","M 600 425 Q 625 448 652 425"],["p","M 569 436 C 560 484 565 508 600 508 C 635 508 640 484 631 436"]]},
+    {"t":"Fai due occhi tondi e riempili di nero. Aggiungi una macchia ovale intorno a un occhio, un sopracciglio e le dita delle zampe.","g":[["c",522,288,20],["c",678,288,20],["e",668,266,40,66],["p","M 495 248 Q 518 232 545 242"],["p","M 497 815 L 497 840"],["p","M 703 815 L 703 840"],["p","M 532 815 L 532 840"],["p","M 668 815 L 668 840"]]},
+    {"t":"Per ultima la coda, che spunta di lato e va in su. Quando è contento spesso il cane la muove.","g":[["p","M 774.3 628.9 C 830 650 850 570 905 545 C 955 530 970 580 935 620 C 900 690 870 750 784.6 703.2"]]},
+    {"t":"Colora di marrone le orecchie, la macchia e la coda, e la lingua di rosa. Testa e corpo restano bianchi.","g":[["dot",395,330,"#8b5a2b","orecchio"],["dot",805,330,"#8b5a2b",""],["dot",668,228,"#8b5a2b","macchia"],["dot",905,600,"#8b5a2b","coda"],["dot",600,474,"#f4a6c1","lingua"]],"tool":"secchiello","col":"marrone"}
+  ]},
+  {"id":"qa07","q":"animali","ic":"🐧","n":"Il pinguino","tool":"pennarello","col":"nero","w":8,"impara":"disegnare un contorno grande con un’altra forma dentro","neri":[[530,285,20,20],[670,285,20,20]],"passi":[
+    {"t":"Disegna il corpo, un grande uovo che fa anche da testa. Lascia un piccolo vuoto sui fianchi: lì nasceranno le ali. In basso lascia il posto per i piedi.","g":[["p","M 600 80 C 420 80 355 220 352 420"],["p","M 600 80 C 780 80 845 220 848 420"],["p","M 352 420 C 344.5 501.6 345.4 572.8 358.4 631.2"],["p","M 848 420 C 855.5 501.6 854.6 572.8 841.6 631.2"],["p","M 363.1 649.9 C 379.4 707.6 409.3 751.2 457 778.3"],["p","M 836.9 649.9 C 820.6 707.6 790.7 751.2 743 778.3"],["p","M 578 797 Q 600 806 622 797"]]},
+    {"t":"Ora i piedi, due ovali larghi e piatti. Il pinguino ha le dita unite dalla pelle che lo aiutano anche a sterzare quando nuota.","g":[["e",500,815,88,42],["e",700,815,88,42]]},
+    {"t":"La sciarpa: due righe curve da un fianco all’altro, poi il pezzo che pende, con le frange.","g":[["p","M 350.3 439.9 Q 600 505 849.7 439.9"],["p","M 347.3 504.9 Q 600 575 852.7 504.9"],["p","M 660 536 L 668 660 Q 700 672 735 655 L 720 530"],["l",682,666,682,690],["l",702,668,704,692],["l",721,661,725,684]]},
+    {"t":"Dentro il corpo fai il viso e la pancia bianca: in alto due gobbe come un cuore, sotto la sciarpa una curva grande.","g":[["p","M 600 225 C 570 170 470 170 455 270 C 448 330 470 360 462 396 C 455 420 450 435 446 458"],["p","M 600 225 C 630 170 730 170 745 270 C 752 330 730 360 738 396 C 745 420 750 435 754 458"],["p","M 437 525 C 405 600 405 672 455 712 C 495 745 545 750 600 750"],["p","M 763 525 C 795 600 795 672 745 712 C 705 745 655 750 600 750"]]},
+    {"t":"Le ali del pinguino sono strette come pinne: con quelle nuota sott’acqua. Falle partire dai fianchi.","g":[["p","M 347.3 504.9 C 300 550 230 620 215 690 C 215 730 270 720 363.1 649.9"],["p","M 852.7 504.9 C 900 550 970 620 985 690 C 985 730 930 720 836.9 649.9"]]},
+    {"t":"Per finire due occhi tondi (riempili di nero) e il becco, un rombo tondo.","g":[["c",530,285,20],["c",670,285,20],["p","M 600 318 Q 640 323 672 358 Q 638 398 600 412 Q 562 398 528 358 Q 560 323 600 318 Z"]]},
+    {"t":"Colora di nero la testa e i fianchi con le ali, di rosso la sciarpa, di arancione becco e piedi. Il viso e la pancia restano bianchi.","g":[["dot",600,130,"#222222","testa"],["dot",388,640,"#222222","fianchi e ali"],["dot",550,503,"#d62828","sciarpa"],["dot",694,600,"#d62828",""],["dot",600,360,"#f28c1b","becco"],["dot",500,815,"#f28c1b","piede"],["dot",700,815,"#f28c1b",""]],"tool":"secchiello","col":"nero"}
+  ]},
+  {"id":"qa08","q":"animali","ic":"🦊","n":"La volpe","tool":"pennarello","col":"nero","w":8,"impara":"usare punte e curve insieme, e una coda grande che riempie il foglio","neri":[[515,315,20,20],[685,315,20,20],[600,432,30,19]],"passi":[
+    {"t":"La testa ha due orecchie grandi a punta e, ai lati, due ciuffi di pelo a punta. Disegna una metà, poi l’altra uguale.","g":[["p","M 600 195 Q 565 195 528 206 Q 485 130 405 72 Q 375 180 405 265 Q 385 340 320 405 Q 395 420 445 438 Q 520 500 600 510"],["p","M 600 195 Q 635 195 672 206 Q 715 130 795 72 Q 825 180 795 265 Q 815 340 880 405 Q 805 420 755 438 Q 680 500 600 510"]]},
+    {"t":"Il corpo scende dal mento e si allarga verso il basso. In fondo disegna le due zampe ovali e uniscile.","g":[["p","M 513.5 483.3 C 455 560 420 660 420 735 C 420 790 440 810 465 815"],["p","M 686.5 483.3 C 745 560 780 660 780 735 C 780 790 760 810 735 815"],["e",515,815,62,35],["e",685,815,62,35],["p","M 577 815 Q 600 822 623 815"]]},
+    {"t":"Ecco la coda: grande, gonfia, che sale di lato fino a una punta. La volpe ci si copre quando dorme al freddo.","g":[["p","M 759.8 623 C 830 640 830 480 930 410 C 990 370 1010 330 1000 285 C 1100 350 1125 500 1090 620 C 1045 760 900 840 779.9 728.2"]]},
+    {"t":"Una riga a onde da un ciuffo all’altro fa il muso bianco. Un’altra riga a zig zag disegna la punta della coda.","g":[["p","M 337.6 408.6 Q 455 345 535 385 Q 580 408 600 355"],["p","M 862.4 408.6 Q 745 345 665 385 Q 620 408 600 355"],["p","M 910 424 L 955 455 L 965 420 L 1015 465 L 1030 430 L 1110 472"]]},
+    {"t":"Fai due occhi tondi sopra il muso e il naso ovale in basso: riempili di nero. Poi la bocca e, dentro le orecchie, due triangoli.","g":[["c",515,315,20],["c",685,315,20],["e",600,432,30,19],["p","M 600 452 Q 598 478 568 476"],["p","M 600 452 Q 602 478 632 476"],["p","M 424 228 Q 405 155 418 102 Q 478 142 516 196 Q 462 198 424 228 Z"],["p","M 776 228 Q 795 155 782 102 Q 722 142 684 196 Q 738 198 776 228 Z"]]},
+    {"t":"Ultimo tocco: il ciuffo bianco sul petto, a punte, e le righe delle zampe davanti.","g":[["p","M 513.5 483.3 Q 505 590 545 580 Q 545 650 575 640 Q 580 690 600 705 Q 620 690 625 640 Q 655 650 655 580 Q 695 590 686.5 483.3"],["p","M 540 690 Q 550 750 545 782"],["p","M 660 690 Q 650 750 655 782"],["p","M 600 735 L 600 815"]]},
+    {"t":"Colora di arancione testa, corpo e coda, di marrone orecchie e zampe. Muso, petto e punta della coda restano bianchi.","g":[["dot",600,260,"#f28c1b","testa"],["dot",480,700,"#f28c1b","corpo"],["dot",1000,600,"#f28c1b","coda"],["dot",450,170,"#8b5a2b","orecchio"],["dot",750,170,"#8b5a2b",""],["dot",515,815,"#8b5a2b","zampa"],["dot",685,815,"#8b5a2b",""]],"tool":"secchiello","col":"arancione"}
+  ]}
+] /*@/DQ_ANIMALI*/;
+const DQ_NEON = /*@DQ_NEON*/ [
+  {"id":"qn01","q":"neon","neon":true,"ic":"💗","n":"Il cuore luminoso","tool":"pennarello","col":"#ff2bd6","w":10,"impara":"fare due metà uguali con linee lunghe","passi":[
+    {"t":"Disegna la metà sinistra del cuore con una sola linea lunga: parti dalla punta in basso, sali e gira tondo fino al centro in alto.","g":[["p","M600 810 C420 700 195 540 195 335 C195 195 295 120 400 120 C500 120 575 180 600 270"]]},
+    {"t":"Ora la metà destra, uguale: parti di nuovo dalla punta in basso e arriva nello stesso punto in alto.","g":[["p","M 600 810 C 780 700 1005 540 1005 335 C 1005 195 905 120 800 120 C 700 120 625 180 600 270"]]},
+    {"t":"Dentro fai un secondo cuore più piccolo, seguendo la stessa forma: lascia tra le due linee sempre un po’ di spazio.","g":[["p","M600 660 C500 590 345 485 345 350 C345 270 400 225 463 225 C530 225 580 270 600 335"],["p","M 600 660 C 700 590 855 485 855 350 C 855 270 800 225 737 225 C 670 225 620 270 600 335"]]},
+    {"t":"Intorno aggiungi dei trattini corti che partono dal cuore verso fuori: sembra che brilli.","g":[["l",150,190,90,145],["l",135,340,60,340],["l",160,500,95,535],["l",1050,190,1110,145],["l",1065,340,1140,340],["l",1040,500,1105,535]]}
+  ]},
+  {"id":"qn02","q":"neon","neon":true,"ic":"🌟","n":"La stella luminosa","tool":"pennarello","col":"#ffe600","w":10,"impara":"disegnare cinque punte uguali, metà alla volta","passi":[
+    {"t":"Parti dalla punta in alto e vai giù a destra, con linee dritte: fai due punte e mezza, fino al centro in basso.","g":[["p","M600 95 L703.5 337.6 L966.2 361 L767.4 534.4 L826.3 791.5 L600 656"]]},
+    {"t":"Torna alla punta in alto e fai la stessa cosa a sinistra: le due linee si incontrano in basso al centro.","g":[["p","M600 95 L496.5 337.6 L233.8 361 L432.6 534.4 L373.7 791.5 L600 656"]]},
+    {"t":"Dentro disegna una stella più piccola, con le punte che guardano dalla stessa parte di quella grande.","g":[["p","M600 298 L651.1 417.6 L780.7 429.3 L682.7 514.9 L711.7 641.7 L600 575"],["p","M600 298 L548.9 417.6 L419.3 429.3 L517.3 514.9 L488.3 641.7 L600 575"]]},
+    {"t":"In alto e in basso aggiungi quattro piccoli brillii: una linea in piedi e una sdraiata che si incrociano.","g":[["l",195,120,195,240],["l",135,180,255,180],["l",1005,120,1005,240],["l",945,180,1065,180],["l",230,697,230,773],["l",192,735,268,735],["l",970,697,970,773],["l",932,735,1008,735]]}
+  ]},
+  {"id":"qn03","q":"neon","neon":true,"ic":"🐈","n":"Il gatto seduto","tool":"pennarello","col":"#00e5ff","w":10,"impara":"seguire il contorno di un animale visto di fianco","passi":[
+    {"t":"Comincia dalla testa vista di fianco: mento, una piccola punta per il naso, fronte tonda, due orecchie a triangolo e poi giù fino al collo.","g":[["p","M 443 400 C 393 402 350 385 338 345 C 333 325 312 320 312 302 C 312 286 333 282 340 270 C 343 218 363 180 398 160 L 408 98 L 466 146 C 488 140 513 140 535 146 L 593 98 L 606 178 C 633 265 618 345 553 385"]]},
+    {"t":"Dal collo fai la schiena: una linea lunga e morbida che scende fino a terra. Così il gatto è seduto.","g":[["p","M 553 385 C 653 445 813 550 813 690 C 813 785 753 840 658 840"]]},
+    {"t":"Dal mento scendi con il petto e la zampa davanti, poi fai la linea di terra e la coscia tonda.","g":[["p","M 443 400 C 396 455 386 545 400 645 C 410 715 416 750 416 797 C 380 797 373 840 413 840 L 493 840 L 658 840"],["p","M 493 840 C 503 780 498 715 483 655"],["p","M 658 840 C 543 830 533 650 653 610 C 683 600 708 608 726 622"]]},
+    {"t":"Aggiungi la coda: parte dal fondo della schiena, gira in su e finisce tonda in punta.","g":[["p","M 740.8 822 C 858 872 993 858 993 722 C 993 640 943 580 963 505 C 963 450 883 448 873 500 C 858 575 918 620 918 700 C 918 758 873 778 803.4 750"]]},
+    {"t":"Ora il muso: un occhio chiuso, fatto con un arco, e due baffi.","g":[["p","M 373 236 Q 408 270 443 236"],["p","M 300 314 L 208 298"],["p","M 310 340 L 222 362"]]}
+  ]},
+  {"id":"qn04","q":"neon","neon":true,"ic":"🪐","n":"Il pianeta con l’anello","tool":"pennarello","col":"#39ff14","w":10,"impara":"far passare un anello davanti e dietro a un cerchio","passi":[
+    {"t":"Disegna il pianeta: un grande cerchio. In basso lascia vuoto lo spazio dove passerà l’anello.","g":[["p","M362.3 612.3 C324 554.4 308.2 484.6 317.7 415.8 C327.2 347.1 361.5 284.2 414.2 238.9 C466.8 193.7 534.1 169.2 603.5 170 C672.9 170.9 739.6 197 791.1 243.5 C842.6 290.1 875.3 353.8 883.2 422.7"],["p","M882.7 491 C873.9 560.5 839.7 624.4 786.7 670.4 C733.7 716.3 665.6 741.1 595.4 740 C525.3 738.8 458 711.9 406.5 664.3"]]},
+    {"t":"Fai l’anello: un ovale largo e inclinato. Davanti passa sul pianeta, dietro si nasconde: lì la linea si ferma.","g":[["p","M794.7 246.2 C904.5 226.5 991.7 227.4 1038.9 248.7 C1086.2 269.9 1089.9 310 1049.5 360.9 C1009.1 411.8 927.4 469.8 820.9 523.2 C714.3 576.7 590.7 621.7 474.7 649.2 C358.7 676.8 258.9 684.9 195.2 671.9 C131.5 658.9 108.6 625.7 131.1 579.1 C153.6 532.4 219.9 475.7 316.6 420.3"]]},
+    {"t":"Dentro disegna un secondo ovale più stretto, con la stessa inclinazione: anche questo si ferma dietro al pianeta.","g":[["p","M837.8 297.1 C906.4 287.6 954.1 290.8 973 306.2 C991.8 321.6 980.6 348.3 941.3 381.8 C901.9 415.3 836.8 453.6 756.9 490.2 C677 526.8 587.1 559.5 502.4 582.8 C417.6 606.1 343.2 618.7 291.5 618.3 C239.9 617.9 214.1 604.6 218.6 580.7 C223.1 556.8 257.6 523.7 316.3 486.9"]]},
+    {"t":"Sul pianeta aggiungi due righe curve, inclinate come l’anello: lo fanno sembrare una palla.","g":[["p","M722.4 197.6 C726.5 208.8 710.3 226.9 677.4 247.9 C644.5 268.8 597.6 290.9 547 309.3 C496.4 327.8 446.2 341 407.6 346.1 C368.9 351.2 344.9 347.7 340.8 336.5"],["p","M797.9 249.9 C803.4 264.9 783.2 288.5 741.9 315.5 C700.7 342.5 641.6 370.7 577.8 393.9 C513.9 417.2 450.6 433.5 401.6 439.3 C352.6 445.2 322 440.1 316.6 425.1"]]},
+    {"t":"Intorno metti qualche stellina: una linea in piedi e una sdraiata che si incrociano, e due puntini.","g":[["l",185,170,185,260],["l",140,215,230,215],["l",1025,660,1025,750],["l",980,705,1070,705],["l",250,724,250,776],["l",224,750,276,750],["l",975,94,975,146],["l",949,120,1001,120],["c",120,420,7],["c",1090,430,7]]}
+  ]}
+] /*@/DQ_NEON*/;
+const DQ_PIXEL = /*@DQ_PIXEL*/ [
+  {"id":"qp01","q":"pixel","n":"Il cuore","w":8,"h":8,"pal":{"a":"#d62828","c":"#ffffff"},"righe":["........",".aa..aa.",".acaaaa.",".aaaaaa.",".aaaaaa.","..aaaa..","...aa...","........"]},
+  {"id":"qp02","q":"pixel","n":"La faccina che sorride","w":10,"h":10,"pal":{"y":"#f6d000","b":"#c26a00","k":"#222222"},"righe":["..........","...bbbb...","..byyyyb..",".bykyykyb.",".bykyykyb.",".byyyyyyb.",".bkyyyykb.","..bkkkkb..","...bbbb...",".........."]},
+  {"id":"qp03","q":"pixel","n":"Il fiore","w":10,"h":10,"pal":{"p":"#f4a6c1","y":"#f6d000","g":"#2e9e44"},"righe":["..........","..pp..pp..",".pppyyppp.","..pyyyyp..",".pppyyppp.","..pp..pp..",".gg.gg.gg.","..gggggg..","....gg....",".........."]},
+  {"id":"qp04","q":"pixel","n":"La mela","w":10,"h":10,"pal":{"a":"#d62828","b":"#7a1414","w":"#ffffff","m":"#8b5a2b","g":"#2e9e44"},"righe":["..........",".....mgg..","..bbbmbb..",".baaamaab.",".bawaaaab.",".bawaaaab.",".baaaaaab.","..baaaab..","...bbbb...",".........."]},
+  {"id":"qp05","q":"pixel","n":"Il fungo","w":12,"h":12,"pal":{"a":"#d62828","b":"#7a1414","w":"#ffffff","c":"#f7dfb5","k":"#222222","r":"#f4a6c1"},"righe":["............","....bbbb....","..bbawwabb..",".baaawwaaab.",".bwwaaaawwb.",".bwwaaaawwb.",".bbbbbbbbbb.","...bccccb...","...bkcckb...","...brccrb...","....bbbb....","............"]},
+  {"id":"qp06","q":"pixel","n":"La casetta","w":12,"h":12,"pal":{"a":"#d62828","b":"#7a1414","y":"#f6d000","c":"#7cc4f2","m":"#8b5a2b"},"righe":["............",".....bb.....","....baab.bb.","...baaaabbb.","..baaaaaab..",".baaaaaaaab.",".bbbbbbbbbb.",".yyyyyyyyyy.",".yccymmyccy.",".yccymmyccy.",".yyyymmyyyy.","............"]},
+  {"id":"qp07","q":"pixel","n":"Il musetto del gatto","w":12,"h":12,"pal":{"a":"#a7abb5","b":"#4a4d58","r":"#f4a6c1","w":"#ffffff","k":"#222222"},"righe":["............","............","...b....b...","..brbbbbrb..","..baaaaaab..","..bkaaaakb..","..bkaaaakb..",".kbwwrrwwbk.","..bwwkkwwb..",".kbwwwwwwbk.","...bbbbbb...","............"]},
+  {"id":"qp08","q":"pixel","n":"La stella","w":12,"h":12,"pal":{"y":"#f6d000","b":"#c26a00","k":"#222222","r":"#f4a6c1"},"righe":["............",".....bb.....","....byyb....","....byyb....",".bbbbyybbbb.",".byyyyyyyyb.","..bykyykyb..","...bryyrb...","...byyyyb...","..byybbyyb..","..bbb..bbb..","............"]},
+  {"id":"qp09","q":"pixel","n":"L’albero di mele","w":14,"h":14,"pal":{"d":"#1d6b2c","g":"#2e9e44","a":"#d62828","m":"#8b5a2b","b":"#5a3716","e":"#9bd770"},"righe":["..............",".....dddd.....","...ddggggdd...","..dggggggggd..",".dggaggggaggd.",".dggggggggggd.",".dggggaaggggd.","..dgaggggagd..","...ddggggdd...",".....bmmb.....",".....bmmb.....","....bmmmmb....","..eeeeeeeeee..",".............."]},
+  {"id":"qp10","q":"pixel","n":"La farfalla","w":14,"h":14,"pal":{"a":"#f28c1b","b":"#7a3d05","y":"#f6d000","c":"#7b3fa0","k":"#222222"},"righe":["..............","....k....k....",".....k..k.....",".bbbb.kk.bbbb.",".baaabkkbaaab.",".bayyakkayyab.",".bayyakkayyab.",".baaaakkaaaab.","..bbbbkkbbbb..",".bcccbkkbcccb.",".bcycbkkbcycb.","..bccbkkbccb..","...bb....bb...",".............."]},
+  {"id":"qp11","q":"pixel","n":"L’arcobaleno con le nuvole","w":16,"h":16,"pal":{"r":"#d62828","o":"#f28c1b","y":"#f6d000","g":"#2e9e44","b":"#1f5fbf","n":"#a9d4f5"},"righe":["................","................","................","................","....rrrrrrrr....","...roooooooor...","..royyyyyyyyor..",".royggggggggyor.",".roygbbbbbbgyor.",".rnnnb....bnnnr.",".nnnnnn..nnnnnn.",".nnnnnn..nnnnnn.","..nnnn....nnnn..","................","................","................"]},
+  {"id":"qp12","q":"pixel","n":"Il razzo","w":16,"h":16,"pal":{"k":"#33415c","r":"#d62828","w":"#c8c8c8","a":"#7cc4f2","o":"#f28c1b","y":"#f6d000"},"righe":["................",".......kk.......","......krrk......",".....krrrrk.....","....krrrrrrk....","....kkkkkkkk....","....kwwkkwwk....","....kwkaakwk....","....kwkaakwk....","...kkwwkkwwkk...","..krkwwwwwwkrk..",".krrkwwwwwwkrrk.",".krrkkkkkkkkrrk.",".kk..ooyyoo..kk.","......oyyo......","................"]}
+] /*@/DQ_PIXEL*/;
+
 /* ================= 🎨 DISEGNO: tela libera, impara a disegnare, il mio museo =================
    - Tela: matita, pennarello, pastello, acquerello, sfumino, gomma, secchiello, forme (linea, rettangolo, ovale),
      righello (linee dritte), simmetria a specchio, livelli (fino a 5), foglio di ricalco (una foto o un modello sotto),
-     annulla/ripeti. Con l'Apple Pencil il tratto segue la pressione; «solo Pencil» ignora il palmo sullo schermo.
+     annulla/ripeti. Apple Pencil: pressione (matita, pastello, acquerello), inclinazione (matita), anteprima al passaggio;
+     quando la penna tocca il foglio il dito e il palmo non disegnano («✏️ Solo Pencil», si può cambiare).
+   - I miei quaderni: js/sezioni/disegno-quaderni.js (stessa tela in versione semplice, neon, pixel art, due giochi).
    - Impara: il percorso di data/domande/disegno.js (5 fasi, progetti a livelli). Ogni progetto: passi con la guida
      tratteggiata da ricalcare («Guarda» mostra il tratto animato), poi «Ora da sola» senza guida.
    - Il mio museo: ogni disegno salvato diventa un quadro; il museo cresce (sale, cornici, arredi, visitatori).
@@ -12037,30 +12392,49 @@ const DS_LIV = [[0, 'La mia piccola galleria'], [3, 'La mia galleria'], [8, 'Il 
 const DS_ARR = [[2, '🪑', 'una panchina per i visitatori'], [4, '🪴', 'le piante all’ingresso'], [6, '💡', 'le luci per i quadri'], [9, '🗿', 'una statua'], [12, '🟥', 'il tappeto rosso'], [16, '⛲', 'la fontana'], [20, '🎻', 'la musica nelle sale'], [25, '🎟️', 'la biglietteria'], [35, '🌟', 'la sala dei capolavori illuminata'], [50, '🏛️', 'la facciata con le colonne']];
 const dsLiv = n => DS_LIV.filter(x => n >= x[0]).pop()[1];
 const dsCornice = n => n >= 15 ? 'oro' : n >= 5 ? 'argento' : 'legno';
-const dsSale = s => { const R = [{ id: 'libera', ic: '🖌️', n: 'Sala della fantasia' }].concat(DIS_FASI.map(f => ({ id: f.id, ic: f.ic, n: f.sala }))); if (s.museo.some(q => q.top)) R.push({ id: 'top', ic: '⭐', n: 'Sala dei capolavori' }); return R; };
+/* i disegni dei quaderni si conservano nel museo, ma non contano per livelli, arredi, cornici e visitatori: salvare non è un premio */
+const dsNPrem = s => s.museo.filter(q => q.sala !== 'quad').length;
+const dsQuanti = n => n + (n === 1 ? ' quadro' : ' quadri');
+const dsSale = s => { const R = [{ id: 'libera', ic: '🖌️', n: 'Sala della fantasia' }].concat(DIS_FASI.map(f => ({ id: f.id, ic: f.ic, n: f.sala }))); R.push({ id: 'quad', ic: '📒', n: 'Sala dei quaderni' }); if (s.museo.some(q => q.top)) R.push({ id: 'top', ic: '⭐', n: 'Sala dei capolavori' }); return R; };
 const dsInSala = (s, id) => id === 'top' ? s.museo.filter(q => q.top) : s.museo.filter(q => (q.sala || 'libera') === id);
 const dsVisit = n => n ? Math.round(n * 37 + Math.sqrt(n) * 113) : 0;
 
 /* ================= pagina ================= */
 let dsView = 'home', dsSala = null;
+/* illustrazioni delle quattro parti (disegni originali in SVG) */
+const DS_ILL = {
+  impara: '<svg viewBox="0 0 220 150" aria-hidden="true"><rect x="28" y="12" width="150" height="126" rx="10" fill="#fffdf7" stroke="#c9ccd8" stroke-width="3"/><g fill="none" stroke="#4f7fe0" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 8"><circle cx="103" cy="56" r="28"/><ellipse cx="103" cy="107" rx="36" ry="23"/></g><g fill="none" stroke="#33304a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M81 39 L77 18 L97 29"/><path d="M110 29 L130 18 L125 39"/></g><circle cx="93" cy="54" r="4" fill="#33304a"/><circle cx="114" cy="54" r="4" fill="#33304a"/><g transform="rotate(38 176 100)"><rect x="166" y="40" width="20" height="78" rx="3" fill="#ffc73c"/><rect x="166" y="34" width="20" height="14" rx="4" fill="#ff8fb3"/><path d="M166 118 L176 140 L186 118Z" fill="#f3d9a4"/><path d="M172 131 L176 140 L180 131Z" fill="#33304a"/></g></svg>',
+  quad: '<svg viewBox="0 0 220 180" aria-hidden="true"><g transform="rotate(-9 90 100)"><rect x="32" y="30" width="112" height="136" rx="10" fill="#ffd7e5" stroke="#e0568b" stroke-width="3"/></g><g transform="rotate(7 130 100)"><rect x="76" y="28" width="112" height="136" rx="10" fill="#d8f0ea" stroke="#0f766e" stroke-width="3"/></g><rect x="52" y="30" width="116" height="140" rx="10" fill="#fffdf7" stroke="#c9ccd8" stroke-width="3"/><circle cx="110" cy="31" r="10" fill="#7c3aed"/><circle cx="107" cy="28" r="3" fill="#fff" opacity=".8"/><path d="M76 96 Q76 62 110 62 Q144 62 144 96 Q144 126 110 126 Q76 126 76 96Z" fill="#ffe08a" stroke="#33304a" stroke-width="4"/><circle cx="96" cy="91" r="5" fill="#33304a"/><circle cx="124" cy="91" r="5" fill="#33304a"/><path d="M100 104 Q110 115 120 104" fill="none" stroke="#33304a" stroke-width="4" stroke-linecap="round"/><ellipse cx="87" cy="104" rx="7" ry="4" fill="#ff8fb3"/><ellipse cx="133" cy="104" rx="7" ry="4" fill="#ff8fb3"/><path d="M76 146 H144 M86 157 H134" stroke="#c9ccd8" stroke-width="5" stroke-linecap="round"/></svg>',
+  libera: '<svg viewBox="0 0 220 150" aria-hidden="true"><rect x="20" y="18" width="160" height="116" rx="10" fill="#fffdf7" stroke="#c9ccd8" stroke-width="3"/><path d="M38 108 Q62 30 88 82 T140 66" fill="none" stroke="#e0568b" stroke-width="11" stroke-linecap="round"/><path d="M40 118 Q90 92 160 112" fill="none" stroke="#2e9e44" stroke-width="9" stroke-linecap="round"/><circle cx="148" cy="44" r="15" fill="#ffc73c"/><g transform="rotate(40 180 80)"><rect x="174" y="24" width="14" height="70" rx="7" fill="#3fa9f5"/><rect x="173" y="90" width="16" height="14" fill="#c9ccd8"/><path d="M173 104 Q171 126 181 138 Q191 126 189 104Z" fill="#7c3aed"/></g></svg>',
+  museo: '<svg viewBox="0 0 220 150" aria-hidden="true"><path d="M110 8 L196 42 H24Z" fill="#e9dcc3" stroke="#8b6f47" stroke-width="3" stroke-linejoin="round"/><rect x="34" y="42" width="152" height="88" fill="#f7efe0" stroke="#8b6f47" stroke-width="3"/><rect x="22" y="130" width="176" height="12" rx="3" fill="#c9b48c"/><rect x="52" y="58" width="50" height="42" fill="#cfe8fb" stroke="#8b5a2b" stroke-width="7"/><path d="M58 92 L72 74 L82 86 L88 80 L97 92Z" fill="#2e9e44"/><rect x="118" y="58" width="50" height="42" fill="#fff" stroke="#8b5a2b" stroke-width="7"/><circle cx="143" cy="79" r="12" fill="#e0568b"/></svg>'
+};
 PAGES.disegno = el => {
-  const s = dsState(), n = s.museo.length, nx = dsNext(s), ndone = Object.keys(s.done).length;
+  const s = dsState(), n = s.museo.length, np = dsNPrem(s), nx = dsNext(s), ndone = Object.keys(s.done).length;
+  el.classList.add('ds-page');
   if (dsView === 'impara') return dsImpara(el, s);
   if (dsView === 'museo') return dsMuseo(el, s);
+  if (dsView !== 'home' && typeof dqView === 'function' && dqView(el, s)) return;
+  dsView = 'home';
+  if (typeof dqSummary === 'function') { dqSummary(s); dqWarm(); }
   const idea = DIS_IDEE[(new Date().getDate() + new Date().getMonth() * 31) % DIS_IDEE.length];
-  el.innerHTML = '<h1 class="v2-h1">🎨 Disegno</h1><p class="v2-sub">Disegna quello che vuoi, impara le basi un passo alla volta e riempi il tuo museo.</p>' +
-    '<div class="v2-grid">' +
-    '<button type="button" class="v2-tile" id="ds-libera"><span class="v2-ti">🖌️</span><b>Tela libera</b><small>Matita, pennarelli, pastelli, acquerello, livelli e ricalco</small></button>' +
-    '<button type="button" class="v2-tile" id="ds-impara"><span class="v2-ti">📚</span><b>Impara a disegnare</b><small>' + ndone + ' progetti su ' + DIS_PROG.length + (nx ? ' · prossimo: ' + esc(nx.n) : ' · tutti finiti!') + '</small></button>' +
-    '<button type="button" class="v2-tile" id="ds-museo"><span class="v2-ti">🏛️</span><b>' + esc(dsLiv(n)) + '</b><small>' + n + (n === 1 ? ' quadro' : ' quadri') + (n ? ' · ' + dsVisit(n) + ' visitatori' : ' · il primo disegno salvato apre il museo') + '</small></button></div>' +
-    '<div class="card ds-idea"><b>💡 Idea di oggi</b><p>Disegna ' + esc(idea) + '.</p><button type="button" class="btn small" id="ds-idea">Comincia</button></div>' + dsComeHtml();
+  const card = (id, ill, t, d, big) => '<button type="button" class="ds-door' + (big ? ' big' : '') + '" id="ds-' + id + '">' + DS_ILL[ill] + '<span><b>' + t + '</b><small>' + d + '</small></span></button>';
+  el.innerHTML = '<button type="button" class="v2-back" id="ds-casa">← Casa</button><h1 class="v2-h1">🎨 Disegno</h1>' +
+    '<div class="ds-doors">' +
+    card('quad', 'quad', 'I miei quaderni', 'Scegli un disegno e fallo un passo alla volta', true) +
+    card('impara', 'impara', 'Impara a disegnare', ndone + ' progetti su ' + DIS_PROG.length + (nx ? ' · prossimo: ' + esc(nx.n) : ' · tutti fatti!')) +
+    card('libera', 'libera', 'Disegno libero', 'Foglio bianco e tutti gli strumenti') +
+    card('museo', 'museo', 'Il mio museo', n ? dsQuanti(n) + ' · ' + esc(dsLiv(np)) : 'Il primo disegno salvato finisce qui') + '</div>' +
+    '<div class="card ds-idea"><p><b>💡 Idea di oggi:</b> disegna ' + esc(idea) + '.</p><button type="button" class="btn small ghost" id="ds-idea">Comincia</button></div>' + dsComeHtml();
+  const open = v => { dsView = v; dsSala = null; PAGES.disegno(el); window.scrollTo(0, 0); };
+  $('ds-casa').onclick = () => go('home');
+  $('ds-quad').onclick = () => open('quad');
   $('ds-libera').onclick = () => dsFree();
-  $('ds-impara').onclick = () => { dsView = 'impara'; PAGES.disegno(el); window.scrollTo(0, 0); };
-  $('ds-museo').onclick = () => { dsView = 'museo'; dsSala = null; PAGES.disegno(el); window.scrollTo(0, 0); };
+  $('ds-impara').onclick = () => open('impara');
+  $('ds-museo').onclick = () => open('museo');
   $('ds-idea').onclick = () => dsEditor({ title: 'Idea: ' + idea });
 };
-function dsBack(el, html) { return '<button type="button" class="btn small ghost ds-back" id="ds-back">← Disegno</button>' + html; }
-function dsWireBack(el) { const b = $('ds-back'); if (b) b.onclick = () => { if (dsView === 'museo' && dsSala) { dsSala = null; } else dsView = 'home'; PAGES.disegno(el); window.scrollTo(0, 0); }; }
+function dsBack(el, html, label) { return '<button type="button" class="v2-back" id="ds-back">← ' + (label || 'Disegno') + '</button>' + html; }
+function dsWireBack(el) { const b = $('ds-back'); if (b) b.onclick = () => { if (dsView === 'museo' && dsSala) { dsSala = null; } else dsView = dsView === 'quadg' ? 'quad' : 'home'; PAGES.disegno(el); window.scrollTo(0, 0); }; }
 
 /* ---------- 💡 Come si disegna, e perché (14/11/2026): quattro abitudini, ognuna con «così no / così sì», il come e il perché ---------- */
 const dsMini = (inner, ok) => '<span class="ds-cm ' + (ok ? 'si' : 'no') + '"><svg viewBox="0 0 120 90" aria-hidden="true"><rect x="2" y="2" width="116" height="86" rx="8" fill="#fffdf7" stroke="#cfd6e4" stroke-width="2"/>' + inner + '</svg><small>' + (ok ? '✅ così sì' : '🙈 così no') + '</small></span>';
@@ -12129,19 +12503,19 @@ function dsImpara(el, s) {
 
 /* ---------- 🏛️ museo ---------- */
 function dsMuseo(el, s) {
-  const n = s.museo.length, sale = dsSale(s), arr = DS_ARR.filter(a => n >= a[0]), nextA = DS_ARR.find(a => n < a[0]);
+  const n = dsNPrem(s), tot = s.museo.length, sale = dsSale(s), arr = DS_ARR.filter(a => n >= a[0]), nextA = DS_ARR.find(a => n < a[0]);
   if (dsSala) {
     const sa = sale.find(x => x.id === dsSala) || sale[0], Q = dsInSala(s, sa.id).slice().reverse();
-    el.innerHTML = dsBack(el, '<h1 class="v2-h1">' + sa.ic + ' ' + esc(sa.n) + '</h1><p class="v2-sub">' + Q.length + (Q.length === 1 ? ' quadro' : ' quadri') + ' · cornici ' + dsCornice(n) + '</p>' +
+    el.innerHTML = dsBack(el, '<h1 class="v2-h1">' + sa.ic + ' ' + esc(sa.n) + '</h1><p class="v2-sub">' + dsQuanti(Q.length) + ' · cornici ' + dsCornice(n) + '</p>' +
       (Q.length ? '<div class="ds-wall">' + Q.map(q => '<button type="button" class="ds-frame ' + (q.top ? 'oro top' : dsCornice(n)) + '" data-dq="' + q.id + '"><img alt="" src="' + q.th + '"><span class="ds-tag"><b>' + esc(q.t || 'Senza titolo') + '</b><small>' + esc(fmtShort(q.d)) + (q.tec ? ' · ' + esc(q.tec) : '') + '</small></span></button>').join('') + '</div>'
-        : '<div class="card"><p>Questa sala è ancora vuota: ' + (sa.id === 'libera' ? 'salva un disegno della tela libera.' : sa.id === 'top' ? 'segna un quadro come capolavoro ⭐.' : 'salva un progetto di questa tappa.') + '</p></div>'));
+        : '<div class="card"><p>Questa sala è ancora vuota: ' + (sa.id === 'libera' ? 'salva un disegno libero.' : sa.id === 'quad' ? 'finisci un disegno dei quaderni.' : sa.id === 'top' ? 'segna un quadro come capolavoro ⭐.' : 'salva un progetto di questa tappa.') + '</p></div>'));
     dsWireBack(el);
     el.querySelectorAll('[data-dq]').forEach(b => b.onclick = () => dsQuadro(b.dataset.dq, el));
     return;
   }
-  el.innerHTML = dsBack(el, '<h1 class="v2-h1">🏛️ ' + esc(dsLiv(n)) + '</h1><p class="v2-sub">' + n + (n === 1 ? ' quadro' : ' quadri') + (n ? ' · ' + dsVisit(n) + ' visitatori immaginari · cornici ' + dsCornice(n) : '') + '</p>' +
+  el.innerHTML = dsBack(el, '<h1 class="v2-h1">🏛️ ' + esc(dsLiv(n)) + '</h1><p class="v2-sub">' + dsQuanti(tot) + (n ? ' · ' + dsVisit(n) + ' visitatori immaginari · cornici ' + dsCornice(n) : '') + '</p>' +
     '<div class="card ds-hall"><div class="ds-arr">' + (arr.length ? arr.map(a => '<span title="' + esc(a[2]) + '">' + a[1] + '</span>').join('') : '<small>L’ingresso è ancora vuoto.</small>') + '</div>' +
-    (nextA ? '<small>Con ' + nextA[0] + ' quadri arriva ' + esc(nextA[2]) + ' ' + nextA[1] + '.</small>' : '<small>Il museo è completo: continua a riempire le sale!</small>') + '</div>' +
+    (nextA ? '<small>Con ' + nextA[0] + ' quadri' + (tot > n ? ' nelle altre sale' : '') + ' arriva ' + esc(nextA[2]) + ' ' + nextA[1] + '.</small>' : '<small>Il museo è completo: continua a riempire le sale!</small>') + '</div>' +
     '<div class="ds-sale">' + sale.map(sa => { const Q = dsInSala(s, sa.id), open = Q.length || sa.id === 'libera'; return '<button type="button" class="ds-sala' + (open ? '' : ' chiusa') + '" data-ds="' + sa.id + '"' + (open ? '' : ' disabled') + '><span class="ds-si">' + (open ? sa.ic : '🚧') + '</span><b>' + esc(sa.n) + '</b><small>' + (open ? Q.length + (Q.length === 1 ? ' quadro' : ' quadri') : 'si apre con il primo quadro') + '</small>' + (Q.length ? '<span class="ds-mini">' + Q.slice(-3).map(q => '<img alt="" src="' + q.th + '">').join('') + '</span>' : '') + '</button>'; }).join('') + '</div>');
   dsWireBack(el);
   el.querySelectorAll('[data-ds]').forEach(b => b.onclick = () => { dsSala = b.dataset.ds; PAGES.disegno(el); window.scrollTo(0, 0); });
@@ -12153,11 +12527,11 @@ async function dsQuadro(id, el) {
     '<div class="ds-qbtn">' + (lay ? '<button type="button" class="btn small" id="dq-cont">✏️ Continua</button>' : '') + '<button type="button" class="btn small" id="dq-top">' + (q.top ? '☆ Non più capolavoro' : '⭐ Capolavoro') + '</button><button type="button" class="btn small" id="dq-nome">✍️ Titolo</button>' + (blob ? '<button type="button" class="btn small" id="dq-sh">📤 Condividi o salva</button>' : '') + '<button type="button" class="btn small ghost" id="dq-del">🗑️ Togli</button><button type="button" class="btn small ghost" id="dq-ok" data-focus>Chiudi</button></div>', ['#c2410c', '#ffedd5']);
   const done = () => { closeModal(); if (blob) URL.revokeObjectURL(url); PAGES.disegno(el); };
   $('dq-ok').onclick = done;
-  if ($('dq-cont')) $('dq-cont').onclick = () => { done(); dsEditor({ qid: id, title: q.t, sala: q.sala, pid: q.pid, cont: lay }); };
+  if ($('dq-cont')) $('dq-cont').onclick = async () => { const bz = lay.quad ? await DSDB.get('bozza-m-' + id) : null; done(); const d = lay.quad && typeof dqFind === 'function' ? dqFind(lay.quad) : null; if (lay.pix) { if (d) dqPixel(d, { qid: id, cells: bz && bz.cells || lay.pix.cells, mode: bz && bz.mode }); else toastV2('Questo disegno non si può più modificare'); return; } dsEditor({ qid: id, title: q.t, sala: q.sala, pid: q.pid, cont: bz && bz.layers ? bz : lay, quad: d, simple: !!(d && lay.simple), neon: !!lay.neon }); };
   $('dq-top').onclick = () => { q.top = !q.top; dsSave(s); toastV2(q.top ? '⭐ Nella sala dei capolavori' : 'Tolto dai capolavori'); done(); };
   $('dq-nome').onclick = () => { const t = prompt('Titolo del quadro:', q.t || ''); if (t == null) return; q.t = t.trim().slice(0, 60); dsSave(s); done(); };
-  if ($('dq-sh')) $('dq-sh').onclick = async () => { try { const f = new File([blob], (q.t || 'disegno').replace(/[^\wàèéìòù -]/gi, '').slice(0, 40) + '.jpg', { type: 'image/jpeg' }); if (navigator.canShare && navigator.canShare({ files: [f] })) await navigator.share({ files: [f], title: q.t || 'Il mio disegno' }); else { const a = document.createElement('a'); a.href = url; a.download = f.name; a.click(); } } catch (e) {} };
-  $('dq-del').onclick = async () => { if (!confirm('Togliere questo quadro dal museo? Non si potrà recuperare.')) return; s.museo = s.museo.filter(x => x.id !== id); dsSave(s); await DSDB.del('img-' + id); await DSDB.del('lay-' + id); toastV2('Quadro tolto'); done(); };
+  if ($('dq-sh')) $('dq-sh').onclick = async () => { try { const f = new File([blob], (q.t || 'disegno').replace(/[^\wàèéìòù -]/gi, '').slice(0, 40) + (blob.type === 'image/png' ? '.png' : '.jpg'), { type: blob.type || 'image/jpeg' }); if (navigator.canShare && navigator.canShare({ files: [f] })) await navigator.share({ files: [f], title: q.t || 'Il mio disegno' }); else { const a = document.createElement('a'); a.href = url; a.download = f.name; a.click(); } } catch (e) {} };
+  $('dq-del').onclick = async () => { if (!confirm('Togliere questo quadro dal museo? Non si potrà recuperare.')) return; s.museo = s.museo.filter(x => x.id !== id); dsSave(s); await DSDB.del('img-' + id); await DSDB.del('lay-' + id); await DSDB.del('bozza-m-' + id); toastV2('Quadro tolto'); done(); };
 }
 
 /* ================= 🖌️ la tela ================= */
@@ -12174,36 +12548,125 @@ function dsFree() {
   });
 }
 function dsCanvas() { const c = document.createElement('canvas'); c.width = Math.round(DS_W * DS_S); c.height = Math.round(DS_H * DS_S); return c; }
-function dsGrain(col, coarse) {
+function dsGrain(col, coarse, density) {
   const c = document.createElement('canvas'); c.width = c.height = 96; const x = c.getContext('2d'), im = x.createImageData(96, 96), h = col.replace('#', ''), r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16);
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  for (let i = 0; i < im.data.length; i += 4) { const v = rnd(); im.data[i] = r; im.data[i + 1] = g; im.data[i + 2] = b; im.data[i + 3] = coarse ? (v < 0.28 ? 0 : 150 + v * 105) : (v < 0.12 ? 40 : 170 + v * 85); }
+  for (let i = 0; i < im.data.length; i += 4) { const v = rnd(); im.data[i] = r; im.data[i + 1] = g; im.data[i + 2] = b; im.data[i + 3] = density ? (v < density ? 255 : 0) : coarse ? (v < 0.28 ? 0 : 150 + v * 105) : (v < 0.12 ? 40 : 170 + v * 85); }
   x.putImageData(im, 0, 0); return c;
 }
+/* o: {pid} progetto del percorso · {quad} disegno di un quaderno (passi o neon) · {simple} tela semplice · {game} disegno a tempo ·
+      {cont} livelli da riprendere · {qid, sala, title} quadro del museo · {neon} foglio nero */
 async function dsEditor(o) {
-  const s = dsState(), proj = o.pid ? dsProj(o.pid) : null;
-  const ov = document.createElement('div'); ov.className = 'ds-ed'; ov.id = 'ds-ed';
-  ov.innerHTML = '<div class="ds-top"><button type="button" class="btn small ghost" id="de-x" aria-label="Chiudi">✕</button><b class="ds-ttl" id="de-ttl"></b>' +
-    '<button type="button" class="btn small ghost" id="de-un" aria-label="Annulla">↶</button><button type="button" class="btn small ghost" id="de-re" aria-label="Ripeti">↷</button><button type="button" class="btn small" id="de-sv">💾 Nel museo</button></div>' +
-    '<div class="ds-body"><div class="ds-tools" id="de-tools"></div><div class="ds-stage" id="de-stage"><div class="ds-stack" id="de-stack"></div></div><div class="ds-side" id="de-side"></div></div>' +
-    '<div class="ds-lez" id="de-lez" hidden></div>';
+  if (DS) return;
+  const s = dsState(), quad = o.quad || null, proj = o.pid ? dsProj(o.pid) : (quad && !o.game ? quad : null);
+  const ov = document.createElement('div'); ov.id = 'ds-ed'; ov.className = 'ds-ed';
   document.body.appendChild(ov); document.body.classList.add('ds-open');
-  DS = { o, proj, step: 0, solo: false, layers: [], act: 0, tool: 'matita', col: '#222222', w: 8, alpha: 1, sym: false, ruler: false, pen: !!s.opts.pen, sawPen: false, undo: [], redo: [], guide: true, ric: null, ricOp: 0.35, ricVis: true, tec: new Set(), title: o.title || (proj ? proj.n : ''), dirty: false, guided: null };
-  const stack = $('de-stack');
+  const neon = !!(o.neon || (quad && quad.neon));
+  DS = { o, ov, proj, quad, game: o.game || null, neon, simple: !!o.simple, step: 0, solo: false, layers: [], act: 0, tool: 'matita', stroke: 'matita', col: '#222222', w: 8, alpha: 1, sym: false, ruler: false, pen: s.opts.pen !== 0 && s.opts.pen !== false, undo: [], redo: [], guide: !o.game, ric: null, ricOp: 0.35, ricVis: true, tec: new Set(), pats: {}, title: o.title || (proj || quad ? (proj || quad).n : ''), dirty: false, guided: null };
+  const stack = DS.stack = document.createElement('div'); stack.className = 'ds-stack'; stack.id = 'de-stack';
   DS.bg = document.createElement('div'); DS.bg.className = 'ds-paper'; stack.appendChild(DS.bg);
   DS.ricImg = document.createElement('img'); DS.ricImg.className = 'ds-ric'; DS.ricImg.alt = ''; DS.ricImg.hidden = true; stack.appendChild(DS.ricImg);
   DS.tmp = dsCanvas(); DS.tmp.className = 'ds-tmp';
+  if (neon) DS.nb = [0.22, 0.5, 1].map(a => { const c = dsCanvas(); c.className = 'ds-nb'; c.style.opacity = a; return c; });
   DS.guideEl = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); DS.guideEl.setAttribute('viewBox', '0 0 ' + DS_W + ' ' + DS_H); DS.guideEl.setAttribute('class', 'ds-guide');
+  DS.hov = document.createElement('div'); DS.hov.className = 'ds-hover'; DS.hov.hidden = true;
   if (o.cont && o.cont.layers) { for (const L of o.cont.layers) await dsAddLayer(L.n, L.blob, L.vis !== false, L.op); DS.act = Math.min(o.cont.act || 0, DS.layers.length - 1); }
   else { dsAddLayer('Colore'); dsAddLayer('Linee'); DS.act = 1; }
-  dsRestack();
-  if (proj) { DS.tool = proj.tool; DS.col = dsCol(proj.col); DS.step = o.cont && o.cont.step != null ? Math.min(o.cont.step, proj.passi.length - 1) : 0; if (o.cont && o.cont.solo) DS.solo = true; }
-  dsTools(); dsSide(); dsTitle(); dsFit(); dsLesson();
+  const d = proj || quad;
+  if (d) {
+    DS.tool = neon ? 'neon' : d.tool || 'pennarello'; DS.col = dsCol(d.col || (neon ? DS_NEON[2] : 'nero')); if (d.w) DS.w = d.w;
+    DS.step = o.cont && o.cont.step != null ? Math.min(o.cont.step, d.passi.length - 1) : 0; if (o.cont && o.cont.solo) DS.solo = true;
+  } else if (neon) { DS.tool = 'neon'; DS.col = DS_NEON[2]; DS.w = 10; }
+  else if (DS.simple) DS.tool = 'pennarello';
+  DS.stroke = neon ? 'neon' : DS.tool === 'matita' ? 'matita' : 'pennarello';
+  dsChrome();
+  if (DS.simple && d && !DS.game) dsStepApply();
   window.addEventListener('resize', dsFit);
   dsPointer(stack);
+}
+/* la cornice intorno al foglio: completa (strumenti e livelli) o semplice (quaderni). Il foglio resta lo stesso. */
+function dsChrome() {
+  const ov = DS.ov, fin = DS.quad ? '✓ Ho finito' : '💾 Nel museo';
+  ov.className = 'ds-ed' + (DS.simple ? ' ds-simple' : '') + (DS.neon ? ' ds-neon' : '');
+  const head = '<button type="button" class="ds-ib" id="de-x" aria-label="Chiudi">✕</button><b class="ds-ttl" id="de-ttl"></b>';
+  const penb = '<button type="button" class="ds-ib ds-penb" id="de-penb" hidden></button>';
+  ov.innerHTML = '<div class="ds-top">' + head + (DS.simple
+    ? '<label class="ds-size"><span>Spessore</span><input type="range" id="de-w" min="2" max="40" value="' + DS.w + '"><i class="ds-dotw"><i id="de-dot"></i></i></label>' + (DS.quad && !DS.game ? '<button type="button" class="ds-ib" id="de-gd"></button>' : '') + penb
+    : penb + '<button type="button" class="ds-ib" id="de-un" aria-label="Annulla">↶</button><button type="button" class="ds-ib" id="de-re" aria-label="Ripeti">↷</button><button type="button" class="ds-ib go" id="de-sv">' + fin + '</button>') + '</div>' +
+    '<div class="ds-body"><div class="' + (DS.simple ? 'ds-left' : 'ds-tools') + '" id="de-tools"></div><div class="ds-stage" id="de-stage"></div>' + (DS.simple ? '<div class="ds-pop" id="de-pop" hidden></div>' : '<div class="ds-side" id="de-side"></div>') + '</div>' +
+    '<p class="ds-penhelp" id="de-help" hidden></p>' + (DS.simple ? '<div class="ds-bar" id="de-bar"></div>' : '<div class="ds-lez" id="de-lez" hidden></div>');
+  $('de-stage').appendChild(DS.stack); dsRestack();
   $('de-x').onclick = () => dsClose();
-  $('de-un').onclick = () => dsUndo(); $('de-re').onclick = () => dsRedo();
-  $('de-sv').onclick = () => dsSaveAsk();
+  $('de-penb').onclick = () => { DS.pen = !DS.pen; const s = dsState(); s.opts.pen = DS.pen ? 1 : 0; dsSave(s); dsPenUI(); };
+  if (DS.simple) {
+    $('de-w').oninput = e => { DS.w = +e.target.value; dsDotSize(); };
+    if ($('de-gd')) $('de-gd').onclick = () => { DS.guide = !DS.guide; dsLeft(); dsGuide(); };
+  } else {
+    $('de-un').onclick = () => dsUndo(); $('de-re').onclick = () => dsRedo();
+    $('de-sv').onclick = () => dsSaveAsk();
+  }
+  dsTools(); dsSide(); dsTitle(); dsPenUI(); dsLesson(); dsFit();
+}
+/* ---------- tela semplice ---------- */
+const DS_NEON = ['#39ff14', '#ff2bd6', '#00e5ff', '#ffe600', '#ff7a00'];
+const DS_STRUM = { matita: ['✏️', 'Matita'], pennarello: ['🖊️', 'Pennarello'], neon: ['🌟', 'Neon'] };
+function dsDotSize() { const d = $('de-dot'); if (!d) return; const px = Math.max(3, Math.min(34, DS.w * (DS.sc || 0.7))); d.style.width = d.style.height = px + 'px'; d.style.background = DS.col; }
+function dsLeft() {
+  const box = $('de-tools'), b = (id, ic, n, on) => '<button type="button" class="ds-big' + (on ? ' on' : '') + '" id="' + id + '" aria-pressed="' + !!on + '"><span>' + ic + '</span><small>' + n + '</small></button>';
+  const st = DS_STRUM[DS.stroke];
+  box.innerHTML = b('de-str', st[0], st[1], DS.tool === DS.stroke) + b('de-gom', '🧽', 'Gomma', DS.tool === 'gomma') + (DS.neon ? '' : b('de-sec', '🪣', 'Secchiello', DS.tool === 'secchiello')) +
+    b('de-col', '<i class="ds-cur" style="background:' + DS.col + '"></i>', 'Colori', false) + (DS.neon ? '' : b('de-goc', '<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 4C11 11 8 15.500 8 20a8 8 0 0 0 16 0C24 15.500 21 11 16 4Z" fill="' + DS.col + '" stroke="#8a8fa3" stroke-width="2"/></svg>', 'Contagocce', DS.tool === 'goccia')) +
+    (DS.game ? '' : '<button type="button" class="ds-big more" id="de-more"><span>🧰</span><small>Più strumenti</small></button>');
+  const set = t => { DS.tool = t; $('de-pop').hidden = true; dsLeft(); dsPenUI(); };
+  /* il «tratto» è uno solo: toccandolo di nuovo si passa da pennarello a matita (con la Pencil la matita sente la pressione) */
+  $('de-str').onclick = () => { if (DS.tool === DS.stroke && !DS.neon) { DS.stroke = DS.stroke === 'matita' ? 'pennarello' : 'matita'; toastV2(DS.stroke === 'matita' ? '✏️ Ora è una matita' : '🖊️ Ora è un pennarello'); } set(DS.stroke); };
+  $('de-gom').onclick = () => set('gomma');
+  if ($('de-sec')) $('de-sec').onclick = () => set('secchiello');
+  if ($('de-goc')) $('de-goc').onclick = () => { set('goccia'); toastV2('Tocca il colore che vuoi riprendere'); };
+  $('de-col').onclick = () => dsPop();
+  if ($('de-more')) $('de-more').onclick = () => { DS.simple = false; dsChrome(); dsDirty(); };
+  if ($('de-gd')) { $('de-gd').textContent = DS.guide ? '👁️ Guida: sì' : '🚫 Guida: no'; $('de-gd').setAttribute('aria-pressed', DS.guide); }
+  dsDotSize();
+}
+function dsPop() {
+  const p = $('de-pop'); if (!p.hidden) { p.hidden = true; return; }
+  const L = DS.neon ? DS_NEON.map(c => [c, 'neon']) : DS_PAL.map(k => [dsCol(k), k]);
+  p.innerHTML = L.map(x => '<button type="button" class="ds-sw' + (DS.col === x[0] ? ' on' : '') + '" style="background:' + x[0] + '" data-c="' + x[0] + '" aria-label="' + x[1] + '"></button>').join('');
+  p.classList.toggle('neon', DS.neon); p.hidden = false;
+  p.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { DS.col = b.dataset.c; if (DS.tool === 'gomma' || DS.tool === 'goccia') DS.tool = DS.stroke; p.hidden = true; dsLeft(); });
+}
+/* al cambio di passo: nel passo del colore arriva il secchiello, poi si torna al tratto */
+function dsStepApply() {
+  const d = DS.proj, st = d.passi[DS.step];
+  if (st.tool === 'secchiello') { DS.tool = 'secchiello'; DS.col = dsCol(st.col || d.col); }
+  else if (DS.tool === 'secchiello') { DS.tool = DS.stroke; DS.col = dsCol(d.col || 'nero'); }
+  else DS.tool = DS.stroke;
+  dsLeft(); dsPenUI();
+}
+function dsBar() {
+  const box = $('de-bar'), d = DS.proj, un = '<button type="button" class="ds-bb undo" id="db-un"><span>↶</span> Annulla</button>';
+  if (!d) {
+    box.innerHTML = un + (DS.game ? '<div class="ds-step game"><i class="ds-clessidra" id="db-glass"></i><div><b id="db-time"></b><p>Disegna come lo ricordi.</p></div></div>' : '<div class="ds-step"><div><b>' + esc(DS.title || 'Il mio disegno') + '</b></div></div>') + '<button type="button" class="ds-bb go" id="db-fin">✓ Ho finito</button>';
+    if (DS.game) dqGameClock();
+  } else {
+    const st = d.passi[DS.step], last = DS.step === d.passi.length - 1;
+    box.innerHTML = un + '<button type="button" class="ds-bb nav" id="db-pr" aria-label="Passo indietro"' + (DS.step ? '' : ' disabled') + '>◀</button>' +
+      '<div class="ds-step"><div><b>Passo ' + (DS.step + 1) + ' di ' + d.passi.length + '</b><p>' + esc(st.t) + '</p></div></div>' +
+      '<button type="button" class="ds-bb nav' + (last ? '' : ' next') + '" id="db-nx" aria-label="Passo avanti"' + (last ? ' disabled' : '') + '>▶</button><button type="button" class="ds-bb' + (last ? ' go' : '') + '" id="db-fin">✓ Ho finito</button>';
+    const move = k => { DS.step += k; dsStepApply(); dsTitle(); dsBar(); dsGuide(); dsDirty(); };
+    $('db-pr').onclick = () => move(-1); $('db-nx').onclick = () => move(1);
+  }
+  $('db-un').onclick = () => dsUndo();
+  $('db-fin').onclick = () => DS.game ? dqGameEnd() : DS.quad ? dqFinish() : dsSaveAsk();
+}
+/* ---------- Apple Pencil: interruttore e riga di aiuto (compaiono solo quando la penna è stata usata) ---------- */
+const DS_PENNOTA = { matita: 'premi di più per una linea più spessa, inclinala per sfumare', pastello: 'premi di più per una linea più spessa', acquerello: 'premi di più per un colore più intenso', pennarello: 'il pennarello resta quasi uguale anche se premi. La matita invece sente quanto premi', neon: 'il neon resta uguale anche se premi', gomma: 'la gomma resta della misura scelta con lo spessore' };
+function dsPenUI() {
+  const b = $('de-penb'), h = $('de-help'); if (!b) return;
+  b.hidden = h.hidden = !DS_PENSEEN;
+  b.textContent = DS.pen ? '✏️ Solo Pencil' : '✋ Pencil e dito'; b.setAttribute('aria-pressed', DS.pen);
+  h.textContent = 'Con la Apple Pencil: ' + (DS_PENNOTA[DS.tool] || 'tocca il foglio con la punta') + '.';
+  dsFit();
 }
 async function dsAddLayer(n, blob, vis, op) {
   if (DS.layers.length >= DS_MAXL) { toastV2('Al massimo ' + DS_MAXL + ' livelli'); return; }
@@ -12212,41 +12675,45 @@ async function dsAddLayer(n, blob, vis, op) {
   c.className = 'ds-layer'; DS.layers.push(L); return L;
 }
 function dsRestack() {
-  const st = $('de-stack'); if (!st) return;
-  DS.layers.forEach(L => L.c.remove()); DS.tmp.remove(); DS.guideEl.remove();
-  DS.layers.forEach((L, i) => { L.c.style.opacity = L.vis ? L.op : 0; st.appendChild(L.c); if (i === DS.act) st.appendChild(DS.tmp); });
-  if (!DS.layers.length) st.appendChild(DS.tmp);
-  st.appendChild(DS.guideEl);
+  const st = DS.stack; if (!st) return;
+  const top = () => { st.appendChild(DS.tmp); (DS.nb || []).forEach(c => st.appendChild(c)); };
+  DS.layers.forEach(L => L.c.remove()); DS.tmp.remove(); DS.guideEl.remove(); DS.hov.remove();
+  DS.layers.forEach((L, i) => { L.c.style.opacity = L.vis ? L.op : 0; st.appendChild(L.c); if (i === DS.act) top(); });
+  if (!DS.layers.length) top();
+  st.appendChild(DS.guideEl); st.appendChild(DS.hov);
 }
 function dsFit() {
-  const st = $('de-stage'), k = $('de-stack'); if (!st || !k) return;
-  const r = st.getBoundingClientRect(), sc = Math.min(r.width / DS_W, r.height / DS_H);
-  k.style.width = DS_W * sc + 'px'; k.style.height = DS_H * sc + 'px'; DS.sc = sc;
+  const st = $('de-stage'), k = DS && DS.stack; if (!st || !k) return;
+  const r = st.getBoundingClientRect(), cs = getComputedStyle(st), sc = Math.min((r.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) / DS_W, (r.height - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)) / DS_H);
+  k.style.width = DS_W * sc + 'px'; k.style.height = DS_H * sc + 'px'; DS.sc = sc; dsDotSize();
 }
-function dsTitle() { const t = $('de-ttl'); if (t) t.textContent = DS.proj ? DS.proj.ic + ' ' + DS.proj.n + (DS.solo ? ' · da sola' : ' · passo ' + (DS.step + 1) + ' di ' + DS.proj.passi.length) : (DS.title || 'Tela libera'); }
+function dsTitle() { const t = $('de-ttl'); if (t) t.textContent = DS.game ? '⏱️ Disegno a tempo' : DS.proj ? (DS.proj.ic || '📒') + ' ' + DS.proj.n + (DS.simple ? '' : DS.solo ? ' · da sola' : ' · passo ' + (DS.step + 1) + ' di ' + DS.proj.passi.length) : (DS.title || 'Disegno libero'); }
 function dsTools() {
-  const box = $('de-tools');
-  box.innerHTML = DS_TOOLS.map(t => '<button type="button" class="ds-tb' + (DS.tool === t[0] ? ' on' : '') + '" data-dt="' + t[0] + '" title="' + t[2] + '"><span>' + t[1] + '</span><small>' + t[2] + '</small></button>').join('') +
+  if (DS.simple) return dsLeft();
+  const box = $('de-tools'), T = DS.neon ? [['neon', '🌟', 'Neon']].concat(DS_TOOLS.filter(t => t[0] !== 'secchiello')) : DS_TOOLS;
+  box.innerHTML = T.map(t => '<button type="button" class="ds-tb' + (DS.tool === t[0] ? ' on' : '') + '" data-dt="' + t[0] + '" title="' + t[2] + '"><span>' + t[1] + '</span><small>' + t[2] + '</small></button>').join('') +
     '<button type="button" class="ds-tb' + (DS.ruler ? ' on' : '') + '" id="de-rul" title="Righello: linee dritte"><span>📐</span><small>Dritto</small></button>' +
     '<button type="button" class="ds-tb' + (DS.sym ? ' on' : '') + '" id="de-sym" title="Simmetria a specchio"><span>🦋</span><small>Specchio</small></button>';
-  box.querySelectorAll('[data-dt]').forEach(b => b.onclick = () => { DS.tool = b.dataset.dt; dsTools(); dsSide(); });
+  box.querySelectorAll('[data-dt]').forEach(b => b.onclick = () => { DS.tool = b.dataset.dt; dsTools(); dsSide(); dsPenUI(); });
   $('de-rul').onclick = () => { DS.ruler = !DS.ruler; dsTools(); toastV2(DS.ruler ? '📐 Righello: ogni tratto viene dritto' : 'Righello spento'); };
   $('de-sym').onclick = () => { DS.sym = !DS.sym; dsTools(); dsGuide(); toastV2(DS.sym ? '🦋 Specchio: disegni anche dall’altra parte' : 'Specchio spento'); };
 }
 function dsSide() {
+  if (DS.simple) return;
   const box = $('de-side'), shape = ['linea', 'rett', 'ovale'].includes(DS.tool);
-  box.innerHTML = '<div class="ds-pal">' + DS_PAL.map(k => '<button type="button" class="ds-sw' + (DS.col === dsCol(k) ? ' on' : '') + '" style="background:' + dsCol(k) + '" data-dc="' + k + '" aria-label="' + k + '"></button>').join('') + '<label class="ds-sw ds-pick" title="Altro colore"><input type="color" id="de-pick" value="' + DS.col + '"></label></div>' +
-    (DS.tool !== 'secchiello' ? '<label class="ds-rng">Spessore<input type="range" id="de-w" min="1" max="60" value="' + DS.w + '"></label><small class="ds-aiuto" id="de-wa">' + dsAiutoW(DS.w) + '</small>' : '') +
+  box.innerHTML = '<div class="ds-pal">' + (DS.neon ? DS_NEON : DS_PAL).map(k => '<button type="button" class="ds-sw' + (DS.col === dsCol(k) ? ' on' : '') + '" style="background:' + dsCol(k) + '" data-dc="' + k + '" aria-label="' + k + '"></button>').join('') + '<label class="ds-sw ds-pick" title="Altro colore"><input type="color" id="de-pick" value="' + DS.col + '"></label></div>' +
+    (DS.tool !== 'secchiello' ? '<label class="ds-rng"><span>Spessore <i class="ds-dotw"><i id="de-dot"></i></i></span><input type="range" id="de-w" min="1" max="60" value="' + DS.w + '"></label><small class="ds-aiuto" id="de-wa">' + dsAiutoW(DS.w) + '</small>' : '') +
     (DS_AIUTO[DS.tool] ? '<small class="ds-aiuto">' + DS_AIUTO[DS.tool] + '</small>' : '') +
     (shape ? '<label class="ds-chk"><input type="checkbox" id="de-fill"' + (DS.fill ? ' checked' : '') + '> forma piena</label>' : '') +
     '<div class="ds-lay"><b>Livelli</b>' + DS.layers.map((L, i) => '<div class="ds-li' + (i === DS.act ? ' on' : '') + '"><button type="button" class="ds-ln" data-la="' + i + '">' + esc(L.n) + '</button><button type="button" class="ds-lv" data-lv="' + i + '" aria-label="Mostra o nascondi">' + (L.vis ? '👁️' : '🚫') + '</button>' + (i ? '<button type="button" class="ds-lv" data-ld="' + i + '" aria-label="Giù">⬇️</button>' : '') + '</div>').reverse().join('') +
     '<div class="ds-lrow"><button type="button" class="btn small ghost" id="de-ladd">➕</button><button type="button" class="btn small ghost" id="de-ldel">🗑️</button><label class="ds-op">trasparenza<input type="range" id="de-lop" min="10" max="100" value="' + Math.round((DS.layers[DS.act] || { op: 1 }).op * 100) + '"></label></div></div>' +
     '<div class="ds-lay"><b>Foglio di ricalco</b><div class="ds-lrow"><label class="btn small ghost" style="cursor:pointer">🖼️ Foto<input type="file" accept="image/*" id="de-ricf" hidden></label>' + (DS.ric ? '<button type="button" class="btn small ghost" id="de-ricv">' + (DS.ricVis ? '🙈 Nascondi' : '👁️ Mostra') + '</button><button type="button" class="btn small ghost" id="de-ricx">✕</button>' : '') + '</div>' + (DS.ric ? '<label class="ds-op">visibile<input type="range" id="de-rico" min="10" max="80" value="' + Math.round(DS.ricOp * 100) + '"></label>' : '<small>Metti sotto una foto o un disegno da ricalcare: non finisce nel quadro.</small>') + '</div>' +
-    '<label class="ds-chk"><input type="checkbox" id="de-pen"' + (DS.pen ? ' checked' : '') + '> ✍️ Solo Apple Pencil (il palmo non disegna)</label>' +
+    '<small class="ds-aiuto">✏️ Apple Pencil: quando tocca il foglio, il dito e il palmo non disegnano. Il tasto in alto «Solo Pencil» permette di usare anche il dito. La matita sente pressione e inclinazione, il pastello la pressione, l’acquerello premendo diventa più intenso.</small>' +
     '<button type="button" class="btn small ghost" id="de-clr">🧹 Pulisci il livello</button>';
+  dsDotSize();
   box.querySelectorAll('[data-dc]').forEach(b => b.onclick = () => { DS.col = dsCol(b.dataset.dc); dsSide(); });
-  const pk = $('de-pick'); if (pk) pk.oninput = () => { DS.col = pk.value; };
-  const w = $('de-w'); if (w) w.oninput = () => { DS.w = +w.value; const a = $('de-wa'); if (a) a.textContent = dsAiutoW(DS.w); };
+  const pk = $('de-pick'); if (pk) pk.oninput = () => { DS.col = pk.value; dsDotSize(); };
+  const w = $('de-w'); if (w) w.oninput = () => { DS.w = +w.value; dsDotSize(); const a = $('de-wa'); if (a) a.textContent = dsAiutoW(DS.w); };
   const fi = $('de-fill'); if (fi) fi.onchange = () => { DS.fill = fi.checked; };
   box.querySelectorAll('[data-la]').forEach(b => b.onclick = () => { DS.act = +b.dataset.la; dsRestack(); dsSide(); });
   box.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => { const L = DS.layers[+b.dataset.lv]; L.vis = !L.vis; dsRestack(); dsSide(); });
@@ -12258,7 +12725,6 @@ function dsSide() {
   if ($('de-ricv')) $('de-ricv').onclick = () => { DS.ricVis = !DS.ricVis; DS.ricImg.hidden = !DS.ricVis; dsSide(); };
   if ($('de-ricx')) $('de-ricx').onclick = () => { DS.ric = null; DS.ricImg.hidden = true; DS.ricImg.removeAttribute('src'); dsSide(); };
   const ro = $('de-rico'); if (ro) ro.oninput = () => { DS.ricOp = ro.value / 100; DS.ricImg.style.opacity = DS.ricOp; };
-  $('de-pen').onchange = e => { DS.pen = e.target.checked; const s = dsState(); s.opts.pen = DS.pen ? 1 : 0; dsSave(s); };
   $('de-clr').onclick = () => { const L = DS.layers[DS.act]; if (!confirm('Cancellare tutto il livello «' + L.n + '»?')) return; const u = dsSnapBefore(L); L.x.clearRect(0, 0, L.c.width, L.c.height); dsPushUndo(u, L, 0, 0, L.c.width, L.c.height); };
 }
 
@@ -12273,68 +12739,155 @@ function dsUndo() { const u = DS.undo.pop(); if (!u) return toastV2('Niente da a
 function dsRedo() { const u = DS.redo.pop(); if (!u) return; u.L.x.putImageData(u.a, u.x, u.y); DS.undo.push(u); dsDirty(); }
 function dsDirty() { DS.dirty = true; clearTimeout(DS.bt); DS.bt = setTimeout(dsBozza, 1500); }
 async function dsLayersData() { const out = []; for (const L of DS.layers) { const b = await new Promise(r => L.c.toBlob(r, 'image/png')); out.push({ n: L.n, vis: L.vis, op: L.op, blob: b }); } return out; }
-async function dsBozza() { if (!DS || DS.saving) return; try { await DSDB.put('bozza', { title: DS.title, pid: DS.proj ? DS.proj.id : '', step: DS.step, solo: DS.solo ? 1 : 0, act: DS.act, layers: await dsLayersData(), at: Date.now() }); } catch (e) {} }
+/* bozze: tela libera e percorso in «bozza» (come prima); ogni disegno dei quaderni ha la sua ('bozza-q-<disegno>'; 'bozza-m-<quadro>' se si continua un quadro del museo), così non si sovrascrivono; il gioco a tempo non ne ha */
+const dsBkey = () => DS.game ? '' : DS.quad ? (DS.o.qid ? 'bozza-m-' + DS.o.qid : 'bozza-q-' + DS.quad.id) : 'bozza';
+async function dsBozza() { if (!DS || DS.saving) return; const k = dsBkey(); if (!k) return; try { await DSDB.put(k, { title: DS.title, pid: DS.proj && !DS.quad ? DS.proj.id : '', quad: DS.quad ? DS.quad.id : '', qid: DS.o.qid || '', neon: DS.neon ? 1 : 0, step: DS.step, solo: DS.solo ? 1 : 0, act: DS.act, layers: await dsLayersData(), at: Date.now() }); } catch (e) {} }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && DS && DS.dirty) dsBozza(); });
 
+/* ---------- ingresso: dito, mouse e Apple Pencil (usato anche dalla pixel art) ----------
+   Quando la penna tocca il foglio si passa in «modo Pencil» (per tutta la sessione): con «Solo Pencil» il dito e il palmo
+   non lasciano segni; se il palmo è arrivato prima, il suo tratto viene tolto senza entrare in «annulla».
+   h: solo() · blocked() · down(e)→tratto · move(tratto, eventi) · up(tratto) · cancel(tratto) · hover(e|null) · penUsed() */
+let DS_PENSEEN = false, DS_PENORA = false; /* PENSEEN: Pencil già usata su questo iPad (ricordato in localStorage, fuori dalle copie); PENORA: vista in questa sessione */
+try { DS_PENSEEN = localStorage.getItem('ds-pencil') === '1'; } catch (e) {}
+function dsInput(el, h) {
+  let cur = null, warned = false;
+  el.addEventListener('pointerdown', e => {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    e.preventDefault();
+    if (e.pointerType === 'pen') { if (!DS_PENORA) { DS_PENORA = DS_PENSEEN = true; try { localStorage.setItem('ds-pencil', '1'); } catch (x) {} } if (cur && cur.type === 'touch') { h.cancel(cur.s); cur = null; } }
+    else if (e.pointerType === 'touch' && DS_PENSEEN && h.solo()) { if ((!warned || !DS_PENORA) && !cur) { warned = true; h.blocked(); } return; }
+    if (cur) return;
+    h.hover(null);
+    const s = h.down(e); if (!s) return;
+    cur = { id: e.pointerId, type: e.pointerType, s };
+    try { el.setPointerCapture(e.pointerId); } catch (x) {}
+  });
+  el.addEventListener('pointermove', e => {
+    if (cur && e.pointerId === cur.id) { e.preventDefault(); const L = e.getCoalescedEvents ? e.getCoalescedEvents() : []; h.move(cur.s, L.length ? L : [e]); }
+    else if (!cur && e.pointerType === 'pen' && e.buttons === 0) h.hover(e);
+  });
+  const end = (e, cancelled) => {
+    if (!cur || e.pointerId !== cur.id) return;
+    const c = cur; cur = null;
+    if (cancelled && c.type === 'touch') h.cancel(c.s); else h.up(c.s, e);
+    if (c.type === 'pen') h.penUsed();
+  };
+  el.addEventListener('pointerup', e => end(e, false)); el.addEventListener('pointercancel', e => end(e, true));
+  el.addEventListener('pointerleave', e => { if (!cur && e.pointerType === 'pen') h.hover(null); });
+  /* Safari: niente scorrimento, lente, menu, selezione o scrittura a mano sul foglio */
+  ['touchstart', 'touchmove'].forEach(t => el.addEventListener(t, e => e.preventDefault(), { passive: false }));
+  ['contextmenu', 'selectstart', 'dblclick', 'gesturestart'].forEach(t => el.addEventListener(t, e => e.preventDefault()));
+}
+/* inclinazione della penna: 0 = quasi verticale (nessun effetto), 1 = molto inclinata. Senza dati: 0 */
+function dsTilt(e) {
+  let alt = e.altitudeAngle;
+  if (!(alt > 0 && alt < 1.56)) { const tx = e.tiltX || 0, ty = e.tiltY || 0; if (!tx && !ty) return 0; const r = Math.PI / 180; alt = Math.atan2(1, Math.hypot(Math.tan(Math.min(89, Math.abs(tx)) * r), Math.tan(Math.min(89, Math.abs(ty)) * r))); }
+  return Math.max(0, Math.min(1, (0.8 - alt) / 0.5));
+}
 /* ---------- tratti ---------- */
 function dsPointer(stack) {
-  let cur = null;
-  const pt = e => { const r = stack.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * DS_W * DS_S, y: (e.clientY - r.top) / r.height * DS_H * DS_S, p: e.pointerType === 'pen' ? (e.pressure || 0.5) : 0.5 }; };
-  stack.addEventListener('pointerdown', e => {
-    if (e.pointerType === 'pen') DS.sawPen = true;
-    if (DS.pen && DS.sawPen && e.pointerType === 'touch') return;
-    const L = DS.layers[DS.act]; if (!L) return; if (!L.vis) return toastV2('Questo livello è nascosto: toccalo con 👁️ per vederlo');
-    e.preventDefault(); try { stack.setPointerCapture(e.pointerId); } catch (x) {}
-    const P = pt(e);
-    if (DS.tool === 'secchiello') { dsFill(L, P.x, P.y); DS.tec.add('secchiello'); return; }
-    cur = { id: e.pointerId, L, pts: [P], before: dsSnapBefore(L), box: [P.x, P.y, P.x, P.y], last: P };
-    DS.tec.add(DS.tool);
-    dsStrokeStart(cur);
+  const pt = e => { const r = stack.getBoundingClientRect(), pen = e.pointerType === 'pen'; return { x: (e.clientX - r.left) / r.width * DS_W * DS_S, y: (e.clientY - r.top) / r.height * DS_H * DS_S, p: pen ? (e.pressure || 0.3) : null, k: pen ? dsTilt(e) : 0 }; };
+  dsInput(stack, {
+    solo: () => DS.pen,
+    blocked: () => toastV2('✏️ Qui disegna la Pencil. Per usare il dito tocca «Solo Pencil» in alto'),
+    penUsed: () => dsPenUI(),
+    hover: e => {
+      const H = DS && DS.hov; if (!H) return;
+      if (!e || ['secchiello', 'goccia'].includes(DS.tool)) { H.hidden = true; return; }
+      const r = stack.getBoundingClientRect(), d = Math.max(4, dsWidth(DS.tool, null) / DS_S * DS.sc);
+      H.hidden = false; H.style.width = H.style.height = d + 'px'; H.style.transform = 'translate(' + (e.clientX - r.left - d / 2) + 'px,' + (e.clientY - r.top - d / 2) + 'px)';
+    },
+    down: e => {
+      if ($('de-pop') && !$('de-pop').hidden) { $('de-pop').hidden = true; return null; }
+      const L = DS.layers[DS.act]; if (!L) return null; if (!L.vis) { toastV2('Questo livello è nascosto: toccalo con 👁️ per vederlo'); return null; }
+      const P = pt(e);
+      /* secchiello e contagocce agiscono al rilascio: così un palmo appoggiato non colora niente */
+      if (DS.tool === 'secchiello' || DS.tool === 'goccia') return { tap: P, L, x: e.clientX, y: e.clientY };
+      const c = { L, tool: DS.tool, pts: [P], before: dsSnapBefore(L), box: [P.x, P.y, P.x, P.y], last: P, sp: P.p, sk: P.k, sum: P.p || 0, n: 1 };
+      DS.tec.add(DS.tool);
+      dsStrokeStart(c); return c;
+    },
+    move: (c, L) => { if (c.tap) return; for (const ev of L) dsStrokeMove(c, pt(ev)); },
+    cancel: c => {
+      if (c.tap) return;
+      const T = DS.tmp; [T].concat(DS.nb || []).forEach(x => x.getContext('2d').clearRect(0, 0, x.width, x.height));
+      c.L.x.clearRect(0, 0, c.L.c.width, c.L.c.height); c.L.x.drawImage(c.before, 0, 0);
+    },
+    up: (c, e) => {
+      if (!c.tap) return dsStrokeEnd(c);
+      if (Math.hypot(e.clientX - c.x, e.clientY - c.y) > 16) return;
+      if (DS.tool === 'secchiello') { dsFill(c.L, c.tap.x, c.tap.y); DS.tec.add('secchiello'); }
+      else dsPick(c.tap);
+    }
   });
-  stack.addEventListener('pointermove', e => {
-    if (!cur || e.pointerId !== cur.id) return; e.preventDefault();
-    const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
-    for (const ev of (evs.length ? evs : [e])) { const P = pt(ev); dsStrokeMove(cur, P); }
-  });
-  const end = e => { if (!cur || e.pointerId !== cur.id) return; dsStrokeEnd(cur); cur = null; };
-  stack.addEventListener('pointerup', end); stack.addEventListener('pointercancel', end);
-  stack.addEventListener('touchmove', e => { if (cur) e.preventDefault(); }, { passive: false });
+}
+function dsPick(P) {
+  const d = dsFlatten().getContext('2d').getImageData(Math.max(0, Math.floor(P.x)), Math.max(0, Math.floor(P.y)), 1, 1).data;
+  DS.col = '#' + [d[0], d[1], d[2]].map(v => v.toString(16).padStart(2, '0')).join(''); DS.tool = DS.stroke; dsTools(); toastV2('Colore preso');
 }
 const dsShape = () => ['linea', 'rett', 'ovale'].includes(DS.tool) || (DS.ruler && ['matita', 'pennarello', 'pastello', 'acquerello', 'gomma'].includes(DS.tool));
-function dsStyle(ctx, P) {
-  const t = DS.tool, w = DS.w * DS_S, p = P ? P.p : 0.5;
+/* larghezza in punti del foglio. Col dito e col mouse (nessuna pressione) è quella scelta col cursore.
+   Con la Pencil: matita e pastello dal 35% al 130% secondo la pressione; la matita inclinata si allarga; il pennarello quasi non cambia. */
+function dsWidth(t, c) {
+  const w = DS.w * DS_S, p = c ? c.sp : null, k = c ? c.sk : 0;
+  if (t === 'matita') return w * (p == null ? 1 : 0.35 + 0.95 * Math.pow(p, 0.7)) * (1 + 1.6 * k);
+  if (t === 'pastello') return w * (p == null ? 1 : 0.35 + 0.95 * Math.pow(p, 0.7));
+  if (t === 'pennarello') return w * (p == null ? 1 : 0.94 + 0.12 * p);
+  if (t === 'acquerello') return w * 1.45;
+  if (t === 'gomma') return w * (DS.neon ? 3.2 : 1.4);
+  if (['linea', 'rett', 'ovale'].includes(t)) return w * 0.8;
+  return w;
+}
+function dsPattern(ctx, t, level) {
+  const key = DS.col + t + level;
+  return DS.pats[key] || (DS.pats[key] = ctx.createPattern(dsGrain(DS.col, t === 'pastello', level === 2 ? 0.32 : level === 1 ? 0.55 : 0), 'repeat'));
+}
+function dsStyle(ctx, c) {
+  const t = DS.tool;
   ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-  if (t === 'matita') { ctx.lineWidth = Math.max(1, w * 0.45 * (0.3 + 1.4 * p)); }
-  else if (t === 'pastello') { ctx.lineWidth = w * (0.8 + 0.4 * p); }
-  else if (t === 'acquerello') { ctx.strokeStyle = DS.col; ctx.lineWidth = w * 1.6 * (0.6 + 0.6 * p); }
-  else if (t === 'gomma') { ctx.strokeStyle = '#000'; ctx.lineWidth = w * 1.4; }
-  else { ctx.strokeStyle = DS.col; ctx.lineWidth = w * (0.45 + 1.0 * p); }
-  if (t === 'matita' || t === 'pastello') { const key = DS.col + t; if (!DS.pat || DS.patK !== key) { DS.pat = ctx.createPattern(dsGrain(DS.col, t === 'pastello'), 'repeat'); DS.patK = key; } ctx.strokeStyle = DS.pat; }
-  if (['linea', 'rett', 'ovale'].includes(t)) { ctx.strokeStyle = DS.col; ctx.fillStyle = DS.col; ctx.lineWidth = w * 0.8; }
+  ctx.lineWidth = Math.max(1, dsWidth(t, c));
+  ctx.strokeStyle = t === 'gomma' ? '#000' : DS.col;
+  if (t === 'matita' || t === 'pastello') ctx.strokeStyle = dsPattern(ctx, t, t === 'matita' && c && c.sk > 0.33 ? (c.sk > 0.66 ? 2 : 1) : 0);
+  if (['linea', 'rett', 'ovale'].includes(t)) { ctx.fillStyle = DS.col; ctx.strokeStyle = DS.col; }
 }
 const DS_BUF = { matita: 0.85, pastello: 0.92, acquerello: 0.35, pennarello: 1, linea: 1, rett: 1, ovale: 1 };
+/* un tratto di curva (con lo specchio): per il neon si scrive su tre fogli d'appoggio (alone largo, alone medio, anima chiara) */
+function dsSeg(c, x0, y0, cx, cy, x1, y1) {
+  const draw = ctx => {
+    ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(cx, cy, x1, y1); ctx.stroke();
+    if (DS.sym) { const m = DS_W * DS_S; ctx.beginPath(); ctx.moveTo(m - x0, y0); ctx.quadraticCurveTo(m - cx, cy, m - x1, y1); ctx.stroke(); }
+  };
+  if (c.tool === 'neon') {
+    const w = DS.w * DS_S, n = parseInt(DS.col.slice(1), 16), lite = 'rgb(' + [n >> 16, n >> 8 & 255, n & 255].map(v => Math.round(v + (255 - v) * 0.82)).join(',') + ')';
+    [[w * 3, DS.col], [w * 1.7, DS.col], [Math.max(2, w * 0.55), lite]].forEach((v, i) => { const x = DS.nb[i].getContext('2d'); x.lineCap = x.lineJoin = 'round'; x.lineWidth = v[0]; x.strokeStyle = v[1]; draw(x); });
+    return;
+  }
+  const ctx = c.buf ? DS.tmp.getContext('2d') : c.L.x; ctx.save(); if (c.tool === 'gomma') ctx.globalCompositeOperation = 'destination-out'; dsStyle(ctx, c); draw(ctx); ctx.restore();
+}
 function dsStrokeStart(c) {
-  const t = DS.tool, T = DS.tmp, x = T.getContext('2d'); x.clearRect(0, 0, T.width, T.height);
-  T.style.opacity = DS_BUF[t] != null ? DS_BUF[t] : 1; T.style.mixBlendMode = t === 'acquerello' ? 'multiply' : 'normal';
+  const t = c.tool, T = DS.tmp, x = T.getContext('2d'), P = c.last; x.clearRect(0, 0, T.width, T.height);
+  c.alpha = t === 'acquerello' && P.p != null ? 0.18 + 0.34 * P.p : DS_BUF[t];
+  T.style.opacity = c.alpha != null ? c.alpha : 1; T.style.mixBlendMode = t === 'acquerello' ? 'multiply' : 'normal';
   c.buf = DS_BUF[t] != null && t !== 'gomma';
   if (t === 'sfumino') { c.br = Math.max(6, DS.w * DS_S); return; }
-  if (!dsShape()) { const ctx = c.buf ? x : c.L.x; ctx.save(); if (t === 'gomma') ctx.globalCompositeOperation = 'destination-out'; dsStyle(ctx, c.last); dsDot(ctx, c.last); ctx.restore(); }
+  if (!dsShape()) dsSeg(c, P.x, P.y, P.x, P.y, P.x + 0.1, P.y);
 }
-function dsDot(ctx, P) { ctx.beginPath(); ctx.moveTo(P.x, P.y); ctx.lineTo(P.x + 0.1, P.y); ctx.stroke(); if (DS.sym) { const m = DS_W * DS_S; ctx.beginPath(); ctx.moveTo(m - P.x, P.y); ctx.lineTo(m - P.x - 0.1, P.y); ctx.stroke(); } }
 function dsGrow(c, P, r) { const b = c.box; b[0] = Math.min(b[0], P.x - r); b[1] = Math.min(b[1], P.y - r); b[2] = Math.max(b[2], P.x + r); b[3] = Math.max(b[3], P.y + r); if (DS.sym) { const m = DS_W * DS_S; b[0] = Math.min(b[0], m - P.x - r); b[2] = Math.max(b[2], m - P.x + r); } }
 function dsStrokeMove(c, P) {
-  const t = DS.tool, r = DS.w * DS_S * 2 + 4;
+  const t = c.tool, r = DS.w * DS_S * 2 + 4;
   dsGrow(c, P, r);
   if (t === 'sfumino') { dsSmudge(c, c.last, P); c.last = P; return; }
   if (dsShape()) { c.end = P; dsShapeDraw(c, DS.tmp.getContext('2d'), true); return; }
-  const ctx = c.buf ? DS.tmp.getContext('2d') : c.L.x; ctx.save(); if (t === 'gomma') ctx.globalCompositeOperation = 'destination-out'; dsStyle(ctx, P);
+  if (P.p != null) { c.sp = c.sp == null ? P.p : c.sp * 0.6 + P.p * 0.4; c.sk = c.sk * 0.7 + P.k * 0.3; c.sum += P.p; c.n++; }
+  if (t === 'acquerello' && P.p != null) { c.alpha = 0.18 + 0.34 * c.sum / c.n; DS.tmp.style.opacity = c.alpha; }
   const a = c.last, mx = (a.x + P.x) / 2, my = (a.y + P.y) / 2;
-  ctx.beginPath(); ctx.moveTo(c.mid ? c.mid.x : a.x, c.mid ? c.mid.y : a.y); ctx.quadraticCurveTo(a.x, a.y, mx, my); ctx.stroke();
-  if (DS.sym) { const m = DS_W * DS_S; ctx.beginPath(); ctx.moveTo(m - (c.mid ? c.mid.x : a.x), c.mid ? c.mid.y : a.y); ctx.quadraticCurveTo(m - a.x, a.y, m - mx, my); ctx.stroke(); }
-  ctx.restore(); c.mid = { x: mx, y: my }; c.last = P; c.pts.push(P);
+  dsSeg(c, c.mid ? c.mid.x : a.x, c.mid ? c.mid.y : a.y, a.x, a.y, mx, my);
+  c.mid = { x: mx, y: my }; c.last = P; c.pts.push(P);
 }
 function dsShapeDraw(c, ctx, preview) {
   const T = DS.tmp; if (preview) ctx.clearRect(0, 0, T.width, T.height);
-  const a = c.pts[0], b = c.end || a, t = DS.tool; ctx.save(); if (t === 'gomma' && !preview) ctx.globalCompositeOperation = 'destination-out'; dsStyle(ctx, b);
+  const a = c.pts[0], b = c.end || a, t = DS.tool; ctx.save(); if (t === 'gomma' && !preview) ctx.globalCompositeOperation = 'destination-out'; dsStyle(ctx, null);
   const one = (ax, bx) => { ctx.beginPath();
     if (t === 'rett') { ctx.rect(Math.min(ax, bx), Math.min(a.y, b.y), Math.abs(bx - ax), Math.abs(b.y - a.y)); }
     else if (t === 'ovale') { ctx.ellipse((ax + bx) / 2, (a.y + b.y) / 2, Math.abs(bx - ax) / 2 || 1, Math.abs(b.y - a.y) / 2 || 1, 0, 0, Math.PI * 2); }
@@ -12354,12 +12907,17 @@ function dsSmudge(c, a, b) {
   }
 }
 function dsStrokeEnd(c) {
-  const t = DS.tool, T = DS.tmp, L = c.L;
+  const t = c.tool, T = DS.tmp, L = c.L;
   if (dsShape()) { T.getContext('2d').clearRect(0, 0, T.width, T.height); if (c.end) { if (t === 'gomma') dsShapeDraw(c, L.x, false); else if (c.buf || ['linea', 'rett', 'ovale'].includes(t)) { const X = T.getContext('2d'); dsShapeDraw(c, X, false); dsCommitBuf(L, t); } } }
-  else if (c.buf) dsCommitBuf(L, t);
+  else {
+    if (c.mid && t !== 'sfumino') dsSeg(c, c.mid.x, c.mid.y, c.last.x, c.last.y, c.last.x, c.last.y);
+    if (t === 'neon') {
+      L.x.save(); DS.nb.forEach((b, i) => { L.x.globalCompositeOperation = i < 2 ? 'lighter' : 'source-over'; L.x.globalAlpha = [0.22, 0.5, 1][i]; L.x.drawImage(b, 0, 0); b.getContext('2d').clearRect(0, 0, b.width, b.height); }); L.x.restore();
+    } else if (c.buf) dsCommitBuf(L, t, c.alpha);
+  }
   const b = c.box, pad = DS.w * DS_S * 3 + 6; dsPushUndo(c.before, L, b[0] - pad, b[1] - pad, b[2] - b[0] + pad * 2, b[3] - b[1] + pad * 2);
 }
-function dsCommitBuf(L, t) { const T = DS.tmp; L.x.save(); L.x.globalAlpha = DS_BUF[t] != null ? DS_BUF[t] : 1; if (t === 'acquerello') L.x.globalCompositeOperation = 'multiply'; L.x.drawImage(T, 0, 0); L.x.restore(); T.getContext('2d').clearRect(0, 0, T.width, T.height); }
+function dsCommitBuf(L, t, alpha) { const T = DS.tmp; L.x.save(); L.x.globalAlpha = alpha != null ? alpha : DS_BUF[t] != null ? DS_BUF[t] : 1; if (t === 'acquerello') L.x.globalCompositeOperation = 'multiply'; L.x.drawImage(T, 0, 0); L.x.restore(); T.getContext('2d').clearRect(0, 0, T.width, T.height); }
 
 /* ---------- 🪣 secchiello: riempie l'area chiusa guardando tutti i livelli visibili ---------- */
 function dsFill(L, x0, y0) {
@@ -12393,6 +12951,7 @@ function dsFill(L, x0, y0) {
 
 /* ---------- 📚 lezione: guida, «Guarda», passi, «Ora da sola» ---------- */
 function dsLesson() {
+  if (DS.simple) { dsBar(); dsGuide(); return; }
   const box = $('de-lez'); if (!DS.proj) { box.hidden = true; dsGuide(); return; }
   const P = DS.proj, st = P.passi[DS.step];
   box.hidden = false;
@@ -12403,15 +12962,15 @@ function dsLesson() {
     $('dl-fin').onclick = () => dsSaveAsk();
     dsGuide(); return;
   }
-  const tool = st.tool || P.tool, col = st.col || P.col, sp = st.w || P.w || 0;
+  const tool = st.tool || (DS.neon ? 'neon' : P.tool), col = st.col || (DS.neon ? DS.col : P.col), sp = st.w || P.w || 0;
   DS.tool = tool; DS.col = dsCol(col); if (sp) DS.w = sp; dsTools(); dsSide();
-  box.innerHTML = '<div class="ds-lt"><b>' + P.ic + ' Passo ' + (DS.step + 1) + ' di ' + P.passi.length + '</b><p>' + esc(st.t) + '</p><small>Strumento: ' + esc((DS_TOOLS.find(x => x[0] === tool) || ['', '', tool])[2]) + ' · colore ' + esc(col.replace('verdechiaro', 'verde chiaro').replace(/^(blu|g)(\d)$/, (m, a, n) => (a === 'g' ? 'grigio ' : 'blu ') + n)) + (sp && tool !== 'secchiello' ? ' · spessore ' + (sp <= 5 ? 'sottile' : sp <= 14 ? 'medio' : 'spesso') : '') + '</small></div>' +
+  box.innerHTML = '<div class="ds-lt"><b>' + P.ic + ' Passo ' + (DS.step + 1) + ' di ' + P.passi.length + '</b><p>' + esc(st.t) + '</p><small>Strumento: ' + esc((DS_TOOLS.find(x => x[0] === tool) || ['', '', tool === 'neon' ? 'Neon' : tool])[2]) + ' · colore ' + esc((DS.neon ? 'a scelta' : col).replace('verdechiaro', 'verde chiaro').replace(/^(blu|g)(\d)$/, (m, a, n) => (a === 'g' ? 'grigio ' : 'blu ') + n)) + (sp && tool !== 'secchiello' ? ' · spessore ' + (sp <= 5 ? 'sottile' : sp <= 14 ? 'medio' : 'spesso') : '') + '</small></div>' +
     '<div class="ds-lb"><button type="button" class="btn small ghost" id="dl-pr"' + (DS.step ? '' : ' disabled') + '>←</button>' + (st.g && st.g.some(g => !['dot', 'txt', 'sun'].includes(g[0])) ? '<button type="button" class="btn small ghost" id="dl-see">▶ Guarda</button>' : '') +
-    '<button type="button" class="btn small ghost" id="dl-gd">' + (DS.guide ? '🙈 Guida' : '👁️ Guida') + '</button><button type="button" class="btn small" id="dl-nx">' + (DS.step < P.passi.length - 1 ? 'Fatto →' : 'Ora da sola →') + '</button></div>';
+    '<button type="button" class="btn small ghost" id="dl-gd">' + (DS.guide ? '🙈 Guida' : '👁️ Guida') + '</button><button type="button" class="btn small" id="dl-nx">' + (DS.step < P.passi.length - 1 ? 'Fatto →' : DS.quad ? '✓ Ho finito' : 'Ora da sola →') + '</button></div>';
   $('dl-pr').onclick = () => { if (DS.step) { DS.step--; dsTitle(); dsLesson(); } };
   if ($('dl-see')) $('dl-see').onclick = () => dsGuide(true);
   $('dl-gd').onclick = () => { DS.guide = !DS.guide; dsLesson(); };
-  $('dl-nx').onclick = () => { if (DS.step < P.passi.length - 1) { DS.step++; dsTitle(); dsLesson(); dsDirty(); } else dsToSolo(); };
+  $('dl-nx').onclick = () => { if (DS.step < P.passi.length - 1) { DS.step++; dsTitle(); dsLesson(); dsDirty(); } else if (DS.quad) dqFinish(); else dsToSolo(); };
   dsGuide();
 }
 function dsGuideHtml(prims, cls, color, w) {
@@ -12432,11 +12991,11 @@ function dsGuideHtml(prims, cls, color, w) {
   }).join('');
 }
 function dsGuide(anim) {
-  const G = DS.guideEl; let h = '';
+  const G = DS.guideEl, gp = DS.neon ? '#8b90b8' : '#9aa7b8', gc = DS.neon ? '#ffffff' : '#2563eb'; let h = '';
   if (DS.sym) h += '<line x1="600" y1="0" x2="600" y2="900" class="ds-axis"/>';
   if (DS.proj && !DS.solo && DS.guide) {
     const P = DS.proj;
-    h += P.passi.slice(0, DS.step).map(s => dsGuideHtml(s.g || [], 'ds-gp', '#9aa7b8', s.w || P.w)).join('') + dsGuideHtml(P.passi[DS.step].g || [], 'ds-g', '#2563eb', P.passi[DS.step].w || P.w);
+    h += P.passi.slice(0, DS.step).map(s => dsGuideHtml(s.g || [], 'ds-gp', gp, s.w || P.w)).join('') + dsGuideHtml(P.passi[DS.step].g || [], 'ds-g', gc, P.passi[DS.step].w || P.w);
   }
   G.innerHTML = h;
   if (anim) G.querySelectorAll('.ds-g').forEach((e, i) => { try { const len = e.getTotalLength(); e.style.strokeDasharray = len; e.style.strokeDashoffset = len; e.getBoundingClientRect(); e.style.transition = 'stroke-dashoffset 1.1s ease ' + (i * 0.9) + 's'; e.style.strokeDashoffset = 0; setTimeout(() => { e.style.transition = ''; e.style.strokeDasharray = ''; e.style.strokeDashoffset = ''; }, 1200 + i * 900); } catch (x) {} });
@@ -12444,7 +13003,7 @@ function dsGuide(anim) {
 function dsFlatten(maxW) {
   const W = DS.layers[0] ? DS.layers[0].c.width : DS_W * DS_S, H = DS.layers[0] ? DS.layers[0].c.height : DS_H * DS_S, k = maxW ? Math.min(1, maxW / W) : 1;
   const c = document.createElement('canvas'); c.width = Math.round(W * k); c.height = Math.round(H * k); const x = c.getContext('2d');
-  x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); DS.layers.forEach(L => { if (L.vis) { x.globalAlpha = L.op; x.drawImage(L.c, 0, 0, c.width, c.height); } }); x.globalAlpha = 1; return c;
+  x.fillStyle = DS.neon ? '#07070f' : '#fff'; x.fillRect(0, 0, c.width, c.height); DS.layers.forEach(L => { if (L.vis) { x.globalAlpha = L.op; x.drawImage(L.c, 0, 0, c.width, c.height); } }); x.globalAlpha = 1; return c;
 }
 async function dsToSolo() {
   const guided = dsFlatten(480).toDataURL('image/jpeg', 0.8);
@@ -12455,43 +13014,425 @@ async function dsToSolo() {
 
 /* ---------- 💾 salvare nel museo ---------- */
 function dsSaveAsk() {
+  if (DS.quad) return dqFinish();
   const def = DS.proj ? DS.proj.n : (DS.title || ''), s = dsState();
   const sale = [['libera', '🖌️ Sala della fantasia']].concat(DIS_FASI.map(f => [f.id, f.ic + ' ' + f.sala])), defS = DS.o.sala || (DS.proj ? DS.proj.f : 'libera');
+  if (defS === 'quad') sale.push(['quad', '📒 Sala dei quaderni']);
   openModal('<div style="font-size:46px">🏛️</div><div class="big" style="font-size:22px">Nel museo</div><label class="ds-fl">Titolo del quadro<input id="dsv-t" maxlength="60" value="' + esc(def) + '"></label><label class="ds-fl">In quale sala<select id="dsv-s">' + sale.map(x => '<option value="' + x[0] + '"' + (x[0] === defS ? ' selected' : '') + '>' + esc(x[1]) + '</option>').join('') + '</select></label>' +
     '<button type="button" class="btn" id="dsv-ok" data-focus>Appendi il quadro</button> <button type="button" class="btn ghost" id="dsv-no">Non ancora</button>', ['#c2410c', '#ffedd5']);
   $('dsv-no').onclick = closeModal;
-  $('dsv-ok').onclick = async () => { const t = $('dsv-t').value.trim() || 'Senza titolo', sa = $('dsv-s').value; closeModal(); const before = s.museo.length; await dsStore(t, sa); if (DS.proj && DS.solo) { const s2 = dsState(); s2.done[DS.proj.id] = todayIso(); dsSave(s2); DSDB.del('bozza'); DS.dirty = false; } dsCelebrate(before); };
+  $('dsv-ok').onclick = async () => { const t = $('dsv-t').value.trim() || 'Senza titolo', sa = $('dsv-s').value; closeModal(); const before = dsNPrem(s); await dsStore(t, sa); if (DS.proj && DS.solo) { const s2 = dsState(); s2.done[DS.proj.id] = todayIso(); dsSave(s2); DSDB.del('bozza'); DS.dirty = false; } dsCelebrate(before); };
 }
-const DS_TEC = { matita: 'matita', pennarello: 'pennarelli', pastello: 'pastelli', acquerello: 'acquerello', sfumino: 'sfumino', secchiello: 'colori pieni', linea: 'righello', rett: 'forme', ovale: 'forme', gomma: '' };
+const DS_TEC = { neon: 'neon', matita: 'matita', pennarello: 'pennarelli', pastello: 'pastelli', acquerello: 'acquerello', sfumino: 'sfumino', secchiello: 'colori pieni', linea: 'righello', rett: 'forme', ovale: 'forme', gomma: '' };
 async function dsStore(t, sala) {
   DS.saving = true;
   const s = dsState(), id = DS.o.qid && !/con la guida/.test(t) ? DS.o.qid : 'q' + Date.now().toString(36);
+  clearTimeout(DS.bt);
   const big = dsFlatten(), th = dsFlatten(320).toDataURL('image/jpeg', 0.72), blob = await new Promise(r => big.toBlob(r, 'image/jpeg', 0.9));
-  await DSDB.put('img-' + id, blob); await DSDB.put('lay-' + id, { layers: await dsLayersData(), act: DS.act, step: DS.step });
+  await DSDB.put('img-' + id, blob); await DSDB.put('lay-' + id, { layers: await dsLayersData(), act: DS.act, step: DS.step, quad: DS.quad ? DS.quad.id : '', neon: DS.neon ? 1 : 0, simple: DS.simple ? 1 : 0 });
   const tec = [...new Set([...DS.tec].map(k => DS_TEC[k]).filter(Boolean))].join(', ');
-  const old = s.museo.find(q => q.id === id), q = { id, t, d: todayIso(), sala: sala || (DS.proj ? DS.proj.f : 'libera'), tec, th, pid: DS.proj ? DS.proj.id : '' };
+  const old = s.museo.find(q => q.id === id), q = { id, t, d: todayIso(), sala: sala || (DS.proj ? DS.proj.f : 'libera'), tec, th, pid: DS.proj && !DS.quad ? DS.proj.id : '' };
+  if (DS.quad) q.quad = DS.quad.id;
   if (old) Object.assign(old, q, { top: old.top }); else s.museo.push(q);
   dsSave(s); DS.o.qid = id; DS.saving = false; DS.dirty = false;
-  if (!DS.proj) DSDB.del('bozza');
+  if (!DS.proj && !DS.quad) DSDB.del('bozza');
   return q;
 }
 function dsCelebrate(before) {
-  const s = dsState(), n = s.museo.length, arr = DS_ARR.find(a => a[0] > before && a[0] <= n), liv = dsLiv(before) !== dsLiv(n) ? dsLiv(n) : '';
+  const s = dsState(), n = dsNPrem(s), tot = s.museo.length, arr = DS_ARR.find(a => a[0] > before && a[0] <= n), liv = dsLiv(before) !== dsLiv(n) ? dsLiv(n) : '';
   const extra = (liv ? '<p style="font-weight:800">🎉 Ora è «' + esc(liv) + '»!</p>' : '') + (arr ? '<p style="font-weight:800">' + arr[1] + ' Nel museo arriva ' + esc(arr[2]) + '!</p>' : '');
-  openModal('<div style="font-size:52px">🖼️</div><div class="big" style="font-size:22px">Quadro appeso!</div><p style="font-weight:700">Il museo ha ' + n + (n === 1 ? ' quadro' : ' quadri') + '.</p>' + extra + '<button type="button" class="btn" id="dc-m" data-focus>Vai al museo</button> <button type="button" class="btn ghost" id="dc-c">Continua a disegnare</button>', ['#c2410c', '#ffedd5']);
+  openModal('<div style="font-size:52px">🖼️</div><div class="big" style="font-size:22px">Quadro appeso!</div><p style="font-weight:700">Il museo ha ' + dsQuanti(tot) + '.</p>' + extra + '<button type="button" class="btn" id="dc-m" data-focus>Vai al museo</button> <button type="button" class="btn ghost" id="dc-c">Continua a disegnare</button>', ['#c2410c', '#ffedd5']);
   $('dc-m').onclick = () => { closeModal(); dsClose(true); dsView = 'museo'; dsSala = null; go('disegno'); };
   $('dc-c').onclick = closeModal;
 }
 async function dsClose(force) {
-  if (!DS) return;
-  if (!force && DS.dirty && !DS.proj) { await dsBozza(); toastV2('Disegno conservato: lo ritrovi in «Tela libera»'); }
-  else if (!force && DS.dirty && DS.proj) await dsBozza();
+  if (!DS || DS.closing) return;
+  DS.closing = true; clearTimeout(DS.bt); clearInterval(DS.clock);
+  if (!force && DS.dirty && !DS.game) { await dsBozza(); if (DS.quad) toastV2('Disegno conservato: lo ritrovi nella sua scheda'); else if (!DS.proj) toastV2('Disegno conservato: lo ritrovi in «Disegno libero»'); }
   window.removeEventListener('resize', dsFit);
+  const old = DS.layers; setTimeout(() => old.forEach(L => { L.c.width = L.c.height = 1; }), 4000); /* Safari libera la memoria, dopo gli eventuali salvataggi in corso */
   const ov = $('ds-ed'); if (ov) ov.remove(); document.body.classList.remove('ds-open');
   if (DS.ric) try { URL.revokeObjectURL(DS.ric); } catch (e) {}
   DS = null; if (current === 'disegno') PAGES.disegno($('p-disegno'));
 }
 if (!$('p-disegno')) { const s = document.createElement('section'); s.id = 'p-disegno'; s.dataset.page = ''; s.hidden = true; $('main').appendChild(s); }
+
+/* ================= 📒 I MIEI QUADERNI (dentro 🎨 Disegno) =================
+   Bacheca dei quaderni → griglia delle schede → tela semplice (quella di disegno.js) oppure pixel art.
+   Due giochi: ⏱️ Disegno a tempo e 🔎 Trova l'intruso. Contenuti: data/domande/disegno-quaderni.js.
+   Nessun premio, di proposito: niente stelle, punti, livelli, gemme, giorni di fila o punteggi.
+   Dati (tutti facoltativi, quelli di prima non cambiano):
+     store 'disegno'      → quad: { id: 1 } per i disegni finiti
+     store 'disegno-quad' → riepilogo per i genitori: { quaderno: { f: fatti, t: totale } }
+     IndexedDB 'mondo-disegni' → 'bozza-q-<id>' (una bozza per disegno) */
+const dqLists = () => ({ kawaii: DQ_KAWAII, animali: DQ_ANIMALI, neon: DQ_NEON, pixel: DQ_PIXEL });
+const dqList = q => dqLists()[q] || [];
+const dqAll = () => DIS_QUAD.reduce((a, q) => a.concat(dqList(q.id)), []);
+const dqFind = id => dqAll().find(d => d.id === id) || null;
+const dqBook = d => DIS_QUAD.find(q => dqList(q.id).includes(d)) || DIS_QUAD[0];
+const dqIsPix = d => !!d.righe;
+const dqDone = (s, id) => !!(s.quad && s.quad[id]);
+let dqSel = 'kawaii';
+
+function dqSummary(s) {
+  const o = {}; DIS_QUAD.forEach(q => { const L = dqList(q.id); o[q.id] = { f: L.filter(d => dqDone(s, d.id)).length, t: L.length }; });
+  if (JSON.stringify(store.get('disegno-quad', null)) === JSON.stringify(o)) return;
+  if (store.get('disegno-quad', null) || Object.values(o).some(x => x.f)) store.set('disegno-quad', o);
+}
+
+/* ---------- anteprime: disegnate dai dati (mai immagini esterne) ---------- */
+const dqCache = {};
+function dqPrim(x, g) {
+  const k = g[0];
+  if (k === 'p') return x.stroke(new Path2D(g[1]));
+  x.beginPath();
+  if (k === 'l') { x.moveTo(g[1], g[2]); x.lineTo(g[3], g[4]); }
+  else if (k === 'c') x.arc(g[1], g[2], g[3], 0, Math.PI * 2);
+  else if (k === 'e') x.ellipse(g[1], g[2], g[3], g[4], 0, 0, Math.PI * 2);
+  else if (k === 'r') x.rect(g[1], g[2], g[3], g[4]);
+  else return;
+  x.stroke();
+}
+const dqIsLine = g => ['l', 'c', 'e', 'r', 'p'].includes(g[0]);
+const dqPrims = d => d.passi.reduce((a, p) => a.concat((p.g || []).filter(dqIsLine)), []);
+/* riempie nel canvas piccolo le zone chiuse intorno ai pallini, come farà il secchiello (una sola lettura e scrittura) */
+function dqFlood(x, W, H, dots) {
+  const im = x.getImageData(0, 0, W, H), d = im.data, src = new Uint8ClampedArray(d), mask = new Uint8Array(W * H), stack = new Int32Array(W * H * 4 + 4);
+  dots.forEach((g, num) => {
+    const sx = Math.round(g[1] * W / DS_W), sy = Math.round(g[2] * H / DS_H); if (sx < 0 || sy < 0 || sx >= W || sy >= H) return;
+    const i0 = (sy * W + sx) * 4, R = src[i0], G = src[i0 + 1], B = src[i0 + 2], mark = num + 1, box = [sx, sy, sx, sy]; let top = 0; stack[top++] = sy * W + sx;
+    while (top) {
+      const i = stack[--top], k = i * 4; if (mask[i] === mark || Math.abs(src[k] - R) + Math.abs(src[k + 1] - G) + Math.abs(src[k + 2] - B) > 60) continue;
+      mask[i] = mark; const px = i % W, py = (i - px) / W;
+      if (px < box[0]) box[0] = px; if (px > box[2]) box[2] = px; if (py < box[1]) box[1] = py; if (py > box[3]) box[3] = py;
+      if (px) stack[top++] = i - 1; if (px < W - 1) stack[top++] = i + 1; if (py) stack[top++] = i - W; if (py < H - 1) stack[top++] = i + W;
+    }
+    const n = parseInt(dsCol(g[3]).slice(1), 16), C = [n >> 16, n >> 8 & 255, n & 255];
+    for (let py = Math.max(0, box[1] - 1); py <= Math.min(H - 1, box[3] + 1); py++) for (let px = Math.max(0, box[0] - 1); px <= Math.min(W - 1, box[2] + 1); px++) {
+      const i = py * W + px, inside = mask[i] === mark;
+      if (!inside && mask[i - 1] !== mark && mask[i + 1] !== mark && mask[i - W] !== mark && mask[i + W] !== mark) continue;
+      const k = i * 4, a = inside ? 1 : (src[k] + src[k + 1] + src[k + 2]) / 765;   /* sul bordo sfumato la linea resta scura */
+      for (let c = 0; c < 3; c++) d[k + c] = inside ? C[c] : src[k + c] * (1 - a) + C[c] * a;
+    }
+  });
+  x.putImageData(im, 0, 0);
+}
+/* le anteprime si preparano una per volta quando si entra in Disegno, così la bacheca si apre senza scatti */
+let dqWarming = false;
+function dqWarm() {
+  if (dqWarming) return; dqWarming = true;
+  const L = DIS_QUAD.map(q => dqList(q.id)[0]).filter(Boolean).concat(dqAll());
+  const next = () => { const d = L.shift(); if (!d) return; dqThumb(d); setTimeout(next, 30); };
+  setTimeout(next, 300);
+}
+function dqPixCanvas(d, cells) {
+  const c = document.createElement('canvas'); c.width = d.w; c.height = d.h; const x = c.getContext('2d');
+  cells.forEach((v, i) => { if (v) { x.fillStyle = v; x.fillRect(i % d.w, Math.floor(i / d.w), 1, 1); } });
+  return c;
+}
+/* immagine quadrata con le caselle nette */
+function dqPixImage(d, cells, size) {
+  const c = document.createElement('canvas'); c.width = c.height = size; const x = c.getContext('2d'), k = Math.floor(size / Math.max(d.w, d.h));
+  x.fillStyle = '#fff'; x.fillRect(0, 0, size, size); x.imageSmoothingEnabled = false;
+  x.drawImage(dqPixCanvas(d, cells), (size - d.w * k) / 2, (size - d.h * k) / 2, d.w * k, d.h * k);
+  return c;
+}
+const dqTarget = d => d.righe.join('').split('').map(ch => ch === '.' ? '' : d.pal[ch].toLowerCase());
+/* o: line (senza colore) · skip (indice della linea che manca) · mark (indice evidenziato in arancione) */
+function dqThumb(d, o) {
+  o = o || {}; const key = d.id + '|' + (o.line ? 1 : 0) + '|' + o.skip + '|' + o.mark;
+  if (dqCache[key]) return dqCache[key];
+  if (dqIsPix(d)) return (dqCache[key] = dqPixImage(d, dqTarget(d), 360).toDataURL('image/png'));
+  const W = 400, H = 300, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d', { willReadFrequently: true });
+  x.fillStyle = d.neon ? '#07070f' : '#fff'; x.fillRect(0, 0, W, H); x.lineCap = x.lineJoin = 'round';
+  x.save(); x.scale(W / DS_W, H / DS_H);
+  const P = dqPrims(d), w = d.w || 8;
+  if (d.neon) {
+    const col = dsCol(d.col);
+    [[w * 3.4, 0.22, col], [w * 1.9, 0.5, col], [w * 0.8, 1, '#fff']].forEach(v => { x.lineWidth = v[0]; x.globalAlpha = v[1]; x.strokeStyle = v[2]; P.forEach((g, i) => { if (i !== o.skip) dqPrim(x, g); }); });
+  } else {
+    x.lineWidth = Math.max(9, w * 1.2); x.strokeStyle = '#222222';
+    P.forEach((g, i) => { if (i !== o.skip) dqPrim(x, g); });
+  }
+  x.restore();
+  if (!d.neon && !o.line) dqFlood(x, W, H, d.passi.reduce((a, p) => a.concat((p.g || []).filter(g => g[0] === 'dot')), []));
+  if (!o.line) (d.neri || []).forEach(n => { x.fillStyle = '#222222'; x.beginPath(); x.ellipse(n[0] * W / DS_W, n[1] * H / DS_H, n[2] * W / DS_W, n[3] * H / DS_H, 0, 0, Math.PI * 2); x.fill(); });
+  if (o.mark != null) { x.save(); x.scale(W / DS_W, H / DS_H); x.strokeStyle = '#ea580c'; x.lineWidth = 22; dqPrim(x, P[o.mark]); x.restore(); }
+  return (dqCache[key] = c.toDataURL('image/png'));
+}
+const dqImg = (d, o) => '<img class="dq-img' + (d.neon ? ' neon' : '') + '" alt="" src="' + dqThumb(d, o) + '">';
+
+/* ---------- pagine ---------- */
+function dqGo(v) { dsView = v; PAGES.disegno($('p-disegno')); window.scrollTo(0, 0); }
+function dqView(el, s) {
+  if (dsView === 'quad') { dqBoard(el, s); return true; }
+  if (dsView === 'quadg') { dqGrid(el, s); return true; }
+  if (dsView === 'intr') { dqIntrusoPage(el); return true; }
+  return false;
+}
+function dqBoard(el, s) {
+  el.innerHTML = dsBack(el, '<h1 class="v2-h1">📒 I miei quaderni</h1><div class="dq-board">' + DIS_QUAD.map(q => {
+    const L = dqList(q.id), f = L.filter(d => dqDone(s, d.id)).length;
+    return '<button type="button" class="dq-book" data-book="' + q.id + '" style="--qc:' + q.colore + '"' + (L.length ? '' : ' disabled') + '><i class="dq-pin" aria-hidden="true"></i>' + (L.length ? dqImg(L[0]) : '<span class="dq-img vuoto">' + q.ic + '</span>') +
+      '<b>' + q.ic + ' ' + esc(q.nome) + '</b><small>' + (L.length ? f + (f === 1 ? ' fatto su ' : ' fatti su ') + L.length : 'in arrivo') + '</small></button>';
+  }).join('') + '</div><h2 class="dq-h2">Due giochi con i quaderni</h2><div class="dq-games">' +
+    '<button type="button" class="ds-door" id="dq-tempo"><span class="dq-gi">⏱️</span><span><b>Disegno a tempo</b><small>Guardi il modello, poi lo disegni come lo ricordi</small></span></button>' +
+    '<button type="button" class="ds-door" id="dq-intr"><span class="dq-gi">🔎</span><span><b>Trova l’intruso</b><small>Sei disegni: uno non va con gli altri</small></span></button></div>');
+  dsWireBack(el);
+  el.querySelectorAll('[data-book]').forEach(b => b.onclick = () => { dqSel = b.dataset.book; dqGo('quadg'); });
+  $('dq-tempo').onclick = dqTimeAsk;
+  $('dq-intr').onclick = () => { dqIn = null; dqGo('intr'); };
+}
+function dqGrid(el, s) {
+  const q = DIS_QUAD.find(x => x.id === dqSel) || DIS_QUAD[0], L = dqList(q.id);
+  el.innerHTML = dsBack(el, '<h1 class="v2-h1">' + q.ic + ' ' + esc(q.nome) + '</h1><p class="v2-sub">' + esc(q.sotto) + '</p><div class="dq-grid" style="--qc:' + q.colore + '">' + L.map(d =>
+    '<button type="button" class="dq-sheet' + (dqDone(s, d.id) ? ' ok' : '') + '" data-qd="' + d.id + '"><i class="dq-tape" aria-hidden="true"></i>' + dqImg(d) + '<b>' + esc(d.n) + '</b>' + (dqDone(s, d.id) ? '<span class="dq-ok" role="img" aria-label="già fatto">✓</span>' : '') + '</button>').join('') + '</div>', 'Quaderni');
+  dsWireBack(el);
+  el.querySelectorAll('[data-qd]').forEach(b => b.onclick = () => dqOpen(dqFind(b.dataset.qd)));
+}
+async function dqOpen(d) {
+  const bz = await DSDB.get('bozza-q-' + d.id);
+  const start = cont => dqIsPix(d) ? dqPixel(d, cont || {}) : dsEditor({ quad: d, simple: true, cont, qid: cont && cont.qid });
+  if (!bz || !(bz.layers || bz.cells)) return start();
+  openModal('<div class="dq-mimg">' + dqImg(d) + '</div><div class="big" style="font-size:24px">Avevi cominciato questo disegno</div><div class="row center"><button type="button" class="btn ds-go" id="dqb-c" data-focus>Continua</button><button type="button" class="btn ghost" id="dqb-n">Ricomincia</button></div>', ['#c2410c', '#ffedd5']);
+  $('dqb-c').onclick = () => { closeModal(); start(bz); };
+  $('dqb-n').onclick = async () => { closeModal(); await DSDB.del('bozza-q-' + d.id); start(); };
+}
+function dqMarkDone(d) { const s = dsState(); s.quad = Object.assign({}, s.quad); s.quad[d.id] = 1; dsSave(s); dqSummary(s); }
+function dqBackToBook(d) {
+  dqSel = dqBook(d).id; dsView = 'quadg';
+  if (current === 'disegno') PAGES.disegno($('p-disegno'));
+  const c = document.querySelector('[data-qd="' + d.id + '"]'); if (c) c.scrollIntoView({ block: 'nearest' });
+  toastV2('Salvato nel museo, nella Sala dei quaderni');
+}
+/* «Ho finito» sulla tela: il disegno va nel museo, la scheda prende il segno ✓ */
+async function dqFinish() {
+  if (!DS || DS.finishing) return;
+  const t = document.createElement('canvas'); t.width = 300; t.height = 225; const x = t.getContext('2d');
+  DS.layers.forEach(L => { if (L.vis) x.drawImage(L.c, 0, 0, 300, 225); });
+  if (!x.getImageData(0, 0, 300, 225).data.some((v, i) => i % 4 === 3 && v)) return toastV2('Il foglio è ancora vuoto: disegna qualcosa e poi tocca «Ho finito»');
+  DS.finishing = true; const d = DS.quad;
+  const k = dsBkey(); await dsStore(DS.title || d.n, 'quad'); dqMarkDone(d); await DSDB.del(k);
+  await dsClose(true); dqBackToBook(d);
+}
+
+/* ================= 👾 pixel art ================= */
+let PX = null;
+function dqPixel(d, o) {
+  if (PX || DS) return;
+  const s = dsState(), ov = document.createElement('div'); ov.className = 'ds-ed ds-simple dp'; ov.id = 'dp-ed';
+  const n = d.w * d.h, pal = Object.keys(d.pal).map(k => d.pal[k].toLowerCase());
+  PX = { d, ov, pal, target: dqTarget(d), cells: o.cells && o.cells.length === n ? o.cells.slice() : new Array(n).fill(''), mode: o.mode === 'occhio' ? 'occhio' : 'num', col: pal[0], gom: false, undo: [], marks: new Set(), pen: s.opts.pen !== 0 && s.opts.pen !== false, qid: o.qid || '', dirty: false };
+  ov.innerHTML = '<div class="ds-top"><button type="button" class="ds-ib" id="de-x" aria-label="Chiudi">✕</button><b class="ds-ttl">👾 ' + esc(d.n) + '</b>' +
+    '<div class="dp-mode" role="group" aria-label="Modo"><button type="button" id="dp-num">🔢 Con i numeri</button><button type="button" id="dp-occ">👀 A occhio</button></div><button type="button" class="ds-ib ds-penb" id="dp-penb" hidden></button></div>' +
+    '<div class="ds-body"><div class="dp-left" id="dp-left"></div><div class="ds-stage" id="dp-stage"><canvas class="dp-cv" id="dp-cv" aria-label="Griglia da colorare"></canvas></div><div class="dp-model" id="dp-model"><b>Modello</b><img alt="Il modello" src="' + dqThumb(d) + '"></div><div class="ds-pop" id="de-pop" hidden></div></div>' +
+    '<p class="ds-penhelp" id="dp-help" hidden>Con la Apple Pencil: tocca o trascina la punta sulle caselle.</p>' +
+    '<div class="ds-bar"><button type="button" class="ds-bb undo" id="dp-un"><span>↶</span> Annulla</button><div class="ds-step"><div><p id="dp-msg" aria-live="polite"></p></div></div><button type="button" class="ds-bb" id="dp-chk">🔍 Controlla</button><button type="button" class="ds-bb go" id="dp-fin">✓ Ho finito</button></div>';
+  document.body.appendChild(ov); document.body.classList.add('ds-open');
+  $('de-x').onclick = () => dqPixClose();
+  const mode = m => { PX.mode = m; dqPixUI(); dqPixFit(); dqPixDirty(); };
+  $('dp-num').onclick = () => mode('num'); $('dp-occ').onclick = () => mode('occhio');
+  $('dp-penb').onclick = () => { PX.pen = !PX.pen; const st = dsState(); st.opts.pen = PX.pen ? 1 : 0; dsSave(st); dqPixUI(); };
+  $('dp-un').onclick = () => { const u = PX.undo.pop(); if (!u) return toastV2('Niente da annullare'); u.forEach((v, i) => { PX.cells[i] = v; }); PX.marks.clear(); dqPixDraw(); dqPixDirty(); };
+  $('dp-chk').onclick = () => {
+    PX.marks = new Set(PX.cells.map((v, i) => (PX.mode === 'num' ? v !== PX.target[i] : (v || '#ffffff') !== (PX.target[i] || '#ffffff')) ? i : -1).filter(i => i >= 0)); dqPixDraw();
+    $('dp-msg').textContent = PX.marks.size ? 'Ho cerchiato le caselle diverse dal modello. Puoi cambiarle, oppure lasciarle a modo tuo.' : 'È uguale al modello, casella per casella.';
+  };
+  $('dp-fin').onclick = dqPixFinish;
+  window.addEventListener('resize', dqPixFit);
+  dqPixInput($('dp-cv'));
+  dqPixUI(); dqPixFit();
+}
+function dqPixUI() {
+  const box = $('dp-left'), num = PX.mode === 'num';
+  const sw = (c, i) => '<button type="button" class="dp-sw' + (!PX.gom && PX.col === c ? ' on' : '') + '" data-c="' + c + '" aria-label="Colore ' + (i + 1) + '" aria-pressed="' + (!PX.gom && PX.col === c) + '"><i style="background:' + c + '"></i>' + (i < 0 ? '' : '<b>' + (i + 1) + '</b>') + '</button>';
+  const extra = !PX.gom && !PX.pal.includes(PX.col);
+  box.innerHTML = '<div class="dp-pal">' + PX.pal.map(sw).join('') + '</div><button type="button" class="ds-big' + (extra ? ' on' : '') + '" id="dp-more"><span>' + (extra ? '<i class="ds-cur" style="background:' + PX.col + '"></i>' : '🎨') + '</span><small>Altri colori</small></button>' +
+    '<button type="button" class="ds-big' + (PX.gom ? ' on' : '') + '" id="dp-gom" aria-pressed="' + PX.gom + '"><span>🧽</span><small>Gomma</small></button>';
+  box.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { PX.col = b.dataset.c; PX.gom = false; $('de-pop').hidden = true; dqPixUI(); });
+  $('dp-gom').onclick = () => { PX.gom = true; $('de-pop').hidden = true; dqPixUI(); };
+  $('dp-more').onclick = () => {
+    const p = $('de-pop'); if (!p.hidden) { p.hidden = true; return; }
+    p.innerHTML = DS_PAL.map(k => '<button type="button" class="ds-sw" style="background:' + dsCol(k) + '" data-x="' + dsCol(k) + '" aria-label="' + k + '"></button>').join(''); p.hidden = false;
+    p.querySelectorAll('[data-x]').forEach(b => b.onclick = () => { PX.col = b.dataset.x; PX.gom = false; p.hidden = true; dqPixUI(); });
+  };
+  $('dp-num').setAttribute('aria-pressed', num); $('dp-occ').setAttribute('aria-pressed', !num);
+  $('dp-model').hidden = num;
+  $('dp-msg').textContent = num ? 'Ogni numero è un colore: colora le caselle con lo stesso numero. Puoi anche usare altri colori.' : 'Guarda il modello piccolo e colora le caselle. Puoi anche usare altri colori.';
+  const pb = $('dp-penb'); pb.hidden = $('dp-help').hidden = !DS_PENSEEN; pb.textContent = PX.pen ? '✏️ Solo Pencil' : '✋ Pencil e dito'; pb.setAttribute('aria-pressed', PX.pen);
+}
+function dqPixFit() {
+  if (!PX) return;
+  const st = $('dp-stage'), cv = $('dp-cv'), d = PX.d, cs = getComputedStyle(st);
+  const cell = Math.max(16, Math.min(48, Math.floor((st.clientWidth - parseFloat(cs.paddingLeft) * 2) / d.w), Math.floor((st.clientHeight - parseFloat(cs.paddingTop) * 2) / d.h)));
+  const r = window.devicePixelRatio || 1; PX.cell = cell;
+  cv.style.width = d.w * cell + 'px'; cv.style.height = d.h * cell + 'px'; cv.width = d.w * cell * r; cv.height = d.h * cell * r;
+  cv.getContext('2d').setTransform(r, 0, 0, r, 0, 0);
+  dqPixDraw();
+}
+function dqPixDraw() {
+  const cv = $('dp-cv'), x = cv.getContext('2d'), d = PX.d, k = PX.cell;
+  x.fillStyle = '#fff'; x.fillRect(0, 0, d.w * k, d.h * k);
+  x.font = '800 ' + Math.max(13, Math.min(18, Math.round(k * 0.4))) + 'px ' + (getComputedStyle(document.body).fontFamily || 'sans-serif'); x.textAlign = 'center'; x.textBaseline = 'middle';
+  PX.cells.forEach((v, i) => {
+    const px = i % d.w * k, py = Math.floor(i / d.w) * k;
+    if (v) { x.fillStyle = v; x.fillRect(px, py, k, k); }
+    else if (PX.mode === 'num' && PX.target[i]) { x.fillStyle = '#5b6070'; x.fillText(String(PX.pal.indexOf(PX.target[i]) + 1), px + k / 2, py + k / 2 + 1); }
+  });
+  x.strokeStyle = '#c3c8d4'; x.lineWidth = 1; x.beginPath();
+  for (let i = 0; i <= d.w; i++) { x.moveTo(i * k + 0.5, 0); x.lineTo(i * k + 0.5, d.h * k); }
+  for (let j = 0; j <= d.h; j++) { x.moveTo(0, j * k + 0.5); x.lineTo(d.w * k, j * k + 0.5); }
+  x.stroke();
+  PX.marks.forEach(i => {
+    const cx = i % d.w * k + k / 2, cy = Math.floor(i / d.w) * k + k / 2;
+    [['#fff', 6], ['#c2410c', 3]].forEach(s => { x.strokeStyle = s[0]; x.lineWidth = s[1]; x.beginPath(); x.arc(cx, cy, k / 2 - 5, 0, Math.PI * 2); x.stroke(); });
+  });
+}
+function dqPixInput(cv) {
+  const at = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  const paint = (s, x, y) => {
+    const i = Math.floor(x / PX.cell), j = Math.floor(y / PX.cell); if (i < 0 || j < 0 || i >= PX.d.w || j >= PX.d.h) return;
+    const k = j * PX.d.w + i, v = PX.gom ? '' : PX.col; if (PX.cells[k] === v) return;
+    if (!s.old.has(k)) s.old.set(k, PX.cells[k]); PX.cells[k] = v; PX.marks.delete(k);
+  };
+  dsInput(cv, {
+    solo: () => PX.pen,
+    blocked: () => toastV2('✏️ Qui colora la Pencil. Per usare il dito tocca «Solo Pencil» in alto'),
+    penUsed: () => { if (PX) { dqPixUI(); dqPixFit(); } },
+    hover: () => {},
+    down: e => { if (!$('de-pop').hidden) { $('de-pop').hidden = true; return null; } const s = { old: new Map(), at: at(e) }; paint(s, s.at[0], s.at[1]); dqPixDraw(); return s; },
+    /* fra un punto e l'altro si passa a piccoli passi: trascinando in fretta non si saltano caselle */
+    move: (s, L) => {
+      for (const ev of L) { const [x, y] = at(ev), [a, b] = s.at, n = Math.max(1, Math.ceil(Math.hypot(x - a, y - b) / (PX.cell / 4))); for (let i = 1; i <= n; i++) paint(s, a + (x - a) * i / n, b + (y - b) * i / n); s.at = [x, y]; }
+      dqPixDraw();
+    },
+    up: s => { if (s.old.size) { PX.undo.push(s.old); if (PX.undo.length > 60) PX.undo.shift(); dqPixDirty(); } },
+    cancel: s => { s.old.forEach((v, i) => { PX.cells[i] = v; }); dqPixDraw(); }
+  });
+}
+function dqPixDirty() { PX.dirty = true; clearTimeout(PX.bt); PX.bt = setTimeout(dqPixBozza, 600); }
+const dqPixKey = () => PX.qid ? 'bozza-m-' + PX.qid : 'bozza-q-' + PX.d.id;
+async function dqPixBozza() { if (!PX || PX.saving) return; await DSDB.put(dqPixKey(), { cells: PX.cells.slice(), mode: PX.mode, qid: PX.qid, at: Date.now() }); }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && PX && PX.dirty) dqPixBozza(); });
+async function dqPixClose(done) {
+  if (!PX) return;
+  clearTimeout(PX.bt);
+  if (!done && PX.dirty) { await dqPixBozza(); toastV2('Disegno conservato: lo ritrovi nella sua scheda'); }
+  if (!PX) return;
+  window.removeEventListener('resize', dqPixFit); PX.ov.remove(); document.body.classList.remove('ds-open'); PX = null;
+  if (!done && current === 'disegno') PAGES.disegno($('p-disegno'));
+}
+async function dqPixFinish() {
+  if (!PX || PX.saving) return;
+  if (!PX.cells.some(v => v)) return toastV2('Le caselle sono ancora vuote: colorane qualcuna e poi tocca «Ho finito»');
+  PX.saving = true; clearTimeout(PX.bt);
+  const d = PX.d, s = dsState(), id = PX.qid || 'q' + Date.now().toString(36), cells = PX.cells.slice();
+  const blob = await new Promise(r => dqPixImage(d, cells, 800).toBlob(r, 'image/png'));
+  await DSDB.put('img-' + id, blob); await DSDB.put('lay-' + id, { pix: { id: d.id, cells }, quad: d.id });
+  const q = { id, t: d.n, d: todayIso(), sala: 'quad', tec: 'pixel art', th: dqPixImage(d, cells, 320).toDataURL('image/png'), pid: '', quad: d.id }, old = s.museo.find(x => x.id === id);
+  if (old) Object.assign(old, q, { top: old.top, t: old.t }); else s.museo.push(q);
+  dsSave(s); dqMarkDone(d); await DSDB.del(dqPixKey());
+  await dqPixClose(true); dqBackToBook(d);
+}
+
+/* ================= ⏱️ disegno a tempo ================= */
+let dqLast = '';
+function dqTimeAsk() {
+  const L = dqAll().filter(d => !dqIsPix(d) && !d.neon);
+  if (!L.length) return toastV2('Non ci sono ancora disegni per questo gioco');
+  openModal('<div style="font-size:46px">⏱️</div><div class="big" style="font-size:26px">Disegno a tempo</div><p>Guardi un disegno per 5 secondi, poi lo rifai come lo ricordi. Ti puoi fermare quando vuoi.</p><p>Quanto tempo vuoi per disegnare?</p><div class="row center">' +
+    [1, 2, 3].map(m => '<button type="button" class="btn ' + (m === 2 ? 'ds-go' : 'ghost') + '" data-min="' + m + '"' + (m === 2 ? ' data-focus' : '') + '>' + m + (m === 1 ? ' minuto' : ' minuti') + '</button>').join('') + '</div><div class="row center"><button type="button" class="btn ghost" id="dqt-no">Non ora</button></div>', ['#c2410c', '#ffedd5']);
+  $('dqt-no').onclick = closeModal;
+  $('modal-box').querySelectorAll('[data-min]').forEach(b => b.onclick = () => { closeModal(); dqTimeShow(+b.dataset.min * 60); });
+}
+function dqTimeShow(sec) {
+  const L = dqAll().filter(d => !dqIsPix(d) && !d.neon), others = L.filter(d => d.id !== dqLast), d = pick(others.length ? others : L); dqLast = d.id;
+  const o = document.createElement('div'); o.className = 'dq-full'; o.id = 'dq-show';
+  o.innerHTML = '<button type="button" class="ds-ib" id="dqs-x" aria-label="Chiudi">✕</button><h2>Guarda bene: ' + esc(d.n) + '</h2>' + dqImg(d) + '<p class="dq-count" id="dqs-n">5</p>';
+  document.body.appendChild(o); document.body.classList.add('ds-open');
+  let n = 5; const t = setInterval(() => { n--; if (n > 0) { $('dqs-n').textContent = n; return; } clearInterval(t); o.remove(); dsEditor({ quad: d, simple: true, game: { sec } }); }, 1000);
+  $('dqs-x').onclick = () => { clearInterval(t); o.remove(); document.body.classList.remove('ds-open'); };
+}
+function dqGameClock() {
+  const G = DS.game; if (!G.end) G.end = Date.now() + G.sec * 1000;
+  $('db-glass').innerHTML = '<svg viewBox="0 0 40 56" aria-hidden="true"><path d="M6 4h28v8L23 28l11 16v8H6v-8l11-16L6 12Z" fill="#fff" stroke="#8b6f47" stroke-width="3" stroke-linejoin="round"/><path class="su" d="M11 13h18L20 26Z" fill="#f2b33d"/><path class="giu" d="M9 50v-5l11-13 11 13v5Z" fill="#f2b33d"/></svg>';
+  const tick = () => {
+    if (!DS || !DS.game || DS.game.over) return;
+    const left = Math.max(0, Math.ceil((G.end - Date.now()) / 1000)), f = left / G.sec, el = $('db-time');
+    if (el) el.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') + ' ancora';
+    const su = DS.ov.querySelector('.su'), giu = DS.ov.querySelector('.giu');
+    if (su) { su.style.transform = 'scale(' + f + ')'; giu.style.transform = 'scaleY(' + (1 - f) + ')'; }
+    if (!left) dqGameEnd();
+  };
+  clearInterval(DS.clock); DS.clock = setInterval(tick, 250); tick();
+}
+function dqGameEnd() {
+  if (!DS || !DS.game || DS.game.over) return;
+  DS.game.over = true; clearInterval(DS.clock);
+  const d = DS.quad, o = document.createElement('div'); o.className = 'dq-full';
+  o.innerHTML = '<h2>Che cosa ti è venuto bene?</h2><div class="dq-pair"><figure>' + dqImg(d) + '<figcaption>Il modello</figcaption></figure><figure><img class="dq-img" alt="" src="' + dsFlatten(600).toDataURL('image/jpeg', 0.85) + '"><figcaption>Il tuo</figcaption></figure></div>' +
+    '<div class="row center"><button type="button" class="btn ds-go" id="dqe-new">Un altro disegno</button><button type="button" class="btn ghost" id="dqe-mus">💾 Mettilo nel museo</button><button type="button" class="btn ghost" id="dqe-end">Torna ai quaderni</button></div>';
+  DS.ov.appendChild(o);
+  const sec = DS.game.sec;
+  $('dqe-new').onclick = async () => { await dsClose(true); dqTimeShow(sec); };
+  $('dqe-mus').onclick = async e => { const b = e.currentTarget; b.disabled = true; await dsStore(d.n + ' (a tempo)', 'quad'); b.textContent = '✓ È nel museo'; };
+  $('dqe-end').onclick = () => { dsView = 'quad'; dsClose(true); };
+}
+
+/* ================= 🔎 trova l'intruso ================= */
+let dqIn = null;
+/* una linea da togliere che si veda davvero: l'anteprima deve cambiare abbastanza */
+function dqMissing(d) {
+  const n = dqPrims(d).length, data = src => { const i = new Image(); i.src = src; return i.decode().then(() => { const c = document.createElement('canvas'); c.width = 120; c.height = 90; const x = c.getContext('2d'); x.drawImage(i, 0, 0, 120, 90); return x.getImageData(0, 0, 120, 90).data; }); };
+  return data(dqThumb(d, { line: true })).then(async full => {
+    for (const k of shuffle(Array.from({ length: n }, (_, i) => i))) {
+      const b = await data(dqThumb(d, { line: true, skip: k })); let diff = 0;
+      for (let i = 0; i < b.length; i += 4) if (Math.abs(b[i] - full[i]) + Math.abs(b[i + 1] - full[i + 1]) > 60) diff++;
+      if (diff > 70 && diff < 1200) return k;
+    }
+    return -1;
+  });
+}
+async function dqRound(last) {
+  const books = DIS_QUAD.filter(q => dqList(q.id).length), big = books.filter(q => dqList(q.id).length >= 5 && books.length > 1);
+  if (big.length && Math.random() < 0.6) {
+    const q = pick(big), other = pick(books.filter(x => x.id !== q.id)), x = pick(dqList(other.id));
+    const items = shuffle(shuffle(dqList(q.id)).slice(0, 5).map(d => ({ src: dqThumb(d), neon: d.neon })).concat([{ src: dqThumb(x), neon: x.neon, bad: true }]));
+    return { id: x.id, items, why: '«' + x.n + '» viene dal quaderno ' + other.nome + '. Gli altri cinque vengono dal quaderno ' + q.nome + '.' };
+  }
+  for (const d of shuffle(dqAll().filter(d => !dqIsPix(d) && d.id !== last))) {
+    const k = await dqMissing(d); if (k < 0) continue;
+    const same = { src: dqThumb(d, { line: true }), neon: d.neon };
+    const items = shuffle([same, same, same, same, same, { src: dqThumb(d, { line: true, skip: k }), neon: d.neon, bad: true, show: dqThumb(d, { line: true, mark: k }) }]);
+    return { id: d.id, items, why: 'In questo mancava una parte di «' + d.n + '»: ora la vedi in arancione.' };
+  }
+  return null;
+}
+async function dqIntrusoPage(el) {
+  if (!dqIn) dqIn = { turn: 1, r: null };
+  const G = dqIn;
+  el.innerHTML = dsBack(el, '<h1 class="v2-h1">🔎 Trova l’intruso</h1>', 'Quaderni') + '<div id="dq-in"></div>';
+  $('ds-back').onclick = () => dqGo('quad');
+  if (G.turn > 6) {
+    $('dq-in').innerHTML = '<div class="card dq-end"><p><b>Abbiamo guardato tutti e sei i gruppi.</b></p><div class="row center"><button type="button" class="btn ds-go" id="dqi-again">Gioca ancora</button><button type="button" class="btn ghost" id="dqi-out">Torna ai quaderni</button></div></div>';
+    $('dqi-again').onclick = () => { dqIn = null; dqGo('intr'); }; $('dqi-out').onclick = () => dqGo('quad'); return;
+  }
+  if (!G.r) { $('dq-in').innerHTML = '<p class="v2-sub">Preparo i disegni…</p>'; const r = await dqRound(G.last); if (dqIn !== G || dsView !== 'intr') return; G.r = r; if (!r) { $('dq-in').innerHTML = '<p class="v2-sub">Non ci sono ancora abbastanza disegni.</p>'; return; } G.found = false; }
+  const r = G.r, box = $('dq-in'); if (!box) return;
+  box.innerHTML = '<p class="v2-sub">Gruppo ' + G.turn + ' di 6 · Quale non va con gli altri? Toccalo.</p><div class="dq-six">' + r.items.map((it, i) =>
+    '<button type="button" class="dq-sheet" data-i="' + i + '" aria-label="Disegno ' + (i + 1) + '"><img class="dq-img' + (it.neon ? ' neon' : '') + '" alt="" src="' + it.src + '"></button>').join('') + '</div><div class="dq-say" aria-live="polite"><p id="dqi-msg"></p><button type="button" class="btn ds-go" id="dqi-nx" hidden>Avanti ▶</button></div>';
+  const solved = () => {
+    const i = r.items.findIndex(x => x.bad), b = box.querySelector('[data-i="' + i + '"]'); b.classList.add('found'); if (r.items[i].show) b.querySelector('img').src = r.items[i].show;
+    $('dqi-msg').innerHTML = '<b>Trovato!</b> ' + esc(r.why); $('dqi-nx').hidden = false;
+  };
+  if (G.found) solved();
+  box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => {
+    if (G.found) return;
+    if (r.items[+b.dataset.i].bad) { G.found = true; solved(); }
+    else { $('dqi-msg').textContent = 'Riprova: guarda bene…'; b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); }
+  });
+  $('dqi-nx').onclick = () => { G.last = r.id; G.turn++; G.r = null; dqGo('intr'); };
+}
 
 /* ================= SALVATAGGIO: account Claude (remoto) + browser (locale) + copia di sicurezza =================
    SYNC.phase: 'start' | 'no-claude' | 'no-db' | 'no-user' | 'denied' | 'error' | 'ok'  */
@@ -12773,7 +13714,7 @@ function wireLinkWarn() { const w = $('io-lkw'); if (!w) return; w.addEventListe
 /* ---------- 📱 QR per i genitori: i progressi passano inquadrando lo schermo ---------- */
 const QR_BASE = 'https://f6kd4bp6sr-stack.github.io/mie-app/licenze/progressi.html#';
 function qrData(days) {
-  const P = 'mm2-', KEEP = ['days', 'prog', 'math-done', 'sci-done', 'games-done', 'tab-best', 'simon-best', 'clock-level', 'oro-passi', 'oro-esame20', 'scopi-visti', 'corpo-letto', 'corpo-kit', 'corpo-scena', 'cuoca-level', 'moves-done', 'path-day', 'gems', 'piggy', 'diff-level'], d = {};
+  const P = 'mm2-', KEEP = ['days', 'prog', 'math-done', 'sci-done', 'games-done', 'tab-best', 'simon-best', 'clock-level', 'oro-passi', 'oro-esame20', 'scopi-visti', 'corpo-letto', 'corpo-kit', 'corpo-scena', 'cuoca-level', 'moves-done', 'path-day', 'gems', 'piggy', 'diff-level', 'disegno-quad'], d = {};
   KEEP.forEach(k => { const v = store.get(k, undefined); if (v !== undefined) d[k] = v; });
   const ref = iso(addDays(new Date(), -days));
   const pd = store.get('prog-days', {}); d['prog-days'] = {}; Object.keys(pd).filter(x => x >= ref).forEach(x => d['prog-days'][x] = pd[x]);

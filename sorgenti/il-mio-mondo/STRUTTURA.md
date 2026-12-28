@@ -54,6 +54,11 @@ app/
 
 Regole: niente dati personali della bambina nel codice (nome, compleanno, copione del teatro e dati della classe restano solo sull'iPad); ogni contenuto nuovo passa da autore → revisore indipendente → controllo automatico.
 
+## 📒 I miei quaderni (dentro Disegno, 28/12/2026)
+- `data/domande/disegno-quaderni.js`: elenco `DIS_QUAD` e disegni `DQ_KAWAII`, `DQ_ANIMALI`, `DQ_NEON`, `DQ_PIXEL` (formato in testa al file; controllo in `tools/controlla.py`, che per leggerlo usa node).
+- `js/sezioni/disegno-quaderni.js`: bacheca, schede, anteprime, pixel art, giochi «Disegno a tempo» e «Trova l’intruso».
+- `js/sezioni/disegno.js`: tela semplice e completa (stesso foglio), neon, Apple Pencil (`dsInput`, `dsWidth`, `dsTilt`). Stile in `css/disegno.css`.
+
 ## Una domanda (data/domande/quiz/<materia>.json)
 ```
 {"id":"7h1fp","q":"Qual è il plurale di «uovo»?","ok":"uova","wrong":["uovi","uove"],"k":"riga chiave (max 12 parole)","e":"spiegazione per «Perché?»"}

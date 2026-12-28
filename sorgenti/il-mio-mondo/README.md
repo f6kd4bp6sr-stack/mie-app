@@ -57,6 +57,11 @@ Si salva solo `scopi-visti` (quali esempi sono stati aperti); va anche in Progre
 - Campo nuovo `w` (spessore consigliato) su progetto o passo: l'app imposta il cursore e disegna la guida più grossa o più fine.
 - `js/sezioni/disegno.js`: riquadro «💡 Come si disegna, e perché» (`DS_COME`, `dsComeHtml`) in Disegno e in Impara; riga di aiuto sotto «Spessore» (`DS_AIUTO`, `dsAiutoW`).
 
+## 📒 I miei quaderni e nuova grafica di Disegno (28/12/2026)
+- Quattro quaderni dentro Disegno (Kawaii 8, Animali 8, Neon 4, Pixel art 12), due giochi. **Nessun premio** (scelta del proprietario): niente stelle, punti, livelli; i disegni dei quaderni vanno nella «Sala dei quaderni» e non fanno crescere il museo.
+- Apple Pencil: quando tocca il foglio dito e palmo non disegnano («✏️ Solo Pencil», `opts.pen`); matita con pressione e inclinazione, pastello con pressione, acquerello più intenso; pennarello e neon quasi costanti. **Non ancora provata con una Pencil vera.**
+- Dati nuovi, facoltativi: `disegno.quad` (disegni finiti), `disegno-quad` (riepilogo fatti/totale), bozze `bozza-q-<id>` in `mondo-disegni`. `disegno-quad` è nel QR per i genitori; per l'invio automatico va aggiunto all'elenco `KEEP` di `mondo-sync.js` (in Pianificazione).
+
 ## 🌸 Il mio corpo che cresce (17/11/2026)
 Sezione in «Fuori scuola» (al posto della tessera «Perché mi lavo», che ora sta dentro): 🌱 Cresco (5 schede), 🩸 Le mestruazioni (8 schede con disegni), 🎒 Kit e storia a scelte «E se arriva a scuola?», 📅 calendario del ciclo, 🧼 Mi lavo e mi prendo cura (i fatti e le missioni di «Perché mi lavo» riorganizzati in 8 gruppi con uno scopo; timer e lezioni di «lavo» restano).
 Testi in `data/domande/corpo.js` (autore + revisore, fonti in `CORPO.fonti`), pagina in `js/sezioni/corpo.js`, stile in `css/corpo.css`.

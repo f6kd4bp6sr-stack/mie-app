@@ -22,6 +22,91 @@ REGOLE = [[1, 8, 1, "17d316fb6aaea33f", "3:7023d4088b10f675"], [2, 4, 1, "d4eb37
 words = lambda s: len(str(s).split())
 
 
+def punti(g):
+    """punti del disegno di una primitiva (le curve si campionano: i punti di controllo possono stare fuori dal foglio)"""
+    k = g[0]
+    if k == 'l': return [(g[1], g[2]), (g[3], g[4])]
+    if k == 'c': return [(g[1] - g[3], g[2] - g[3]), (g[1] + g[3], g[2] + g[3])]
+    if k == 'e': return [(g[1] - g[3], g[2] - g[4]), (g[1] + g[3], g[2] + g[4])]
+    if k == 'r': return [(g[1], g[2]), (g[1] + g[3], g[2] + g[4])]
+    if k in ('dot', 'txt'): return [(g[1], g[2])]
+    out, cur, start, ctrl = [], (0.0, 0.0), (0.0, 0.0), None
+    for cmd, args in re.findall(r'([A-Za-z])([^A-Za-z]*)', g[1]):
+        if cmd not in 'MLQCTSAZ': raise ValueError('nei tracciati si usano solo comandi assoluti (M L Q C T S A Z), trovato «%s»' % cmd)
+        v = [float(x) for x in re.findall(r'-?\d*\.?\d+', args)]
+        step = {'M': 2, 'L': 2, 'Q': 4, 'C': 6, 'T': 2, 'S': 4, 'A': 7, 'Z': 0}[cmd]
+        if cmd == 'Z': cur, ctrl = start, None; continue
+        if not v or len(v) % step: raise ValueError('numero di coordinate sbagliato dopo «%s»' % cmd)
+        for n in range(0, len(v), step):
+            a = v[n:n + step]
+            if cmd in 'ML': pts, end, c = [], (a[0], a[1]), None
+            elif cmd == 'A': pts, end, c = [], (a[5], a[6]), None
+            else:
+                P = [(a[i], a[i + 1]) for i in range(0, len(a), 2)]
+                end = P[-1]
+                if cmd in 'TS': P = [(2 * cur[0] - ctrl[0], 2 * cur[1] - ctrl[1]) if ctrl else cur] + P
+                B = [cur] + P
+                pts, c = [], P[-2] if len(P) > 1 else None
+                for t in [i / 24 for i in range(1, 24)]:
+                    q = B
+                    while len(q) > 1: q = [((1 - t) * x0 + t * x1, (1 - t) * y0 + t * y1) for (x0, y0), (x1, y1) in zip(q, q[1:])]
+                    pts.append(q[0])
+            out += pts + [end]
+            if cmd == 'M' and n == 0: start = end
+            cur, ctrl = end, c
+    return out
+
+
+def controlla_quaderni(f, err, warn):
+    import subprocess
+    js = "const vm=require('vm'),fs=require('fs');process.stdout.write(JSON.stringify(vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8')+';({DIS_QUAD,DQ_KAWAII,DQ_ANIMALI,DQ_NEON,DQ_PIXEL})')))"
+    try: r = subprocess.run(['node', '-e', js, f], capture_output=True, text=True, timeout=30)
+    except FileNotFoundError: warn.append('quaderni: node non disponibile, controllo saltato'); return
+    if r.returncode: err.append('quaderni: il file non si legge (%s)' % (r.stderr.strip().splitlines() or ['?'])[-1]); return
+    Q = json.loads(r.stdout)
+    liste = {'kawaii': ('DQ_KAWAII', 'qk', 'passi'), 'animali': ('DQ_ANIMALI', 'qa', 'passi'), 'neon': ('DQ_NEON', 'qn', 'neon'), 'pixel': ('DQ_PIXEL', 'qp', 'pixel')}
+    for q in Q['DIS_QUAD']:
+        for k in ('id', 'ic', 'nome', 'sotto', 'tipo', 'colore'):
+            if not q.get(k): err.append(f'quaderni [{q.get("id")}]: manca «{k}»')
+        if q.get('id') not in liste or liste[q['id']][2] != q.get('tipo'): err.append(f'quaderni [{q.get("id")}]: quaderno o tipo sconosciuto')
+    visti, arita = set(), {'l': 5, 'c': 4, 'e': 5, 'r': 5, 'p': 2, 'dot': 5, 'txt': 4}
+    for qid, (nome, pre, tipo) in liste.items():
+        for d in Q[nome]:
+            w = f'quaderni [{d.get("id", "?")}]'
+            if not re.fullmatch(pre + r'\d\d', str(d.get('id'))): err.append(f'{w}: l\'id deve essere {pre}NN')
+            if d.get('id') in visti: err.append(f'{w}: id ripetuto')
+            visti.add(d.get('id'))
+            manca = [k for k in (('id', 'n', 'w', 'h', 'pal', 'righe') if tipo == 'pixel' else ('id', 'ic', 'n', 'tool', 'col', 'w', 'impara', 'passi')) if not d.get(k)]
+            if manca: err.append(f'{w}: mancano {manca}'); continue
+            if guarda(json.dumps(d, ensure_ascii=False).lower(), REGOLE): err.append(f'{w}: termine vietato')
+            if tipo == 'pixel':
+                W, H, R, pal = d['w'], d['h'], d['righe'], d['pal']
+                if not (8 <= W <= 16 and 8 <= H <= 16): err.append(f'{w}: griglia da 8×8 a 16×16')
+                if len(R) != H or any(len(x) != W for x in R): err.append(f'{w}: servono {H} righe lunghe {W}'); continue
+                if any(c != '.' and c not in pal for x in R for c in x): err.append(f'{w}: lettera non presente in «pal»')
+                if len(pal) > 6: err.append(f'{w}: al massimo 6 colori')
+                if any(not re.fullmatch(r'#[0-9a-fA-F]{6}', c) for c in pal.values()): err.append(f'{w}: colori nel formato #rrggbb')
+                if set(R[0] + R[-1]) != {'.'} or any(x[0] != '.' or x[-1] != '.' for x in R): err.append(f'{w}: serve almeno 1 casella vuota di margine')
+                continue
+            P = d['passi']
+            if not 3 <= len(P) <= 7: err.append(f'{w}: servono da 3 a 7 passi')
+            if tipo == 'neon' and not d.get('neon'): err.append(f'{w}: manca «neon»')
+            ndot = 0
+            for i, p in enumerate(P):
+                if not str(p.get('t', '')).strip() or len(p.get('t', '')) > 220: err.append(f'{w}: passo {i + 1}: testo vuoto o oltre 220 caratteri')
+                if not p.get('g'): err.append(f'{w}: passo {i + 1}: manca la guida')
+                for g in p.get('g', []):
+                    if not g or arita.get(g[0]) != len(g): err.append(f'{w}: passo {i + 1}: primitiva non valida {g[:2]}'); continue
+                    if g[0] == 'dot': ndot += 1
+                    try:
+                        if any(not (20 <= x <= 1180 and 20 <= y <= 880) for x, y in punti(g)): err.append(f'{w}: passo {i + 1}: «{g[0]}» esce dal foglio (margine 20)')
+                    except (ValueError, TypeError) as e: err.append(f'{w}: passo {i + 1}: {e}')
+            if ndot > 8: err.append(f'{w}: al massimo 8 pallini di colore')
+            ha = any(g and g[0] == 'dot' for g in P[-1].get('g', []))
+            if tipo == 'passi' and not ha: err.append(f'{w}: l\'ultimo passo deve avere i «dot»')
+            if tipo == 'neon' and ndot: err.append(f'{w}: il neon non ha passi di colore')
+
+
 def run(write=True):
     err, warn, units = [], [], {}
     for f in sorted(glob.glob(QDIR + '*.json')):
@@ -174,6 +259,9 @@ def run(write=True):
     # curiosità, missioni e testi delle materie (data/domande/*.js)
     for f in sorted(glob.glob(D + 'data/domande/*.js')):
         if guarda(open(f, encoding='utf-8').read(), REGOLE): err.append(f'{os.path.basename(f)}: termine vietato')
+    # 📒 quaderni di Disegno (data/domande/disegno-quaderni.js, letto con node)
+    qf = D + 'data/domande/disegno-quaderni.js'
+    if os.path.exists(qf): controlla_quaderni(qf, err, warn)
     # registro dei codici: un codice registrato non può sparire
     reg_f, rit_f = QDIR + '_codici.txt', QDIR + '_ritirati.txt'
     reg = set(open(reg_f).read().split()) if os.path.exists(reg_f) else set()
