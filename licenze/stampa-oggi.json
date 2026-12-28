@@ -1,86 +1,140 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-28T05:16+01:00",
-  "nota": "Edizione del mattino di lunedì 28 dicembre 2026.",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-28T13:05+01:00",
+  "nota": "Edizione del pomeriggio di lunedì 28 dicembre 2026.",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra",
-        "t": "Manovra 2027: oggi al Senato, martedì la fiducia e il voto finale",
-        "s": "Il testo della legge di bilancio, già approvato dalla Camera il 22 dicembre, arriva in Aula al Senato lunedì alle 15. Il governo porrà la fiducia martedì; il voto finale serve a evitare l'esercizio provvisorio dal 31 dicembre. Le opposizioni hanno presentato circa 1.200 emendamenti.",
-        "d": "2026-12-27",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/politica/2026/12/27/manovra-2027-senato-fiducia-voto-finale"
-          }
-        ]
-      },
-      {
-        "id": "it-prime-pagine",
-        "t": "Le aperture dei giornali: ripresa dei raid in Ucraina e tensione su Cuba",
-        "s": "Secondo la rassegna del Post, i quotidiani aprono con gli attacchi russi dopo la tregua di Natale e con la nave militare americana vista al largo di Cuba. Altri temi: la morte del fantino Jonatan Bartoletti e l'overtourism in montagna.",
-        "d": "2026-12-27",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/27/le-prime-pagine-di-oggi-4774/"
-          }
-        ]
-      },
-      {
-        "id": "it-meteo",
-        "t": "Meteo di fine anno: sole al Nord con nebbia, martedì bel tempo, poi incognita maltempo",
-        "s": "Per lunedì 28 dicembre torna il sole, ma in Pianura Padana restano nebbia e nubi basse, soprattutto al mattino e alla sera. Martedì è la giornata migliore; nella seconda parte della settimana non si esclude un ritorno del maltempo.",
+        "id": "it-manovra-aula",
+        "t": "Manovra 2027: il testo arriva in Aula al Senato, voto finale entro il 31 dicembre",
+        "s": "La legge di Bilancio, già approvata dalla Camera il 22 dicembre, è in Aula al Senato dalle 15. Deve diventare legge entro il 31 dicembre per evitare l'esercizio provvisorio; sono previste sedute anche il 29 e, se serve, il 30.",
         "d": "2026-12-28",
         "fonti": [
           {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/live/manovra-2027-ultime-notizie-diretta-testo-legge-di-bilancio-senato-28-dicembre/"
+          }
+        ]
+      },
+      {
+        "id": "it-cuba-tajani",
+        "t": "Raid Usa su Cuba, Tajani: «Speriamo che non ci sia un'escalation»",
+        "s": "Il ministro degli Esteri dice che molto dipenderà dalla reazione dell'Avana e ricorda i contatti in corso tra emissari americani e cubani. Circa 600 italiani vivono a Cuba e per ora non risultano notizie preoccupanti.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/politica/2026/12/28/usa-cuba-antonio-tajani"
+          },
+          {
             "n": "AGI",
-            "url": "https://www.agi.it/cronaca/news/2026-12-27/meteo-capodanno-incognita-maltempo-40662492/"
+            "url": "https://www.agi.it/politica/news/2026-12-28/cuba-tajani-ue-escalation-40688084/"
+          }
+        ]
+      },
+      {
+        "id": "it-tram-milano",
+        "t": "Milano, tram deraglia in piazzale Baracca e urta un'auto: un ferito non grave",
+        "s": "Nella notte, verso l'1.30, un tram della linea 16 è uscito dai binari. Il conducente dell'auto, 45 anni, è stato portato in ospedale in codice giallo; i vigili del fuoco hanno rimesso il tram sui binari con un carro gru.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/28/incidente-tram-milano"
           }
         ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-ucraina",
-        "t": "Ucraina: dopo la tregua di Natale riprendono i raid, 13 morti in 24 ore",
-        "s": "Il 27 dicembre la Russia ha lanciato 161 droni, 127 abbattuti secondo Kiev; almeno 13 le vittime. Kiev ha colpito uno stabilimento militare a Bryansk. Putin dice di sperare in una pace rapida e di fidarsi di Trump. Altre tregue previste il 31 dicembre e il 6 gennaio.",
-        "d": "2026-12-27",
+        "id": "mo-cuba-attacco",
+        "t": "Gli Stati Uniti attaccano il porto dell'Avana: Trump parla di «attacco di precisione»",
+        "s": "Secondo Trump sono stati colpiti una struttura militare e un cantiere navale dove si costruivano droni; il Pentagono parla di caccia F-35. Trump avverte che, se Cuba risponde, ci saranno attacchi più estesi. Condannano Russia, Cina e Brasile; alcuni democratici lo definiscono incostituzionale.",
+        "d": "2026-12-28",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/27/guerra-ucraina-russia-ultime-notizie-diretta"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/28/trump-stati-uniti-attacco-cuba"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/pechino-ferma-condanna-per-lattacco-americano-su-cuba_67e0b47b-9508-47a5-a9b7-0b432885cbd6.html"
           }
         ]
       },
       {
-        "id": "mo-cuba",
-        "t": "Cuba: cresce la tensione con gli Stati Uniti dopo l'avvistamento di una nave da guerra",
-        "s": "Una nave militare americana è stata vista al largo dell'isola. Secondo alcuni media Trump valuterebbe un'azione intorno al 3 gennaio, ma sarebbe indeciso. Il presidente Díaz-Canel promette una risposta dura; al Congresso di Washington alcuni parlamentari ricordano che serve un'autorizzazione.",
-        "d": "2026-12-27",
+        "id": "mo-fico-putin",
+        "t": "Il premier slovacco Fico incontra Putin a Mosca",
+        "s": "Putin definisce la visita una scelta personale di Fico, che potrebbe favorire il ripristino dei rapporti con i Paesi europei. Nel colloquio si parlerà del conflitto in Ucraina e, in parte, dei rapporti tra Russia e Ue.",
+        "d": "2026-12-28",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/27/cuba-oggi-trump"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/putin-visita-di-fico-puo-porre-premesse-per-ripristinare-relazioni-con_a863467c-8fd5-4d83-b0db-1a7755ade500.html"
           }
         ]
       },
       {
-        "id": "mo-ebola",
-        "t": "Congo, l'epidemia di ebola supera i 7mila morti",
-        "s": "Il bilancio, diffuso dal governo locale, riguarda un focolaio del virus Bundibugyo nel nordest del Paese, dichiarato emergenza internazionale dall'Oms a maggio. Uno studio statunitense suggerisce che il vaccino contro il ceppo Zaire potrebbe offrire una protezione parziale.",
-        "d": "2026-12-26",
+        "id": "mo-spagna",
+        "t": "Spagna: il re Felipe VI avvia le consultazioni, Feijóo verso la guida del governo",
+        "s": "Nove incontri con i partiti tra oggi e domani; l'investitura del popolare Feijóo è attesa a metà gennaio. Vox conferma il sostegno, ma l'accordo non è definito e restano aperti i nodi su migrazione e servizi pubblici.",
+        "d": "2026-12-28",
         "fonti": [
           {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_dcf08aa9-9b81-4784-946b-5a3ebb0b073f.html"
+          }
+        ]
+      },
+      {
+        "id": "mo-leverkusen",
+        "t": "Germania: crolla un edificio di quattro piani a Leverkusen, 11 dispersi",
+        "s": "Dopo diversi boati simili a esplosioni la palazzina è crollata. Dei 15 residenti una persona è stata salvata e tre non erano in casa. L'area è isolata, i vicini evacuati e i soccorritori rimuovono le macerie a mano.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/estero/news/2026-12-28/leverkusen-germania-crolla-edificio-40684969/"
+          }
+        ]
+      },
+      {
+        "id": "mo-mozambico",
+        "t": "Mozambico: almeno 34 cristiani uccisi in un attacco jihadista nel nord",
+        "s": "L'attacco alla comunità di Manlia risale al 20 dicembre; il bilancio è emerso solo domenica da un vescovo della zona. Il gruppo è affiliato allo Stato Islamico; in dicembre c'erano stati altri attacchi minori.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/28/mozambico-attacco-persone-cristiane-uccise"
+          },
+          {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/26/congo-ebola-news"
+            "url": "https://tg24.sky.it/mondo/2026/12/28/mozambico-attacco-chiesa-cristiana-morti"
           }
         ]
       }
     ],
     "estero": [
+      {
+        "id": "es-cuba",
+        "t": "Come la stampa internazionale racconta il raid Usa sull'Avana",
+        "s": "Al Jazeera riferisce che l'operazione è iniziata alle 2 di notte (ora della costa Est) e ha colpito quattro magazzini con droni cubani; la definisce l'attacco americano più diretto dalla Baia dei Porci (1961). Euronews sottolinea che Cuba non aveva commentato e che diversi senatori Usa avevano espresso contrarietà.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+            "l": "en"
+          },
+          {
+            "n": "Euronews",
+            "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "es-hasina",
         "t": "Bangladesh in allerta per il possibile ritorno dell'ex premier Sheikh Hasina",
@@ -110,6 +164,42 @@
     ],
     "economia": [
       {
+        "id": "ec-pnrr",
+        "t": "Pnrr, all'Italia l'ultima rata: 28,4 miliardi dalla Commissione europea",
+        "s": "Con la decima rata l'Italia riceve il 100% delle risorse assegnate, 194,4 miliardi, dopo otto revisioni del piano. Lo annuncia il vicepresidente della Commissione Raffaele Fitto.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html"
+          }
+        ]
+      },
+      {
+        "id": "ec-borse",
+        "t": "Borse europee in tenuta dopo l'attacco a Cuba, Milano +0,25%",
+        "s": "Francoforte +0,38%, Parigi +0,2%, Londra chiusa. Spread Btp-Bund a 105,6 punti, petrolio Wti a 80,93 dollari, gas in rialzo a 66 euro al megawattora.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-leuropa-resiste-dopo-lattacco-usa-a-cuba-milano-025_bed0fb6b-3000-4ac2-8186-cc87d931a497.html"
+          }
+        ]
+      },
+      {
+        "id": "ec-manovra-misure",
+        "t": "Manovra 2027 da 26 miliardi: taglio Irpef fino a 55mila euro e forfettari a 100mila",
+        "s": "Tra le misure: Irpef ridotta fino a 55mila euro di reddito, soglia del forfettario da 85mila a 100mila euro, Quota 64 sperimentale da maggio 2027, fondo sanitario +2,4 miliardi. Il testo non è ancora definitivo.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/approfondimenti/manovra-2027-legge-bilancio-misure"
+          }
+        ]
+      },
+      {
         "id": "ec-giovani",
         "t": "Manovra 2027, più benefit e sgravi per i lavoratori fino a 30 anni",
         "s": "Il tetto di 2mila euro di fringe benefit esentasse si estende ai dipendenti under 30 senza figli. Previsti anche uno sconto Irpef del 30% sull'imponibile per i primi assunti a tempo indeterminato e una decontribuzione fino a 500 euro al mese per gli under 35. Il testo non è ancora definitivo.",
@@ -118,18 +208,6 @@
           {
             "n": "Fanpage",
             "url": "https://www.fanpage.it/politica/manovra-2027-fringe-benefit-per-i-giovani-lavoratori-cosa-cambia-da-gennaio/"
-          }
-        ]
-      },
-      {
-        "id": "ec-energia",
-        "t": "Caro energia: le imprese piemontesi pagano 262 milioni in più della media Ue",
-        "s": "Secondo l'analisi di Confartigianato su dati Eurostat, Arera e Terna, le piccole imprese italiane pagano l'elettricità il 17,9% in più della media europea. In Piemonte l'extracosto è di 262 milioni di euro, 89 nella sola provincia di Torino.",
-        "d": "2026-12-27",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/27/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/caro-energia-262-milioni-di-extracosti-per-le-imprese-del-piemonte-e-torino-e-la-provincia-piu-co.html"
           }
         ]
       },
@@ -148,11 +226,15 @@
     ],
     "torino": [
       {
-        "id": "to-viabilita",
-        "t": "Corso Regina Margherita: da oggi il controviale è per pedoni e bici dal Rondò Rivella",
-        "s": "Parte l'intervento pilota che riduce il traffico di attraversamento nel controviale: da Rondò Rivella l'accesso è riservato a pedoni e biciclette, i veicoli a motore entrano solo da corso San Maurizio. Il progetto definitivo sarà realizzato per fasi entro l'estate 2027.",
-        "d": "2026-12-23",
+        "id": "to-regina-margherita",
+        "t": "Torino, corso Regina Margherita: da oggi nuova viabilità e controviale per pedoni e bici",
+        "s": "Dal Rondò Rivella il controviale è riservato a pedoni e biciclette; le auto usano la carreggiata centrale. È la prima fase di un progetto da completare entro l'estate 2027, con più controlli della polizia locale agli orari scolastici.",
+        "d": "2026-12-28",
         "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/28/torino-corso-regina-margherita-cambia-viabilita/"
+          },
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/viabilita-1/articolo/corso-regina-margherita-dal-28-dicembre-cambia-la-viabilita-nuovo-accesso-al-controviale-da-rond.html"
@@ -160,14 +242,30 @@
         ]
       },
       {
-        "id": "to-femminicidio",
-        "t": "Donna trovata morta in corso Sebastopoli: il marito si è consegnato alla polizia",
-        "s": "La vittima, circa 58 anni, è stata trovata senza vita in un appartamento del quartiere Santa Rita. Secondo le indagini a ucciderla sarebbe stato il marito, coetaneo, che si è presentato agli agenti ed è stato portato in questura per essere sentito dal pubblico ministero.",
+        "id": "to-santa-rita",
+        "t": "Santa Rita, quartiere scosso dopo l'uccisione di una 58enne: il marito è in carcere",
+        "s": "In corso Sebastopoli vicini e negozianti hanno lasciato fiori e biglietti sul portone. L'uomo, coetaneo della vittima, si era consegnato alla polizia dopo aver chiamato il 112; la squadra mobile indaga.",
         "d": "2026-12-28",
         "fonti": [
           {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/cronaca-11/articolo/santa-rita-un-quartiere-attonito-il-giorno-dopo-lomicidio-di-graziella.html"
+          },
+          {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_d6ceade5-fc8b-415d-925e-dcabffd97d45.html"
+          }
+        ]
+      },
+      {
+        "id": "to-vallette-pistola",
+        "t": "Vallette: arrestato un 25enne con una pistola dopo una segnalazione all'app YouPol",
+        "s": "In casa la polizia ha trovato una semiautomatica calibro 6,35 con otto cartucce. L'uomo è accusato di detenzione illegale di arma e denunciato per ricettazione.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/cronaca-11/articolo/pistola-e-proiettili-in-casa-alle-vallette-la-polizia-arresta-un-uomo-di-25-anni-dopo-la-segnalazio.html"
           }
         ]
       },
@@ -185,6 +283,18 @@
       }
     ],
     "piemonte": [
+      {
+        "id": "pi-viguzzolo",
+        "t": "Tortona: inseguimento notturno, arrestato un 21enne per tentato furto",
+        "s": "Il 22 dicembre i carabinieri di Viguzzolo hanno sorpreso un furgone e un'auto vicino a un'abitazione; il furgone è uscito di strada a Bosco Marengo. Il giovane, fermato a piedi, ha il divieto di dimora dopo la convalida.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://quotidianopiemontese.it/2026/12/28/inseguimento-viguzzolo-bosco-marengo-arrestato-21enne-tentato-furto"
+          }
+        ]
+      },
       {
         "id": "pi-pendolaria",
         "t": "Pendolaria 2026: Torino-Milano e Pinerolo-Chivasso tra le linee peggiori",
@@ -211,6 +321,42 @@
       }
     ],
     "tecnologia": [
+      {
+        "id": "te-megaspeed",
+        "t": "Singapore incrimina Megaspeed, accusata di aver fatto arrivare in Cina server con chip Nvidia",
+        "s": "È il primo Paese a procedere formalmente contro la società; l'accusa si basa sulla legge anticorruzione. Negli Stati Uniti c'è un'indagine per presunta violazione delle norme sull'export.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/28/singapore-megaspeed-singapore-chip-ndivia/"
+          }
+        ]
+      },
+      {
+        "id": "te-flightradar",
+        "t": "Un video di Flightradar24 mostra i preparativi aerei del raid Usa su Cuba",
+        "s": "Il 26 dicembre il servizio di tracciamento aveva pubblicato un video accelerato con decine di aerocisterne militari dirette in Florida, letto come segnale dell'operazione.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/innovazione/tecnologia/attacco-usa-a-cuba-i-preparativi-per-il-raid-osservati-da-flightradar24/"
+          }
+        ]
+      },
+      {
+        "id": "te-hinton",
+        "t": "IA, Geoffrey Hinton: servono controlli, altrimenti il rischio è che prenda il sopravvento",
+        "s": "Intervistato dalla ABC, il premio Nobel elenca attacchi informatici, virus progettati dall'IA e disoccupazione di massa tra i pericoli.",
+        "d": "2026-12-28",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/estero/news/2026-12-28/ia-nobel-geoffrey-hinton--40672490/"
+          }
+        ]
+      },
       {
         "id": "te-fiducia",
         "t": "Cybersicurezza: un esperto prevede che nel 2027 cresca la sfiducia nel digitale",
@@ -1044,10 +1190,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-28T05:16+01:00",
-      "edizione": "mattina",
-      "notizie": 66,
-      "note": "Fonti lette con data sulla pagina: ANSA, AGI, Sky TG24, Il Post, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. Rai News, Wired, TorinoToday (una pagina) e AGI (due pagine): ricerca o lettura non riuscita. Scartati perché marcati a pagamento: due articoli Euronews. Grandi testate estere (Reuters, BBC, Guardian, Le Monde, El País, Spiegel) non provate/non raggiungibili; non trovato come la stampa estera racconta l'Italia. Sezioni italia, estero, piemonte e tecnologia sotto il minimo indicato per mancanza di articoli liberi e freschi. Concerti rifatti per intero (lunedì), ma senza voci verificabili per maggio-giugno 2027; TicketOne e Vivaticket non leggibili. Orari dei film del giorno non verificati sulle pagine delle sale. Copia locale allineata a origin/main senza divergenze."
+      "at": "2026-12-28T13:05+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 76,
+      "note": "Fonti lette con data sulla pagina: ANSA, AGI, Sky TG24, Il Post, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera, Euronews. Rai News, Wired e TorinoToday (lettura): ricerca o lettura non riuscita; Reuters, BBC e Guardian non raggiungibili. Pagine AGI senza ora leggibile. Scartati perché non verificabili o oltre 24 ore: Ucraina e ebola del 26-27 dicembre. Eventi, cinema, teatro e concerti dell'edizione del mattino ancora validi (orari dei film del giorno non verificati sulle pagine delle sale). Sezioni italia, cultura e scienza sotto il minimo per mancanza di articoli liberi e freschi. Copia locale allineata a origin/main senza divergenze."
     }
   ]
 }
