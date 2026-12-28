@@ -202,7 +202,7 @@ async function dsEditor(o) {
   const ov = document.createElement('div'); ov.id = 'ds-ed'; ov.className = 'ds-ed';
   document.body.appendChild(ov); document.body.classList.add('ds-open');
   const neon = !!(o.neon || (quad && quad.neon));
-  DS = { o, ov, proj, quad, game: o.game || null, neon, simple: !!o.simple, step: 0, solo: false, layers: [], act: 0, tool: 'matita', stroke: 'matita', col: '#222222', w: 8, alpha: 1, sym: false, ruler: false, pen: s.opts.pen !== 0 && s.opts.pen !== false, undo: [], redo: [], guide: !o.game, ric: null, ricOp: 0.35, ricVis: true, tec: new Set(), pats: {}, title: o.title || (proj || quad ? (proj || quad).n : ''), dirty: false, guided: null };
+  DS = { o, ov, proj, quad, game: o.game || null, neon, simple: !!o.simple, step: 0, solo: false, layers: [], act: 0, tool: 'matita', stroke: 'matita', mina: 1, col: '#222222', w: 8, alpha: 1, sym: false, ruler: false, pen: s.opts.pen !== 0 && s.opts.pen !== false, undo: [], redo: [], guide: !o.game, ric: null, ricOp: 0.35, ricVis: true, tec: new Set(), pats: {}, title: o.title || (proj || quad ? (proj || quad).n : ''), dirty: false, guided: null };
   const stack = DS.stack = document.createElement('div'); stack.className = 'ds-stack'; stack.id = 'de-stack';
   DS.bg = document.createElement('div'); DS.bg.className = 'ds-paper'; stack.appendChild(DS.bg);
   DS.ricImg = document.createElement('img'); DS.ricImg.className = 'ds-ric'; DS.ricImg.alt = ''; DS.ricImg.hidden = true; stack.appendChild(DS.ricImg);
@@ -258,12 +258,13 @@ const DS_NEON = ['#39ff14', '#ff2bd6', '#00e5ff', '#ffe600', '#ff7a00'];
 const DS_STRUM = { matita: ['✏️', 'Matita'], pennarello: ['🖊️', 'Pennarello'], neon: ['🌟', 'Neon'] };
 function dsDotSize() { const d = $('de-dot'); if (!d) return; const px = Math.max(3, Math.min(34, DS.w * (DS.sc || 0.7))); d.style.width = d.style.height = px + 'px'; d.style.background = DS.col; }
 /* quaderni «A matita»: niente secchiello, al suo posto lo sfumino per le ombre */
+const DS_MINE = [['Mina chiara', '✏️ Mina dura (H): fa un segno chiaro'], ['Mina media', '✏️ Mina media (HB): né chiara né scura'], ['Mina scura', '✏️ Mina morbida (B): fa un segno scuro']];
 const dsMat = () => !!(DS.quad && DS.quad.tipo === 'matita');
 function dsLeft() {
   const box = $('de-tools'), b = (id, ic, n, on) => '<button type="button" class="ds-big' + (on ? ' on' : '') + '" id="' + id + '" aria-pressed="' + !!on + '"><span>' + ic + '</span><small>' + n + '</small></button>';
   const st = DS_STRUM[DS.stroke];
   box.innerHTML = b('de-str', st[0], st[1], DS.tool === DS.stroke) + b('de-gom', '🧽', 'Gomma', DS.tool === 'gomma') + (DS.neon ? '' : dsMat() ? b('de-sfu', '👆', 'Sfumino', DS.tool === 'sfumino') : b('de-sec', '🪣', 'Secchiello', DS.tool === 'secchiello')) +
-    b('de-col', '<i class="ds-cur" style="background:' + DS.col + '"></i>', 'Colori', false) + (DS.neon ? '' : b('de-goc', '<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 4C11 11 8 15.500 8 20a8 8 0 0 0 16 0C24 15.500 21 11 16 4Z" fill="' + DS.col + '" stroke="#8a8fa3" stroke-width="2"/></svg>', 'Contagocce', DS.tool === 'goccia')) +
+    b('de-col', '<i class="ds-cur" style="background:' + DS.col + '"></i>', 'Colori', false) + (DS.neon ? '' : dsMat() ? b('de-min', '<i class="ds-mina m' + DS.mina + '"></i>', DS_MINE[DS.mina][0], false) : b('de-goc', '<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 4C11 11 8 15.500 8 20a8 8 0 0 0 16 0C24 15.500 21 11 16 4Z" fill="' + DS.col + '" stroke="#8a8fa3" stroke-width="2"/></svg>', 'Contagocce', DS.tool === 'goccia')) +
     (DS.game ? '' : '<button type="button" class="ds-big more" id="de-more"><span>🧰</span><small>Più strumenti</small></button>');
   const set = t => { DS.tool = t; $('de-pop').hidden = true; dsLeft(); dsPenUI(); };
   /* il «tratto» è uno solo: toccandolo di nuovo si passa da pennarello a matita (con la Pencil la matita sente la pressione) */
@@ -271,6 +272,7 @@ function dsLeft() {
   $('de-gom').onclick = () => set('gomma');
   if ($('de-sec')) $('de-sec').onclick = () => set('secchiello');
   if ($('de-sfu')) $('de-sfu').onclick = () => { set('sfumino'); toastV2('👆 Passa sulle ombre: i tratti diventano morbidi'); };
+  if ($('de-min')) $('de-min').onclick = () => { DS.mina = (DS.mina + 1) % 3; DS.stroke = 'matita'; set('matita'); toastV2(DS_MINE[DS.mina][1]); };
   if ($('de-goc')) $('de-goc').onclick = () => { set('goccia'); toastV2('Tocca il colore che vuoi riprendere'); };
   $('de-col').onclick = () => dsPop();
   if ($('de-more')) $('de-more').onclick = () => { DS.simple = false; dsChrome(); dsDirty(); };
@@ -290,6 +292,8 @@ function dsStepApply() {
   if (st.tool === 'secchiello') { DS.tool = 'secchiello'; DS.col = dsCol(st.col || d.col); }
   else if (DS.tool === 'secchiello') { DS.tool = DS.stroke; DS.col = dsCol(d.col || 'nero'); }
   else DS.tool = DS.stroke;
+  /* a matita, nei passi d'ombra la mina parte già giusta: chiara per le ombre leggere, scura per le più forti (si può sempre cambiare) */
+  if (dsMat()) { const T = (st.g || []).filter(g => g[0] === 'omb').map(g => g[2]); DS.mina = T.length ? Math.min(...T) - 1 : 1; }
   dsLeft(); dsPenUI();
 }
 function dsBar() {
@@ -309,7 +313,7 @@ function dsBar() {
   $('db-fin').onclick = () => DS.game ? dqGameEnd() : DS.quad ? dqFinish() : dsSaveAsk();
 }
 /* ---------- Apple Pencil: interruttore e riga di aiuto (compaiono solo quando la penna è stata usata) ---------- */
-const DS_PENNOTA = { matita: 'premi di più per una linea più spessa, inclinala per sfumare', pastello: 'premi di più per una linea più spessa', acquerello: 'premi di più per un colore più intenso', pennarello: 'il pennarello resta quasi uguale anche se premi. La matita invece sente quanto premi', neon: 'il neon resta uguale anche se premi', gomma: 'la gomma resta della misura scelta con lo spessore' };
+const DS_PENNOTA = { matita: 'premi di più per un segno più spesso e più scuro, inclinala per sfumare', pastello: 'premi di più per una linea più spessa', acquerello: 'premi di più per un colore più intenso', pennarello: 'il pennarello resta quasi uguale anche se premi. La matita invece sente quanto premi', neon: 'il neon resta uguale anche se premi', gomma: 'la gomma resta della misura scelta con lo spessore' };
 function dsPenUI() {
   const b = $('de-penb'), h = $('de-help'); if (!b) return;
   b.hidden = h.hidden = !DS_PENSEEN;
@@ -488,16 +492,22 @@ function dsWidth(t, c) {
   if (['linea', 'rett', 'ovale'].includes(t)) return w * 0.8;
   return w;
 }
-function dsPattern(ctx, t, level) {
-  const key = DS.col + t + level;
-  return DS.pats[key] || (DS.pats[key] = ctx.createPattern(dsGrain(DS.col, t === 'pastello', level === 2 ? 0.32 : level === 1 ? 0.55 : 0), 'repeat'));
+/* Quanto è scuro il segno della matita (0-1): conta la pressione della Pencil e la mina scelta (0 chiara, 1 media, 2 scura).
+   Col dito la mina media dà lo stesso segno di sempre. */
+function dsDark(p) { return p == null ? [0.35, 0.75, 1][DS.mina] : Math.min(1, (0.15 + 0.85 * Math.pow(p, 0.8)) * [0.6, 1, 1.3][DS.mina]); }
+const dsMatAlpha = D => Math.min(1, 0.25 + 0.8 * D);
+/* dens = quanti granelli di carta prendono il colore: 0 = grana piena */
+function dsPattern(ctx, t, dens) {
+  const key = DS.col + t + dens;
+  return DS.pats[key] || (DS.pats[key] = ctx.createPattern(dsGrain(DS.col, t === 'pastello', dens), 'repeat'));
 }
+function dsMatDens(c) { const k = c ? c.sk : 0, d = (0.25 + Math.min(0.75, dsDark(c ? c.sp : null))) * (k > 0.66 ? 0.35 : k > 0.33 ? 0.6 : 1); return d >= 0.95 ? 0 : Math.round(d * 20) / 20; }
 function dsStyle(ctx, c) {
   const t = DS.tool;
   ctx.lineCap = 'round'; ctx.lineJoin = 'round';
   ctx.lineWidth = Math.max(1, dsWidth(t, c));
   ctx.strokeStyle = t === 'gomma' ? '#000' : DS.col;
-  if (t === 'matita' || t === 'pastello') ctx.strokeStyle = dsPattern(ctx, t, t === 'matita' && c && c.sk > 0.33 ? (c.sk > 0.66 ? 2 : 1) : 0);
+  if (t === 'matita' || t === 'pastello') ctx.strokeStyle = dsPattern(ctx, t, t === 'matita' ? dsMatDens(c) : 0);
   if (['linea', 'rett', 'ovale'].includes(t)) { ctx.fillStyle = DS.col; ctx.strokeStyle = DS.col; }
 }
 const DS_BUF = { matita: 0.85, pastello: 0.92, acquerello: 0.35, pennarello: 1, linea: 1, rett: 1, ovale: 1 };
@@ -516,7 +526,7 @@ function dsSeg(c, x0, y0, cx, cy, x1, y1) {
 }
 function dsStrokeStart(c) {
   const t = c.tool, T = DS.tmp, x = T.getContext('2d'), P = c.last; x.clearRect(0, 0, T.width, T.height);
-  c.alpha = t === 'acquerello' && P.p != null ? 0.18 + 0.34 * P.p : DS_BUF[t];
+  c.alpha = t === 'acquerello' && P.p != null ? 0.18 + 0.34 * P.p : t === 'matita' && !dsShape() ? dsMatAlpha(dsDark(P.p)) : DS_BUF[t];
   T.style.opacity = c.alpha != null ? c.alpha : 1; T.style.mixBlendMode = t === 'acquerello' ? 'multiply' : 'normal';
   c.buf = DS_BUF[t] != null && t !== 'gomma';
   if (t === 'sfumino') { c.br = Math.max(6, DS.w * DS_S); return; }
@@ -530,6 +540,7 @@ function dsStrokeMove(c, P) {
   if (dsShape()) { c.end = P; dsShapeDraw(c, DS.tmp.getContext('2d'), true); return; }
   if (P.p != null) { c.sp = c.sp == null ? P.p : c.sp * 0.6 + P.p * 0.4; c.sk = c.sk * 0.7 + P.k * 0.3; c.sum += P.p; c.n++; }
   if (t === 'acquerello' && P.p != null) { c.alpha = 0.18 + 0.34 * c.sum / c.n; DS.tmp.style.opacity = c.alpha; }
+  if (t === 'matita' && P.p != null) { c.alpha = dsMatAlpha(dsDark(c.sum / c.n)); DS.tmp.style.opacity = c.alpha; }
   const a = c.last, mx = (a.x + P.x) / 2, my = (a.y + P.y) / 2;
   dsSeg(c, c.mid ? c.mid.x : a.x, c.mid ? c.mid.y : a.y, a.x, a.y, mx, my);
   c.mid = { x: mx, y: my }; c.last = P; c.pts.push(P);
@@ -657,7 +668,7 @@ function dsGuide(anim) {
 function dsFlatten(maxW) {
   const W = DS.layers[0] ? DS.layers[0].c.width : DS_W * DS_S, H = DS.layers[0] ? DS.layers[0].c.height : DS_H * DS_S, k = maxW ? Math.min(1, maxW / W) : 1;
   const c = document.createElement('canvas'); c.width = Math.round(W * k); c.height = Math.round(H * k); const x = c.getContext('2d');
-  x.fillStyle = DS.neon ? '#07070f' : '#fff'; x.fillRect(0, 0, c.width, c.height); DS.layers.forEach(L => { if (L.vis) { x.globalAlpha = L.op; x.drawImage(L.c, 0, 0, c.width, c.height); } }); x.globalAlpha = 1; return c;
+  x.fillStyle = DS.neon ? '#07070f' : dsMat() ? '#fffdf8' : '#fff'; x.fillRect(0, 0, c.width, c.height); DS.layers.forEach(L => { if (L.vis) { x.globalAlpha = L.op; x.drawImage(L.c, 0, 0, c.width, c.height); } }); x.globalAlpha = 1; return c;
 }
 async function dsToSolo() {
   const guided = dsFlatten(480).toDataURL('image/jpeg', 0.8);

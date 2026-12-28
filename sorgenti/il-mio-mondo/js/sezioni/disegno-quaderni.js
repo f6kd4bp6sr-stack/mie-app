@@ -6,7 +6,7 @@
      store 'disegno'      → quad: { id: 1 } per i disegni finiti
      store 'disegno-quad' → riepilogo per i genitori: { quaderno: { f: fatti, t: totale } }
      IndexedDB 'mondo-disegni' → 'bozza-q-<id>' (una bozza per disegno) */
-const dqLists = () => ({ kawaii: DQ_KAWAII, animali: DQ_ANIMALI, neon: DQ_NEON, pixel: DQ_PIXEL, mare: DQ_MARE, natura: DQ_NATURA });
+const dqLists = () => ({ kawaii: DQ_KAWAII, animali: DQ_ANIMALI, neon: DQ_NEON, pixel: DQ_PIXEL, mare: DQ_MARE, natura: DQ_NATURA, animalim: DQ_ANIMALIM, fiori: DQ_FIORI, paesaggi: DQ_PAESAGGI });
 const dqList = q => dqLists()[q] || [];
 const dqAll = () => DIS_QUAD.reduce((a, q) => a.concat(dqList(q.id)), []);
 const dqFind = id => dqAll().find(d => d.id === id) || null;
@@ -24,13 +24,29 @@ function dqSummary(s) {
 
 /* ---------- anteprime: disegnate dai dati (mai immagini esterne) ---------- */
 const dqCache = {};
-/* ombra a matita: velo grigio e tratti paralleli irregolari (sempre uguali: niente casualità), tagliati dentro la zona */
-function dqShade(x, g) {
-  const t = g[2], P = new Path2D(g[1]), pas = [0, 9, 7, 5][t], col = ['', '#b4b4b4', '#828282', '#474747'][t], r = (+g[3] || 0) * Math.PI / 180;
-  x.save(); x.clip(P); x.fillStyle = ['', '#efefef', '#d8d8d8', '#a0a0a0'][t]; x.fillRect(0, 0, DS_W, DS_H);
-  x.translate(DS_W / 2, DS_H / 2); x.rotate(r); x.strokeStyle = col; x.lineWidth = 3;
-  x.beginPath(); for (let y = -760, n = 0; y < 760; y += pas, n++) { const j = Math.sin(n * 12.9) * 1.6; x.moveTo(-760, y + j); x.lineTo(760, y - j); } x.stroke();
+/* ---- grafite: come sarebbe il disegno fatto a matita. Sempre uguale a sé stesso (nessuna casualità) ---- */
+const dqWob = (n, k) => Math.sin(n * 12.9898 + k * 4.137) * 0.6 + Math.sin(n * 3.71 + k) * 0.4;
+/* ombra: velo dai bordi morbidi + tratti paralleli irregolari dentro la zona */
+function dqShade(x, g, W, H) {
+  const t = g[2], P = new Path2D(g[1]), r = (+g[3] || 0) * Math.PI / 180, k = 10;
+  const s = document.createElement('canvas'); s.width = DS_W / k; s.height = DS_H / k; const y = s.getContext('2d');
+  y.scale(1 / k, 1 / k); y.fillStyle = 'rgba(70,70,74,' + [0, 0.13, 0.26, 0.5][t] + ')'; y.fill(P);
+  x.save(); x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high'; x.drawImage(s, 0, 0, DS_W, DS_H);   /* piccolo e poi ingrandito = bordo sfumato */
+  x.clip(P); x.translate(DS_W / 2, DS_H / 2); x.rotate(r); x.lineCap = 'round'; x.strokeStyle = ['', '#77777c', '#55555a', '#2c2c30'][t];
+  const pas = [0, 9, 7, 5][t];
+  for (let v = -760, n = 0; v < 760; v += pas * (1 + 0.28 * dqWob(n, 1)), n++) { x.globalAlpha = [0, 0.3, 0.42, 0.62][t] * (0.8 + 0.35 * dqWob(n, 2)); x.lineWidth = 2.6 + 1.1 * dqWob(n, 3); const j = 7 * dqWob(n, 4); x.beginPath(); x.moveTo(-760, v + j); x.quadraticCurveTo(0, v - j * 0.6, 760, v + j * 0.4); x.stroke(); }
   x.restore();
+}
+const dqPathOf = g => g[0] === 'p' ? g[1] : g[0] === 'l' ? 'M' + g[1] + ' ' + g[2] + 'L' + g[3] + ' ' + g[4] : (() => { const a = g[3], b = g[0] === 'c' ? g[3] : g[4]; return 'M' + (g[1] - a) + ' ' + g[2] + 'A' + a + ' ' + b + ' 0 1 1 ' + (g[1] + a) + ' ' + g[2] + 'A' + a + ' ' + b + ' 0 1 1 ' + (g[1] - a) + ' ' + g[2]; })();
+/* contorno: linea viva, più grossa al centro del tratto e sottile alle estremità */
+function dqGraph(x, g, n) {
+  if (g[0] === 'r') return dqPrim(x, g);
+  const E = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  dqPathOf(g).split(/(?=M)/).forEach((d, m) => {
+    if (d.trim().length < 3) return; E.setAttribute('d', d); const L = E.getTotalLength(), N = Math.max(3, Math.min(44, Math.ceil(L / 14))), closed = /[zZ]\s*$/.test(d) || g[0] === 'c' || g[0] === 'e';
+    let a = E.getPointAtLength(0);
+    for (let i = 1; i <= N; i++) { const b = E.getPointAtLength(L * i / N), u = i / N, tap = closed ? 1 : Math.min(1, 0.45 + Math.min(u, 1 - u) * Math.min(6, L / 40)); x.lineWidth = Math.max(1.8, 5.4 * tap * (1 + 0.22 * dqWob(i * 0.31 + n, m))); x.beginPath(); x.moveTo(a.x, a.y); x.lineTo(b.x, b.y); x.stroke(); a = b; }
+  });
 }
 function dqPrim(x, g) {
   const k = g[0];
@@ -94,24 +110,36 @@ function dqThumb(d, o) {
   if (dqCache[key]) return dqCache[key];
   if (dqIsPix(d)) return (dqCache[key] = dqPixImage(d, dqTarget(d), 360).toDataURL('image/png'));
   const W = dqIsMat(d) ? 640 : 400, H = W * 0.75, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d', { willReadFrequently: true });
-  x.fillStyle = d.neon ? '#07070f' : '#fff'; x.fillRect(0, 0, W, H); x.lineCap = x.lineJoin = 'round';
+  x.fillStyle = d.neon ? '#07070f' : dqIsMat(d) ? '#fffdf8' : '#fff'; x.fillRect(0, 0, W, H); x.lineCap = x.lineJoin = 'round';
   x.save(); x.scale(W / DS_W, H / DS_H);
   const P = dqPrims(d), w = d.w || 8;
   if (d.neon) {
     const col = dsCol(d.col);
     [[w * 3.4, 0.22, col], [w * 1.9, 0.5, col], [w * 0.8, 1, '#fff']].forEach(v => { x.lineWidth = v[0]; x.globalAlpha = v[1]; x.strokeStyle = v[2]; P.forEach((g, i) => { if (i !== o.skip) dqPrim(x, g); }); });
   } else {
-    if (dqIsMat(d) && !o.line) d.passi.forEach(p => (p.g || []).forEach(g => { if (g[0] === 'omb') dqShade(x, g); }));
-    x.lineWidth = dqIsMat(d) ? 6 : Math.max(9, w * 1.2); x.strokeStyle = dqIsMat(d) ? '#3a3a3a' : '#222222';
-    P.forEach((g, i) => { if (i !== o.skip) dqPrim(x, g); });
+    if (dqIsMat(d)) {
+      d.passi.forEach(p => (p.g || []).forEach(g => { if (g[0] === 'omb') dqShade(x, g); }));
+      x.strokeStyle = '#37373b'; P.forEach((g, i) => dqGraph(x, g, i));
+      x.globalAlpha = 0.34; x.fillStyle = x.createPattern(dsGrain('#fffdf8', false, 0.3), 'repeat'); x.fillRect(0, 0, DS_W, DS_H); x.globalAlpha = 1;   /* i granelli della carta */
+    } else { x.lineWidth = Math.max(9, w * 1.2); x.strokeStyle = '#222222'; P.forEach((g, i) => { if (i !== o.skip) dqPrim(x, g); }); }
   }
   x.restore();
+  if (dqIsMat(d)) return (dqCache[key] = c.toDataURL('image/jpeg', 0.88));
   if (!d.neon && !o.line) dqFlood(x, W, H, d.passi.reduce((a, p) => a.concat((p.g || []).filter(g => g[0] === 'dot')), []));
   if (!o.line) (d.neri || []).forEach(n => { x.fillStyle = '#222222'; x.beginPath(); x.ellipse(n[0] * W / DS_W, n[1] * H / DS_H, n[2] * W / DS_W, n[3] * H / DS_H, 0, 0, Math.PI * 2); x.fill(); });
   if (o.mark != null) { x.save(); x.scale(W / DS_W, H / DS_H); x.strokeStyle = '#ea580c'; x.lineWidth = 22; dqPrim(x, P[o.mark]); x.restore(); }
   return (dqCache[key] = c.toDataURL('image/png'));
 }
-const dqImg = (d, o) => '<img class="dq-img' + (d.neon ? ' neon' : '') + '" alt="" src="' + dqThumb(d, o) + '">';
+/* i disegni a matita costano di più: se non sono pronti la scheda appare subito e le immagini arrivano una alla volta */
+let dqLazy = 0;
+function dqFill() {
+  const e = document.querySelector('img[data-dqt]'); if (!e) { dqLazy = 0; return; }
+  const d = dqFind(e.dataset.dqt); e.removeAttribute('data-dqt'); if (d) e.src = dqThumb(d); dqLazy = setTimeout(dqFill, 16);
+}
+const dqImg = (d, o) => {
+  const wait = !o && dqIsMat(d) && !dqCache[d.id + '|0|undefined|undefined']; if (wait && !dqLazy) dqLazy = setTimeout(dqFill, 0);
+  return '<img class="dq-img' + (d.neon ? ' neon' : dqIsMat(d) ? ' mat' : '') + '" alt="" ' + (wait ? 'data-dqt="' + d.id + '" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="' : 'src="' + dqThumb(d, o) + '"') + '>';
+};
 
 /* ---------- pagine ---------- */
 function dqGo(v) { dsView = v; PAGES.disegno($('p-disegno')); window.scrollTo(0, 0); }
@@ -122,11 +150,11 @@ function dqView(el, s) {
   return false;
 }
 function dqBoard(el, s) {
-  el.innerHTML = dsBack(el, '<h1 class="v2-h1">📒 I miei quaderni</h1><div class="dq-board">' + DIS_QUAD.map(q => {
+  el.innerHTML = dsBack(el, '<h1 class="v2-h1">📒 I miei quaderni</h1>' + [['A colori', q => q.tipo !== 'matita', ''], ['A matita, dal vero', q => q.tipo === 'matita', ' mat']].map(G => '<h2 class="dq-h2">' + G[0] + '</h2><div class="dq-board' + G[2] + '">' + DIS_QUAD.filter(G[1]).map(q => {
     const L = dqList(q.id), f = L.filter(d => dqDone(s, d.id)).length;
-    return '<button type="button" class="dq-book" data-book="' + q.id + '" style="--qc:' + q.colore + '"' + (L.length ? '' : ' disabled') + '><i class="dq-pin" aria-hidden="true"></i>' + (L.length ? dqImg(L[0]) : '<span class="dq-img vuoto">' + q.ic + '</span>') +
+    return '<button type="button" class="dq-book" data-book="' + q.id + '" style="--qc:' + q.colore + '"' + (L.length ? '' : ' disabled') + '>' + (q.tipo === 'matita' ? '<i class="dq-spir" aria-hidden="true"></i>' : '<i class="dq-pin" aria-hidden="true"></i>') + (L.length ? dqImg(L[0]) : '<span class="dq-img vuoto">' + q.ic + '</span>') +
       '<b>' + q.ic + ' ' + esc(q.nome) + '</b><small>' + (L.length ? f + (f === 1 ? ' fatto su ' : ' fatti su ') + L.length : 'in arrivo') + '</small></button>';
-  }).join('') + '</div><h2 class="dq-h2">Due giochi con i quaderni</h2><div class="dq-games">' +
+  }).join('') + '</div>').join('') + '<h2 class="dq-h2">Due giochi con i quaderni</h2><div class="dq-games">' +
     '<button type="button" class="ds-door" id="dq-tempo"><span class="dq-gi">⏱️</span><span><b>Disegno a tempo</b><small>Guardi il modello, poi lo disegni come lo ricordi</small></span></button>' +
     '<button type="button" class="ds-door" id="dq-intr"><span class="dq-gi">🔎</span><span><b>Trova l’intruso</b><small>Sei disegni: uno non va con gli altri</small></span></button></div>');
   dsWireBack(el);
@@ -136,7 +164,7 @@ function dqBoard(el, s) {
 }
 function dqGrid(el, s) {
   const q = DIS_QUAD.find(x => x.id === dqSel) || DIS_QUAD[0], L = dqList(q.id);
-  el.innerHTML = dsBack(el, '<h1 class="v2-h1">' + q.ic + ' ' + esc(q.nome) + '</h1><p class="v2-sub">' + esc(q.sotto) + '</p><div class="dq-grid" style="--qc:' + q.colore + '">' + L.map(d =>
+  el.innerHTML = dsBack(el, '<h1 class="v2-h1">' + q.ic + ' ' + (q.tipo === 'matita' ? 'A matita: ' + esc(q.nome.charAt(0).toLowerCase() + q.nome.slice(1)) : esc(q.nome)) + '</h1><p class="v2-sub">' + esc(q.sotto) + '</p><div class="dq-grid" style="--qc:' + q.colore + '">' + L.map(d =>
     '<button type="button" class="dq-sheet' + (dqDone(s, d.id) ? ' ok' : '') + '" data-qd="' + d.id + '"><i class="dq-tape" aria-hidden="true"></i>' + dqImg(d) + '<b>' + esc(d.n) + '</b>' + (dqDone(s, d.id) ? '<span class="dq-ok" role="img" aria-label="già fatto">✓</span>' : '') + '</button>').join('') + '</div>', 'Quaderni');
   dsWireBack(el);
   el.querySelectorAll('[data-qd]').forEach(b => b.onclick = () => dqOpen(dqFind(b.dataset.qd)));

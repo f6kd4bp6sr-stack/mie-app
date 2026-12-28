@@ -59,12 +59,12 @@ def punti(g):
 
 def controlla_quaderni(f, err, warn):
     import subprocess
-    js = "const vm=require('vm'),fs=require('fs');process.stdout.write(JSON.stringify(vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8')+';({DIS_QUAD,DQ_KAWAII,DQ_ANIMALI,DQ_NEON,DQ_PIXEL,DQ_MARE,DQ_NATURA})')))"
+    js = "const vm=require('vm'),fs=require('fs');process.stdout.write(JSON.stringify(vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8')+';({DIS_QUAD,DQ_KAWAII,DQ_ANIMALI,DQ_NEON,DQ_PIXEL,DQ_MARE,DQ_NATURA,DQ_ANIMALIM,DQ_FIORI,DQ_PAESAGGI})')))"
     try: r = subprocess.run(['node', '-e', js, f], capture_output=True, text=True, timeout=30)
     except FileNotFoundError: warn.append('quaderni: node non disponibile, controllo saltato'); return
     if r.returncode: err.append('quaderni: il file non si legge (%s)' % (r.stderr.strip().splitlines() or ['?'])[-1]); return
     Q = json.loads(r.stdout)
-    liste = {'kawaii': ('DQ_KAWAII', 'qk', 'passi'), 'animali': ('DQ_ANIMALI', 'qa', 'passi'), 'neon': ('DQ_NEON', 'qn', 'neon'), 'pixel': ('DQ_PIXEL', 'qp', 'pixel'), 'mare': ('DQ_MARE', 'qm', 'matita'), 'natura': ('DQ_NATURA', 'qt', 'matita')}
+    liste = {'kawaii': ('DQ_KAWAII', 'qk', 'passi'), 'animali': ('DQ_ANIMALI', 'qa', 'passi'), 'neon': ('DQ_NEON', 'qn', 'neon'), 'pixel': ('DQ_PIXEL', 'qp', 'pixel'), 'mare': ('DQ_MARE', 'qm', 'matita'), 'natura': ('DQ_NATURA', 'qt', 'matita'), 'animalim': ('DQ_ANIMALIM', 'qb', 'matita'), 'fiori': ('DQ_FIORI', 'qf', 'matita'), 'paesaggi': ('DQ_PAESAGGI', 'qg', 'matita')}
     for q in Q['DIS_QUAD']:
         for k in ('id', 'ic', 'nome', 'sotto', 'tipo', 'colore'):
             if not q.get(k): err.append(f'quaderni [{q.get("id")}]: manca «{k}»')
