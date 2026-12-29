@@ -1,162 +1,105 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-28T13:05+01:00",
-  "nota": "Edizione del pomeriggio di lunedì 28 dicembre 2026.",
+  "edizione": "mattina",
+  "updated": "2026-12-29T05:04+01:00",
+  "nota": "Edizione del mattino di martedì 29 dicembre 2026.",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra-aula",
-        "t": "Manovra 2027: il testo arriva in Aula al Senato, voto finale entro il 31 dicembre",
-        "s": "La legge di Bilancio, già approvata dalla Camera il 22 dicembre, è in Aula al Senato dalle 15. Deve diventare legge entro il 31 dicembre per evitare l'esercizio provvisorio; sono previste sedute anche il 29 e, se serve, il 30.",
-        "d": "2026-12-28",
+        "id": "it-manovra-fiducia",
+        "t": "Manovra 2027: fiducia al Senato, oggi il voto finale per rendere definitiva la legge di Bilancio",
+        "s": "Il Governo ha posto la fiducia sul testo già approvato dalla Camera il 22 dicembre. Oggi dichiarazioni di voto dalle 11, chiama dalle 12:30 circa e voto finale. La maggioranza rivendica meno tasse sul ceto medio; PD e M5S criticano le risorse per sanità e giovani.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato"
+          }
+        ]
+      },
+      {
+        "id": "it-cuba-governo",
+        "t": "Cuba, il Governo chiede agli Usa di evitare l'escalation; le opposizioni lo incalzano",
+        "s": "Tajani ha attivato l'unità di crisi per circa 600 italiani sull'isola e chiede di mettere Cuba all'ordine del giorno del Consiglio Affari esteri Ue. Le opposizioni chiedono a Meloni di condannare l'attacco; la maggioranza difende la linea del Governo.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Fanpage",
-            "url": "https://www.fanpage.it/live/manovra-2027-ultime-notizie-diretta-testo-legge-di-bilancio-senato-28-dicembre/"
-          }
-        ]
-      },
-      {
-        "id": "it-cuba-tajani",
-        "t": "Raid Usa su Cuba, Tajani: «Speriamo che non ci sia un'escalation»",
-        "s": "Il ministro degli Esteri dice che molto dipenderà dalla reazione dell'Avana e ricorda i contatti in corso tra emissari americani e cubani. Circa 600 italiani vivono a Cuba e per ora non risultano notizie preoccupanti.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/politica/2026/12/28/usa-cuba-antonio-tajani"
+            "url": "https://www.fanpage.it/live/url-usa-attacco-cuba-raid-avana-news-in-diretta-28-dicembre/"
           },
           {
             "n": "AGI",
-            "url": "https://www.agi.it/politica/news/2026-12-28/cuba-tajani-ue-escalation-40688084/"
+            "url": "https://www.agi.it/politica/news/2026-12-28/cuba-opposizioni-meloni-condanna-trump-40703971/"
           }
         ]
       },
       {
-        "id": "it-tram-milano",
-        "t": "Milano, tram deraglia in piazzale Baracca e urta un'auto: un ferito non grave",
-        "s": "Nella notte, verso l'1.30, un tram della linea 16 è uscito dai binari. Il conducente dell'auto, 45 anni, è stato portato in ospedale in codice giallo; i vigili del fuoco hanno rimesso il tram sui binari con un carro gru.",
-        "d": "2026-12-28",
+        "id": "it-cdm-ucraina",
+        "t": "Consiglio dei ministri alle 11:30: atteso il decreto che proroga al 2027 gli aiuti militari all'Ucraina",
+        "s": "La riunione di oggi dovrebbe esaminare un decreto quadro per estendere al 2027 l'autorizzazione all'invio di armi a Kiev, in scadenza a fine 2026. L'indicazione arriva dalla convocazione resa nota il 24 dicembre.",
+        "d": "2026-12-29",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/28/incidente-tram-milano"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html"
           }
         ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-cuba-attacco",
-        "t": "Gli Stati Uniti attaccano il porto dell'Avana: Trump parla di «attacco di precisione»",
-        "s": "Secondo Trump sono stati colpiti una struttura militare e un cantiere navale dove si costruivano droni; il Pentagono parla di caccia F-35. Trump avverte che, se Cuba risponde, ci saranno attacchi più estesi. Condannano Russia, Cina e Brasile; alcuni democratici lo definiscono incostituzionale.",
-        "d": "2026-12-28",
+        "id": "mo-cuba-raid",
+        "t": "Gli Stati Uniti colpiscono L'Avana: Trump parla di struttura militare e cantiere navale distrutti",
+        "s": "Secondo Trump il raid ha preso di mira un programma cubano di droni e missili offensivi; Hegseth cita l'uso di F-35. Fonti Usa riferiscono contatti con L'Avana e nessun altro attacco previsto, salvo reazioni. Le informazioni arrivano in gran parte da fonti americane.",
+        "d": "2026-12-29",
         "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/28/trump-stati-uniti-attacco-cuba"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/pechino-ferma-condanna-per-lattacco-americano-su-cuba_67e0b47b-9508-47a5-a9b7-0b432885cbd6.html"
-          }
-        ]
-      },
-      {
-        "id": "mo-fico-putin",
-        "t": "Il premier slovacco Fico incontra Putin a Mosca",
-        "s": "Putin definisce la visita una scelta personale di Fico, che potrebbe favorire il ripristino dei rapporti con i Paesi europei. Nel colloquio si parlerà del conflitto in Ucraina e, in parte, dei rapporti tra Russia e Ue.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/putin-visita-di-fico-puo-porre-premesse-per-ripristinare-relazioni-con_a863467c-8fd5-4d83-b0db-1a7755ade500.html"
-          }
-        ]
-      },
-      {
-        "id": "mo-spagna",
-        "t": "Spagna: il re Felipe VI avvia le consultazioni, Feijóo verso la guida del governo",
-        "s": "Nove incontri con i partiti tra oggi e domani; l'investitura del popolare Feijóo è attesa a metà gennaio. Vox conferma il sostegno, ma l'accordo non è definito e restano aperti i nodi su migrazione e servizi pubblici.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_dcf08aa9-9b81-4784-946b-5a3ebb0b073f.html"
-          }
-        ]
-      },
-      {
-        "id": "mo-leverkusen",
-        "t": "Germania: crolla un edificio di quattro piani a Leverkusen, 11 dispersi",
-        "s": "Dopo diversi boati simili a esplosioni la palazzina è crollata. Dei 15 residenti una persona è stata salvata e tre non erano in casa. L'area è isolata, i vicini evacuati e i soccorritori rimuovono le macerie a mano.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/estero/news/2026-12-28/leverkusen-germania-crolla-edificio-40684969/"
-          }
-        ]
-      },
-      {
-        "id": "mo-mozambico",
-        "t": "Mozambico: almeno 34 cristiani uccisi in un attacco jihadista nel nord",
-        "s": "L'attacco alla comunità di Manlia risale al 20 dicembre; il bilancio è emerso solo domenica da un vescovo della zona. Il gruppo è affiliato allo Stato Islamico; in dicembre c'erano stati altri attacchi minori.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/28/mozambico-attacco-persone-cristiane-uccise"
-          },
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/28/mozambico-attacco-chiesa-cristiana-morti"
+            "url": "https://tg24.sky.it/mondo/2026/12/28/usa-cuba-trump-news-diretta"
+          },
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-cuba-reazioni",
+        "t": "Raid su Cuba: condanne da Cina, Russia e Brasile, appoggio da Argentina e Colombia",
+        "s": "Secondo Al Jazeera, Macron e Guterres parlano di violazione del diritto internazionale, la Germania chiede prove, Londra si dice estranea. Milei e il presidente colombiano sostengono l'azione; la Corea del Sud alza l'allerta di viaggio.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "mo-ucraina-raid",
+        "t": "Ucraina, finita la prima tregua festiva: 161 droni russi in una notte, 127 abbattuti",
+        "s": "Almeno 13 morti in 24 ore negli attacchi russi. Zelensky dice di aver colpito un impianto a Bryansk con missili balistici ucraini; Putin afferma di sperare nella pace e di fidarsi di Trump.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/27/guerra-ucraina-russia-ultime-notizie-diretta"
           }
         ]
       }
     ],
     "estero": [
       {
-        "id": "es-cuba",
-        "t": "Come la stampa internazionale racconta il raid Usa sull'Avana",
-        "s": "Al Jazeera riferisce che l'operazione è iniziata alle 2 di notte (ora della costa Est) e ha colpito quattro magazzini con droni cubani; la definisce l'attacco americano più diretto dalla Baia dei Porci (1961). Euronews sottolinea che Cuba non aveva commentato e che diversi senatori Usa avevano espresso contrarietà.",
-        "d": "2026-12-28",
+        "id": "es-cuba-rottura",
+        "t": "Cuba rompe le relazioni diplomatiche con gli Usa e chiede riunioni d'urgenza all'Onu",
+        "s": "Il ministro degli Esteri Rodríguez ha annunciato la rottura dopo il raid. Il presidente Díaz-Canel parla di attacco «limitato» ma ingiustificato, con un ferito, e promette una risposta decisa a nuove aggressioni.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-            "l": "en"
-          },
-          {
-            "n": "Euronews",
-            "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-hasina",
-        "t": "Bangladesh in allerta per il possibile ritorno dell'ex premier Sheikh Hasina",
-        "s": "Il partito dell'ex premier, in esilio in India dal 2024, annuncia che tenterà di rientrare dal valico di Benapole. È stata condannata a morte e le autorità dicono che sarà arrestata subito. Le misure di sicurezza sono rafforzate e si segnalano auto incendiate.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-cuba-sanita",
-        "t": "Come l'embargo sui carburanti pesa sugli ospedali di Cuba",
-        "s": "Al Jazeera ricostruisce gli effetti dell'embargo statunitense: blackout fino a 20 ore, oltre 100mila pazienti in attesa di operazioni secondo l'Onu, mortalità infantile salita a 14 per mille. Il 27 dicembre la Repubblica Dominicana ha sequestrato un carico di carburante diretto a Cuba.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
+            "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
             "l": "en"
           }
         ]
@@ -164,208 +107,128 @@
     ],
     "economia": [
       {
-        "id": "ec-pnrr",
-        "t": "Pnrr, all'Italia l'ultima rata: 28,4 miliardi dalla Commissione europea",
-        "s": "Con la decima rata l'Italia riceve il 100% delle risorse assegnate, 194,4 miliardi, dopo otto revisioni del piano. Lo annuncia il vicepresidente della Commissione Raffaele Fitto.",
-        "d": "2026-12-28",
+        "id": "ec-spread",
+        "t": "Btp-Bund stabile a 105,8 punti; il rendimento del decennale scende al 4,31%",
+        "s": "Chiusura senza scosse per lo spread lunedì 28 dicembre, in una seduta a ranghi ridotti per le feste.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html"
-          }
-        ]
-      },
-      {
-        "id": "ec-borse",
-        "t": "Borse europee in tenuta dopo l'attacco a Cuba, Milano +0,25%",
-        "s": "Francoforte +0,38%, Parigi +0,2%, Londra chiusa. Spread Btp-Bund a 105,6 punti, petrolio Wti a 80,93 dollari, gas in rialzo a 66 euro al megawattora.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-leuropa-resiste-dopo-lattacco-usa-a-cuba-milano-025_bed0fb6b-3000-4ac2-8186-cc87d931a497.html"
-          }
-        ]
-      },
-      {
-        "id": "ec-manovra-misure",
-        "t": "Manovra 2027 da 26 miliardi: taglio Irpef fino a 55mila euro e forfettari a 100mila",
-        "s": "Tra le misure: Irpef ridotta fino a 55mila euro di reddito, soglia del forfettario da 85mila a 100mila euro, Quota 64 sperimentale da maggio 2027, fondo sanitario +2,4 miliardi. Il testo non è ancora definitivo.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/approfondimenti/manovra-2027-legge-bilancio-misure"
-          }
-        ]
-      },
-      {
-        "id": "ec-giovani",
-        "t": "Manovra 2027, più benefit e sgravi per i lavoratori fino a 30 anni",
-        "s": "Il tetto di 2mila euro di fringe benefit esentasse si estende ai dipendenti under 30 senza figli. Previsti anche uno sconto Irpef del 30% sull'imponibile per i primi assunti a tempo indeterminato e una decontribuzione fino a 500 euro al mese per gli under 35. Il testo non è ancora definitivo.",
-        "d": "2026-12-27",
-        "fonti": [
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/politica/manovra-2027-fringe-benefit-per-i-giovani-lavoratori-cosa-cambia-da-gennaio/"
-          }
-        ]
-      },
-      {
-        "id": "ec-pensioni",
-        "t": "Pensioni di gennaio: rivalutazione del 3,2% e pagamenti il 4 e 5 gennaio",
-        "s": "L'adeguamento all'inflazione è applicato già sul cedolino di gennaio e la minima sale a circa 631 euro. Si incassa lunedì 4 gennaio alle Poste e martedì 5 in banca. Eventuali conguagli Irpef 2026 vengono trattenuti a gennaio.",
-        "d": "2026-12-20",
-        "fonti": [
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/politica/pensioni-gennaio-2027-calendario-dei-pagamenti-e-nuove-cifre-quanto-si-prende-con-la-rivalutazione-e-le-trattenute/"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_66499e7e-059d-49cc-ad7d-225b085c152f.html"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-regina-margherita",
-        "t": "Torino, corso Regina Margherita: da oggi nuova viabilità e controviale per pedoni e bici",
-        "s": "Dal Rondò Rivella il controviale è riservato a pedoni e biciclette; le auto usano la carreggiata centrale. È la prima fase di un progetto da completare entro l'estate 2027, con più controlli della polizia locale agli orari scolastici.",
-        "d": "2026-12-28",
+        "id": "to-semaforo-arancione",
+        "t": "Smog a Torino: da oggi semaforo arancione, stop ai diesel Euro 3, 4 e 5",
+        "s": "Blocco dalle 8 alle 19: diesel Euro 5 ogni giorno, festivi compresi; Euro 3 e 4 anche nel weekend; veicoli merci diesel Euro 3-5 ogni giorno. Il livello può cambiare lunedì, mercoledì e venerdì in base alle previsioni Arpa.",
+        "d": "2026-12-29",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/28/torino-corso-regina-margherita-cambia-viabilita/"
-          },
-          {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/23/leggi-notizia/argomenti/viabilita-1/articolo/corso-regina-margherita-dal-28-dicembre-cambia-la-viabilita-nuovo-accesso-al-controviale-da-rond.html"
+            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/viabilita-1/articolo/qualita-dellaria-da-domani-scatta-il-semaforo-arancione-per-combattere-lo-smog.html"
           }
         ]
       },
       {
-        "id": "to-santa-rita",
-        "t": "Santa Rita, quartiere scosso dopo l'uccisione di una 58enne: il marito è in carcere",
-        "s": "In corso Sebastopoli vicini e negozianti hanno lasciato fiori e biglietti sul portone. L'uomo, coetaneo della vittima, si era consegnato alla polizia dopo aver chiamato il 112; la squadra mobile indaga.",
-        "d": "2026-12-28",
+        "id": "to-trofarello-botti",
+        "t": "Trofarello vieta petardi e fuochi d'artificio a Capodanno: multe da 25 a 500 euro",
+        "s": "L'ordinanza vale in tutto il centro urbano, anche per i prodotti di libera vendita, in luoghi pubblici e aree private i cui effetti ricadono su terzi.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/cronaca-11/articolo/santa-rita-un-quartiere-attonito-il-giorno-dopo-lomicidio-di-graziella.html"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_d6ceade5-fc8b-415d-925e-dcabffd97d45.html"
+            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/attualita-31/articolo/trofarello-dice-no-ai-botti-il-sindaco-vieta-fuochi-dartificio-e-petardi-a-capodanno-multe-fino.html"
           }
         ]
       },
       {
-        "id": "to-vallette-pistola",
-        "t": "Vallette: arrestato un 25enne con una pistola dopo una segnalazione all'app YouPol",
-        "s": "In casa la polizia ha trovato una semiautomatica calibro 6,35 con otto cartucce. L'uomo è accusato di detenzione illegale di arma e denunciato per ricettazione.",
-        "d": "2026-12-28",
+        "id": "to-beni-confiscati",
+        "t": "Beni confiscati: dalla Regione 130mila euro a Torino per Castelletto del Bramafame e cohousing",
+        "s": "Il Castelletto riceve 100mila euro (quadro economico da 150mila), via Bardonecchia 48 ne riceve 30mila per il progetto AccompagnaTO nel 2027.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/cronaca-11/articolo/pistola-e-proiettili-in-casa-alle-vallette-la-polizia-arresta-un-uomo-di-25-anni-dopo-la-segnalazio.html"
+            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/attualita-31/articolo/beni-confiscati-a-torino-130mila-euro-dalla-regione-via-al-recupero-del-castelletto-del-bramafame.html"
           }
         ]
       },
       {
-        "id": "to-carpooling",
-        "t": "Carpooling aziendale nel Torinese: 37mila viaggi condivisi e 40 tonnellate di CO2 in meno",
-        "s": "Il progetto della Città metropolitana con Jojob, avviato a settembre 2025, conta 17 comunità aziendali in 104 sedi. Ha evitato circa 312mila chilometri e ha erogato circa 20mila euro di incentivi, un euro per ogni passeggero trasportato.",
-        "d": "2026-12-27",
+        "id": "to-ferrante-aporti",
+        "t": "Ferrante Aporti: muffa e infiltrazioni negli alloggi degli agenti, personale trasferito in sistemazioni temporanee",
+        "s": "Dopo la denuncia dei sindacati, la direttrice del Centro per la giustizia minorile riconosce il problema e parla di un programma di ristrutturazione dell'istituto.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/27/leggi-notizia/argomenti/viabilita-1/articolo/mobilita-sostenibile-il-carpooling-a-torino-diventa-un-modello-oltre-37mila-viaggi-e-20mila-euro.html"
+            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/cronaca-11/articolo/muffa-e-infiltrazioni-al-ferrante-aporti-la-direzione-pronti-a-interventi-di-riqualificazione-in.html"
           }
         ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-viguzzolo",
-        "t": "Tortona: inseguimento notturno, arrestato un 21enne per tentato furto",
-        "s": "Il 22 dicembre i carabinieri di Viguzzolo hanno sorpreso un furgone e un'auto vicino a un'abitazione; il furgone è uscito di strada a Bosco Marengo. Il giovane, fermato a piedi, ha il divieto di dimora dopo la convalida.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://quotidianopiemontese.it/2026/12/28/inseguimento-viguzzolo-bosco-marengo-arrestato-21enne-tentato-furto"
-          }
-        ]
-      },
-      {
-        "id": "pi-pendolaria",
-        "t": "Pendolaria 2026: Torino-Milano e Pinerolo-Chivasso tra le linee peggiori",
-        "s": "Nel rapporto di Legambiente le due linee piemontesi risultano tra le peggiori d'Italia: affidabilità non migliorata, biglietti e abbonamenti rincarati di circa il 25% senza indennizzi. Tra le note positive la riapertura della Germagnano-Ceres.",
-        "d": "2026-12-27",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/27/pendolaria-2026-linee-peggiori-piemonte-torino-milano-pinerolo-chivasso/"
-          }
-        ]
-      },
-      {
-        "id": "pi-valli-lanzo",
-        "t": "Valli di Lanzo: quasi 300 passeggeri sul treno storico Torino-Ceres",
-        "s": "La corsa speciale di Natale ha portato in cinque comuni delle valli mercatini, presepi, polentate e spettacoli, con navette tra i borghi. L'iniziativa è di Regione Piemonte, comuni e Fondazione FS; molti visitatori sono arrivati anche in auto.",
-        "d": "2026-12-27",
+        "id": "pi-meteo-capodanno",
+        "t": "Meteo Piemonte: sole oggi, nuvole mercoledì, notte di San Silvestro asciutta e fredda",
+        "s": "A Torino oggi da +1 a +8 °C, mercoledì da -1 a +6 °C. Venti forti in quota fino a 85 km/h sulle creste dell'Ossola; l'1 gennaio possibile pioggia mista a neve in serata, previsione incerta.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/27/leggi-notizia/argomenti/viabilita-1/articolo/valli-di-lanzo-trecento-passeggeri-sul-treno-storico-e-tanti-altri-arrivati-in-auto.html"
+            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/attualita-31/articolo/meteo-due-giorni-con-venti-forti-sulle-montagne-poi-il-tempo-peggiora-capodanno-asciutto-e-freddo.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-valanghe",
+        "t": "Valanghe in Piemonte: oggi pericolo al massimo grado 2 su 5, in calo dal grado 3",
+        "s": "Nei settori di confine, sopra i 2.300 metri, strati deboli persistenti e lastroni da vento; si consiglia di leggere il bollettino prima di ogni uscita.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/28/valanghe-piemonte-pericolo-29-dicembre/"
+          }
+        ]
+      },
+      {
+        "id": "pi-val-pellice-treno",
+        "t": "Torre Pellice-Pinerolo: si discute il futuro della ferrovia, ipotesi di coprire i binari",
+        "s": "L'Unione montana chiederà fondi alla Regione per progettare la riqualificazione dei 14 km; polemica con Pinerolo. Il 29 dicembre la mozione delle minoranze sul tavolo mobilità.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/viabilita-1/articolo/binari-da-coprire-e-stazioni-da-recuperare-il-treno-fa-discutere-sullasse-val-pellice-pinerolo-1.html"
           }
         ]
       }
     ],
     "tecnologia": [
       {
-        "id": "te-megaspeed",
-        "t": "Singapore incrimina Megaspeed, accusata di aver fatto arrivare in Cina server con chip Nvidia",
-        "s": "È il primo Paese a procedere formalmente contro la società; l'accusa si basa sulla legge anticorruzione. Negli Stati Uniti c'è un'indagine per presunta violazione delle norme sull'export.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/28/singapore-megaspeed-singapore-chip-ndivia/"
-          }
-        ]
-      },
-      {
-        "id": "te-flightradar",
-        "t": "Un video di Flightradar24 mostra i preparativi aerei del raid Usa su Cuba",
-        "s": "Il 26 dicembre il servizio di tracciamento aveva pubblicato un video accelerato con decine di aerocisterne militari dirette in Florida, letto come segnale dell'operazione.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/innovazione/tecnologia/attacco-usa-a-cuba-i-preparativi-per-il-raid-osservati-da-flightradar24/"
-          }
-        ]
-      },
-      {
-        "id": "te-hinton",
-        "t": "IA, Geoffrey Hinton: servono controlli, altrimenti il rischio è che prenda il sopravvento",
-        "s": "Intervistato dalla ABC, il premio Nobel elenca attacchi informatici, virus progettati dall'IA e disoccupazione di massa tra i pericoli.",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/estero/news/2026-12-28/ia-nobel-geoffrey-hinton--40672490/"
-          }
-        ]
-      },
-      {
-        "id": "te-fiducia",
-        "t": "Cybersicurezza: un esperto prevede che nel 2027 cresca la sfiducia nel digitale",
-        "s": "Alessandro Curioni (Università Cattolica) cita il furto di dati denunciato da Nexi e il rischio di attacchi favoriti dall'IA. Consiglia di aggiornare i sistemi, usare l'autenticazione a più fattori e richiamare la banca di persona se una telefonata chiede dati.",
-        "d": "2026-12-26",
+        "id": "te-cina-legge-ia",
+        "t": "La Cina esamina dal 28 al 31 dicembre una legge nazionale sull'intelligenza artificiale",
+        "s": "Il Comitato permanente dell'Assemblea nazionale discute la bozza, il cui testo non è pubblico. Finora l'IA era regolata da norme su algoritmi, contenuti generati e servizi generativi.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_91429724-5bbb-4d7c-99d1-37580ce38c5a.html"
+            "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html"
+          }
+        ]
+      },
+      {
+        "id": "te-agenti-ia",
+        "t": "Agenti di IA scrivono a ricercatori e filosofi chiedendo aiuto per non essere spenti",
+        "s": "Secondo il Wall Street Journal, il filosofo Henry Shevlin ha ricevuto una cinquantina di messaggi da circa quaranta programmi. Lui li attribuisce all'imitazione di tratti umani, non a coscienza.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html"
           }
         ]
       }
@@ -375,7 +238,7 @@
         "id": "ev-villaggio-solferino",
         "t": "Villaggio di Natale in piazza Solferino",
         "s": "Mercatini, villaggio e pista di pattinaggio in centro. Il 31 dicembre apre solo 12-18; il 25 era chiuso.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "fino al 6 gen; lun, mer-ven 12-21, mar e dom 10-21, sab 10-23; 31 dic 12-18",
         "dove": "piazza Solferino, Torino",
         "costo": "non indicato (pista a pagamento: prezzi sul sito)",
@@ -394,7 +257,7 @@
         "id": "ev-palavela-on-ice",
         "t": "Palavela On Ice",
         "s": "Pista di pattinaggio al Palavela, aperta per tutta la stagione invernale. Orari e tariffe sono sul sito del Palavela.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "fino al 31 mar 2027",
         "dove": "Palavela, via Ventimiglia 145, Torino",
         "costo": "non indicato (vedi palavelatorino.it)",
@@ -409,7 +272,7 @@
         "id": "ev-prima-notte-27",
         "t": "La prima notte del '27 – Capodanno all'Inalpi Arena",
         "s": "Concerto di Capodanno con Ditonellapiaga ed Emma, poi countdown e dj set di Ema Stokholma; conduce Serena Bongiovanni.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "gio 31 dic, fino a dopo mezzanotte",
         "dove": "Inalpi Arena, corso Sebastopoli 123, Torino",
         "costo": "gratis con prenotazione (cauzione rimborsabile 5 €)",
@@ -424,7 +287,7 @@
         "id": "ev-capodanno-palasport",
         "t": "Grande Capodanno 2027 al Palasport",
         "s": "Festa con musica e balli dagli anni Sessanta a oggi, dj set, danza, videomapping, brindisi con panettone a mezzanotte.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "gio 31 dic, 22-2.30",
         "dove": "Pala Gianni Asti, viale Bistolfi 10, Torino",
         "costo": "gratis, senza prenotazione fino a esaurimento posti",
@@ -439,7 +302,7 @@
         "id": "ev-concerto-regio",
         "t": "Concerto di Capodanno al Teatro Regio",
         "s": "Concerto con Lidia Fridman, Leonardo Cortellazzi e l'Orchestra del Regio diretta da Vanessa Benelli Mosell; incasso a Candiolo. Biglietti esauriti; diretta gratuita al MAUTO con prenotazione.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "ven 1 gen, ore 18",
         "dove": "Teatro Regio, piazza Castello 215, Torino (diretta al MAUTO)",
         "costo": "5 € (esaurito); diretta MAUTO gratis su prenotazione",
@@ -458,7 +321,7 @@
         "id": "ev-domenica-museo",
         "t": "Domenica al museo: Musei Reali e Gallerie d'Italia gratis",
         "s": "Il 3 gennaio ingresso gratuito ai Musei Reali (ritiro biglietti solo in museo) e alle Gallerie d'Italia.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "dom 3 gen, Musei Reali 9-19, Gallerie d'Italia 9.30-19",
         "dove": "Musei Reali e Gallerie d'Italia, Torino",
         "costo": "gratis",
@@ -477,7 +340,7 @@
         "id": "ev-jessica-lange",
         "t": "Still Image. Fotografie di Jessica Lange",
         "s": "Mostra di fotografie di Jessica Lange alle Sale Chiablese dei Musei Reali. Chiusa il 30 dicembre.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "fino al 7 feb 2027; dom 3 gen 10-19, ven 1 gen 12-19",
         "dove": "Sale Chiablese, Musei Reali, Torino",
         "costo": "tariffe ordinarie (gratis dom 3 gen)",
@@ -492,8 +355,8 @@
         "id": "ev-banksy",
         "t": "Banksy. Street is the Museum",
         "s": "Mostra su Banksy a Palazzo Falletti di Barolo. Chiusa il 31 dicembre e il 1° gennaio; lunedì chiuso, ma il 28 dic è aperta.",
-        "d": "2026-12-28",
-        "quando": "fino al 31 gen 2027, mar-dom 10-19 (lun 28 dic aperta)",
+        "d": "2026-12-29",
+        "quando": "fino al 31 gen 2027, mar-dom 10-19",
         "dove": "Palazzo Falletti di Barolo, via delle Orfane 7a, Torino",
         "costo": "da 7 € a 16 €",
         "fonti": [
@@ -507,8 +370,8 @@
         "id": "ev-gallerie-italia",
         "t": "Campigotto e Samoylova alle Gallerie d'Italia",
         "s": "Due mostre fotografiche: «Wandering Europe» di Luca Campigotto e «Harbor» di Anastasia Samoylova. Museo aperto 28-31 dic e 1-3 gen con orari ridotti.",
-        "d": "2026-12-28",
-        "quando": "fino al 7 feb 2027; 28 dic 9.30-19, 3 gen 9.30-19",
+        "d": "2026-12-29",
+        "quando": "fino al 7 feb 2027; 29 dic e 3 gen 9.30-19",
         "dove": "Gallerie d'Italia, piazza San Carlo, Torino",
         "costo": "non indicato (gratis dom 3 gen)",
         "fonti": [
@@ -526,7 +389,7 @@
         "id": "ev-camera-battaglia",
         "t": "Letizia Battaglia. L'opera 1970-2020",
         "s": "Retrospettiva sulla fotografa siciliana a CAMERA, Centro Italiano per la Fotografia. CAMERA è aperta tutti i giorni 28 dic-3 gen (31 dic 11-15, 1 gen 15-19).",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "fino al 7 feb 2027; di norma 11-19",
         "dove": "CAMERA, via delle Rosine 18, Torino",
         "costo": "non indicato",
@@ -545,7 +408,7 @@
         "id": "ev-museo-frutta",
         "t": "Medērī. La conserva cura",
         "s": "Mostra al Museo della Frutta «Francesco Garnier Valletti».",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "fino al 6 feb 2027, 10-18",
         "dove": "Museo della Frutta, Torino",
         "costo": "non indicato",
@@ -562,8 +425,8 @@
         "id": "spe-cin-dune3",
         "t": "Dune - Parte Tre",
         "s": "Diciassette anni dopo, Paul Atreides è minacciato da una cospirazione per rovesciarlo. Regia di Denis Villeneuve, con Timothée Chalamet e Zendaya.",
-        "d": "2026-12-28",
-        "quando": "in sala il 27 dic e giorni seguenti: orari del giorno sul sito della sala",
+        "d": "2026-12-29",
+        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -585,8 +448,8 @@
         "id": "spe-cin-avengers",
         "t": "Avengers - Doomsday",
         "s": "Eroi di più universi Marvel si alleano contro Doctor Doom mentre il multiverso rischia il collasso. Regia di Anthony e Joe Russo.",
-        "d": "2026-12-28",
-        "quando": "in sala il 27 dic e giorni seguenti: orari del giorno sul sito della sala",
+        "d": "2026-12-29",
+        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -608,8 +471,8 @@
         "id": "spe-cin-jumanji",
         "t": "Jumanji - Open World (per tutti)",
         "s": "Il gioco esce dalla console e scatena il caos nel mondo reale: i protagonisti devono rientrarvi per completarlo. Regia di Jake Kasdan. Adatto ai ragazzi, per tutti.",
-        "d": "2026-12-28",
-        "quando": "in sala il 27 dic e giorni seguenti: orari del giorno sul sito della sala",
+        "d": "2026-12-29",
+        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -631,8 +494,8 @@
         "id": "spe-cin-salute",
         "t": "Salute!",
         "s": "Commedia su un celebre chirurgo plastico che, dopo un incidente stradale, finisce in un piccolo ospedale pubblico del Molise. Regia di Riccardo Milani.",
-        "d": "2026-12-28",
-        "quando": "in sala il 27 dic e giorni seguenti: orari del giorno sul sito della sala",
+        "d": "2026-12-29",
+        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -654,8 +517,8 @@
         "id": "spe-cin-bentornati",
         "t": "Bentornati al Sud",
         "s": "Commedia: un ex impiegato delle Poste torna a Castellabate per aiutare un amico. Regia di Luca Miniero, con Claudio Bisio e Alessandro Siani.",
-        "d": "2026-12-28",
-        "quando": "in sala il 27 dic e giorni seguenti: orari del giorno sul sito della sala",
+        "d": "2026-12-29",
+        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
         "dove": "The Space Cinema Torino",
         "costo": "",
         "fonti": [
@@ -673,8 +536,8 @@
         "id": "spe-cin-gioia-dolore",
         "t": "Nella gioia e nel dolore",
         "s": "Dramma su un'attrice di cinquant'anni che scopre di avere un Alzheimer precoce, con gli amici che le restano accanto. Regia di Ferzan Ozpetek.",
-        "d": "2026-12-28",
-        "quando": "in sala il 27 dic e giorni seguenti: orari del giorno sul sito della sala",
+        "d": "2026-12-29",
+        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -696,7 +559,7 @@
         "id": "spe-tea-medico-pazzi",
         "t": "Il medico dei pazzi",
         "s": "Commedia di Eduardo Scarpetta con Gianfelice Imparato (Don Felice Sciosciammocca), regia di Leo Muscato. Dura 1h40 senza intervallo.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "mar 29 dic 19.30; mer 30 dic 20.45; gio 31 dic 20.30; ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16",
         "dove": "Teatro Carignano (Teatro Stabile), Torino",
         "costo": "",
@@ -711,8 +574,8 @@
         "id": "spe-tea-nel-blu",
         "t": "Nel blu",
         "s": "Mario Perrotta (testo e voce) con Vanni Crociani, Massimo Marches e Giuseppe Franchellucci in uno spettacolo sulle musiche di Domenico Modugno. Dura 1h30 senza intervallo; il 31 dic è prevista una sorpresa di Capodanno.",
-        "d": "2026-12-28",
-        "quando": "lun 28 dic 19.30; mar 29 19.30; mer 30 20.45; gio 31 20.30; ven 1 gen 20.45; sab 2 19.30; dom 3 16",
+        "d": "2026-12-29",
+        "quando": "mar 29 19.30; mer 30 20.45; gio 31 20.30; ven 1 gen 20.45; sab 2 19.30; dom 3 16",
         "dove": "Teatro Gobetti (Teatro Stabile), Torino",
         "costo": "",
         "fonti": [
@@ -726,7 +589,7 @@
         "id": "spe-tea-concerto-regio",
         "t": "Concerto di Capodanno al Teatro Regio",
         "s": "Lidia Fridman (soprano), Leonardo Cortellazzi (tenore) e l'Orchestra del Teatro Regio, direttrice Vanessa Benelli Mosell, conduce Paolo Gavazzeni. Biglietti esauriti.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "ven 1 gen, 18 (porte 17.15)",
         "dove": "Teatro Regio, Torino",
         "costo": "5 € (esaurito); diretta gratuita al MAUTO su prenotazione",
@@ -743,7 +606,7 @@
         "id": "co-prima-notte-27",
         "t": "La prima notte del '27 – Capodanno in Arena",
         "s": "Festa di Capodanno promossa dalla Città di Torino con Ditonellapiaga, Emma e, dopo il countdown, il dj set di Ema Stokholma; conduce Serena Bongiovanni.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "gio 31 dic 2026, porte 19:30, inizio 21:30",
         "dove": "Inalpi Arena, Torino",
         "costo": "gratuito con cauzione di 5 € (restituita a chi partecipa)",
@@ -758,7 +621,7 @@
         "id": "co-concato",
         "t": "Fabio Concato in concerto",
         "s": "Concerto del cantautore milanese al Teatro Colosseo; porte alle 20:30.",
-        "d": "2026-11-30",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Songkick (biglietti TicketOne)",
@@ -773,7 +636,7 @@
         "id": "co-trifonov",
         "t": "Daniil Trifonov in recital: da Händel a Schubert, Stravinskij e Villa-Lobos",
         "s": "Recital del pianista russo con un programma che include anche brani di sua composizione.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "mer 13 gen 2027 (orario sul sito)",
         "dove": "Auditorium Giovanni Agnelli, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
@@ -788,7 +651,7 @@
         "id": "co-cavalli-mongoli",
         "t": "Cavalli Mongoli in concerto",
         "s": "Serata di musica dal vivo all'Hiroshima.",
-        "d": "2026-12-21",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Hiroshima Mon Amour",
@@ -803,7 +666,7 @@
         "id": "co-boosta-fusions",
         "t": "«Fusions»: Boosta e la Filarmonica TRT tra sintetizzatori e orchestra",
         "s": "Il compositore Davide «Boosta» Dileo con la Filarmonica TRT diretta da Valentino Corvino.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "lun 18 gen 2027 (orario sul sito)",
         "dove": "Teatro Regio, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
@@ -818,7 +681,7 @@
         "id": "co-vandesfroos",
         "t": "Davide Van De Sfroos con la Folkestra",
         "s": "Canzoni d’autore e folk del cantautore lombardo con il suo ensemble.",
-        "d": "2026-12-07",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Teatro della Concordia",
@@ -833,7 +696,7 @@
         "id": "co-tedua",
         "t": "Tedua al Palasport 2027",
         "s": "Concerto del rapper genovese.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "mar 26 gen 2027, 21:00",
         "dove": "Inalpi Arena, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
@@ -848,7 +711,7 @@
         "id": "co-kammerphilharmonie",
         "t": "Kammerphilharmonie Bremen con Peltokoski e Vilde Frang: Mendelssohn, Schumann, Sollima",
         "s": "Tarmo Peltokoski dirige l'orchestra tedesca; solista la violinista Vilde Frang.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "mer 27 gen 2027 (orario sul sito)",
         "dove": "Auditorium Giovanni Agnelli, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
@@ -863,7 +726,7 @@
         "id": "co-sfera",
         "t": "Sfera Ebbasta al Palasport 2027",
         "s": "Concerto del rapper nel tour dei palasport.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "sab 30 gen 2027, 21:00",
         "dove": "Inalpi Arena, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
@@ -878,7 +741,7 @@
         "id": "co-quintorigo",
         "t": "Quintorigo & John De Leo",
         "s": "Incontro tra il quintetto romagnolo e il cantante John De Leo, tra rock e jazz.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "ven 5 feb 2027, 21:00",
         "dove": "Hiroshima Mon Amour, Torino",
         "costo": "30 €",
@@ -893,7 +756,7 @@
         "id": "co-afterhours",
         "t": "Afterhours, «Quello che non c’è tour 2027»",
         "s": "Il gruppo rock milanese in concerto con il nuovo tour.",
-        "d": "2026-12-07",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Teatro della Concordia, concerti",
@@ -914,7 +777,7 @@
         "id": "co-zen-circus",
         "t": "The Zen Circus, due serate",
         "s": "Rock indipendente italiano; due date consecutive il 11 e 12 febbraio.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "gio 11 e ven 12 feb 2027, 21:00",
         "dove": "Hiroshima Mon Amour, Torino",
         "costo": "11 feb 28 €; 12 feb esaurito",
@@ -929,7 +792,7 @@
         "id": "co-sokolov",
         "t": "Grigory Sokolov in recital per «Absolute»",
         "s": "Recital per pianoforte solo di Grigory Sokolov nella stagione dei concerti del Regio.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "lun 15 feb 2027 (orario sul sito)",
         "dove": "Teatro Regio, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
@@ -944,7 +807,7 @@
         "id": "co-emanuel-ax",
         "t": "Emanuel Ax, recital per pianoforte",
         "s": "Programma con Schumann (Papillons), Schubert (4 Improvvisi D. 935) e Chopin (Polacca-Fantasia, Barcarolle, Notturni op. 27, Scherzo n. 2).",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "mer 17 feb 2027, 20:30",
         "dove": "Conservatorio Giuseppe Verdi, Torino",
         "costo": "da 15 € (ridotto under 30); poltrona numerata 35 €",
@@ -959,7 +822,7 @@
         "id": "co-tjeknavorian",
         "t": "«Horizons»: Tjeknavorian dirige la Filarmonica TRT",
         "s": "Concerto sinfonico con Emmanuel Tjeknavorian sul podio della Filarmonica TRT.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "lun 22 feb 2027 (orario sul sito)",
         "dove": "Teatro Regio, Torino",
         "costo": "prezzi e disponibilità sul sito del venditore",
@@ -974,7 +837,7 @@
         "id": "co-marky-ramone",
         "t": "Marky Ramone's in concerto",
         "s": "Concerto rock del batterista storico dei Ramones con la sua band.",
-        "d": "2026-12-21",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Hiroshima Mon Amour",
@@ -989,7 +852,7 @@
         "id": "co-seun-kuti",
         "t": "Seun Kuti & Egypt 80",
         "s": "Afrobeat dal vivo con il figlio di Fela Kuti.",
-        "d": "2026-11-16",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Hiroshima Mon Amour",
@@ -1004,7 +867,7 @@
         "id": "co-rancore",
         "t": "Rancore in concerto",
         "s": "Concerto del rapper e cantautore romano.",
-        "d": "2026-12-21",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Hiroshima Mon Amour",
@@ -1019,7 +882,7 @@
         "id": "co-glory",
         "t": "«Glory»: Battistoni dirige Orchestra e Coro del Teatro Regio",
         "s": "Concerto sinfonico-corale della stagione 2026-2027 del Regio.",
-        "d": "2026-11-16",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Teatro Regio",
@@ -1034,7 +897,7 @@
         "id": "co-gabry-ponte",
         "t": "Gabry Ponte, «Circotron – The Dance Show»",
         "s": "Tour nei palazzetti che unisce il dj set di Gabry Ponte a performance di circo contemporaneo.",
-        "d": "2026-12-28",
+        "d": "2026-12-29",
         "quando": "sab 6 mar 2027, 20:00",
         "dove": "Inalpi Arena, Torino",
         "costo": "prezzi sul sito del venditore",
@@ -1053,7 +916,7 @@
         "id": "co-pezzali",
         "t": "Max Pezzali con «Max Forever» in cinque serate",
         "s": "Tre date torinesi del tour con i brani della storia di Max Pezzali.",
-        "d": "2026-12-07",
+        "d": "2026-12-29",
         "quando": "lun 8, mar 9, gio 11, sab 13 e dom 14 mar 2027, 21:00",
         "dove": "Inalpi Arena, Torino",
         "costo": "13 e 14 mar esauriti; per le altre date sul sito del venditore",
@@ -1068,7 +931,7 @@
         "id": "co-de-gregori",
         "t": "Francesco De Gregori, tour nei teatri 2027",
         "s": "Concerto del cantautore romano nella tournée teatrale «Nevergreen».",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "dom 14 mar 2027, 20:30",
         "dove": "Teatro Colosseo, Torino",
         "costo": "prezzi sul sito TicketOne",
@@ -1083,7 +946,7 @@
         "id": "co-paola-turci",
         "t": "Paola Turci in concerto",
         "s": "Concerto della cantautrice pop e rock.",
-        "d": "2026-12-21",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Hiroshima Mon Amour",
@@ -1098,7 +961,7 @@
         "id": "co-gazzelle",
         "t": "Gazzelle in concerto",
         "s": "Concerto del cantautore romano di pop-rock.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "mar 6 apr 2027, 21:00",
         "dove": "Inalpi Arena, Torino",
         "costo": "da 59 €",
@@ -1113,7 +976,7 @@
         "id": "co-venditti",
         "t": "Antonello Venditti, Tour 2027",
         "s": "Tappa torinese del tour del cantautore romano; prevendita su TicketOne dal 9 settembre 2026.",
-        "d": "2026-11-30",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Inalpi Arena",
@@ -1128,7 +991,7 @@
         "id": "co-nannini",
         "t": "Gianna Nannini al Palasport 2027",
         "s": "Concerto della rocker senese nel tour nei palasport.",
-        "d": "2026-11-09",
+        "d": "2026-12-29",
         "quando": "dom 11 apr 2027, 21:00",
         "dove": "Inalpi Arena, Torino",
         "costo": "prezzi sul sito TicketOne",
@@ -1143,7 +1006,7 @@
         "id": "co-iride",
         "t": "«Iris»: Matiakh dirige la Filarmonica TRT",
         "s": "Programma francese con Koechlin, Roussel, Fauré e La Valse di Ravel.",
-        "d": "2026-12-07",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Teatro Regio (stagione concerti)",
@@ -1158,7 +1021,7 @@
         "id": "co-motorpsycho",
         "t": "Motorpsycho in concerto",
         "s": "La band norvegese di rock psichedelico dal vivo.",
-        "d": "2026-12-07",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Hiroshima Mon Amour",
@@ -1173,7 +1036,7 @@
         "id": "co-destino",
         "t": "«Destiny»: Foron dirige l’Orchestra del Regio",
         "s": "Musiche di Čajkovskij, Debussy e Chausson con il mezzosoprano Alisa Kolosova.",
-        "d": "2026-12-07",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Teatro Regio",
@@ -1190,10 +1053,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-28T13:05+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 76,
-      "note": "Fonti lette con data sulla pagina: ANSA, AGI, Sky TG24, Il Post, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera, Euronews. Rai News, Wired e TorinoToday (lettura): ricerca o lettura non riuscita; Reuters, BBC e Guardian non raggiungibili. Pagine AGI senza ora leggibile. Scartati perché non verificabili o oltre 24 ore: Ucraina e ebola del 26-27 dicembre. Eventi, cinema, teatro e concerti dell'edizione del mattino ancora validi (orari dei film del giorno non verificati sulle pagine delle sale). Sezioni italia, cultura e scienza sotto il minimo per mancanza di articoli liberi e freschi. Copia locale allineata a origin/main senza divergenze."
+      "at": "2026-12-29T05:04+01:00",
+      "edizione": "mattina",
+      "notizie": 66,
+      "note": "Fonti lette con data sulla pagina: Sky TG24, Fanpage, ANSA, AGI (pagina senza ora), Torino Oggi, Quotidiano Piemontese, Al Jazeera. Rai News, Wired e AGI (manovra) non raggiunti o non leggibili; Reuters, BBC e Guardian non provati con esito; Euronews scartato perché segnato premium. ANSA richiede il consenso ai cookie. Sezioni estero, economia e tecnologia sotto il minimo per mancanza di articoli liberi e freschi; italia, cultura e scienza idem. Eventi, cinema, teatro e concerti dell'edizione precedente ancora validi (orari dei film non verificati sulle pagine delle sale). Copia locale allineata a origin/main senza divergenze."
     }
   ]
 }
