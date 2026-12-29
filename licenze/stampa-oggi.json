@@ -1,19 +1,47 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-29T05:04+01:00",
-  "nota": "Edizione del mattino di martedì 29 dicembre 2026.",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-29T13:04+01:00",
+  "nota": "Edizione del pomeriggio di martedì 29 dicembre 2026.",
   "sezioni": {
     "italia": [
       {
-        "id": "it-manovra-fiducia",
-        "t": "Manovra 2027: fiducia al Senato, oggi il voto finale per rendere definitiva la legge di Bilancio",
-        "s": "Il Governo ha posto la fiducia sul testo già approvato dalla Camera il 22 dicembre. Oggi dichiarazioni di voto dalle 11, chiama dalle 12:30 circa e voto finale. La maggioranza rivendica meno tasse sul ceto medio; PD e M5S criticano le risorse per sanità e giovani.",
+        "id": "it-manovra-voto",
+        "t": "Manovra 2027: oggi il voto finale al Senato dopo la fiducia posta ieri",
+        "s": "Il Governo ha posto ieri la fiducia sul testo già approvato dalla Camera il 22 dicembre. Questa mattina in Aula dichiarazioni di voto, poi chiama e voto finale, atteso intorno alle 13: è l'ultima manovra della legislatura. Le opposizioni avevano presentato proposte di modifica, ma il testo è rimasto blindato.",
         "d": "2026-12-29",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato"
+            "url": "https://tg24.sky.it/politica/2026/12/29/manovra-legge-di-bilancio-voto-senato-oggi-diretta"
+          },
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/"
+          }
+        ]
+      },
+      {
+        "id": "it-dimissioni-senato",
+        "t": "Il Senato accetta le dimissioni di Garavaglia (Lega) e Versace (Noi Moderati)",
+        "s": "I due parlamentari lasciano il seggio, probabilmente perché nominati ai vertici del nuovo Organismo per la parità, che dal 1° gennaio 2027 sostituirà l'UNAR con incarichi di sette anni. Al loro posto subentrano Marzia Casolati e Monica Colombo.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/29/dimissioni-massimo-garavaglia-giusy-versace"
+          }
+        ]
+      },
+      {
+        "id": "it-fuori-sede",
+        "t": "Voto fuori sede: la maggioranza propone sette giorni per revocare la richiesta",
+        "s": "La commissione Affari costituzionali del Senato ha approvato un ordine del giorno di Fratelli d'Italia: impegna il Governo a chiarire i termini per cancellarsi dalle liste dei fuori sede, con un'ipotesi di sette giorni dalla convocazione dei comizi. L'impegno è politico, non vincolante.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/29/voto-fuori-sede-correzione-revoca/"
           }
         ]
       },
@@ -32,35 +60,34 @@
             "url": "https://www.agi.it/politica/news/2026-12-28/cuba-opposizioni-meloni-condanna-trump-40703971/"
           }
         ]
-      },
-      {
-        "id": "it-cdm-ucraina",
-        "t": "Consiglio dei ministri alle 11:30: atteso il decreto che proroga al 2027 gli aiuti militari all'Ucraina",
-        "s": "La riunione di oggi dovrebbe esaminare un decreto quadro per estendere al 2027 l'autorizzazione all'invio di armi a Kiev, in scadenza a fine 2026. L'indicazione arriva dalla convocazione resa nota il 24 dicembre.",
-        "d": "2026-12-29",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html"
-          }
-        ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-cuba-raid",
-        "t": "Gli Stati Uniti colpiscono L'Avana: Trump parla di struttura militare e cantiere navale distrutti",
-        "s": "Secondo Trump il raid ha preso di mira un programma cubano di droni e missili offensivi; Hegseth cita l'uso di F-35. Fonti Usa riferiscono contatti con L'Avana e nessun altro attacco previsto, salvo reazioni. Le informazioni arrivano in gran parte da fonti americane.",
+        "id": "mo-cuba-rubio",
+        "t": "Cuba: Trump dice che oggi Rubio parlerà con dirigenti cubani, L'Avana nega trattative",
+        "s": "Il giorno dopo l'attacco statunitense al porto dell'Avana, Trump ha annunciato un colloquio del segretario di Stato Rubio con alcuni dirigenti cubani. Il governo cubano nega trattative e ha rotto le relazioni diplomatiche. Il Consiglio di sicurezza Onu si riunisce d'urgenza su richiesta di Russia e Cina.",
         "d": "2026-12-29",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/28/usa-cuba-trump-news-diretta"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/29/cuba-rubio-trump-colloqui/"
           },
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-            "l": "en"
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/29/attacco-cuba-usa-cosa-sapere"
+          }
+        ]
+      },
+      {
+        "id": "mo-cuba-droni",
+        "t": "Cuba, gli esperti: i droni mostrati da Trump sembrano modelli rudimentali",
+        "s": "Gli analisti che hanno esaminato le immagini diffuse dal Governo statunitense descrivono droni artigianali, con capacità offensiva limitata. Secondo loro avrebbero potuto minacciare al massimo la base di Guantánamo, non il territorio degli Stati Uniti.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/29/dubbi-pericolosita-droni-cubani-stati-uniti/"
           }
         ]
       },
@@ -74,18 +101,6 @@
             "n": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
             "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "mo-ucraina-raid",
-        "t": "Ucraina, finita la prima tregua festiva: 161 droni russi in una notte, 127 abbattuti",
-        "s": "Almeno 13 morti in 24 ore negli attacchi russi. Zelensky dice di aver colpito un impianto a Bryansk con missili balistici ucraini; Putin afferma di sperare nella pace e di fidarsi di Trump.",
-        "d": "2026-12-29",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/27/guerra-ucraina-russia-ultime-notizie-diretta"
           }
         ]
       }
@@ -107,14 +122,26 @@
     ],
     "economia": [
       {
-        "id": "ec-spread",
-        "t": "Btp-Bund stabile a 105,8 punti; il rendimento del decennale scende al 4,31%",
-        "s": "Chiusura senza scosse per lo spread lunedì 28 dicembre, in una seduta a ranghi ridotti per le feste.",
+        "id": "ec-pnrr-rata",
+        "t": "Pnrr: erogata all'Italia l'ultima rata, 28,4 miliardi di euro",
+        "s": "La Commissione europea ha versato la decima e ultima rata del Piano nazionale di ripresa e resilienza. Il piano ha assegnato all'Italia 194 miliardi, circa 122 in prestiti e 72 in sovvenzioni, la quota più alta tra i Paesi membri.",
         "d": "2026-12-29",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_66499e7e-059d-49cc-ad7d-225b085c152f.html"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/29/ultima-rata-pnrr-italia-unione-europea/"
+          }
+        ]
+      },
+      {
+        "id": "ec-riarmo-ue",
+        "t": "Difesa Ue: spesa salita da 270 a 454 miliardi tra 2022 e 2026, ma restano carenze",
+        "s": "Secondo l'Agenzia europea per la difesa gran parte dei fondi serve a colmare lacune di mezzi, non a creare capacità nuove. L'Europa dipende ancora dagli Stati Uniti per le armi più avanzate, e il coordinamento tra 27 Paesi rallenta la produzione.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/29/europa-riarmo-problemi/"
           }
         ]
       }
@@ -129,6 +156,42 @@
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/viabilita-1/articolo/qualita-dellaria-da-domani-scatta-il-semaforo-arancione-per-combattere-lo-smog.html"
+          }
+        ]
+      },
+      {
+        "id": "to-borse-false",
+        "t": "Finanza di Torino: sequestrate oltre 40mila borse con marchi falsi Borbonese e Goyard",
+        "s": "L'indagine è partita da un controllo in un magazzino di Settimo Torinese e ha portato a due laboratori tra Firenze e Sesto Fiorentino. I titolari sono stati segnalati alla Procura di Ivrea per contraffazione e ricettazione.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/cronaca-11/articolo/migliaia-di-borse-borbonese-e-goyard-ma-i-marchi-erano-falsi-maxi-sequestro-della-finanza.html"
+          }
+        ]
+      },
+      {
+        "id": "to-action-furti",
+        "t": "Tre assalti notturni ai negozi Action tra Torino, Collegno e Moncalieri",
+        "s": "Tra il 17 e il 21 dicembre solo il colpo a Torino è riuscito, con una cassaforte rubata. A Collegno il tentativo è fallito; a Moncalieri i ladri hanno usato un'auto come ariete. I Carabinieri ipotizzano una banda organizzata.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://quotidianopiemontese.it/2026/12/29/furti-negozi-action-torino-collegno-moncalieri-cassaforte-auto-ariete"
+          }
+        ]
+      },
+      {
+        "id": "to-collegno-incidente",
+        "t": "Collegno, auto contro il guardrail nello svincolo della Statale 24: ferita una donna",
+        "s": "Una Toyota Yaris si è ribaltata sul fianco nello svincolo della tangenziale nord. La conducente è uscita da sola ed è stata portata all'ospedale di Rivoli in codice verde; traffico rallentato per i rilievi.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/cronaca-11/articolo/sbanda-e-si-schianta-contro-il-guardrail-allo-svincolo-di-collegno-ferita-una-donna.html"
           }
         ]
       },
@@ -155,21 +218,21 @@
             "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/attualita-31/articolo/beni-confiscati-a-torino-130mila-euro-dalla-regione-via-al-recupero-del-castelletto-del-bramafame.html"
           }
         ]
-      },
+      }
+    ],
+    "piemonte": [
       {
-        "id": "to-ferrante-aporti",
-        "t": "Ferrante Aporti: muffa e infiltrazioni negli alloggi degli agenti, personale trasferito in sistemazioni temporanee",
-        "s": "Dopo la denuncia dei sindacati, la direttrice del Centro per la giustizia minorile riconosce il problema e parla di un programma di ristrutturazione dell'istituto.",
+        "id": "pi-bando-energia",
+        "t": "Regione Piemonte: bando Nord-Ovest TT da 3 milioni per l'energia, domande dal 25 gennaio",
+        "s": "Prima misura della Cabina economica del Nord-Ovest con Liguria e Lombardia: contributi a fondo perduto fino all'80% per partenariati di 5-8 soggetti. Domande online dal 25 gennaio 2027 alle 10 al 25 febbraio alle 16.",
         "d": "2026-12-29",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/28/leggi-notizia/argomenti/cronaca-11/articolo/muffa-e-infiltrazioni-al-ferrante-aporti-la-direzione-pronti-a-interventi-di-riqualificazione-in.html"
+            "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/regione-7/articolo/torino-al-centro-del-nord-ovest-la-piattaforma-della-regione-piemonte-guidera-il-bando-da-3-milion-1.html"
           }
         ]
-      }
-    ],
-    "piemonte": [
+      },
       {
         "id": "pi-meteo-capodanno",
         "t": "Meteo Piemonte: sole oggi, nuvole mercoledì, notte di San Silvestro asciutta e fredda",
@@ -208,6 +271,18 @@
       }
     ],
     "tecnologia": [
+      {
+        "id": "te-ransomnews",
+        "t": "Attacchi ransomware in Italia: l'osservatorio RansomNews ne ha censiti 973 dal 2020",
+        "s": "I fondatori cercano sul dark web le rivendicazioni contro aziende ed enti italiani, le verificano e le pubblicano perché spesso le vittime non lo fanno. Denunciano scarsa attenzione alla sicurezza informatica.",
+        "d": "2026-12-29",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/28/ransomnews-attacchi-informatici/"
+          }
+        ]
+      },
       {
         "id": "te-cina-legge-ia",
         "t": "La Cina esamina dal 28 al 31 dicembre una legge nazionale sull'intelligenza artificiale",
@@ -426,7 +501,7 @@
         "t": "Dune - Parte Tre",
         "s": "Diciassette anni dopo, Paul Atreides è minacciato da una cospirazione per rovesciarlo. Regia di Denis Villeneuve, con Timothée Chalamet e Zendaya.",
         "d": "2026-12-29",
-        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
+        "quando": "oggi mar 29 dic al Cinema Ideal: 15:20, 18:30, 21:20; altri giorni e The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -449,7 +524,7 @@
         "t": "Avengers - Doomsday",
         "s": "Eroi di più universi Marvel si alleano contro Doctor Doom mentre il multiverso rischia il collasso. Regia di Anthony e Joe Russo.",
         "d": "2026-12-29",
-        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
+        "quando": "oggi mar 29 dic al Cinema Ideal: 15:30, 18:20, 21:30; altri giorni e The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -472,7 +547,7 @@
         "t": "Jumanji - Open World (per tutti)",
         "s": "Il gioco esce dalla console e scatena il caos nel mondo reale: i protagonisti devono rientrarvi per completarlo. Regia di Jake Kasdan. Adatto ai ragazzi, per tutti.",
         "d": "2026-12-29",
-        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
+        "quando": "oggi mar 29 dic al Cinema Ideal: 15:40, 18:20, 21:00; altri giorni e The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -495,7 +570,7 @@
         "t": "Salute!",
         "s": "Commedia su un celebre chirurgo plastico che, dopo un incidente stradale, finisce in un piccolo ospedale pubblico del Molise. Regia di Riccardo Milani.",
         "d": "2026-12-29",
-        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
+        "quando": "oggi mar 29 dic al Cinema Ideal: 15:10, 17:20, 19:30, 21:40; altri giorni e The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -537,7 +612,7 @@
         "t": "Nella gioia e nel dolore",
         "s": "Dramma su un'attrice di cinquant'anni che scopre di avere un Alzheimer precoce, con gli amici che le restano accanto. Regia di Ferzan Ozpetek.",
         "d": "2026-12-29",
-        "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
+        "quando": "oggi mar 29 dic al Cinema Ideal: 15:10, 18:15, 21:00; altri giorni e The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -1053,10 +1128,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-29T05:04+01:00",
-      "edizione": "mattina",
-      "notizie": 66,
-      "note": "Fonti lette con data sulla pagina: Sky TG24, Fanpage, ANSA, AGI (pagina senza ora), Torino Oggi, Quotidiano Piemontese, Al Jazeera. Rai News, Wired e AGI (manovra) non raggiunti o non leggibili; Reuters, BBC e Guardian non provati con esito; Euronews scartato perché segnato premium. ANSA richiede il consenso ai cookie. Sezioni estero, economia e tecnologia sotto il minimo per mancanza di articoli liberi e freschi; italia, cultura e scienza idem. Eventi, cinema, teatro e concerti dell'edizione precedente ancora validi (orari dei film non verificati sulle pagine delle sale). Copia locale allineata a origin/main senza divergenze."
+      "at": "2026-12-29T13:04+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 72,
+      "note": "Fonti lette con data e ora sulla pagina e lettura libera: Sky TG24, Fanpage, Il Post, Torino Oggi, Quotidiano Piemontese, Swissinfo. Scartati perché non di libera lettura piena: ANSA e Teleborsa (consenso cookie e limite di articoli), Euronews (articolo segnato premium). Non raggiunti: TorinoToday (pagine in errore), Rai News e Wired (ricerca rifiutata). Reuters, BBC, Guardian non provati con esito. Sezioni cultura e scienza vuote per mancanza di articoli liberi e freschi. Eventi, concerti e teatro dell'edizione del mattino ancora validi; orari del Cinema Ideal di oggi letti su MYmovies, quelli di The Space Cinema non indicati sulla pagina. Copia locale allineata a origin/main senza divergenze (solo avanzamento)."
     }
   ]
 }
