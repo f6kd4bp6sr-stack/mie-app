@@ -1,10 +1,46 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-30T05:11+01:00",
-  "nota": "Edizione del mattino di mercoledì 30 dicembre 2026.",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-30T13:05+01:00",
+  "nota": "Edizione del pomeriggio di mercoledì 30 dicembre 2026.",
   "sezioni": {
     "italia": [
+      {
+        "id": "it-abu-omar",
+        "t": "Abu Omar arrestato in Egitto su richiesta italiana, poi revocato il mandato internazionale",
+        "s": "L'ex imam di Milano, rapito dalla CIA nel 2003, è stato fermato in Egitto per conto dell'Italia. La pena per terrorismo (5 anni e 4 mesi, definitiva dal 2015) si è estinta a giugno e martedì la procura di Milano ha revocato il mandato d'arresto internazionale.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/30/egitto-arresta-abu-omar-imam-milano"
+          }
+        ]
+      },
+      {
+        "id": "it-termini-accoltellamento",
+        "t": "Roma Termini, studente accoltellato: fermate altre 4 persone, il gip convalida tre fermi",
+        "s": "La vittima, 19 anni, aggredita il 26 dicembre in piazza dei Cinquecento, è in prognosi riservata ma fuori pericolo. Il gip ha convalidato il fermo di tre egiziani; i Carabinieri hanno poi trovato il covo della banda e fermato altre quattro persone.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/30/accoltellamento-roma-termini-ultime-notizie"
+          }
+        ]
+      },
+      {
+        "id": "it-vesuvio-scossa",
+        "t": "Scossa di magnitudo 2.8 sul Vesuvio alle 3.17, senza danni",
+        "s": "Epicentro nel Gran Cono, a circa 5 km da Ottaviano e San Sebastiano; avvertita fino a Napoli e Caserta. È la seconda scossa notturna sopra magnitudo 2.5 in meno di un mese, dopo quella di magnitudo 2.6 del 2 dicembre.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/napoli/terremoto-sul-vesuvio-nella-notte-scossa-di-magnitudo-2-8-alle-3-17/"
+          }
+        ]
+      },
       {
         "id": "it-decreto-ucraina",
         "t": "Ucraina, aiuti militari prorogati al 2027: la Lega vuole nuove armi solo dopo il voto",
@@ -16,79 +52,74 @@
             "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/"
           }
         ]
-      },
-      {
-        "id": "it-manovra-legge",
-        "t": "Manovra 2027, via libera definitivo del Senato: legge da 26 miliardi",
-        "s": "Dopo la fiducia, il Senato ha approvato la legge di bilancio con 107 sì e 60 no, senza modifiche al testo della Camera. Tra le misure: taglio Irpef fino a 500 euro solo nel 2027, forfettari fino a 100mila euro di ricavi, uscita a 64 anni con assegno ridotto. Alcune norme, come l'idroelettrico, saranno riviste: alcune Regioni annunciano ricorso.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/29/legge-bilancio-2027-approvata-senato"
-          },
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/politica/2026/12/29/manovra-legge-di-bilancio-voto-senato-oggi-diretta"
-          }
-        ]
-      },
-      {
-        "id": "it-cuba-italia",
-        "t": "Cuba, l'Italia chiede la fine degli attacchi senza condannare il raid americano",
-        "s": "Dopo il raid degli Stati Uniti sul porto dell'Avana, Roma ha chiesto di fermare le operazioni ma non ha condannato esplicitamente Washington. Macron parla di violazione del diritto internazionale, l'Unione europea chiede moderazione. Trump dice che il segretario di Stato Rubio parlerà con alcuni dirigenti cubani, L'Avana nega trattative.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/29/cuba-rubio-trump-colloqui/"
-          }
-        ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-cuba-raid",
-        "t": "Cuba, dopo il raid Usa l'Avana rompe le relazioni diplomatiche e Trump minaccia altre misure",
-        "s": "Caccia F-35 americani hanno colpito un cantiere navale dell'Avana, dove Washington dice si costruissero droni d'attacco. Cuba respinge l'accusa e rompe i rapporti diplomatici. Trump esclude un'operazione di terra e altri attacchi salvo reazioni. L'isola è già in crisi per la mancanza di carburante dopo lo stop al petrolio venezuelano.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Swissinfo",
-            "url": "https://www.swissinfo.ch/ita/trump,-lanciato-attacco-di-precisione-contro-cuba/92603647"
-          },
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/esteri/le-origini-della-crisi-a-cuba-e-la-storia-dellembargo-statunitense/"
-          }
-        ]
-      },
-      {
-        "id": "mo-cuba-droni",
-        "t": "Droni cubani mostrati da Trump: per vari esperti sono rudimentali e poco pericolosi",
-        "s": "L'amministrazione americana ha diffuso foto dei droni distrutti all'Avana. Secondo esperti citati dalla stampa Usa assomigliano a modelli commerciali o artigianali, con autonomia e carico limitati: improbabile raggiungessero il territorio americano, a circa 150 km. Trump dice di avere immagini di armi più sofisticate, non pubblicate.",
+        "id": "mo-cuba-colloqui",
+        "t": "Cuba, Trump: «Rubio parla con L'Avana ogni giorno»; L'Avana rompe le relazioni diplomatiche",
+        "s": "Tre giorni dopo il raid Usa sul porto dell'Avana, Trump parla di colloqui in corso, non confermati da Cuba. Il ministro degli Esteri cubano ha annunciato l'interruzione delle relazioni con gli Stati Uniti e una scadenza per i diplomatici americani.",
         "d": "2026-12-30",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://ilpost.it/2026/12/29/dubbi-pericolosita-droni-cubani-stati-uniti"
+            "url": "https://www.ilpost.it/2026/12/30/trump-cuba-dialogo/"
           }
         ]
       },
       {
-        "id": "mo-ucraina-droni",
-        "t": "Ucraina, droni russi su Sumy e Kharkiv: sette morti, timori per Capodanno",
-        "s": "Droni russi hanno ucciso tre persone nella regione di Sumy, una vicino all'ingresso di un rifugio a Shostka, e quattro nell'oblast di Kharkiv, su auto civili. Le autorità locali avvertono che Mosca potrebbe preparare un massiccio attacco missilistico in vista di un cessate il fuoco temporaneo per Capodanno.",
+        "id": "mo-israele-residenza",
+        "t": "Israele, Netanyahu non lascia la residenza del primo ministro",
+        "s": "Non è più premier dal 10 dicembre, ma secondo i media israeliani resta nell'appartamento ufficiale per motivi di sicurezza. Il successore Gadi Eisenkot vive in albergo; Netanyahu aveva promesso di andarsene entro il 10 gennaio.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/29/guerra-ucraina-russia-ultime-notizie-diretta"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/30/benjamin-netanyahu-non-lascia-residenza-primo-ministro/"
+          }
+        ]
+      },
+      {
+        "id": "mo-ucraina-blackout",
+        "t": "Ucraina, attacchi russi prima della tregua di Capodanno: un morto, 223 minatori bloccati",
+        "s": "Blackout a Kiev e in altre nove regioni; a Kryvyi Rih 223 minatori sono rimasti sottoterra. L'attacco precede la tregua di 48 ore per Capodanno e uno scambio previsto di 700 prigionieri di guerra.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+            "l": "en"
           }
         ]
       }
     ],
     "estero": [
+      {
+        "id": "es-hormuz-corea",
+        "t": "Iran avverte la Corea del Sud sulle operazioni navali vicino a Hormuz",
+        "s": "Il parlamento di Seul ha esteso la missione navale Cheonghae (da 320 a 395 militari) con 215 voti contro 14. Teheran parla di sostegno di fatto agli Usa; Seul ribadisce che la missione è antipirateria e neutrale.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-f16-tucson",
+        "t": "Arizona, due F-16 si scontrano sulla pista dell'aeroporto di Tucson",
+        "s": "L'incidente è avvenuto il 29 dicembre: secondo la FAA un F-16 si era fermato su indicazione del controllore e il secondo ha colpito la coda. Spenti gli incendi, i due piloti sono illesi; la FAA indaga.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona",
+            "l": "en"
+          }
+        ]
+      },
       {
         "id": "es-cuba-onu",
         "t": "Cuba, Consiglio di sicurezza Onu diviso sul raid Usa: Guterres parla di violazione del diritto internazionale",
@@ -118,6 +149,42 @@
     ],
     "economia": [
       {
+        "id": "ec-manovra-misure",
+        "t": "Legge di bilancio 2027: le misure principali dopo il via libera del Senato",
+        "s": "Secondo scaglione Irpef al 33% fino a 55mila euro (risparmio massimo 500 euro), forfettari fino a 100mila euro, Quota 64 sperimentale con domande entro il 30 aprile, bonus di 300 euro per gli over 75, 100 euro l'anno per i nati dal 2027.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/30/legge-di-bilancio-misure-bonus-manovra-2027"
+          }
+        ]
+      },
+      {
+        "id": "ec-pignoramento-pensione",
+        "t": "Pensioni, dal 2027 cambia la quota non pignorabile: circa 1.127 euro",
+        "s": "Con l'assegno sociale a circa 563,72 euro (+3,2%) la soglia sale da 1.092,48 a circa 1.127,44 euro; cifra provvisoria in attesa delle tabelle Inps. Si pignora al massimo un quinto della parte che supera la soglia.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/30/pignoramento-pensione-limiti-2027"
+          }
+        ]
+      },
+      {
+        "id": "ec-deforestazione-ue",
+        "t": "In vigore il regolamento Ue contro la deforestazione, dopo due rinvii",
+        "s": "Riguarda cacao, caffè, legname, soia, olio di palma, gomma e derivati; le imprese più piccole hanno tempo fino al 30 giugno 2027. Quindici Paesi, tra cui Brasile e Indonesia, hanno contestato le norme.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/30/entrata-in-vigore-norme-europee-contro-deforestazione"
+          }
+        ]
+      },
+      {
         "id": "ec-pnrr-rata",
         "t": "Pnrr, arrivata la decima e ultima rata: 28,4 miliardi dalla Commissione europea",
         "s": "La Commissione europea ha versato lunedì all'Italia l'ultima rata del Piano nazionale di ripresa e resilienza, da 28,4 miliardi, dopo il raggiungimento degli obiettivi concordati. In totale l'Italia ha ricevuto 194 miliardi: circa 122 in prestiti e 72 in sovvenzioni.",
@@ -126,18 +193,6 @@
           {
             "n": "Il Post",
             "url": "https://www.ilpost.it/2026/12/29/ultima-rata-pnrr-italia-unione-europea/"
-          }
-        ]
-      },
-      {
-        "id": "ec-tabacco",
-        "t": "Tabacchi, dal 30 dicembre cambiano i prezzi di 505 marche",
-        "s": "L'Agenzia delle Dogane e dei Monopoli ha pubblicato i nuovi listini: aumentano alcune linee di sigarette e vari marchi di sigaretti e sigari. Le nuove regole europee sulle accise minime si applicheranno dal 2028 e riguarderanno anche liquidi per sigarette elettroniche e tabacco riscaldato.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/29/aumenti-sigarette-tabacco-prezzi"
           }
         ]
       }
@@ -151,7 +206,47 @@
         "fonti": [
           {
             "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/cronaca-11/articolo/il-2026-si-avvia-a-conclusione-con-un-nuovo-presidio-davanti-al-cpr-di-corso-brunelleschi.html"
+          },
+          {
+            "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/attualita-31/articolo/cpr-di-corso-brunelleschi-addio-sanitalia-presidio-contro-il-bando-da-11-milioni.html"
+          }
+        ]
+      },
+      {
+        "id": "to-anno-caldo",
+        "t": "Torino, il 2026 è l'anno più caldo dal 1753: media di 16,4 gradi",
+        "s": "Superato di 0,4 gradi il record del 2022; l'estate è stata la più calda mai registrata (27,1 gradi di media). Le precipitazioni fino al 29 dicembre sono 801,3 mm, circa il 10% sotto la media; dati in attesa di validazione di Arpa Piemonte.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/30/torino-2026-anno-piu-caldo-record-temperature"
+          }
+        ]
+      },
+      {
+        "id": "to-primotecs",
+        "t": "Primotecs di Avigliana, la vertenza torna al tavolo ministeriale a Roma",
+        "s": "Dopo l'incontro in Regione si cerca di evitare il licenziamento collettivo dei 127 lavoratori. Il vicepresidente Marrone parla di primo risultato; il Pd chiede un progetto complessivo e segnala investitori interessati.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/primotecs-il-2026-finisce-con-una-speranza-si-torna-a-roma-per-la-reindustrializzazione.html"
+          }
+        ]
+      },
+      {
+        "id": "to-pinerolo-elettrocatetere",
+        "t": "Pinerolo, primo impianto in Piemonte di un elettrocatetere unico per defibrillazione",
+        "s": "All'ospedale Agnelli l'équipe di Cardiologia dell'Asl To3 ha trattato un paziente di 60 anni a rischio di morte improvvisa; dimesso il giorno dopo senza complicanze. La tecnica riduce il numero di elettrocateteri.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/sanita-5/articolo/rischia-la-morte-improvvisa-per-grave-cardiopatia-intervento-davanguardia-allagnelli-1.html"
           }
         ]
       },
@@ -178,33 +273,33 @@
             "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/attualita-31/articolo/dopo-sgombero-aska-si-apra-ragionamento-su-spazi-informali-di-aggregazione-che-torino-non-ha.html"
           }
         ]
-      },
-      {
-        "id": "to-casa-comunita",
-        "t": "Vanchiglia, inaugurata la Casa di Comunità di via Cavezzale: 2 milioni di fondi Pnrr",
-        "s": "La struttura dell'Asl Città di Torino, attiva da giugno, ospita ambulatori, centro prelievi, Cup e consultori. Fa parte di 31 interventi sulla sanità territoriale. Il M5S segnala che manca ancora la continuità assistenziale, ex guardia medica, e sostiene una raccolta firme.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/29/inaugurata-la-nuova-casa-di-comunita-nel-quartiere-vanchiglia-a-torino-investimento-da-2-milioni-di-euro-foto/"
-          }
-        ]
-      },
-      {
-        "id": "to-movida-controlli",
-        "t": "Movida a Torino, controlli tra Borgo Rossini e Borgo Nuovo: 90 persone identificate",
-        "s": "Nella notte tra il 26 e il 27 dicembre polizia, Guardia di finanza e polizia locale hanno controllato la zona, con unità cinofila. Ispezionati due minimarket, uno sanzionato. L'obiettivo era contrastare reati predatori, spaccio e microcriminalità giovanile.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/28/torino-controlli-movida-minimarket-sanzionato/"
-          }
-        ]
       }
     ],
     "piemonte": [
+      {
+        "id": "pi-fragili-24-milioni",
+        "t": "Piemonte, 24,35 milioni per le strutture sociosanitarie: sale la quota sanitaria delle rette",
+        "s": "Dal 1° gennaio 2027 la quota sanitaria aumenta del 3% nelle residenziali, del 6% nelle semiresidenziali e del 3,5% negli hospice, così la retta per le famiglie resta invariata.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/politica-11/articolo/in-piemonte-oltre-24-milioni-per-lassistenza-delle-persone-fragili.html"
+          }
+        ]
+      },
+      {
+        "id": "pi-roccasparvera-canale",
+        "t": "Roccasparvera, auto nel canale: 83enne ferito gravemente",
+        "s": "L'uomo, residente a Cuneo, è uscito di strada con la sua Panda il 29 dicembre; estratto dai vigili del fuoco, è ricoverato al Santa Croce di Cuneo ma non è in pericolo di vita. Cause da accertare.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/30/roccasparvera-auto-canale-ferito"
+          }
+        ]
+      },
       {
         "id": "pi-data-center",
         "t": "Piemonte, la Giunta approva la legge sui data center: oltre 60 richieste di insediamento",
@@ -218,30 +313,6 @@
           {
             "n": "Torino Oggi",
             "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/data-center-ce-la-legge-la-regione-approva-il-disegno-per-governare-le-infrastrutture-ci-sono-g.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-nordovest-tt",
-        "t": "Nord-Ovest TT: bando da 3 milioni per l'energia con Piemonte, Liguria e Lombardia",
-        "s": "Le domande si presentano sulla piattaforma della Regione Piemonte dal 25 gennaio al 25 febbraio 2027. Contributi a fondo perduto fino all'80% per partenariati guidati da una grande impresa, con un centro di ricerca e una Pmi in ciascuna Regione.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/regione-7/articolo/torino-al-centro-del-nord-ovest-la-piattaforma-della-regione-piemonte-guidera-il-bando-da-3-milion-1.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-uncem-montagna",
-        "t": "Uncem Piemonte: serve una strategia ventennale per le montagne, con la neve che sale di quota",
-        "s": "L'associazione chiede una strategia economica e ambientale per le Alpi e l'Appennino piemontesi. Secondo Arpa la quota delle nevicate salirà di 130-140 metri entro il 2040. Preoccupano le piccole stazioni sciistiche e le Unioni montane.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "L'Agenda News",
-            "url": "https://www.lagendanews.com/montagna-uncem-piemonte-serve-una-strategia-economica-per-tutte-le-montagne-piemontesi/"
           }
         ]
       },
@@ -1077,11 +1148,15 @@
     "scienza": [],
     "tecnologia": [
       {
-        "id": "te-gemini-furto",
-        "t": "Google denuncia il furto di copie di due modelli Gemini, avvenuto il 24 e 25 dicembre",
-        "s": "Google dice che qualcuno ha avuto accesso a un ambiente cloud di test con le credenziali di un dipendente. Esclude manipolazioni dei modelli e accesso a dati di utenti o addestramento. Ha presentato denuncia alle autorità e i servizi funzionano normalmente.",
+        "id": "te-google-hacker",
+        "t": "Google: un hacker ha rubato i codici di due modelli Gemini 4",
+        "s": "Sarebbe avvenuto con le credenziali di un dipendente; non sono chiari il tipo di codice sottratto e l'identità del responsabile. Google ricorda altri tentativi in passato. I modelli, Hydrogen e Carbon, sono usciti a novembre.",
         "d": "2026-12-30",
         "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/30/google-hacker-furto-codici-modelli-intelligenza-artificiale/"
+          },
           {
             "n": "Sky TG24",
             "url": "https://tg24.sky.it/tecnologia/2026/12/29/google-gemini-furto"
@@ -1105,10 +1180,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-30T05:11+01:00",
-      "edizione": "mattina",
-      "notizie": 70,
-      "note": "Fonti lette con data e ora sulla pagina e lettura libera: Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, L'Agenda News, Swissinfo, Al Jazeera. Scartati perché non di libera lettura piena: ANSA (solo lancio breve con consenso cookie), Euronews (articoli segnati premium). Non raggiunti: TorinoToday e AGI (pagine in errore), Rai News e Wired (ricerca rifiutata); Reuters, Guardian, Le Monde, El País e DW rifiutati dallo strumento di ricerca. Nessuna notizia del 30 dicembre ancora disponibile: le notizie sono del 29. Cultura e scienza vuote per mancanza di articoli liberi e freschi. Eventi e concerti dell'edizione precedente ancora validi (concerti: oggi non è lunedì); cinema e teatro riportati dalla programmazione letta su MYmovies (Cinema Ideal) e dal calendario precedente."
+      "at": "2026-12-30T13:05+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 76,
+      "note": "Fonti lette con data e ora sulla pagina e lettura libera: Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. Non leggibili o scartati: dirette Sky TG24 (testo parziale), Sky TG24 Insider (a pagamento), Fanpage sul regolamento deforestazione (del 27 dicembre), L'Agenda News (articolo del 27 dicembre); TorinoToday e una pagina di Torino Oggi in errore; AGI, Rai News e Wired ricerca rifiutata; ANSA solo lanci brevi; Reuters, Guardian, Le Monde, El País e DW non cercati con esito. Eventi, cinema, teatro e concerti dell'edizione del mattino ancora validi (oggi non è lunedì)."
     }
   ]
 }
