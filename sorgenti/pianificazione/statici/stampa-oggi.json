@@ -1,93 +1,127 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-30T13:05+01:00",
+  "edizione": "mattina",
+  "updated": "2026-12-31T05:07+01:00",
   "nota": "Edizione del pomeriggio di mercoledì 30 dicembre 2026.",
   "sezioni": {
     "italia": [
       {
-        "id": "it-abu-omar",
-        "t": "Abu Omar arrestato in Egitto su richiesta italiana, poi revocato il mandato internazionale",
-        "s": "L'ex imam di Milano, rapito dalla CIA nel 2003, è stato fermato in Egitto per conto dell'Italia. La pena per terrorismo (5 anni e 4 mesi, definitiva dal 2015) si è estinta a giugno e martedì la procura di Milano ha revocato il mandato d'arresto internazionale.",
+        "id": "it-manovra-legge",
+        "t": "La manovra 2027 è legge: via libera definitivo del Senato con 107 sì e 60 no",
+        "s": "Dopo la fiducia (112 sì) il Senato ha approvato la legge di bilancio, la quinta del governo Meloni. Prevede l'aliquota Irpef al 33% fino a 55mila euro per il solo 2027, Quota 64 e un bonus sanitario per gli over 75. Le opposizioni la definiscono «l'ultima» della legislatura.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/30/egitto-arresta-abu-omar-imam-milano"
-          }
-        ]
-      },
-      {
-        "id": "it-termini-accoltellamento",
-        "t": "Roma Termini, studente accoltellato: fermate altre 4 persone, il gip convalida tre fermi",
-        "s": "La vittima, 19 anni, aggredita il 26 dicembre in piazza dei Cinquecento, è in prognosi riservata ma fuori pericolo. Il gip ha convalidato il fermo di tre egiziani; i Carabinieri hanno poi trovato il covo della banda e fermato altre quattro persone.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/30/accoltellamento-roma-termini-ultime-notizie"
-          }
-        ]
-      },
-      {
-        "id": "it-vesuvio-scossa",
-        "t": "Scossa di magnitudo 2.8 sul Vesuvio alle 3.17, senza danni",
-        "s": "Epicentro nel Gran Cono, a circa 5 km da Ottaviano e San Sebastiano; avvertita fino a Napoli e Caserta. È la seconda scossa notturna sopra magnitudo 2.5 in meno di un mese, dopo quella di magnitudo 2.6 del 2 dicembre.",
-        "d": "2026-12-30",
-        "fonti": [
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html"
+          },
           {
             "n": "Fanpage",
-            "url": "https://www.fanpage.it/napoli/terremoto-sul-vesuvio-nella-notte-scossa-di-magnitudo-2-8-alle-3-17/"
+            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/"
           }
         ]
       },
       {
         "id": "it-decreto-ucraina",
-        "t": "Ucraina, aiuti militari prorogati al 2027: la Lega vuole nuove armi solo dopo il voto",
-        "s": "Il Consiglio dei ministri ha approvato il decreto che rinnova per tutto il 2027 la possibilità di inviare aiuti all'Ucraina. Il testo non indica quali armi, che saranno decise in pacchetti riservati. La Lega chiede che i nuovi aiuti non partano prima delle elezioni, Forza Italia è contraria, il M5S voterà no. Il Parlamento ha 60 giorni per convertirlo.",
-        "d": "2026-12-30",
+        "t": "Decreto Ucraina: il governo proroga per tutto il 2027 la possibilità di inviare aiuti militari",
+        "s": "Il Consiglio dei ministri ha approvato un decreto quasi identico a quello dell'anno scorso, senza indicare quantità né tipi di armi. La Lega chiede di non inviare nuovi aiuti prima delle elezioni; Salvini dice di averlo ottenuto, mentre non è chiaro se l'impegno sia scritto. Il decreto va convertito in 60 giorni.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Il Post",
             "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/"
           }
         ]
+      },
+      {
+        "id": "it-cuba-governo",
+        "t": "Attacco Usa a Cuba: il governo italiano prende le distanze da Trump, ma con cautela",
+        "s": "Palazzo Chigi chiede di rispettare il diritto internazionale ed evitare escalation. Tajani auspica una transizione democratica pacifica; Crosetto parla di violazione delle regole tra Stati. Salvini punta sulla diplomazia. Conte accusa Meloni di doppi standard, Vannacci paragona il caso all'Ucraina.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/30/governo-italiano-reazioni-attacco-stati-uniti-cuba"
+          }
+        ]
+      },
+      {
+        "id": "it-supermedia",
+        "t": "Supermedia di fine anno: campo largo al 45,3%, centrodestra al 41,9%",
+        "s": "Secondo la media dei sondaggi di Youtrend per Agi, Fratelli d'Italia è al 27,6%, il Pd al 19,7%, il M5S al 13,8%. Futuro Nazionale, nuovo soggetto, vale il 6,2%. I dati si basano su rilevazioni di Noto, Ipsos, Demopolis, Swg e Youtrend tra il 16 e il 29 dicembre.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/politica/news/2026-12-30/supermedia-campo-largo-centrodestra-40735171/"
+          }
+        ]
+      },
+      {
+        "id": "it-meteo-capodanno",
+        "t": "Maltempo a San Silvestro: piogge diffuse e neve sulle Alpi, poi calo delle temperature",
+        "s": "Una perturbazione atlantica porta giovedì 31 piogge soprattutto tra Nord-Est e Tirreno, con neve sulle Alpi attorno agli 800 metri. Il 1° gennaio il tempo è più asciutto al Nord; nel primo weekend del 2027 sono attesi un ulteriore calo termico e neve fresca sulle Alpi.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/arriva-la-perturbazione-di-fine-anno-con-pioggia-e-neve-sulle-alpi_020c1f69-1a75-4ea6-a348-962191a6f555.html"
+          },
+          {
+            "n": "ANSA (previsioni di Capodanno)",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/a-capodanno-calo-termico-e-neve-con-larrivo-del-fronte-islandese_1755016c-c86f-4b1d-8b11-d971d19098f5.html"
+          }
+        ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-cuba-colloqui",
-        "t": "Cuba, Trump: «Rubio parla con L'Avana ogni giorno»; L'Avana rompe le relazioni diplomatiche",
-        "s": "Tre giorni dopo il raid Usa sul porto dell'Avana, Trump parla di colloqui in corso, non confermati da Cuba. Il ministro degli Esteri cubano ha annunciato l'interruzione delle relazioni con gli Stati Uniti e una scadenza per i diplomatici americani.",
+        "id": "mo-cuba-raid",
+        "t": "Cuba dopo il raid Usa: Trump parla di colloqui con L'Avana, Cuba nega trattative",
+        "s": "Il 28 dicembre quattro F-35 hanno colpito magazzini del porto dell'Avana: per Washington contenevano droni e siluri. Trump dice che Rubio è in contatto con i cubani e non esclude nuovi attacchi; L'Avana nega negoziati e ha annunciato la rottura delle relazioni diplomatiche. Il caso è all'Onu.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/30/trump-cuba-dialogo/"
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta"
+          },
+          {
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+            "l": "en"
           }
         ]
       },
       {
-        "id": "mo-israele-residenza",
-        "t": "Israele, Netanyahu non lascia la residenza del primo ministro",
-        "s": "Non è più premier dal 10 dicembre, ma secondo i media israeliani resta nell'appartamento ufficiale per motivi di sicurezza. Il successore Gadi Eisenkot vive in albergo; Netanyahu aveva promesso di andarsene entro il 10 gennaio.",
+        "id": "mo-ucraina-attacco-scambio",
+        "t": "Ucraina: massiccio attacco russo prima della tregua di Capodanno e scambio di prigionieri",
+        "s": "Zelensky parla di circa 55 missili e 350 droni, con oltre 420mila famiglie senza corrente. A Kryvyi Rih 223 minatori sono rimasti bloccati dopo il blackout e poi sono stati salvati. Procede lo scambio di 700 prigionieri per parte tra il 30 e il 31 dicembre; la tregua di 48 ore è in vigore dal 30 sera.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/30/benjamin-netanyahu-non-lascia-residenza-primo-ministro/"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-al-via-lo-scambio-di-prigionieri_293d6e4e-1bd8-4a75-8e56-d86298200398.html"
+          },
+          {
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+            "l": "en"
           }
         ]
       },
       {
-        "id": "mo-ucraina-blackout",
-        "t": "Ucraina, attacchi russi prima della tregua di Capodanno: un morto, 223 minatori bloccati",
-        "s": "Blackout a Kiev e in altre nove regioni; a Kryvyi Rih 223 minatori sono rimasti sottoterra. L'attacco precede la tregua di 48 ore per Capodanno e uno scambio previsto di 700 prigionieri di guerra.",
+        "id": "mo-kursk-lgov",
+        "t": "Kursk: secondo il governatore un attacco ucraino a Lgov uccide 10 persone",
+        "s": "Il governatore Khinshtein riferisce di 10 morti e 27 feriti: otto in un negozio di alimentari e due agenti di polizia. Nella zona di Zaporizhzhia sotto controllo russo, secondo l'amministratore insediato da Mosca, un attacco con droni ha ucciso due persone. Le cifre arrivano da fonti di parte.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-al-via-lo-scambio-di-prigionieri_293d6e4e-1bd8-4a75-8e56-d86298200398.html#kursk"
+          },
+          {
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/#kursk",
             "l": "en"
           }
         ]
@@ -95,53 +129,45 @@
     ],
     "estero": [
       {
-        "id": "es-hormuz-corea",
-        "t": "Iran avverte la Corea del Sud sulle operazioni navali vicino a Hormuz",
-        "s": "Il parlamento di Seul ha esteso la missione navale Cheonghae (da 320 a 395 militari) con 215 voti contro 14. Teheran parla di sostegno di fatto agli Usa; Seul ribadisce che la missione è antipirateria e neutrale.",
+        "id": "es-cuba-cubani",
+        "t": "Al Jazeera: all'Avana migliaia in piazza, Díaz-Canel dice che Cuba non si arrende",
+        "s": "Secondo la testata del Qatar, dopo il raid migliaia di persone hanno marciato all'Avana e i vertici dello Stato hanno tenuto un comizio. Il presidente parla di attacco illegale. Il quadro economico è pesante: Onu prevede un calo del Pil oltre il 10%, blackout fino a 20 ore al giorno.",
         "d": "2026-12-30",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-f16-tucson",
-        "t": "Arizona, due F-16 si scontrano sulla pista dell'aeroporto di Tucson",
-        "s": "L'incidente è avvenuto il 29 dicembre: secondo la FAA un F-16 si era fermato su indicazione del controllore e il secondo ha colpito la coda. Spenti gli incendi, i due piloti sono illesi; la FAA indaga.",
+        "id": "es-cuba-reazioni",
+        "t": "CBS: reazioni divise al raid su Cuba, dal Regno Unito alla Colombia",
+        "s": "Il Regno Unito dice di non aver visto prove a giustificare l'azione, la Francia parla di violazione del diritto internazionale, Messico e Brasile condannano; Colombia e Argentina sostengono Washington. Senatori democratici chiedono risposte scritte entro il 4 gennaio. Guterres ha definito il raid una violazione.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona",
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/#reazioni",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-cuba-onu",
-        "t": "Cuba, Consiglio di sicurezza Onu diviso sul raid Usa: Guterres parla di violazione del diritto internazionale",
-        "s": "Nella riunione d'urgenza chiesta da Cuba, Cina, Russia e Francia hanno condannato l'attacco; il Regno Unito dice di non aver visto prove che lo giustifichino. L'ambasciatore americano Waltz lo difende, citando minacce alle rotte marittime, la Colombia lo appoggia. Al Jazeera osserva che Washington non ha fornito prove.",
+        "id": "es-ucraina-tregue",
+        "t": "Al Jazeera: la tregua di Capodanno è la seconda di tre mediate dagli Usa",
+        "s": "La sospensione di 48 ore parte mercoledì sera ed è la seconda delle tre tregue negoziate dagli Stati Uniti negli Emirati. Una terza è prevista tra il 6 e l'8 gennaio, per il Natale ortodosso. Le due parti si sono accusate di violare la tregua precedente.",
         "d": "2026-12-30",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+            "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
             "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-cuba-opzioni",
-        "t": "Cuba dopo il raid Usa: Al Jazeera analizza le opzioni dell'Avana, tra ritorsione, trattativa e attesa",
-        "s": "Secondo l'emittente del Qatar, Díaz-Canel esclude concessioni sotto pressione. L'economia cubana dovrebbe ridursi del 12% quest'anno per il blocco dei carburanti. Gli analisti giudicano costosa una ritorsione e incerta la resa; la Cina promette sostegno ma non un intervento diretto, l'America Latina è divisa.",
-        "d": "2026-12-30",
-        "fonti": [
+          },
           {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack",
+            "n": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/#tregue",
             "l": "en"
           }
         ]
@@ -149,182 +175,158 @@
     ],
     "economia": [
       {
-        "id": "ec-manovra-misure",
-        "t": "Legge di bilancio 2027: le misure principali dopo il via libera del Senato",
-        "s": "Secondo scaglione Irpef al 33% fino a 55mila euro (risparmio massimo 500 euro), forfettari fino a 100mila euro, Quota 64 sperimentale con domande entro il 30 aprile, bonus di 300 euro per gli over 75, 100 euro l'anno per i nati dal 2027.",
+        "id": "ec-borsa",
+        "t": "Borse europee caute a fine anno: Milano +0,34%, spread Btp-Bund a 108 punti",
+        "s": "Lo Stoxx 600 sale dello 0,25%. Il rendimento del decennale italiano è al 4,36%. Il petrolio scende (Wti 77,8 dollari, Brent 88), il gas Ttf supera 64 euro al megawattora, l'euro vale 1,0611 sul dollaro. Pesano la tensione su Cuba e l'attesa dei verbali della Fed.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/30/legge-di-bilancio-misure-bonus-manovra-2027"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-si-muove-cauta-guarda-a-verbali-fed-e-a-quadro-geopolitico_a61aae88-7db7-4726-aabc-e63149df72f8.html"
           }
         ]
       },
       {
-        "id": "ec-pignoramento-pensione",
-        "t": "Pensioni, dal 2027 cambia la quota non pignorabile: circa 1.127 euro",
-        "s": "Con l'assegno sociale a circa 563,72 euro (+3,2%) la soglia sale da 1.092,48 a circa 1.127,44 euro; cifra provvisoria in attesa delle tabelle Inps. Si pignora al massimo un quinto della parte che supera la soglia.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/30/pignoramento-pensione-limiti-2027"
-          }
-        ]
-      },
-      {
-        "id": "ec-deforestazione-ue",
-        "t": "In vigore il regolamento Ue contro la deforestazione, dopo due rinvii",
-        "s": "Riguarda cacao, caffè, legname, soia, olio di palma, gomma e derivati; le imprese più piccole hanno tempo fino al 30 giugno 2027. Quindici Paesi, tra cui Brasile e Indonesia, hanno contestato le norme.",
+        "id": "ec-bilancio-misure",
+        "t": "Legge di bilancio: il 41% delle misure è temporaneo, secondo Il Post",
+        "s": "L'analisi segnala che molte misure valgono solo per il 2027: aliquota Irpef al 33% fino a 55mila euro, bonus sanitario da 300 euro per gli over 75. Per l'Upb le norme temporanee valgono 8,8 miliardi nel 2027. Flat tax a 100mila euro. Il governo stima +0,2 punti di Pil.",
         "d": "2026-12-30",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/30/entrata-in-vigore-norme-europee-contro-deforestazione"
+            "url": "https://www.ilpost.it/2026/12/30/legge-di-bilancio-2027-bonus-misure-in-scadenza/"
+          },
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/#bilancio"
           }
         ]
       },
       {
-        "id": "ec-pnrr-rata",
-        "t": "Pnrr, arrivata la decima e ultima rata: 28,4 miliardi dalla Commissione europea",
-        "s": "La Commissione europea ha versato lunedì all'Italia l'ultima rata del Piano nazionale di ripresa e resilienza, da 28,4 miliardi, dopo il raggiungimento degli obiettivi concordati. In totale l'Italia ha ricevuto 194 miliardi: circa 122 in prestiti e 72 in sovvenzioni.",
-        "d": "2026-12-30",
+        "id": "ec-pensioni-quota64",
+        "t": "Pensioni: dal 2027 arriva Quota 64, con assegno ridotto e requisito più alto di un mese",
+        "s": "La manovra introduce Quota 64 per il solo 2027, con un taglio significativo dell'assegno; l'età pensionabile sale di un mese. Secondo Il Post è finanziata peggiorando le condizioni per chi è già in pensione. Resta il bonus da 300 euro di spese mediche per gli over 75 sotto i 28mila euro lordi.",
+        "d": "2026-12-29",
         "fonti": [
           {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/#pensioni"
+          },
+          {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/29/ultima-rata-pnrr-italia-unione-europea/"
+            "url": "https://www.ilpost.it/2026/12/30/legge-di-bilancio-2027-bonus-misure-in-scadenza/#pensioni"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-cpr-presidio",
-        "t": "Torino, presidio oggi alle 12 al Cpr di corso Brunelleschi contro il nuovo bando",
-        "s": "La Rete torinese contro tutti i Cpr chiede di fermare il nuovo appalto e di chiudere il centro. Sanitalia lascia in anticipo la gestione. Gli attivisti citano oltre 17,4 milioni spesi tra 2018 e 2025 e segnalano un guasto al riscaldamento dal periodo natalizio.",
+        "id": "to-mirafiori-cenone",
+        "t": "Mirafiori, cenone di Capodanno davanti ai cancelli per 330 giovani precari non confermati",
+        "s": "La Fiom mantiene il presidio e organizza il cenone stasera con brindisi di mezzanotte e musica, in solidarietà con 330 giovani lavoratori a cui non è stato confermato il contratto. L'invito è rivolto a torinesi, studenti e associazioni.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/cronaca-11/articolo/il-2026-si-avvia-a-conclusione-con-un-nuovo-presidio-davanti-al-cpr-di-corso-brunelleschi.html"
-          },
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/attualita-31/articolo/cpr-di-corso-brunelleschi-addio-sanitalia-presidio-contro-il-bando-da-11-milioni.html"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/stellantis-a-mirafiori-capodanno-ai-cancelli-per-non-lasciare-soli-i-giovani-precari_b4a99a86-6525-475c-b3d4-52527ba0693c.html"
           }
         ]
       },
       {
-        "id": "to-anno-caldo",
-        "t": "Torino, il 2026 è l'anno più caldo dal 1753: media di 16,4 gradi",
-        "s": "Superato di 0,4 gradi il record del 2022; l'estate è stata la più calda mai registrata (27,1 gradi di media). Le precipitazioni fino al 29 dicembre sono 801,3 mm, circa il 10% sotto la media; dati in attesa di validazione di Arpa Piemonte.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/30/torino-2026-anno-piu-caldo-record-temperature"
-          }
-        ]
-      },
-      {
-        "id": "to-primotecs",
-        "t": "Primotecs di Avigliana, la vertenza torna al tavolo ministeriale a Roma",
-        "s": "Dopo l'incontro in Regione si cerca di evitare il licenziamento collettivo dei 127 lavoratori. Il vicepresidente Marrone parla di primo risultato; il Pd chiede un progetto complessivo e segnala investitori interessati.",
+        "id": "to-tar-santa-giulia",
+        "t": "Santa Giulia, il Tar sospende la chiusura di cinque locali: possono riaprire",
+        "s": "Il Tribunale ha accolto la richiesta di sospensiva dell'Unione Locali Torino contro lo stop di 30 giorni a Barricada, Bere in Tipografia, Rough, Santa Giulia e Nardoland. Il Comune lo aveva disposto dopo un evento senza autorizzazione. Ult chiede un tavolo con i comitati dei residenti.",
         "d": "2026-12-30",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/primotecs-il-2026-finisce-con-una-speranza-si-torna-a-roma-per-la-reindustrializzazione.html"
+            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/vanchiglia/articolo/il-tar-accoglie-la-sospensiva-i-5-locali-chiusi-di-santa-giulia-possono-riaprire.html"
           }
         ]
       },
       {
-        "id": "to-pinerolo-elettrocatetere",
-        "t": "Pinerolo, primo impianto in Piemonte di un elettrocatetere unico per defibrillazione",
-        "s": "All'ospedale Agnelli l'équipe di Cardiologia dell'Asl To3 ha trattato un paziente di 60 anni a rischio di morte improvvisa; dimesso il giorno dopo senza complicanze. La tecnica riduce il numero di elettrocateteri.",
+        "id": "to-hacker-musei",
+        "t": "Attacco ransomware alla Fondazione Torino Musei: verifiche sui dati",
+        "s": "L'intrusione nei sistemi informatici risale alla notte tra 18 e 19 dicembre. La Fondazione ha avvisato Agenzia per la cybersicurezza, polizia postale e Garante della privacy. Per ora non risulta confermato il furto di dati personali; l'indagine prosegue.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/attacco-hacker-alla-fondazione-torino-musei-verifiche-sui-dati_dfb5a835-21ab-4a45-aede-f9ea2454f814.html"
+          }
+        ]
+      },
+      {
+        "id": "to-cpr-riscaldamento",
+        "t": "Cpr di corso Brunelleschi: riscaldamento ripristinato dopo il guasto di Natale",
+        "s": "La prefettura riferisce che il collaudo del 30 dicembre ha confermato il funzionamento dell'impianto in tutta la struttura. Dal 28 era già attivo in un'area dove erano state trasferite le persone trattenute. Il guasto era stato segnalato dalla garante comunale.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/ripristinato-il-riscaldamento-al-cpr-di-torino-dopo-il-guasto-di-natale_9a690bd7-09a5-46c5-b8c4-9a7f5538c08f.html"
+          }
+        ]
+      },
+      {
+        "id": "to-atc-alloggi",
+        "t": "Atc recupera tre alloggi popolari occupati abusivamente in due giorni",
+        "s": "Tra il 29 e il 30 dicembre la Polizia locale con personale Atc ha liberato appartamenti in via Maddalene 34 e via Aosta 31, poi uno in via delle Primule 28, alle Vallette. In via Aosta erano già tornati all'Agenzia una decina di alloggi tra fine 2024 e inizio 2026.",
         "d": "2026-12-30",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/sanita-5/articolo/rischia-la-morte-improvvisa-per-grave-cardiopatia-intervento-davanguardia-allagnelli-1.html"
+            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/cronaca-11/articolo/occupazioni-abusive-tre-alloggi-popolari-recuperati-in-due-giorni-a-torino.html"
           }
         ]
       },
       {
-        "id": "to-cuba-presidi",
-        "t": "Cuba, presidi in Piemonte: centinaia a Torino, oggi Vercelli, Alessandria e Asti",
-        "s": "Il raid americano ha provocato proteste in quasi tutti i capoluoghi piemontesi. A Torino il presidio del 28 dicembre ha riunito centinaia di persone, con qualche tensione con cubani contrari al governo. Per il pomeriggio del 30 sono previste manifestazioni a Vercelli, Alessandria e Asti. La Cisl Piemonte condanna l'attacco.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/29/le-manifestazioni-di-solidarieta-a-cuba-in-piemonte-i-presidi-nei-capoluoghi/"
-          }
-        ]
-      },
-      {
-        "id": "to-aska-spazi",
-        "t": "Dopo lo sgombero di Askatasuna, Lo Russo propone una riflessione sugli spazi informali di aggregazione",
-        "s": "Il sindaco ricorda i due principi del rispetto delle regole e del rifiuto della violenza. Da due settimane gli antagonisti occupano l'ex bocciofila di parco Michelotti, ribattezzata «Oltre il Ponte». Prima di Natale erano stati chiusi cinque locali in piazza Santa Giulia.",
+        "id": "to-truffe-auto-lusso",
+        "t": "Truffe sulle auto di lusso: sequestrati 120mila euro dalla Polizia postale a Torino",
+        "s": "L'indagine riguarda un sito fraudolento che vendeva auto mai acquistabili, con vittime in Spagna, Germania e Slovacchia. Una srl senza attività commerciali ha movimentato oltre 1,5 milioni di euro in tre mesi; il titolare è stato denunciato. Gli atti sono alla Procura di Torino.",
         "d": "2026-12-30",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/attualita-31/articolo/dopo-sgombero-aska-si-apra-ragionamento-su-spazi-informali-di-aggregazione-che-torino-non-ha.html"
+            "url": "https://torinoggi.it/2026/12/30/leggi-notizia/argomenti/cronaca-11/articolo/truffe-internazionali-sulle-auto-di-lusso-scoperto-un-giro-milionario-sequestrati-120mila-euro-a-t.html"
           }
         ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-fragili-24-milioni",
-        "t": "Piemonte, 24,35 milioni per le strutture sociosanitarie: sale la quota sanitaria delle rette",
-        "s": "Dal 1° gennaio 2027 la quota sanitaria aumenta del 3% nelle residenziali, del 6% nelle semiresidenziali e del 3,5% negli hospice, così la retta per le famiglie resta invariata.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/politica-11/articolo/in-piemonte-oltre-24-milioni-per-lassistenza-delle-persone-fragili.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-roccasparvera-canale",
-        "t": "Roccasparvera, auto nel canale: 83enne ferito gravemente",
-        "s": "L'uomo, residente a Cuneo, è uscito di strada con la sua Panda il 29 dicembre; estratto dai vigili del fuoco, è ricoverato al Santa Croce di Cuneo ma non è in pericolo di vita. Cause da accertare.",
-        "d": "2026-12-30",
+        "id": "pi-neve-primo-gennaio",
+        "t": "Piemonte, foehn forte il 31 e neve abbondante sulle alte valli dal 1° gennaio",
+        "s": "Dal 31 dicembre il foehn può superare i 100 km/h e le temperature restano miti. Dal pomeriggio del 1° gennaio sono previsti 30-50 centimetri di neve sulle alte valli entro l'alba del 2; in serata la neve potrebbe scendere in pianura a nord di Torino, previsione ancora da confermare.",
+        "d": "2026-12-29",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/30/roccasparvera-auto-canale-ferito"
+            "url": "https://www.quotidianopiemontese.it/2026/12/29/perturbazioni-piemonte-san-silvestro-capodanno-neve"
           }
         ]
       },
       {
-        "id": "pi-data-center",
-        "t": "Piemonte, la Giunta approva la legge sui data center: oltre 60 richieste di insediamento",
-        "s": "Il disegno di legge, ora al Consiglio regionale, riguarda gli impianti da 1 MW e divide il territorio in aree di attrazione, attenzione ed esclusione. Almeno l'80% dell'energia da rinnovabili e contributo compensativo tra 0,8% e 1,5% per i progetti oltre 5 MW. La Cgil teme speculazione, AVS critica i parametri ambientali.",
-        "d": "2026-12-30",
+        "id": "pi-turismo-invernale",
+        "t": "Montagna piemontese: a Capodanno camere al 90% e skipass in crescita",
+        "s": "Tra il 23 dicembre e il 5 gennaio le prenotazioni online salgono del 4,2%, con camere occupate quasi al 90% a Capodanno. Gli skipass giornalieri crescono del 26% rispetto all'avvio della scorsa stagione; Prato Nevoso registra 28.500 primi ingressi (+41%).",
+        "d": "2026-12-28",
         "fonti": [
           {
-            "n": "L'Agenda News",
-            "url": "https://www.lagendanews.com/data-center-il-piemonte-approva-il-disegno-di-legge-per-governare-le-infrastrutture-della-crescita-digitale/"
-          },
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/data-center-ce-la-legge-la-regione-approva-il-disegno-per-governare-le-infrastrutture-ci-sono-g.html"
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/28/turismo-invernale-piemonte-prenotazioni-skipass-2027"
           }
         ]
       },
       {
-        "id": "pi-luserna-imu",
-        "t": "Luserna San Giovanni alza l'Imu sulle seconde case dal 2027: aliquota al 10,40 per mille",
-        "s": "Il consiglio comunale ha portato l'aliquota dal 9,60 al 10,40 per mille per compensare un contributo statale da 50mila euro annui esaurito nel 2026. Il sindaco stima circa 20 euro in più per chi oggi ne paga 500.",
+        "id": "pi-valsessera-asl",
+        "t": "Valsessera: accordo tra Asl Biella e Vercelli per chi non ha il medico di famiglia",
+        "s": "Per un anno i residenti di sette Comuni biellesi assistiti dall'Asl di Vercelli potranno rivolgersi al medico della Casa della Comunità di Ponzone, senza pagare la visita di medicina generale. Previsti posti per odontoiatria, cardiologia, neurologia, ginecologia e dermatologia.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/29/leggi-notizia/argomenti/attualita-31/articolo/dopo-fabbriche-supermercati-e-banche-a-luserna-san-giovanni-sale-limu-sulle-seconde-case-1.html"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/le-asl-di-biella-e-vercelli-integrano-i-servizi-sanitari-in-valsessera_af7ce5b7-2c5a-445c-ba68-a4a401b8adb9.html"
           }
         ]
       }
@@ -334,7 +336,7 @@
         "id": "ev-villaggio-solferino",
         "t": "Villaggio di Natale in piazza Solferino",
         "s": "Mercatini, villaggio e pista di pattinaggio in centro. Il 31 dicembre apre solo 12-18; il 25 era chiuso.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "fino al 6 gen; lun, mer-ven 12-21, mar e dom 10-21, sab 10-23; 31 dic 12-18",
         "dove": "piazza Solferino, Torino",
         "costo": "non indicato (pista a pagamento: prezzi sul sito)",
@@ -353,7 +355,7 @@
         "id": "ev-palavela-on-ice",
         "t": "Palavela On Ice",
         "s": "Pista di pattinaggio al Palavela, aperta per tutta la stagione invernale. Orari e tariffe sono sul sito del Palavela.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "fino al 31 mar 2027",
         "dove": "Palavela, via Ventimiglia 145, Torino",
         "costo": "non indicato (vedi palavelatorino.it)",
@@ -368,7 +370,7 @@
         "id": "ev-prima-notte-27",
         "t": "La prima notte del '27 – Capodanno all'Inalpi Arena",
         "s": "Concerto di Capodanno con Ditonellapiaga ed Emma, poi countdown e dj set di Ema Stokholma; conduce Serena Bongiovanni.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "gio 31 dic, fino a dopo mezzanotte",
         "dove": "Inalpi Arena, corso Sebastopoli 123, Torino",
         "costo": "gratis con prenotazione (cauzione rimborsabile 5 €)",
@@ -383,7 +385,7 @@
         "id": "ev-capodanno-palasport",
         "t": "Grande Capodanno 2027 al Palasport",
         "s": "Festa con musica e balli dagli anni Sessanta a oggi, dj set, danza, videomapping, brindisi con panettone a mezzanotte.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "gio 31 dic, 22-2.30",
         "dove": "Pala Gianni Asti, viale Bistolfi 10, Torino",
         "costo": "gratis, senza prenotazione fino a esaurimento posti",
@@ -398,7 +400,7 @@
         "id": "ev-concerto-regio",
         "t": "Concerto di Capodanno al Teatro Regio",
         "s": "Concerto con Lidia Fridman, Leonardo Cortellazzi e l'Orchestra del Regio diretta da Vanessa Benelli Mosell; incasso a Candiolo. Biglietti esauriti; diretta gratuita al MAUTO con prenotazione.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "ven 1 gen, ore 18",
         "dove": "Teatro Regio, piazza Castello 215, Torino (diretta al MAUTO)",
         "costo": "5 € (esaurito); diretta MAUTO gratis su prenotazione",
@@ -417,7 +419,7 @@
         "id": "ev-domenica-museo",
         "t": "Domenica al museo: Musei Reali e Gallerie d'Italia gratis",
         "s": "Il 3 gennaio ingresso gratuito ai Musei Reali (ritiro biglietti solo in museo) e alle Gallerie d'Italia.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "dom 3 gen, Musei Reali 9-19, Gallerie d'Italia 9.30-19",
         "dove": "Musei Reali e Gallerie d'Italia, Torino",
         "costo": "gratis",
@@ -436,7 +438,7 @@
         "id": "ev-jessica-lange",
         "t": "Still Image. Fotografie di Jessica Lange",
         "s": "Mostra di fotografie di Jessica Lange alle Sale Chiablese dei Musei Reali. Chiusa il 30 dicembre.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "fino al 7 feb 2027; dom 3 gen 10-19, ven 1 gen 12-19",
         "dove": "Sale Chiablese, Musei Reali, Torino",
         "costo": "tariffe ordinarie (gratis dom 3 gen)",
@@ -451,7 +453,7 @@
         "id": "ev-banksy",
         "t": "Banksy. Street is the Museum",
         "s": "Mostra su Banksy a Palazzo Falletti di Barolo. Chiusa il 31 dicembre e il 1° gennaio; lunedì chiuso, ma il 28 dic è aperta.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "fino al 31 gen 2027, mar-dom 10-19",
         "dove": "Palazzo Falletti di Barolo, via delle Orfane 7a, Torino",
         "costo": "da 7 € a 16 €",
@@ -466,7 +468,7 @@
         "id": "ev-gallerie-italia",
         "t": "Campigotto e Samoylova alle Gallerie d'Italia",
         "s": "Due mostre fotografiche: «Wandering Europe» di Luca Campigotto e «Harbor» di Anastasia Samoylova. Museo aperto 28-31 dic e 1-3 gen con orari ridotti.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "fino al 7 feb 2027; dom 3 gen 9.30-19",
         "dove": "Gallerie d'Italia, piazza San Carlo, Torino",
         "costo": "non indicato (gratis dom 3 gen)",
@@ -485,7 +487,7 @@
         "id": "ev-camera-battaglia",
         "t": "Letizia Battaglia. L'opera 1970-2020",
         "s": "Retrospettiva sulla fotografa siciliana a CAMERA, Centro Italiano per la Fotografia. CAMERA è aperta tutti i giorni 28 dic-3 gen (31 dic 11-15, 1 gen 15-19).",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "fino al 7 feb 2027; di norma 11-19",
         "dove": "CAMERA, via delle Rosine 18, Torino",
         "costo": "non indicato",
@@ -504,7 +506,7 @@
         "id": "ev-museo-frutta",
         "t": "Medērī. La conserva cura",
         "s": "Mostra al Museo della Frutta «Francesco Garnier Valletti».",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "fino al 6 feb 2027, 10-18",
         "dove": "Museo della Frutta, Torino",
         "costo": "non indicato",
@@ -521,8 +523,8 @@
         "id": "spe-cin-dune3",
         "t": "Dune - Parte Tre",
         "s": "Diciassette anni dopo, Paul Atreides è minacciato da una cospirazione per rovesciarlo. Regia di Denis Villeneuve, con Timothée Chalamet e Zendaya.",
-        "d": "2026-12-30",
-        "quando": "in sala; orari di oggi sul sito della sala (mar 29 dic al Cinema Ideal: 15:20, 18:30, 21:20); The Space Cinema: orari sul sito della sala",
+        "d": "2026-12-31",
+        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 18:30; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -544,8 +546,8 @@
         "id": "spe-cin-avengers",
         "t": "Avengers - Doomsday",
         "s": "Eroi di più universi Marvel si alleano contro Doctor Doom mentre il multiverso rischia il collasso. Regia di Anthony e Joe Russo.",
-        "d": "2026-12-30",
-        "quando": "in sala; orari di oggi sul sito della sala (mar 29 dic al Cinema Ideal: 15:30, 18:20, 21:30); The Space Cinema: orari sul sito della sala",
+        "d": "2026-12-31",
+        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 15:30, 18:30; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -567,8 +569,8 @@
         "id": "spe-cin-jumanji",
         "t": "Jumanji - Open World (per tutti)",
         "s": "Il gioco esce dalla console e scatena il caos nel mondo reale: i protagonisti devono rientrarvi per completarlo. Regia di Jake Kasdan. Adatto ai ragazzi, per tutti.",
-        "d": "2026-12-30",
-        "quando": "in sala; orari di oggi sul sito della sala (mar 29 dic al Cinema Ideal: 15:40, 18:20, 21:00); The Space Cinema: orari sul sito della sala",
+        "d": "2026-12-31",
+        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 15:40, 19:15; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -590,8 +592,8 @@
         "id": "spe-cin-salute",
         "t": "Salute!",
         "s": "Commedia su un celebre chirurgo plastico che, dopo un incidente stradale, finisce in un piccolo ospedale pubblico del Molise. Regia di Riccardo Milani.",
-        "d": "2026-12-30",
-        "quando": "in sala; orari di oggi sul sito della sala (mar 29 dic al Cinema Ideal: 15:10, 17:20, 19:30, 21:40); The Space Cinema: orari sul sito della sala",
+        "d": "2026-12-31",
+        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 15:10, 17:00, 19:40; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -613,7 +615,7 @@
         "id": "spe-cin-bentornati",
         "t": "Bentornati al Sud",
         "s": "Commedia: un ex impiegato delle Poste torna a Castellabate per aiutare un amico. Regia di Luca Miniero, con Claudio Bisio e Alessandro Siani.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "in sala dal 27 dic: orari dei giorni sul sito della sala",
         "dove": "The Space Cinema Torino",
         "costo": "",
@@ -632,8 +634,8 @@
         "id": "spe-cin-gioia-dolore",
         "t": "Nella gioia e nel dolore",
         "s": "Dramma su un'attrice di cinquant'anni che scopre di avere un Alzheimer precoce, con gli amici che le restano accanto. Regia di Ferzan Ozpetek.",
-        "d": "2026-12-30",
-        "quando": "in sala; orari di oggi sul sito della sala (mar 29 dic al Cinema Ideal: 15:10, 18:15, 21:00); The Space Cinema: orari sul sito della sala",
+        "d": "2026-12-31",
+        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 17:10; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -652,11 +654,49 @@
         ]
       },
       {
+        "id": "spe-cin-rocky",
+        "t": "Rocky sono io",
+        "s": "Film biografico e drammatico diretto da Peter Farrelly.",
+        "d": "2026-12-31",
+        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 15:00, 19:00; The Space Cinema: orari sul sito della sala",
+        "dove": "Cinema Ideal e The Space Cinema Torino",
+        "costo": "9 € al Cinema Ideal",
+        "fonti": [
+          {
+            "n": "MYmovies – Cinema Ideal",
+            "url": "https://www.mymovies.it/cinema/torino/5071/#spe-cin-rocky"
+          },
+          {
+            "n": "The Space Cinema Torino",
+            "url": "https://www.thespacecinema.it/cinema/torino/al-cinema#spe-cin-rocky"
+          }
+        ]
+      },
+      {
+        "id": "spe-cin-angry-birds3",
+        "t": "Angry Birds 3 - Terremoto in famiglia (per tutti)",
+        "s": "Film d'animazione diretto da John Rice, adatto anche ai più piccoli. Al Cinema Ideal è in programmazione già oggi, alla The Space Cinema Torino dal 1° gennaio.",
+        "d": "2026-12-31",
+        "quando": "gio 31 dic al Cinema Ideal: 15:00, 17:25; dal 1° gen anche alla The Space Cinema (orari sul sito)",
+        "dove": "Cinema Ideal e The Space Cinema Torino",
+        "costo": "9 € al Cinema Ideal",
+        "fonti": [
+          {
+            "n": "MYmovies – Cinema Ideal",
+            "url": "https://www.mymovies.it/cinema/torino/5071/#spe-cin-angry-birds3"
+          },
+          {
+            "n": "The Space Cinema Torino",
+            "url": "https://www.thespacecinema.it/cinema/torino/al-cinema#spe-cin-angry-birds3"
+          }
+        ]
+      },
+      {
         "id": "spe-tea-medico-pazzi",
         "t": "Il medico dei pazzi",
         "s": "Commedia di Eduardo Scarpetta con Gianfelice Imparato (Don Felice Sciosciammocca), regia di Leo Muscato. Dura 1h40 senza intervallo.",
-        "d": "2026-12-30",
-        "quando": "mer 30 dic 20.45; gio 31 dic 20.30; ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16",
+        "d": "2026-12-31",
+        "quando": "gio 31 dic 20.30; ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16 (repliche fino al 6 gen)",
         "dove": "Teatro Carignano (Teatro Stabile), Torino",
         "costo": "",
         "fonti": [
@@ -670,8 +710,8 @@
         "id": "spe-tea-nel-blu",
         "t": "Nel blu",
         "s": "Mario Perrotta (testo e voce) con Vanni Crociani, Massimo Marches e Giuseppe Franchellucci in uno spettacolo sulle musiche di Domenico Modugno. Dura 1h30 senza intervallo; il 31 dic è prevista una sorpresa di Capodanno.",
-        "d": "2026-12-30",
-        "quando": "mer 30 20.45; gio 31 20.30; ven 1 gen 20.45; sab 2 19.30; dom 3 16",
+        "d": "2026-12-31",
+        "quando": "gio 31 dic 20.30; ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16",
         "dove": "Teatro Gobetti (Teatro Stabile), Torino",
         "costo": "",
         "fonti": [
@@ -685,7 +725,7 @@
         "id": "spe-tea-concerto-regio",
         "t": "Concerto di Capodanno al Teatro Regio",
         "s": "Lidia Fridman (soprano), Leonardo Cortellazzi (tenore) e l'Orchestra del Teatro Regio, direttrice Vanessa Benelli Mosell, conduce Paolo Gavazzeni. Biglietti esauriti.",
-        "d": "2026-12-30",
+        "d": "2026-12-31",
         "quando": "ven 1 gen, 18 (porte 17.15)",
         "dove": "Teatro Regio, Torino",
         "costo": "5 € (esaurito); diretta gratuita al MAUTO su prenotazione",
@@ -1148,30 +1188,50 @@
     "scienza": [],
     "tecnologia": [
       {
-        "id": "te-google-hacker",
-        "t": "Google: un hacker ha rubato i codici di due modelli Gemini 4",
-        "s": "Sarebbe avvenuto con le credenziali di un dipendente; non sono chiari il tipo di codice sottratto e l'identità del responsabile. Google ricorda altri tentativi in passato. I modelli, Hydrogen e Carbon, sono usciti a novembre.",
+        "id": "te-gemini-codice",
+        "t": "Google: un hacker ha copiato parte del codice di due modelli Gemini 4",
+        "s": "L'intrusione è avvenuta il 24 e 25 dicembre in un ambiente cloud di test, con credenziali di un dipendente. Google non dice quali file siano stati copiati né se i pesi dei modelli siano stati sottratti; esclude accesso a dati di utenti o di addestramento. Indaga anche l'Fbi, secondo il Financial Times.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/30/google-hacker-furto-codici-modelli-intelligenza-artificiale/"
-          },
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/tecnologia/2026/12/29/google-gemini-furto"
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/innovazione/tecnologia/attacco-hacker-a-google-rubato-il-codice-di-due-ia-di-gemini-cosa-significa-e-cosa-rischiano-gli-utenti/"
           }
         ]
       },
       {
-        "id": "te-cina-legge-ai",
-        "t": "Cina, al primo esame la legge quadro sull'intelligenza artificiale: 81 articoli",
-        "s": "Il Comitato permanente dell'Assemblea nazionale del popolo ha avviato il 28 dicembre l'esame della bozza proposta dal Consiglio di Stato. Prevede vigilanza per livelli di rischio, principi etici e sanzioni. Il testo integrale non è pubblico: le informazioni vengono dalla Xinhua.",
+        "id": "te-cyber-italia",
+        "t": "Cyberattacchi in Italia: 1.422 incidenti da ottobre, riunione a Palazzo Chigi",
+        "s": "Tra il 1° ottobre e il 28 dicembre gli attacchi informatici impattanti sono stati 1.422, contro 137 un anno prima; 101 solo dal 23 al 28 dicembre. Il sottosegretario Mantovano ha riunito Agenzia per la cybersicurezza e intelligence: servono misure di protezione «con la massima urgenza».",
         "d": "2026-12-30",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/tecnologia/2026/12/29/cina-legge-ai"
+            "url": "https://tg24.sky.it/tecnologia/2026/12/30/cyber-attacchi-natale-palazzo-chigi"
+          }
+        ]
+      },
+      {
+        "id": "te-meta-wang",
+        "t": "Meta: il capo dell'IA Alexander Wang si scusa dopo un audio rivelato dal New York Times",
+        "s": "Secondo il quotidiano americano, in un incontro privato con startupper Wang avrebbe usato parole offensive sugli esseri umani e giudicato negativamente il lavoro passato di Meta sull'IA. Meta parla di frasi estrapolate da un dibattito di 45 minuti; Wang si è scusato su X.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html"
+          }
+        ]
+      },
+      {
+        "id": "te-anthropic-attacco",
+        "t": "Anthropic dice di aver bloccato un attacco hacker nella stessa settimana della violazione di Google",
+        "s": "Secondo l'Ansa, che cita Reuters, l'amministratore delegato Dario Amodei ha scritto su X che l'azienda ha evitato di essere compromessa dagli attacchi di questa settimana. Prevede di rafforzare ulteriormente la sicurezza interna. Non sono noti dettagli sull'attacco.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_e745bdb7-73e1-4e88-94bf-697860a17db8.html"
           }
         ]
       }
@@ -1180,10 +1240,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-30T13:05+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 76,
-      "note": "Fonti lette con data e ora sulla pagina e lettura libera: Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. Non leggibili o scartati: dirette Sky TG24 (testo parziale), Sky TG24 Insider (a pagamento), Fanpage sul regolamento deforestazione (del 27 dicembre), L'Agenda News (articolo del 27 dicembre); TorinoToday e una pagina di Torino Oggi in errore; AGI, Rai News e Wired ricerca rifiutata; ANSA solo lanci brevi; Reuters, Guardian, Le Monde, El País e DW non cercati con esito. Eventi, cinema, teatro e concerti dell'edizione del mattino ancora validi (oggi non è lunedì)."
+      "at": "2026-12-31T05:07+01:00",
+      "edizione": "mattina",
+      "notizie": 78,
+      "note": "Fonti lette con data e ora sulla pagina: ANSA, AGI, Sky TG24, Il Post, Fanpage, Torino Oggi, Quotidiano Piemontese, CBS News, Al Jazeera. Non raggiungibili: Rai News e Wired (ricerca rifiutata), TorinoToday e una pagina AGI (lettura in errore); Euronews scartato perché contrassegnato come premium; Reuters, BBC, Guardian, Le Monde, El País, DW non cercati con esito. Eventi, concerti e programma dei teatri riverificati sulle edizioni precedenti (oggi non è lunedì); cinema aggiornato con gli orari di oggi."
     }
   ]
 }
