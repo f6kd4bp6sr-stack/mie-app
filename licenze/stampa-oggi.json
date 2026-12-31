@@ -1,14 +1,82 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2026-12-31T05:07+01:00",
-  "nota": "Edizione del pomeriggio di mercoledì 30 dicembre 2026.",
+  "edizione": "pomeriggio",
+  "updated": "2026-12-31T13:05+01:00",
+  "nota": "Edizione del pomeriggio di giovedì 31 dicembre 2026.",
   "sezioni": {
     "italia": [
       {
+        "id": "it-banche-cse",
+        "t": "Oltre 200 banche sospendono home banking e app da oggi alle 18 a lunedì",
+        "s": "Il Consorzio Servizi Bancari (CSE) ferma in via preventiva i servizi online per il timore di attacchi informatici, dopo quelli di Natale. Coinvolti, tra gli altri, clienti di Banca Generali, Cassa di Ravenna e Banca Popolare Pugliese. Il consorzio parla anche di manutenzione dei sistemi; carte e prelievi non dovrebbero essere toccati.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/innovazione/tecnologia/da-oggi-200-banche-italiane-bloccano-le-loro-app-fino-al-4-gennaio-rischio-attacchi-hacker/"
+          },
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/31/internet-banking-fermo-capodanno-attacchi-informatici/"
+          }
+        ]
+      },
+      {
+        "id": "it-strade-sicure",
+        "t": "Strade sicure: i soldati nelle città italiane salgono a 10mila",
+        "s": "Il Comitato nazionale per l'ordine e la sicurezza, presieduto dal ministro Piantedosi, ha approvato il nuovo piano. Chi presidia gli obiettivi sensibili passa da 6.000 a 8.700 militari, ogni capoluogo di provincia ne avrà almeno 25 e 800 restano nelle stazioni. A Milano ne restano 500 fino al 31 dicembre 2027.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/31/soldati-citta-strade-sicure-ordine-pubblico/"
+          }
+        ]
+      },
+      {
+        "id": "it-botti-sequestri",
+        "t": "Botti di Capodanno: sequestri da Napoli a Roma e Lecce, un arresto",
+        "s": "A Castellammare di Stabia i carabinieri hanno trovato in un garage 300 «bombe 100» e 152 «Kobra», con un arresto; nel Napoletano i sequestri sono 668 pezzi. A Roma la Finanza ha tolto dal mercato oltre 56mila articoli irregolari in tre negozi; a Galatina, nel Leccese, scoperto un deposito clandestino.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2026/12/31/botti-capodanno-sequestri"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/capodanno-sequestrate-300-bombe-100-in-un-garage-nel-napoletano_741bce7f-4a7d-42f9-857e-6d1021729b49.html"
+          }
+        ]
+      },
+      {
+        "id": "it-allerta-meteo",
+        "t": "Allerta gialla per temporali oggi in Emilia-Romagna, Molise e Toscana",
+        "s": "La Protezione Civile segnala rischio idrogeologico per un vortice ciclonico. Sono previste piogge e temporali al Nord, neve oltre i 1400 metri sull'Appennino emiliano e oltre i 1000 sulle Alpi. Nel pomeriggio fenomeni più intensi sull'alta Toscana e venti forti su Levante ligure, costa toscana e Appennino.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/attualita/maltempo-allerta-meteo-gialla-31-dicembre-2026-temporali-protezione-civile-regioni-colpite/"
+          }
+        ]
+      },
+      {
+        "id": "it-migranti-2026",
+        "t": "Migranti: nel 2026 sbarchi dimezzati e oltre 1.200 morti nel Mediterraneo centrale",
+        "s": "Dal 1° gennaio al 22 dicembre sono arrivate in Italia 31.375 persone, il 52,4% in meno dello stesso periodo del 2025. Secondo l'OIM le vittime sulla rotta sono oltre 1.200. Il governo rivendica il calo delle partenze; le ong denunciano fermi delle navi e rimpatri forzati in Libia.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/cronaca/news/2026-12-31/migranti-2026-sbarchi-morti-40736268/"
+          }
+        ]
+      },
+      {
         "id": "it-manovra-legge",
         "t": "La manovra 2027 è legge: via libera definitivo del Senato con 107 sì e 60 no",
-        "s": "Dopo la fiducia (112 sì) il Senato ha approvato la legge di bilancio, la quinta del governo Meloni. Prevede l'aliquota Irpef al 33% fino a 55mila euro per il solo 2027, Quota 64 e un bonus sanitario per gli over 75. Le opposizioni la definiscono «l'ultima» della legislatura.",
+        "s": "Dopo la fiducia (112 sì) il Senato ha approvato la legge di bilancio. Prevede l'aliquota Irpef al 33% fino a 55mila euro dal 2027, Quota 64 e un bonus sanitario per gli over 75. Le opposizioni la definiscono «l'ultima» della legislatura.",
         "d": "2026-12-30",
         "fonti": [
           {
@@ -20,154 +88,86 @@
             "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/"
           }
         ]
-      },
-      {
-        "id": "it-decreto-ucraina",
-        "t": "Decreto Ucraina: il governo proroga per tutto il 2027 la possibilità di inviare aiuti militari",
-        "s": "Il Consiglio dei ministri ha approvato un decreto quasi identico a quello dell'anno scorso, senza indicare quantità né tipi di armi. La Lega chiede di non inviare nuovi aiuti prima delle elezioni; Salvini dice di averlo ottenuto, mentre non è chiaro se l'impegno sia scritto. Il decreto va convertito in 60 giorni.",
-        "d": "2026-12-29",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/"
-          }
-        ]
-      },
-      {
-        "id": "it-cuba-governo",
-        "t": "Attacco Usa a Cuba: il governo italiano prende le distanze da Trump, ma con cautela",
-        "s": "Palazzo Chigi chiede di rispettare il diritto internazionale ed evitare escalation. Tajani auspica una transizione democratica pacifica; Crosetto parla di violazione delle regole tra Stati. Salvini punta sulla diplomazia. Conte accusa Meloni di doppi standard, Vannacci paragona il caso all'Ucraina.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/30/governo-italiano-reazioni-attacco-stati-uniti-cuba"
-          }
-        ]
-      },
-      {
-        "id": "it-supermedia",
-        "t": "Supermedia di fine anno: campo largo al 45,3%, centrodestra al 41,9%",
-        "s": "Secondo la media dei sondaggi di Youtrend per Agi, Fratelli d'Italia è al 27,6%, il Pd al 19,7%, il M5S al 13,8%. Futuro Nazionale, nuovo soggetto, vale il 6,2%. I dati si basano su rilevazioni di Noto, Ipsos, Demopolis, Swg e Youtrend tra il 16 e il 29 dicembre.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/politica/news/2026-12-30/supermedia-campo-largo-centrodestra-40735171/"
-          }
-        ]
-      },
-      {
-        "id": "it-meteo-capodanno",
-        "t": "Maltempo a San Silvestro: piogge diffuse e neve sulle Alpi, poi calo delle temperature",
-        "s": "Una perturbazione atlantica porta giovedì 31 piogge soprattutto tra Nord-Est e Tirreno, con neve sulle Alpi attorno agli 800 metri. Il 1° gennaio il tempo è più asciutto al Nord; nel primo weekend del 2027 sono attesi un ulteriore calo termico e neve fresca sulle Alpi.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/arriva-la-perturbazione-di-fine-anno-con-pioggia-e-neve-sulle-alpi_020c1f69-1a75-4ea6-a348-962191a6f555.html"
-          },
-          {
-            "n": "ANSA (previsioni di Capodanno)",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/a-capodanno-calo-termico-e-neve-con-larrivo-del-fronte-islandese_1755016c-c86f-4b1d-8b11-d971d19098f5.html"
-          }
-        ]
       }
     ],
     "mondo": [
       {
-        "id": "mo-cuba-raid",
-        "t": "Cuba dopo il raid Usa: Trump parla di colloqui con L'Avana, Cuba nega trattative",
-        "s": "Il 28 dicembre quattro F-35 hanno colpito magazzini del porto dell'Avana: per Washington contenevano droni e siluri. Trump dice che Rubio è in contatto con i cubani e non esclude nuovi attacchi; L'Avana nega negoziati e ha annunciato la rottura delle relazioni diplomatiche. Il caso è all'Onu.",
-        "d": "2026-12-30",
+        "id": "mo-ucraina-tregua",
+        "t": "Ucraina, tregua di Capodanno: Mosca denuncia 420 violazioni, nuovo scambio di prigionieri",
+        "s": "La tregua di 48 ore è scattata a mezzanotte locale. Il ministero della Difesa russo parla di 420 violazioni ucraine nelle prime 12 ore, ma di un calo generale dell'intensità. Russia e Ucraina hanno scambiato altri 350 prigionieri per parte, in Bielorussia.",
+        "d": "2026-12-31",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta"
-          },
-          {
-            "n": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-            "l": "en"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/mosca-denuncia-sporadiche-violazioni-ucraine-del-cessate-il-fuoco_4f7aff4a-8e82-4ec0-a8ca-fdc1c1485834.html"
           }
         ]
       },
       {
-        "id": "mo-ucraina-attacco-scambio",
-        "t": "Ucraina: massiccio attacco russo prima della tregua di Capodanno e scambio di prigionieri",
-        "s": "Zelensky parla di circa 55 missili e 350 droni, con oltre 420mila famiglie senza corrente. A Kryvyi Rih 223 minatori sono rimasti bloccati dopo il blackout e poi sono stati salvati. Procede lo scambio di 700 prigionieri per parte tra il 30 e il 31 dicembre; la tregua di 48 ore è in vigore dal 30 sera.",
-        "d": "2026-12-30",
+        "id": "mo-iran-trump-hormuz",
+        "t": "Iran: Trump valuta nuovi attacchi, Teheran parla di 13 navi colpite da mine a Hormuz",
+        "s": "Secondo il New York Times, dopo una riunione a Mar-a-Lago il presidente americano non ha ancora deciso e i consiglieri sono divisi. L'esercito iraniano dice che 13 navi hanno urtato mine in due notti. Il ministro Araghchi si dice pronto alla guerra; Israele riunisce il gabinetto di sicurezza.",
+        "d": "2026-12-31",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-al-via-lo-scambio-di-prigionieri_293d6e4e-1bd8-4a75-8e56-d86298200398.html"
-          },
-          {
-            "n": "CBS News",
-            "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-            "l": "en"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/liran-afferma-che-13-navi-hanno-urtato-mine-vicino-a-hormuz-nelle_0162d42d-82d2-4769-a06f-3cf8317ef622.html"
           }
         ]
       },
       {
-        "id": "mo-kursk-lgov",
-        "t": "Kursk: secondo il governatore un attacco ucraino a Lgov uccide 10 persone",
-        "s": "Il governatore Khinshtein riferisce di 10 morti e 27 feriti: otto in un negozio di alimentari e due agenti di polizia. Nella zona di Zaporizhzhia sotto controllo russo, secondo l'amministratore insediato da Mosca, un attacco con droni ha ucciso due persone. Le cifre arrivano da fonti di parte.",
-        "d": "2026-12-30",
+        "id": "mo-kashmir-valanga",
+        "t": "Kashmir indiano: valanga su un villaggio, si temono circa 60 morti",
+        "s": "La valanga ha colpito il villaggio di GG Sheikh, nella zona di Gurez. Il capo del governo regionale Omar Abdullah parla di circa 60 persone che potrebbero aver perso la vita; secondo l'agenzia PTI i morti accertati sono 28 e 63 i dispersi. Sono state mobilitate le squadre della protezione civile.",
+        "d": "2026-12-31",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-al-via-lo-scambio-di-prigionieri_293d6e4e-1bd8-4a75-8e56-d86298200398.html#kursk"
-          },
-          {
-            "n": "CBS News",
-            "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/#kursk",
-            "l": "en"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html"
           }
         ]
       }
     ],
     "estero": [
       {
-        "id": "es-cuba-cubani",
-        "t": "Al Jazeera: all'Avana migliaia in piazza, Díaz-Canel dice che Cuba non si arrende",
-        "s": "Secondo la testata del Qatar, dopo il raid migliaia di persone hanno marciato all'Avana e i vertici dello Stato hanno tenuto un comizio. Il presidente parla di attacco illegale. Il quadro economico è pesante: Onu prevede un calo del Pil oltre il 10%, blackout fino a 20 ore al giorno.",
-        "d": "2026-12-30",
+        "id": "es-hormuz-petrolio",
+        "t": "Al Jazeera: il petrolio sale oltre 88 dollari mentre Trump valuta nuovi attacchi all'Iran",
+        "s": "Il Brent guadagna più del 4,5% dopo le notizie sulla riunione di Trump con i vertici dell'amministrazione. L'esercito iraniano dice che sette petroliere hanno urtato mine nella notte, 13 navi in due giorni. Prima della guerra da Hormuz passava circa un quinto dell'offerta mondiale.",
+        "d": "2026-12-31",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana",
+            "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-cuba-reazioni",
-        "t": "CBS: reazioni divise al raid su Cuba, dal Regno Unito alla Colombia",
-        "s": "Il Regno Unito dice di non aver visto prove a giustificare l'azione, la Francia parla di violazione del diritto internazionale, Messico e Brasile condannano; Colombia e Argentina sostengono Washington. Senatori democratici chiedono risposte scritte entro il 4 gennaio. Guterres ha definito il raid una violazione.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/#reazioni",
-            "l": "en"
-          }
-        ]
-      },
-      {
-        "id": "es-ucraina-tregue",
-        "t": "Al Jazeera: la tregua di Capodanno è la seconda di tre mediate dagli Usa",
-        "s": "La sospensione di 48 ore parte mercoledì sera ed è la seconda delle tre tregue negoziate dagli Stati Uniti negli Emirati. Una terza è prevista tra il 6 e l'8 gennaio, per il Natale ortodosso. Le due parti si sono accusate di violare la tregua precedente.",
-        "d": "2026-12-30",
+        "id": "es-unifil-fine",
+        "t": "Al Jazeera e Il Post: scade il mandato di UNIFIL in Libano dopo 48 anni",
+        "s": "La missione ONU nata nel 1978 non viene rinnovata: i circa 7.500 caschi blu, 771 dei quali italiani, si ritireranno nel corso del 2027. Guterres ne elogia il lavoro. Il Consiglio di sicurezza deciderà entro il 31 marzo 2027 sul sostegno internazionale futuro al Libano.",
+        "d": "2026-12-31",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+            "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
             "l": "en"
           },
           {
-            "n": "CBS News",
-            "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/#tregue",
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/31/scade-mandato-unifil-libano-ritiro"
+          }
+        ]
+      },
+      {
+        "id": "es-cuba-droni",
+        "t": "Al Jazeera: Díaz-Canel respinge la minaccia dei droni invocata dagli Usa dopo il raid all'Avana",
+        "s": "Il presidente cubano definisce «completamente ridicole» le accuse. Gli Stati Uniti hanno colpito il 28 dicembre un cantiere navale e una struttura militare nel porto dell'Avana. Secondo gli esperti citati si tratterebbe di droni commerciali economici; alcuni senatori americani chiedono una giustificazione.",
+        "d": "2026-12-30",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous",
             "l": "en"
           }
         ]
@@ -175,158 +175,154 @@
     ],
     "economia": [
       {
-        "id": "ec-borsa",
-        "t": "Borse europee caute a fine anno: Milano +0,34%, spread Btp-Bund a 108 punti",
-        "s": "Lo Stoxx 600 sale dello 0,25%. Il rendimento del decennale italiano è al 4,36%. Il petrolio scende (Wti 77,8 dollari, Brent 88), il gas Ttf supera 64 euro al megawattora, l'euro vale 1,0611 sul dollaro. Pesano la tensione su Cuba e l'attesa dei verbali della Fed.",
-        "d": "2026-12-30",
+        "id": "ec-borsa-asia",
+        "t": "Borse: l'Asia tiene dopo i verbali Fed, Milano e Francoforte chiuse",
+        "s": "Nell'ultima seduta del 2026 Shanghai guadagna lo 0,8% e Shenzhen quasi il 2%; Sydney perde lo 0,9%. Gli operatori guardano allo scontro commerciale tra Stati Uniti e Cina. In Europa Londra, Parigi, Amsterdam e Madrid hanno una seduta breve.",
+        "d": "2026-12-31",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-si-muove-cauta-guarda-a-verbali-fed-e-a-quadro-geopolitico_a61aae88-7db7-4726-aabc-e63149df72f8.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/borsa-lasia-tiene-dopo-i-verbali-fed-bene-i-listini-cinesi_9990adc4-1ce9-435e-9006-67a7f5b4f677.html"
           }
         ]
       },
       {
-        "id": "ec-bilancio-misure",
-        "t": "Legge di bilancio: il 41% delle misure è temporaneo, secondo Il Post",
-        "s": "L'analisi segnala che molte misure valgono solo per il 2027: aliquota Irpef al 33% fino a 55mila euro, bonus sanitario da 300 euro per gli over 75. Per l'Upb le norme temporanee valgono 8,8 miliardi nel 2027. Flat tax a 100mila euro. Il governo stima +0,2 punti di Pil.",
-        "d": "2026-12-30",
+        "id": "ec-hang-seng",
+        "t": "Hong Kong chiude il 2026 con l'indice Hang Seng in calo dell'11,15%",
+        "s": "Nell'ultima seduta l'indice sale dello 0,2% a 22.773,48 punti, ma sull'anno perde l'11,15%. Pesano l'incertezza sull'economia cinese, le tensioni tra Stati Uniti e Cina e i timori geopolitici.",
+        "d": "2026-12-31",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/30/legge-di-bilancio-2027-bonus-misure-in-scadenza/"
-          },
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/#bilancio"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/borsa-hong-kong-in-lieve-rialzo-ma-chiude-lanno-in-calo-di-oltre-l11_e40498b5-661b-4831-8943-4b3d04139774.html"
           }
         ]
       },
       {
-        "id": "ec-pensioni-quota64",
-        "t": "Pensioni: dal 2027 arriva Quota 64, con assegno ridotto e requisito più alto di un mese",
-        "s": "La manovra introduce Quota 64 per il solo 2027, con un taglio significativo dell'assegno; l'età pensionabile sale di un mese. Secondo Il Post è finanziata peggiorando le condizioni per chi è già in pensione. Resta il bonus da 300 euro di spese mediche per gli over 75 sotto i 28mila euro lordi.",
-        "d": "2026-12-29",
+        "id": "ec-auto-cina-usa",
+        "t": "Gli Stati Uniti chiudono per 15 anni il mercato alle auto cinesi",
+        "s": "Trump ha firmato la legge che vieta importazione, vendita e produzione di veicoli connessi cinesi, estesa alle aziende con quote cinesi superiori a un quarto. Il governo può prorogarla. Pechino ha minacciato ritorsioni; sono citate le terre rare. Il mercato era già chiuso da dazi oltre il 100%.",
+        "d": "2026-12-31",
         "fonti": [
           {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/#pensioni"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/31/stati-uniti-divieto-importazione-auto-cina/"
           },
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/30/legge-di-bilancio-2027-bonus-misure-in-scadenza/#pensioni"
+            "n": "AGI",
+            "url": "https://www.agi.it/economia/news/2026-12-31/usa-stop-auto-cina-40745757/"
+          }
+        ]
+      },
+      {
+        "id": "ec-partite-iva-2027",
+        "t": "Partite Iva 2027: forfettario fino a 100mila euro e Irpef al 33% fino a 55mila",
+        "s": "Con la legge di bilancio il limite del forfettario sale a 100mila euro, con regole ibride dal 2028 oltre gli 85mila. Lo scaglione Irpef al 33% arriva a 55mila euro: su quel reddito il risparmio è di circa 500 euro l'anno. Il bonus mamme autonome sale a 100 euro al mese.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2026/12/31/partite-iva-bonus-novita-legge-di-bilancio"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-mirafiori-cenone",
-        "t": "Mirafiori, cenone di Capodanno davanti ai cancelli per 330 giovani precari non confermati",
-        "s": "La Fiom mantiene il presidio e organizza il cenone stasera con brindisi di mezzanotte e musica, in solidarietà con 330 giovani lavoratori a cui non è stato confermato il contratto. L'invito è rivolto a torinesi, studenti e associazioni.",
+        "id": "to-amedeo-aggressioni",
+        "t": "Torino, due operatori aggrediti nel reparto psichiatrico dell'Amedeo di Savoia",
+        "s": "Un paziente già noto per comportamenti aggressivi ha stretto al collo un'operatrice (prognosi di sette giorni) e un collega ha riportato la lussazione di una spalla. Nursing Up, dopo altre aggressioni negli ospedali torinesi, chiede all'Asl un incontro urgente, più personale e vigilanza.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/31/leggi-notizia/argomenti/cronaca-11/articolo/dai-botti-alle-botte-prima-di-capodanno-escalation-di-aggressioni-due-operatori-infortunati-all.html"
+          }
+        ]
+      },
+      {
+        "id": "to-mirafiori-presidio",
+        "t": "Mirafiori: dalle 22 la Fiom aspetta il 2027 davanti alla Porta 2",
+        "s": "Presidio dei lavoratori in corso Tazzoli 75, attivo dal 9 dicembre dopo la scelta di Stellantis di non confermare 330 interinali in Carrozzeria. La Fiom chiede un nuovo modello oltre alla 500 e nuovi investimenti, e teme altri interinali a casa nel 2027.",
         "d": "2026-12-30",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/stellantis-a-mirafiori-capodanno-ai-cancelli-per-non-lasciare-soli-i-giovani-precari_b4a99a86-6525-475c-b3d4-52527ba0693c.html"
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/mirafiori-capodanno-alternativo-per-torino-lavoratori-in-presidio-alla-porta2-aspettando-il-2027.html"
           }
         ]
       },
       {
         "id": "to-tar-santa-giulia",
-        "t": "Santa Giulia, il Tar sospende la chiusura di cinque locali: possono riaprire",
-        "s": "Il Tribunale ha accolto la richiesta di sospensiva dell'Unione Locali Torino contro lo stop di 30 giorni a Barricada, Bere in Tipografia, Rough, Santa Giulia e Nardoland. Il Comune lo aveva disposto dopo un evento senza autorizzazione. Ult chiede un tavolo con i comitati dei residenti.",
-        "d": "2026-12-30",
+        "t": "Santa Giulia: il Tar sospende fino al 26 gennaio quattro chiusure di locali",
+        "s": "Il decreto è provvisorio, in attesa dell'esame collegiale. Il Comune aveva disposto 30 giorni di chiusura per quattro dei cinque locali dopo l'evento del 30 settembre, a suo dire non autorizzato. I gestori parlano di normale musica; il Comune annuncia che difenderà i provvedimenti.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/31/torino-tar-sospensione-locali-santa-giulia"
+          }
+        ]
+      },
+      {
+        "id": "to-musei-reali-record",
+        "t": "I Musei Reali di Torino chiudono il 2026 con 662.294 ingressi",
+        "s": "Di questi 610.000 sono biglietti del museo e 52.294 delle mostre temporanee; i Giardini Reali hanno avuto 495.000 accessi. Nel 2025 i biglietti erano stati 672.917. Tra le mostre in corso: Jessica Lange fino al 7 febbraio 2027.",
+        "d": "2026-12-31",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/vanchiglia/articolo/il-tar-accoglie-la-sospensiva-i-5-locali-chiusi-di-santa-giulia-possono-riaprire.html"
+            "url": "https://www.torinoggi.it/2026/12/31/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/i-musei-reali-di-torino-chiudono-lanno-con-numeri-record.html"
           }
         ]
       },
       {
-        "id": "to-hacker-musei",
-        "t": "Attacco ransomware alla Fondazione Torino Musei: verifiche sui dati",
-        "s": "L'intrusione nei sistemi informatici risale alla notte tra 18 e 19 dicembre. La Fondazione ha avvisato Agenzia per la cybersicurezza, polizia postale e Garante della privacy. Per ora non risulta confermato il furto di dati personali; l'indagine prosegue.",
-        "d": "2026-12-30",
+        "id": "to-capodanno-inalpi",
+        "t": "Capodanno gratuito all'Inalpi Arena: concerto con Emma, Ditonellapiaga ed Ema Stokholma",
+        "s": "Il concerto «La prima notte del '27» è gratuito con prenotazione e cauzione di 5 € restituita a chi partecipa. Porte alle 19:30, inizio alle 21:30.",
+        "d": "2026-12-31",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/attacco-hacker-alla-fondazione-torino-musei-verifiche-sui-dati_dfb5a835-21ab-4a45-aede-f9ea2454f814.html"
-          }
-        ]
-      },
-      {
-        "id": "to-cpr-riscaldamento",
-        "t": "Cpr di corso Brunelleschi: riscaldamento ripristinato dopo il guasto di Natale",
-        "s": "La prefettura riferisce che il collaudo del 30 dicembre ha confermato il funzionamento dell'impianto in tutta la struttura. Dal 28 era già attivo in un'area dove erano state trasferite le persone trattenute. Il guasto era stato segnalato dalla garante comunale.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/ripristinato-il-riscaldamento-al-cpr-di-torino-dopo-il-guasto-di-natale_9a690bd7-09a5-46c5-b8c4-9a7f5538c08f.html"
-          }
-        ]
-      },
-      {
-        "id": "to-atc-alloggi",
-        "t": "Atc recupera tre alloggi popolari occupati abusivamente in due giorni",
-        "s": "Tra il 29 e il 30 dicembre la Polizia locale con personale Atc ha liberato appartamenti in via Maddalene 34 e via Aosta 31, poi uno in via delle Primule 28, alle Vallette. In via Aosta erano già tornati all'Agenzia una decina di alloggi tra fine 2024 e inizio 2026.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/cronaca-11/articolo/occupazioni-abusive-tre-alloggi-popolari-recuperati-in-due-giorni-a-torino.html"
-          }
-        ]
-      },
-      {
-        "id": "to-truffe-auto-lusso",
-        "t": "Truffe sulle auto di lusso: sequestrati 120mila euro dalla Polizia postale a Torino",
-        "s": "L'indagine riguarda un sito fraudolento che vendeva auto mai acquistabili, con vittime in Spagna, Germania e Slovacchia. Una srl senza attività commerciali ha movimentato oltre 1,5 milioni di euro in tre mesi; il titolare è stato denunciato. Gli atti sono alla Procura di Torino.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://torinoggi.it/2026/12/30/leggi-notizia/argomenti/cronaca-11/articolo/truffe-internazionali-sulle-auto-di-lusso-scoperto-un-giro-milionario-sequestrati-120mila-euro-a-t.html"
+            "n": "TorinoToday",
+            "url": "https://www.torinotoday.it/eventi/concerti/capodanno-Torino-cosa-fare-Inalpi-concerto-Emma-Ditonellapiaga.html"
           }
         ]
       }
     ],
     "piemonte": [
       {
+        "id": "pi-118-bilancio",
+        "t": "Piemonte: nel 2026 oltre 514mila missioni del 118, record dal 2020",
+        "s": "Azienda Zero conta circa 1.400 interventi al giorno (+3% sul 2025), 3.284 missioni di elisoccorso e oltre 2,3 milioni di chiamate al 112. I codici rossi sono circa 22mila contro 23.055 dell'anno prima.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/31/emergenza-urgenza-piemonte-bilancio-2026"
+          }
+        ]
+      },
+      {
+        "id": "pi-meteorite",
+        "t": "Meteorite sul Nord Italia: il video del bolide ripreso nel Torinese",
+        "s": "Il 22 dicembre alle 4:23 il bolide ha attraversato il cielo dal Novarese al Vercellese, secondo la rete PRISMA dell'Inaf. L'area di possibile caduta è di circa 159 ettari tra Villata, Borgo Vercelli e Vercelli; non ci sono ritrovamenti confermati.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/31/video-meteorite-piemonte-monasterolo-cafasse-vercellese"
+          }
+        ]
+      },
+      {
         "id": "pi-neve-primo-gennaio",
         "t": "Piemonte, foehn forte il 31 e neve abbondante sulle alte valli dal 1° gennaio",
-        "s": "Dal 31 dicembre il foehn può superare i 100 km/h e le temperature restano miti. Dal pomeriggio del 1° gennaio sono previsti 30-50 centimetri di neve sulle alte valli entro l'alba del 2; in serata la neve potrebbe scendere in pianura a nord di Torino, previsione ancora da confermare.",
+        "s": "Previsioni per le Alpi piemontesi: vento forte a fine anno, poi nevicate abbondanti sulle alte valli dal primo giorno del 2027.",
         "d": "2026-12-29",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
             "url": "https://www.quotidianopiemontese.it/2026/12/29/perturbazioni-piemonte-san-silvestro-capodanno-neve"
-          }
-        ]
-      },
-      {
-        "id": "pi-turismo-invernale",
-        "t": "Montagna piemontese: a Capodanno camere al 90% e skipass in crescita",
-        "s": "Tra il 23 dicembre e il 5 gennaio le prenotazioni online salgono del 4,2%, con camere occupate quasi al 90% a Capodanno. Gli skipass giornalieri crescono del 26% rispetto all'avvio della scorsa stagione; Prato Nevoso registra 28.500 primi ingressi (+41%).",
-        "d": "2026-12-28",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/28/turismo-invernale-piemonte-prenotazioni-skipass-2027"
-          }
-        ]
-      },
-      {
-        "id": "pi-valsessera-asl",
-        "t": "Valsessera: accordo tra Asl Biella e Vercelli per chi non ha il medico di famiglia",
-        "s": "Per un anno i residenti di sette Comuni biellesi assistiti dall'Asl di Vercelli potranno rivolgersi al medico della Casa della Comunità di Ponzone, senza pagare la visita di medicina generale. Previsti posti per odontoiatria, cardiologia, neurologia, ginecologia e dermatologia.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/le-asl-di-biella-e-vercelli-integrano-i-servizi-sanitari-in-valsessera_af7ce5b7-2c5a-445c-ba68-a4a401b8adb9.html"
           }
         ]
       }
@@ -1188,50 +1184,38 @@
     "scienza": [],
     "tecnologia": [
       {
-        "id": "te-gemini-codice",
-        "t": "Google: un hacker ha copiato parte del codice di due modelli Gemini 4",
-        "s": "L'intrusione è avvenuta il 24 e 25 dicembre in un ambiente cloud di test, con credenziali di un dipendente. Google non dice quali file siano stati copiati né se i pesi dei modelli siano stati sottratti; esclude accesso a dati di utenti o di addestramento. Indaga anche l'Fbi, secondo il Financial Times.",
-        "d": "2026-12-30",
+        "id": "te-snapchat-accordo",
+        "t": "Snap pagherà almeno 350 milioni di dollari per chiudere la causa sulla dipendenza da app",
+        "s": "Trentanove procuratori americani accusavano Snapchat di averla progettata per creare dipendenza e di proteggere poco i minori. La somma può salire a 500 milioni se altri stati aderiscono. L'accordo prevede limiti al tempo d'uso e filtri per i contenuti per adulti.",
+        "d": "2026-12-31",
         "fonti": [
           {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/innovazione/tecnologia/attacco-hacker-a-google-rubato-il-codice-di-due-ia-di-gemini-cosa-significa-e-cosa-rischiano-gli-utenti/"
-          }
-        ]
-      },
-      {
-        "id": "te-cyber-italia",
-        "t": "Cyberattacchi in Italia: 1.422 incidenti da ottobre, riunione a Palazzo Chigi",
-        "s": "Tra il 1° ottobre e il 28 dicembre gli attacchi informatici impattanti sono stati 1.422, contro 137 un anno prima; 101 solo dal 23 al 28 dicembre. Il sottosegretario Mantovano ha riunito Agenzia per la cybersicurezza e intelligence: servono misure di protezione «con la massima urgenza».",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/tecnologia/2026/12/30/cyber-attacchi-natale-palazzo-chigi"
-          }
-        ]
-      },
-      {
-        "id": "te-meta-wang",
-        "t": "Meta: il capo dell'IA Alexander Wang si scusa dopo un audio rivelato dal New York Times",
-        "s": "Secondo il quotidiano americano, in un incontro privato con startupper Wang avrebbe usato parole offensive sugli esseri umani e giudicato negativamente il lavoro passato di Meta sull'IA. Meta parla di frasi estrapolate da un dibattito di 45 minuti; Wang si è scusato su X.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/31/snapchat-accordo-500-milioni-di-dollari-dipendenza/"
           }
         ]
       },
       {
         "id": "te-anthropic-attacco",
-        "t": "Anthropic dice di aver bloccato un attacco hacker nella stessa settimana della violazione di Google",
-        "s": "Secondo l'Ansa, che cita Reuters, l'amministratore delegato Dario Amodei ha scritto su X che l'azienda ha evitato di essere compromessa dagli attacchi di questa settimana. Prevede di rafforzare ulteriormente la sicurezza interna. Non sono noti dettagli sull'attacco.",
+        "t": "Anthropic dice di aver bloccato un attacco hacker nella settimana della violazione di Google",
+        "s": "Secondo quanto riporta ANSA citando Reuters, Dario Amodei ha scritto su X che l'azienda ha evitato la compromissione e rafforzerà la sicurezza interna. Il 29 dicembre era emerso il furto del codice di due modelli Gemini 4 a Google.",
         "d": "2026-12-31",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_e745bdb7-73e1-4e88-94bf-697860a17db8.html"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/lallarme-da-anthropic-abbiamo-impedito-un-attacco-hacker_29e0d73e-e7c4-49af-8eea-7bb4ecb988a9.html"
+          }
+        ]
+      },
+      {
+        "id": "te-cyber-italia",
+        "t": "Attacchi informatici in Italia: 1.422 incidenti da ottobre, contro 137 un anno fa",
+        "s": "Dal 23 al 28 dicembre le violazioni sono state 101 (6 un anno prima). Il Garante privacy segnala 2.500 violazioni di dati tra novembre e dicembre. Palazzo Chigi chiede il massimo livello di allerta; le attribuzioni agli autori restano ipotesi.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/tecnologia/2026/12/31/attacchi-informatici-banche-italia"
           }
         ]
       }
@@ -1240,10 +1224,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-31T05:07+01:00",
-      "edizione": "mattina",
+      "at": "2026-12-31T13:05+01:00",
+      "edizione": "pomeriggio",
       "notizie": 78,
-      "note": "Fonti lette con data e ora sulla pagina: ANSA, AGI, Sky TG24, Il Post, Fanpage, Torino Oggi, Quotidiano Piemontese, CBS News, Al Jazeera. Non raggiungibili: Rai News e Wired (ricerca rifiutata), TorinoToday e una pagina AGI (lettura in errore); Euronews scartato perché contrassegnato come premium; Reuters, BBC, Guardian, Le Monde, El País, DW non cercati con esito. Eventi, concerti e programma dei teatri riverificati sulle edizioni precedenti (oggi non è lunedì); cinema aggiornato con gli orari di oggi."
+      "note": "Fonti lette con data e ora sulla pagina: ANSA, AGI, Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. Non raggiungibili: Rai News (ricerca rifiutata), Wired (ricerca rifiutata), una pagina AGI e TorinoToday weekend (lettura in errore); Reuters, BBC e Guardian non restituiti dalla ricerca; scartato Euronews (contrassegnato premium) e CBS (articolo non recente). Eventi, spettacoli e concerti: lista del mattino, già verificata oggi, ancora valida; oggi non è lunedì."
     }
   ]
 }
