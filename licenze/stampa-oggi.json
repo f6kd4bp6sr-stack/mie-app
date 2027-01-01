@@ -1,10 +1,62 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2027-01-01T05:16+01:00",
-  "nota": "Edizione del mattino di venerdì 1 gennaio 2027.",
+  "edizione": "pomeriggio",
+  "updated": "2027-01-01T13:05+01:00",
+  "nota": "Edizione del pomeriggio di venerdì 1 gennaio 2027.",
   "sezioni": {
     "italia": [
+      {
+        "id": "it-catania-spari",
+        "t": "Catania, 65enne spara dalla finestra contro un ristorante: tre stranieri feriti",
+        "s": "Un uomo di 65 anni con problemi psichiatrici ha sparato contro un ristorante etnico nel centro, ferendo tre cittadini di origine senegalese, nessuno in pericolo di vita. Nella notte aveva dato fuoco alla propria auto e poi si era barricato in casa. Sul posto un negoziatore dei carabinieri.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2027/01/01/catania-spari-contro-ristorante-etnico"
+          }
+        ]
+      },
+      {
+        "id": "it-napoli-incendio",
+        "t": "Napoli, incendio a Capodichino nella notte di Capodanno: 24 intossicati e una giovane gravemente ustionata",
+        "s": "Al pronto soccorso del CTO sono arrivate 24 persone intossicate dai fumi di un incendio in Calata Capodichino, tra cui una quindicenne. Una giovane con ustioni sul 67% del corpo è stata trasferita al Centro grandi ustionati del Cardarelli.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/capodanno-24-intossicati-e-giovane-ustionata-in-incendio-a-napoli_6cb86eaf-4aa2-4025-8c15-4e2897c59948.html"
+          }
+        ]
+      },
+      {
+        "id": "it-napoli-botti",
+        "t": "Capodanno a Napoli: 56 feriti dai botti, una bambina colpita da un proiettile",
+        "s": "Il bilancio è di 56 feriti, 21 in città e 35 in provincia, 11 dei quali minorenni, come un anno fa. Una dodicenne è stata raggiunta da un proiettile vagante sul balcone a Miano: prognosi di 10 giorni, non è in pericolo di vita.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/napoli/capodanno-2027-56-feriti-botti-napoli-provincia/"
+          }
+        ]
+      },
+      {
+        "id": "it-crans-montana",
+        "t": "Crans-Montana, un anno dopo il rogo: veglia dei familiari, cerimonia ufficiale a Grône",
+        "s": "Una sessantina di familiari ha vegliato davanti al locale dove morirono 41 persone, sei italiane. La cerimonia ufficiale del Vallese è alle 10 a Grône; i familiari italiani hanno detto che non parteciperanno e non sono previsti rappresentanti del Governo italiano.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2027/01/01/celebrazioni-anniversario-incendio-crans-montana"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html"
+          }
+        ]
+      },
       {
         "id": "it-mattarella",
         "t": "Mattarella nel messaggio di fine anno: pensiero a chi è solo e a chi soffre",
@@ -16,54 +68,22 @@
             "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html"
           }
         ]
-      },
-      {
-        "id": "it-banche-cse",
-        "t": "Banche: circa 5 milioni di clienti senza accesso online fino a lunedì 4 gennaio alle 7",
-        "s": "Il Consorzio Servizi Bancari ha sospeso i servizi dalle 18 del 31 dicembre, per prudenza dopo l'attacco informatico del fine settimana di Natale e per fare manutenzione. Niente bonifici né operazioni online nel weekend; carte, pagamenti e prelievi non dovrebbero essere toccati.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/31/internet-banking-fermo-capodanno-attacchi-informatici/"
-          }
-        ]
-      },
-      {
-        "id": "it-strade-sicure",
-        "t": "Strade sicure: il Viminale porta a 10mila i militari nelle città italiane",
-        "s": "Il piano approvato prevede che i soldati a presidio di obiettivi sensibili passino da 6mila a 8.700, con almeno 25 per capoluogo di provincia e 800 nelle stazioni; 500 a Milano sono prorogati fino al 31 dicembre 2027. L'operazione esiste dal 2008.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/31/soldati-citta-strade-sicure-ordine-pubblico/"
-          }
-        ]
-      },
-      {
-        "id": "it-bollo-auto",
-        "t": "Bollo auto: esenzione dal 1° gennaio per un veicolo, Regioni in ordine sparso",
-        "s": "L'esenzione riguarda un solo veicolo assicurato per contribuente: auto fino a 80 kW a benzina o gasolio, anche ibride, e moto. Lombardia e Campania chiedono di revocare l'addebito bancario, il Lazio ha sospeso gli addebiti diretti, il Piemonte non invia avvisi. Il Codacons chiede una procedura nazionale uniforme.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/motori/2026/12/31/bollo-auto-2027-esenzione-regole-regioni"
-          }
-        ]
       }
     ],
     "mondo": [
       {
         "id": "mo-ucraina-tregua",
-        "t": "Ucraina, tregua di Capodanno: accuse reciproche di violazioni e nuovo scambio di 350 prigionieri per parte",
-        "s": "Un attacco russo con drone a Kharkiv ha ucciso un bambino durante la tregua, la più grave violazione finora secondo Il Post. Si è tenuto il secondo scambio consecutivo, con circa 2mila persone liberate dalla metà di dicembre. Nessun passo avanti verso la fine della guerra.",
-        "d": "2026-12-31",
+        "t": "Ucraina, seconda tregua: Kiev denuncia 5.726 violazioni russe e sei civili morti",
+        "s": "Secondo lo Stato maggiore ucraino, dall'inizio della seconda fase del cessate il fuoco Mosca avrebbe violato la tregua 5.726 volte, soprattutto con droni; sei civili uccisi e 15 feriti. Sono dati di parte ucraina, non verificati in modo indipendente.",
+        "d": "2027-01-01",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/31/seconda-tregua-russia-ucraina/"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-sei-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html"
+          },
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/estero/news/2027-01-01/russia-ucraina-tregua-40764157/"
           }
         ]
       },
@@ -80,14 +100,14 @@
         ]
       },
       {
-        "id": "mo-crans-montana",
-        "t": "Crans-Montana, un anno dopo il rogo: 17 indagati, ancora nessuna accusa depositata",
-        "s": "L'incendio del 31 dicembre 2025 al Constellation causò 41 morti, tra cui sei adolescenti italiani, e 115 feriti. La procura del Vallese indaga 17 persone; la perizia tecnica è prorogata al 29 gennaio 2027 e la data del processo non è nota. Nessun accordo sui risarcimenti.",
-        "d": "2026-12-31",
+        "id": "mo-gas-russo-ue",
+        "t": "Dal 1° gennaio l'Unione europea non importa più gas naturale liquefatto dalla Russia",
+        "s": "Scatta il divieto approvato dai governi Ue a gennaio 2026. Secondo l'agenzia europea ACER il gnl russo era circa il 15% delle importazioni del 2026, mentre gli Stati Uniti ne fornivano il 63%. Ungheria, Slovacchia e Grecia possono importare gas via gasdotto fino al 30 settembre 2027.",
+        "d": "2027-01-01",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/31/incendio-crans-montana-anniversario-strage"
+            "url": "https://www.ilpost.it/2027/01/01/unione-europea-blocco-gas-russo-2027"
           }
         ]
       },
@@ -105,6 +125,40 @@
       }
     ],
     "estero": [
+      {
+        "id": "es-gaza-aj",
+        "t": "Al Jazeera: raid israeliani su Gaza, almeno 14 morti nel primo giorno dell'anno",
+        "s": "Secondo la testata del Qatar, i morti includono due bambini; dal cessate il fuoco dell'ottobre 2025 i palestinesi uccisi sarebbero 1.866. Il ministro della Difesa israeliano Lieberman avrebbe detto che dopo il 15 aprile Israele avrà «mano libera» se il Board of Peace non disarma Hamas.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+            "l": "en"
+          },
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/media-almeno-10-morti-in-raid-israeliani-su-gaza-dallalba-di-oggi_f5b650c1-3a88-4dae-b117-3692307c84bb.html"
+          }
+        ]
+      },
+      {
+        "id": "es-iran-aj",
+        "t": "Al Jazeera: Trump esclude attacchi imminenti all'Iran, Teheran si dice «pronta alla guerra»",
+        "s": "Il presidente americano ha detto che non c'è nulla di imminente, un giorno dopo le parole del ministro degli Esteri iraniano Araghchi. Intanto si intensifica la diplomazia regionale: l'emiro del Qatar ha parlato con Trump e l'Iran ospiterà una riunione sulla sicurezza regionale.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+            "l": "en"
+          },
+          {
+            "n": "AGI",
+            "url": "https://www.agi.it/estero/news/2027-01-01/iran-trump-guerra-40763098/"
+          }
+        ]
+      },
       {
         "id": "es-auguri-leader",
         "t": "Al Jazeera: i messaggi di fine anno dei leader europei tra guerra, difesa ed economia",
@@ -132,11 +186,39 @@
           {
             "n": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_20909eb0-5f8c-40e0-affb-326e234f3c9a.html"
+          },
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2027/01/01/trump-dazi-auto-canada"
           }
         ]
       }
     ],
     "economia": [
+      {
+        "id": "ec-pedaggi",
+        "t": "Autostrade: dal 1° gennaio pedaggi in aumento del 2,1%",
+        "s": "L'adeguamento segue l'inflazione programmata ed è il secondo rialzo annuale consecutivo, dopo l'1,5% medio di un anno fa. Restano esenti alcune tratte, tra cui A10/A12, A5/A21 (Ivrea-Torino-Piacenza) e Strada dei Parchi.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/motori/2027/01/01/autostrade-aumento-pedaggi-2027"
+          }
+        ]
+      },
+      {
+        "id": "ec-sigarette",
+        "t": "Sigarette: dal 2027 due rialzi delle accise, a gennaio e a luglio",
+        "s": "La parte fissa dell'accisa sale da 32,00 a 35,50 euro ogni mille pezzi da oggi e a 38,50 dal 1° luglio, +20,3% in tutto: circa 13 centesimi a pacchetto prima di Iva e prezzi dei produttori. Da luglio aumentano anche svapo e tabacco riscaldato.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_8ada993e-378d-4b63-9b2c-45e7f12759da.html"
+          }
+        ]
+      },
       {
         "id": "ec-pensioni-2027",
         "t": "Pensioni 2027: età di vecchiaia a 67 anni e un mese, quota 64 sperimentale",
@@ -177,6 +259,64 @@
     ],
     "torino": [
       {
+        "id": "to-inalpi-prima-notte",
+        "t": "«La Prima Notte del '27»: in 11mila all'Inalpi Arena per il concerto gratuito del Comune",
+        "s": "Serata condotta da Serena Bongiovanni con Ditonellapiaga, Emma ed Ema Stokholma, che ha chiuso con un dj set. Alla mezzanotte, sul palco, il sindaco Stefano Lo Russo e l'assessore Domenico Carretta per il conto alla rovescia.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/eventi-11/articolo/in-11mila-allinalpi-arena-per-la-prima-notte-del-27-con-ditonellapiaga-emma-ema-stokholma.html"
+          }
+        ]
+      },
+      {
+        "id": "to-maddalena-incendio",
+        "t": "Colle della Maddalena: a mezzanotte un principio d'incendio per petardi e fuochi",
+        "s": "Il fuoco è partito tra la vegetazione vicino al Faro della Vittoria durante il conto alla rovescia; i presenti hanno usato acqua ed estintori prima dell'arrivo dei vigili del fuoco, che hanno spento le fiamme. Nessun danno significativo.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/cronaca-11/articolo/principio-di-incendio-al-colle-della-maddalena-a-mezzanotte-dopo-i-festeggiamenti-per-capodanno.html"
+          },
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2027/01/01/incendio-colle-maddalena-torino-capodanno-2027/"
+          }
+        ]
+      },
+      {
+        "id": "to-mirafiori-presidio",
+        "t": "Mirafiori, brindisi di Capodanno ai cancelli: il presidio Fiom per i 330 interinali continua",
+        "s": "Il presidio, attivo dal 9 dicembre, ha organizzato cenone e brindisi davanti alla Porta 2 per i 330 interinali Stellantis non riconfermati. Lo stabilimento passa a un solo turno; è attiva una petizione rivolta a John Elkann e alla premier Giorgia Meloni.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/31/capodanno-mirafiori-presidio-fiom/"
+          }
+        ],
+        "link": [
+          {
+            "n": "Il segretario Fiom di Torino sul 2027 dell'auto",
+            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/copertina/articolo/luca-pettigiani.html"
+          }
+        ]
+      },
+      {
+        "id": "to-botti-aurora",
+        "t": "Aurora, botti per ore a Capodanno: Fratelli d'Italia chiede dati su multe e sequestri",
+        "s": "Tra Giardini Alimonda, Largo Brescia e corso Giulio Cesare i fuochi sono andati avanti per ore. La capogruppo di Fratelli d'Italia in Circoscrizione 7, Patrizia Alessi, presenterà un'interpellanza sui controlli; il regolamento comunale vieta i petardi in città.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/cronaca-11/articolo/botti-di-capodanno-in-aurora-e-il-far-west-fratelli-ditalia-chiede-dati-su-multe-e-sequestri.html"
+          }
+        ]
+      },
+      {
         "id": "to-prima-nata",
         "t": "Oriana è la prima nata del 2027 a Torino, all'ospedale Maria Vittoria",
         "s": "È nata alle 00.00 di venerdì 1° gennaio e pesa 2,650 chili.",
@@ -197,30 +337,6 @@
           {
             "n": "Quotidiano Piemontese",
             "url": "https://www.quotidianopiemontese.it/2026/12/31/torino-tar-sospensione-locali-santa-giulia"
-          }
-        ]
-      },
-      {
-        "id": "to-amedeo-aggressioni",
-        "t": "Torino, due operatori aggrediti nel reparto psichiatrico dell'Amedeo di Savoia",
-        "s": "Dopo l'aggressione a un'infermiera del triage alle Molinette, un paziente noto per comportamenti aggressivi avrebbe colpito due operatori, ora in infortunio. Il sindacato Nursing Up chiede misure urgenti all'Asl e l'Osservatorio regionale sulle aggressioni.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/31/leggi-notizia/argomenti/cronaca-11/articolo/dai-botti-alle-botte-prima-di-capodanno-escalation-di-aggressioni-due-operatori-infortunati-all.html"
-          }
-        ]
-      },
-      {
-        "id": "to-musei-reali-record",
-        "t": "I Musei Reali di Torino chiudono il 2026 con 662.294 ingressi",
-        "s": "Sono 610mila i biglietti ai musei e 52.294 alle mostre temporanee. I Giardini Reali hanno registrato 495mila accessi, dato valido dal giugno 2025.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/31/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/i-musei-reali-di-torino-chiudono-lanno-con-numeri-record.html"
           }
         ]
       }
@@ -247,6 +363,34 @@
           {
             "n": "Quotidiano Piemontese",
             "url": "https://www.quotidianopiemontese.it/2026/12/31/maltempo-piemonte-neve-vento-forte-rischio-valanghe-3-marcato-ulteriore-aumento"
+          }
+        ]
+      },
+      {
+        "id": "pi-cantoira",
+        "t": "Cantoira, incendio in un cascinale nella notte di Capodanno: tre vigili del fuoco feriti",
+        "s": "Il crollo di una trave ha ferito tre pompieri in modo non grave; sei persone dell'abitazione sono rimaste intossicate dal monossido di carbonio. Intervenuti 118 ed elisoccorso; i feriti sono stati portati a Ciriè e al CTO di Torino.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2027/01/01/incendio-cantoira-tre-vigili-del-fuoco-feriti/"
+          }
+        ]
+      },
+      {
+        "id": "pi-pragelato-scialpinisti",
+        "t": "Val Troncea, cercati scialpinisti francesi dispersi in una traversata",
+        "s": "L'allarme è arrivato alle 10 dalla gendarmeria di montagna francese (PGHM). Le ricerche a Pragelato sono in corso con il Soccorso alpino; la notizia è in aggiornamento.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/cronaca-11/articolo/scialpinisti-francesi-dispersi-in-val-troncea-ricerche-in-corso-a-pragelato.html"
+          },
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2027/01/01/scialpinisti-francesi-dispersi-val-troncea"
           }
         ]
       }
@@ -414,7 +558,7 @@
         "t": "Dune - Parte Tre",
         "s": "Diciassette anni dopo, Paul Atreides è minacciato da una cospirazione per rovesciarlo. Regia di Denis Villeneuve, con Timothée Chalamet e Zendaya.",
         "d": "2026-12-31",
-        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 18:30; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal il 31 dic: 18:30; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -437,7 +581,7 @@
         "t": "Avengers - Doomsday",
         "s": "Eroi di più universi Marvel si alleano contro Doctor Doom mentre il multiverso rischia il collasso. Regia di Anthony e Joe Russo.",
         "d": "2026-12-31",
-        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 15:30, 18:30; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal il 31 dic: 15:30, 18:30; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -460,7 +604,7 @@
         "t": "Jumanji - Open World (per tutti)",
         "s": "Il gioco esce dalla console e scatena il caos nel mondo reale: i protagonisti devono rientrarvi per completarlo. Regia di Jake Kasdan. Adatto ai ragazzi, per tutti.",
         "d": "2026-12-31",
-        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 15:40, 19:15; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal il 31 dic: 15:40, 19:15; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -483,7 +627,7 @@
         "t": "Salute!",
         "s": "Commedia su un celebre chirurgo plastico che, dopo un incidente stradale, finisce in un piccolo ospedale pubblico del Molise. Regia di Riccardo Milani.",
         "d": "2026-12-31",
-        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 15:10, 17:00, 19:40; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal il 31 dic: 15:10, 17:00, 19:40; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -525,7 +669,7 @@
         "t": "Rocky sono io",
         "s": "Film biografico e drammatico diretto da Peter Farrelly.",
         "d": "2026-12-31",
-        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 15:00, 19:00; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal il 31 dic: 15:00, 19:00; The Space Cinema: orari sul sito della sala",
         "dove": "Cinema Ideal e The Space Cinema Torino",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -1055,6 +1199,18 @@
     "scienza": [],
     "tecnologia": [
       {
+        "id": "te-banche-home-banking",
+        "t": "Banche: stop all'home banking per circa 200 istituti fino al 4 gennaio, per prevenzione",
+        "s": "Il consorzio CSE ha sospeso app e siti di accesso ai conti dalle 18 del 31 dicembre alle 7 del 4 gennaio per il rischio di attacchi hacker; bonifici e carte dovrebbero funzionare. In tre mesi in Italia oltre 1.400 attacchi, contro 137 nello stesso periodo del 2025.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/innovazione/tecnologia/le-app-di-molte-banche-non-funzionano-piu-sara-cosi-fino-al-4-gennaio/"
+          }
+        ]
+      },
+      {
         "id": "te-a2a-hacker",
         "t": "A2A, attacco hacker: copiati dati dei clienti, sito e app offline",
         "s": "Tra il 23 e il 24 dicembre sono stati copiati nomi, email, telefoni e credenziali di accesso all'area clienti; per alcuni eredi anche IBAN e date di nascita. L'azienda avverte di possibili truffe e non dice quante persone siano coinvolte.",
@@ -1083,10 +1239,10 @@
   },
   "controlli": [
     {
-      "at": "2027-01-01T05:16+01:00",
-      "edizione": "mattina",
-      "notizie": 69,
-      "note": "Fonti lette con data e ora sulla pagina: ANSA, AGI, Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. Non raggiungibili o non utilizzabili: Rai News e Wired (ricerca rifiutata), TorinoToday (lettura in errore), Euronews (articoli troppo vecchi), Reuters, BBC, Guardian non restituiti; scartati per lettura non confermata una pagina ANSA (Francia, falò), una ANSA (Meloni, accesso a consenso) e pagine Fanpage non recenti. Eventi, spettacoli e concerti: liste del 31 dicembre già verificate, tolti gli appuntamenti passati; cinema: The Space e Cinema Ideal, orari dei giorni sui siti delle sale. Oggi non è lunedì."
+      "at": "2027-01-01T13:05+01:00",
+      "edizione": "pomeriggio",
+      "notizie": 79,
+      "note": "Fonti lette con data e ora sulla pagina: ANSA, AGI, Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. Non raggiungibili: Rai News e Wired (ricerca rifiutata), TorinoToday (lettura in errore); scartati per lettura non libera o data troppo vecchia: due pagine Sky TG24 (IA 2027, riservate agli abbonati), Euronews (flag premium), Sky TG24 sulla Grecia (oltre 24 ore). Reuters, BBC, Guardian non restituiti. Eventi, spettacoli e concerti: liste del mattino, cinema The Space e Cinema Ideal. Oggi non è lunedì."
     }
   ]
 }
