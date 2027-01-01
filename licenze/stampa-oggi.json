@@ -1,20 +1,28 @@
 {
   "app": "stampa-oggi",
-  "edizione": "pomeriggio",
-  "updated": "2026-12-31T13:05+01:00",
-  "nota": "Edizione del pomeriggio di giovedì 31 dicembre 2026.",
+  "edizione": "mattina",
+  "updated": "2027-01-01T05:16+01:00",
+  "nota": "Edizione del mattino di venerdì 1 gennaio 2027.",
   "sezioni": {
     "italia": [
       {
-        "id": "it-banche-cse",
-        "t": "Oltre 200 banche sospendono home banking e app da oggi alle 18 a lunedì",
-        "s": "Il Consorzio Servizi Bancari (CSE) ferma in via preventiva i servizi online per il timore di attacchi informatici, dopo quelli di Natale. Coinvolti, tra gli altri, clienti di Banca Generali, Cassa di Ravenna e Banca Popolare Pugliese. Il consorzio parla anche di manutenzione dei sistemi; carte e prelievi non dovrebbero essere toccati.",
+        "id": "it-mattarella",
+        "t": "Mattarella nel messaggio di fine anno: pensiero a chi è solo e a chi soffre",
+        "s": "Nel dodicesimo discorso di fine anno il presidente ha ricordato chi lavora per gli altri durante le feste, chi vive fragilità e solitudine, chi deve scegliere a quali cure o spese rinunciare, chi ha problemi con la casa o con lo studio e gli anziani soli.",
         "d": "2026-12-31",
         "fonti": [
           {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/innovazione/tecnologia/da-oggi-200-banche-italiane-bloccano-le-loro-app-fino-al-4-gennaio-rischio-attacchi-hacker/"
-          },
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html"
+          }
+        ]
+      },
+      {
+        "id": "it-banche-cse",
+        "t": "Banche: circa 5 milioni di clienti senza accesso online fino a lunedì 4 gennaio alle 7",
+        "s": "Il Consorzio Servizi Bancari ha sospeso i servizi dalle 18 del 31 dicembre, per prudenza dopo l'attacco informatico del fine settimana di Natale e per fare manutenzione. Niente bonifici né operazioni online nel weekend; carte, pagamenti e prelievi non dovrebbero essere toccati.",
+        "d": "2026-12-31",
+        "fonti": [
           {
             "n": "Il Post",
             "url": "https://www.ilpost.it/2026/12/31/internet-banking-fermo-capodanno-attacchi-informatici/"
@@ -23,8 +31,8 @@
       },
       {
         "id": "it-strade-sicure",
-        "t": "Strade sicure: i soldati nelle città italiane salgono a 10mila",
-        "s": "Il Comitato nazionale per l'ordine e la sicurezza, presieduto dal ministro Piantedosi, ha approvato il nuovo piano. Chi presidia gli obiettivi sensibili passa da 6.000 a 8.700 militari, ogni capoluogo di provincia ne avrà almeno 25 e 800 restano nelle stazioni. A Milano ne restano 500 fino al 31 dicembre 2027.",
+        "t": "Strade sicure: il Viminale porta a 10mila i militari nelle città italiane",
+        "s": "Il piano approvato prevede che i soldati a presidio di obiettivi sensibili passino da 6mila a 8.700, con almeno 25 per capoluogo di provincia e 800 nelle stazioni; 500 a Milano sono prorogati fino al 31 dicembre 2027. L'operazione esiste dal 2008.",
         "d": "2026-12-31",
         "fonti": [
           {
@@ -34,58 +42,14 @@
         ]
       },
       {
-        "id": "it-botti-sequestri",
-        "t": "Botti di Capodanno: sequestri da Napoli a Roma e Lecce, un arresto",
-        "s": "A Castellammare di Stabia i carabinieri hanno trovato in un garage 300 «bombe 100» e 152 «Kobra», con un arresto; nel Napoletano i sequestri sono 668 pezzi. A Roma la Finanza ha tolto dal mercato oltre 56mila articoli irregolari in tre negozi; a Galatina, nel Leccese, scoperto un deposito clandestino.",
+        "id": "it-bollo-auto",
+        "t": "Bollo auto: esenzione dal 1° gennaio per un veicolo, Regioni in ordine sparso",
+        "s": "L'esenzione riguarda un solo veicolo assicurato per contribuente: auto fino a 80 kW a benzina o gasolio, anche ibride, e moto. Lombardia e Campania chiedono di revocare l'addebito bancario, il Lazio ha sospeso gli addebiti diretti, il Piemonte non invia avvisi. Il Codacons chiede una procedura nazionale uniforme.",
         "d": "2026-12-31",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/cronaca/2026/12/31/botti-capodanno-sequestri"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/capodanno-sequestrate-300-bombe-100-in-un-garage-nel-napoletano_741bce7f-4a7d-42f9-857e-6d1021729b49.html"
-          }
-        ]
-      },
-      {
-        "id": "it-allerta-meteo",
-        "t": "Allerta gialla per temporali oggi in Emilia-Romagna, Molise e Toscana",
-        "s": "La Protezione Civile segnala rischio idrogeologico per un vortice ciclonico. Sono previste piogge e temporali al Nord, neve oltre i 1400 metri sull'Appennino emiliano e oltre i 1000 sulle Alpi. Nel pomeriggio fenomeni più intensi sull'alta Toscana e venti forti su Levante ligure, costa toscana e Appennino.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/attualita/maltempo-allerta-meteo-gialla-31-dicembre-2026-temporali-protezione-civile-regioni-colpite/"
-          }
-        ]
-      },
-      {
-        "id": "it-migranti-2026",
-        "t": "Migranti: nel 2026 sbarchi dimezzati e oltre 1.200 morti nel Mediterraneo centrale",
-        "s": "Dal 1° gennaio al 22 dicembre sono arrivate in Italia 31.375 persone, il 52,4% in meno dello stesso periodo del 2025. Secondo l'OIM le vittime sulla rotta sono oltre 1.200. Il governo rivendica il calo delle partenze; le ong denunciano fermi delle navi e rimpatri forzati in Libia.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/cronaca/news/2026-12-31/migranti-2026-sbarchi-morti-40736268/"
-          }
-        ]
-      },
-      {
-        "id": "it-manovra-legge",
-        "t": "La manovra 2027 è legge: via libera definitivo del Senato con 107 sì e 60 no",
-        "s": "Dopo la fiducia (112 sì) il Senato ha approvato la legge di bilancio. Prevede l'aliquota Irpef al 33% fino a 55mila euro dal 2027, Quota 64 e un bonus sanitario per gli over 75. Le opposizioni la definiscono «l'ultima» della legislatura.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html"
-          },
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/"
+            "url": "https://tg24.sky.it/motori/2026/12/31/bollo-auto-2027-esenzione-regole-regioni"
           }
         ]
       }
@@ -93,169 +57,141 @@
     "mondo": [
       {
         "id": "mo-ucraina-tregua",
-        "t": "Ucraina, tregua di Capodanno: Mosca denuncia 420 violazioni, nuovo scambio di prigionieri",
-        "s": "La tregua di 48 ore è scattata a mezzanotte locale. Il ministero della Difesa russo parla di 420 violazioni ucraine nelle prime 12 ore, ma di un calo generale dell'intensità. Russia e Ucraina hanno scambiato altri 350 prigionieri per parte, in Bielorussia.",
+        "t": "Ucraina, tregua di Capodanno: accuse reciproche di violazioni e nuovo scambio di 350 prigionieri per parte",
+        "s": "Un attacco russo con drone a Kharkiv ha ucciso un bambino durante la tregua, la più grave violazione finora secondo Il Post. Si è tenuto il secondo scambio consecutivo, con circa 2mila persone liberate dalla metà di dicembre. Nessun passo avanti verso la fine della guerra.",
         "d": "2026-12-31",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/mosca-denuncia-sporadiche-violazioni-ucraine-del-cessate-il-fuoco_4f7aff4a-8e82-4ec0-a8ca-fdc1c1485834.html"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/31/seconda-tregua-russia-ucraina/"
           }
         ]
       },
       {
-        "id": "mo-iran-trump-hormuz",
-        "t": "Iran: Trump valuta nuovi attacchi, Teheran parla di 13 navi colpite da mine a Hormuz",
-        "s": "Secondo il New York Times, dopo una riunione a Mar-a-Lago il presidente americano non ha ancora deciso e i consiglieri sono divisi. L'esercito iraniano dice che 13 navi hanno urtato mine in due notti. Il ministro Araghchi si dice pronto alla guerra; Israele riunisce il gabinetto di sicurezza.",
-        "d": "2026-12-31",
+        "id": "mo-iran-trump",
+        "t": "Iran, Trump esclude azioni imminenti: «Teheran si comporta male»",
+        "s": "Parlando a Mar-a-Lago prima della cena di Capodanno, il presidente americano ha detto che non c'è nulla di imminente sull'Iran. La frase smentisce le voci circolate nella notte su esplosioni nel sud del Paese.",
+        "d": "2027-01-01",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/liran-afferma-che-13-navi-hanno-urtato-mine-vicino-a-hormuz-nelle_0162d42d-82d2-4769-a06f-3cf8317ef622.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_5aec8fd8-cf30-4d9c-9078-a3b3cf3990ad.html"
           }
         ]
       },
       {
-        "id": "mo-kashmir-valanga",
-        "t": "Kashmir indiano: valanga su un villaggio, si temono circa 60 morti",
-        "s": "La valanga ha colpito il villaggio di GG Sheikh, nella zona di Gurez. Il capo del governo regionale Omar Abdullah parla di circa 60 persone che potrebbero aver perso la vita; secondo l'agenzia PTI i morti accertati sono 28 e 63 i dispersi. Sono state mobilitate le squadre della protezione civile.",
+        "id": "mo-crans-montana",
+        "t": "Crans-Montana, un anno dopo il rogo: 17 indagati, ancora nessuna accusa depositata",
+        "s": "L'incendio del 31 dicembre 2025 al Constellation causò 41 morti, tra cui sei adolescenti italiani, e 115 feriti. La procura del Vallese indaga 17 persone; la perizia tecnica è prorogata al 29 gennaio 2027 e la data del processo non è nota. Nessun accordo sui risarcimenti.",
         "d": "2026-12-31",
         "fonti": [
           {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html"
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2026/12/31/incendio-crans-montana-anniversario-strage"
+          }
+        ]
+      },
+      {
+        "id": "mo-naufragio-didon",
+        "t": "Mediterraneo, naufragio vicino alla piattaforma Didon: almeno 25 morti, 79 salvati da Sea-Watch",
+        "s": "Una delle tre barche di migranti sarebbe finita contro la piattaforma petrolifera, nella zona di ricerca e soccorso tunisina, con mare mosso. Le vittime, soprattutto donne e bambini, potrebbero essere più di 25 secondo i sopravvissuti. Sea-Watch ha portato a terra in elicottero i due naufraghi più gravi.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/politica/il-2026-si-chiude-con-un-altro-naufragio-almeno-25-migranti-annegati-dopo-lurto-con-una-piattaforma-petrolifera/"
           }
         ]
       }
     ],
     "estero": [
       {
-        "id": "es-hormuz-petrolio",
-        "t": "Al Jazeera: il petrolio sale oltre 88 dollari mentre Trump valuta nuovi attacchi all'Iran",
-        "s": "Il Brent guadagna più del 4,5% dopo le notizie sulla riunione di Trump con i vertici dell'amministrazione. L'esercito iraniano dice che sette petroliere hanno urtato mine nella notte, 13 navi in due giorni. Prima della guerra da Hormuz passava circa un quinto dell'offerta mondiale.",
-        "d": "2026-12-31",
+        "id": "es-auguri-leader",
+        "t": "Al Jazeera: i messaggi di fine anno dei leader europei tra guerra, difesa ed economia",
+        "s": "Zelensky rivendica i progressi su droni e missili e chiede 100 F-16; Putin ringrazia i russi; Macron annuncia quasi il raddoppio del bilancio militare in dieci anni; Merz difende le riforme di pensioni e sanità. Mattarella avverte del ritorno alla «diplomazia delle cannoniere».",
+        "d": "2027-01-01",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+            "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-unifil-fine",
-        "t": "Al Jazeera e Il Post: scade il mandato di UNIFIL in Libano dopo 48 anni",
-        "s": "La missione ONU nata nel 1978 non viene rinnovata: i circa 7.500 caschi blu, 771 dei quali italiani, si ritireranno nel corso del 2027. Guterres ne elogia il lavoro. Il Consiglio di sicurezza deciderà entro il 31 marzo 2027 sul sostegno internazionale futuro al Libano.",
-        "d": "2026-12-31",
+        "id": "es-dazi-canada",
+        "t": "Al Jazeera: gli Usa alzano i dazi sulle auto canadesi dal 25 al 35 per cento",
+        "s": "Il premier Carney parla di misura del tutto ingiustificata: il settore dà lavoro a 125mila persone in Canada, 800mila in Messico e un milione negli Stati Uniti. Il dazio scatta entro una settimana dalla pubblicazione nel registro federale; in agosto Trump aveva minacciato il 50%.",
+        "d": "2027-01-01",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+            "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
             "l": "en"
           },
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/31/scade-mandato-unifil-libano-ritiro"
-          }
-        ]
-      },
-      {
-        "id": "es-cuba-droni",
-        "t": "Al Jazeera: Díaz-Canel respinge la minaccia dei droni invocata dagli Usa dopo il raid all'Avana",
-        "s": "Il presidente cubano definisce «completamente ridicole» le accuse. Gli Stati Uniti hanno colpito il 28 dicembre un cantiere navale e una struttura militare nel porto dell'Avana. Secondo gli esperti citati si tratterebbe di droni commerciali economici; alcuni senatori americani chiedono una giustificazione.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous",
-            "l": "en"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_20909eb0-5f8c-40e0-affb-326e234f3c9a.html"
           }
         ]
       }
     ],
     "economia": [
       {
-        "id": "ec-borsa-asia",
-        "t": "Borse: l'Asia tiene dopo i verbali Fed, Milano e Francoforte chiuse",
-        "s": "Nell'ultima seduta del 2026 Shanghai guadagna lo 0,8% e Shenzhen quasi il 2%; Sydney perde lo 0,9%. Gli operatori guardano allo scontro commerciale tra Stati Uniti e Cina. In Europa Londra, Parigi, Amsterdam e Madrid hanno una seduta breve.",
-        "d": "2026-12-31",
+        "id": "ec-pensioni-2027",
+        "t": "Pensioni 2027: età di vecchiaia a 67 anni e un mese, quota 64 sperimentale",
+        "s": "Dal 1° gennaio l'età minima sale di un mese. Quota 64 è una misura sperimentale per chi ha almeno 64 anni di età e 39 (uomini) o 38 (donne) di contributi entro il 31 dicembre 2026; domande entro il 30 aprile 2027, circa 40mila aderenti stimati.",
+        "d": "2027-01-01",
         "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/borsa-lasia-tiene-dopo-i-verbali-fed-bene-i-listini-cinesi_9990adc4-1ce9-435e-9006-67a7f5b4f677.html"
-          }
-        ]
-      },
-      {
-        "id": "ec-hang-seng",
-        "t": "Hong Kong chiude il 2026 con l'indice Hang Seng in calo dell'11,15%",
-        "s": "Nell'ultima seduta l'indice sale dello 0,2% a 22.773,48 punti, ma sull'anno perde l'11,15%. Pesano l'incertezza sull'economia cinese, le tensioni tra Stati Uniti e Cina e i timori geopolitici.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/borsa-hong-kong-in-lieve-rialzo-ma-chiude-lanno-in-calo-di-oltre-l11_e40498b5-661b-4831-8943-4b3d04139774.html"
-          }
-        ]
-      },
-      {
-        "id": "ec-auto-cina-usa",
-        "t": "Gli Stati Uniti chiudono per 15 anni il mercato alle auto cinesi",
-        "s": "Trump ha firmato la legge che vieta importazione, vendita e produzione di veicoli connessi cinesi, estesa alle aziende con quote cinesi superiori a un quarto. Il governo può prorogarla. Pechino ha minacciato ritorsioni; sono citate le terre rare. Il mercato era già chiuso da dazi oltre il 100%.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/31/stati-uniti-divieto-importazione-auto-cina/"
-          },
           {
             "n": "AGI",
-            "url": "https://www.agi.it/economia/news/2026-12-31/usa-stop-auto-cina-40745757/"
+            "url": "https://www.agi.it/economia/news/2027-01-01/pensioni-requisiti-2027-40735809/"
           }
         ]
       },
       {
-        "id": "ec-partite-iva-2027",
-        "t": "Partite Iva 2027: forfettario fino a 100mila euro e Irpef al 33% fino a 55mila",
-        "s": "Con la legge di bilancio il limite del forfettario sale a 100mila euro, con regole ibride dal 2028 oltre gli 85mila. Lo scaglione Irpef al 33% arriva a 55mila euro: su quel reddito il risparmio è di circa 500 euro l'anno. Il bonus mamme autonome sale a 100 euro al mese.",
+        "id": "ec-cartelle-rate",
+        "t": "Cartelle esattoriali: dal 2027 fino a 96 rate mensili con richiesta semplice",
+        "s": "Per il 2027 e il 2028, chi dichiara una temporanea difficoltà può dilazionare fino a 96 rate per debiti a ruolo fino a 120mila euro (prima il limite senza documenti era 84). Da 97 a 120 rate serve documentare la difficoltà. Domanda online su «Rateizza adesso».",
         "d": "2026-12-31",
         "fonti": [
           {
             "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2026/12/31/partite-iva-bonus-novita-legge-di-bilancio"
+            "url": "https://tg24.sky.it/economia/2026/12/31/cartelle-esattoriali-pagamento-rate-novita-2027"
+          }
+        ]
+      },
+      {
+        "id": "ec-rame-dazio",
+        "t": "Stati Uniti: dazio del 15% sul rame raffinato, prezzi in forte rialzo",
+        "s": "Il dazio, in vigore da venerdì, raddoppierà al 30% a gennaio 2028. Il rame negli Usa è salito fino al 19%, chiudendo circa +10%; Londra e Shanghai fino a +9%. Chile, Congo e Canada sono i principali fornitori di rame raffinato agli Stati Uniti.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+            "l": "en"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-amedeo-aggressioni",
-        "t": "Torino, due operatori aggrediti nel reparto psichiatrico dell'Amedeo di Savoia",
-        "s": "Un paziente già noto per comportamenti aggressivi ha stretto al collo un'operatrice (prognosi di sette giorni) e un collega ha riportato la lussazione di una spalla. Nursing Up, dopo altre aggressioni negli ospedali torinesi, chiede all'Asl un incontro urgente, più personale e vigilanza.",
-        "d": "2026-12-31",
+        "id": "to-prima-nata",
+        "t": "Oriana è la prima nata del 2027 a Torino, all'ospedale Maria Vittoria",
+        "s": "È nata alle 00.00 di venerdì 1° gennaio e pesa 2,650 chili.",
+        "d": "2027-01-01",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/31/leggi-notizia/argomenti/cronaca-11/articolo/dai-botti-alle-botte-prima-di-capodanno-escalation-di-aggressioni-due-operatori-infortunati-all.html"
-          }
-        ]
-      },
-      {
-        "id": "to-mirafiori-presidio",
-        "t": "Mirafiori: dalle 22 la Fiom aspetta il 2027 davanti alla Porta 2",
-        "s": "Presidio dei lavoratori in corso Tazzoli 75, attivo dal 9 dicembre dopo la scelta di Stellantis di non confermare 330 interinali in Carrozzeria. La Fiom chiede un nuovo modello oltre alla 500 e nuovi investimenti, e teme altri interinali a casa nel 2027.",
-        "d": "2026-12-30",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2026/12/30/leggi-notizia/argomenti/economia-e-lavoro-11/articolo/mirafiori-capodanno-alternativo-per-torino-lavoratori-in-presidio-alla-porta2-aspettando-il-2027.html"
+            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/attualita-31/articolo/oriana-e-la-prima-nata-del-2027-a-torino-primo-fiocco-rosa-allo-scoccare-della-mezzanotte.html"
           }
         ]
       },
       {
         "id": "to-tar-santa-giulia",
         "t": "Santa Giulia: il Tar sospende fino al 26 gennaio quattro chiusure di locali",
-        "s": "Il decreto è provvisorio, in attesa dell'esame collegiale. Il Comune aveva disposto 30 giorni di chiusura per quattro dei cinque locali dopo l'evento del 30 settembre, a suo dire non autorizzato. I gestori parlano di normale musica; il Comune annuncia che difenderà i provvedimenti.",
+        "s": "Il Tribunale amministrativo ha sospeso, in via provvisoria, le chiusure di 30 giorni decise dal Comune per quattro dei cinque locali; restano in vigore le regole esistenti. Il Comune difenderà le ordinanze, i gestori parlano di misura sproporzionata.",
         "d": "2026-12-31",
         "fonti": [
           {
@@ -265,9 +201,21 @@
         ]
       },
       {
+        "id": "to-amedeo-aggressioni",
+        "t": "Torino, due operatori aggrediti nel reparto psichiatrico dell'Amedeo di Savoia",
+        "s": "Dopo l'aggressione a un'infermiera del triage alle Molinette, un paziente noto per comportamenti aggressivi avrebbe colpito due operatori, ora in infortunio. Il sindacato Nursing Up chiede misure urgenti all'Asl e l'Osservatorio regionale sulle aggressioni.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2026/12/31/leggi-notizia/argomenti/cronaca-11/articolo/dai-botti-alle-botte-prima-di-capodanno-escalation-di-aggressioni-due-operatori-infortunati-all.html"
+          }
+        ]
+      },
+      {
         "id": "to-musei-reali-record",
         "t": "I Musei Reali di Torino chiudono il 2026 con 662.294 ingressi",
-        "s": "Di questi 610.000 sono biglietti del museo e 52.294 delle mostre temporanee; i Giardini Reali hanno avuto 495.000 accessi. Nel 2025 i biglietti erano stati 672.917. Tra le mostre in corso: Jessica Lange fino al 7 febbraio 2027.",
+        "s": "Sono 610mila i biglietti ai musei e 52.294 alle mostre temporanee. I Giardini Reali hanno registrato 495mila accessi, dato valido dal giugno 2025.",
         "d": "2026-12-31",
         "fonti": [
           {
@@ -275,54 +223,30 @@
             "url": "https://www.torinoggi.it/2026/12/31/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/i-musei-reali-di-torino-chiudono-lanno-con-numeri-record.html"
           }
         ]
-      },
-      {
-        "id": "to-capodanno-inalpi",
-        "t": "Capodanno gratuito all'Inalpi Arena: concerto con Emma, Ditonellapiaga ed Ema Stokholma",
-        "s": "Il concerto «La prima notte del '27» è gratuito con prenotazione e cauzione di 5 € restituita a chi partecipa. Porte alle 19:30, inizio alle 21:30.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "TorinoToday",
-            "url": "https://www.torinotoday.it/eventi/concerti/capodanno-Torino-cosa-fare-Inalpi-concerto-Emma-Ditonellapiaga.html"
-          }
-        ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-118-bilancio",
-        "t": "Piemonte: nel 2026 oltre 514mila missioni del 118, record dal 2020",
-        "s": "Azienda Zero conta circa 1.400 interventi al giorno (+3% sul 2025), 3.284 missioni di elisoccorso e oltre 2,3 milioni di chiamate al 112. I codici rossi sono circa 22mila contro 23.055 dell'anno prima.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/31/emergenza-urgenza-piemonte-bilancio-2026"
-          }
-        ]
-      },
-      {
-        "id": "pi-meteorite",
-        "t": "Meteorite sul Nord Italia: il video del bolide ripreso nel Torinese",
-        "s": "Il 22 dicembre alle 4:23 il bolide ha attraversato il cielo dal Novarese al Vercellese, secondo la rete PRISMA dell'Inaf. L'area di possibile caduta è di circa 159 ettari tra Villata, Borgo Vercelli e Vercelli; non ci sono ritrovamenti confermati.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/31/video-meteorite-piemonte-monasterolo-cafasse-vercellese"
-          }
-        ]
-      },
-      {
         "id": "pi-neve-primo-gennaio",
-        "t": "Piemonte, foehn forte il 31 e neve abbondante sulle alte valli dal 1° gennaio",
-        "s": "Previsioni per le Alpi piemontesi: vento forte a fine anno, poi nevicate abbondanti sulle alte valli dal primo giorno del 2027.",
-        "d": "2026-12-29",
+        "t": "Neve in arrivo dal pomeriggio del 1° gennaio, picco tra le 18 e le 23",
+        "s": "La perturbazione porta neve sulle Alpi occidentali; il limite può scendere temporaneamente a 300-400 metri. Previsti 30-50 cm nelle valli piemontesi di confine sopra i 1.600-2.000 metri e 10-15 cm nelle valli interne sopra i 1.000-1.300; a Sestriere-Claviere 25-35 cm.",
+        "d": "2026-12-31",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/29/perturbazioni-piemonte-san-silvestro-capodanno-neve"
+            "url": "https://www.quotidianopiemontese.it/2026/12/31/confermato-piemonte-perturbazione-capodanno-neve-copiosa-fiocchi-pianura-dettagli"
+          }
+        ]
+      },
+      {
+        "id": "pi-valanghe",
+        "t": "Piemonte, rischio valanghe «marcato» (grado 3) sui settori di confine occidentali",
+        "s": "Arpa Piemonte segnala pericolo dal pomeriggio di venerdì, destinato ad aumentare con le nevicate del 1 e 2 gennaio. Il vento forte aggrava la situazione: la neve fresca aderisce poco ai vecchi strati, soprattutto su canaloni e versanti in ombra.",
+        "d": "2026-12-31",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/31/maltempo-piemonte-neve-vento-forte-rischio-valanghe-3-marcato-ulteriore-aumento"
           }
         ]
       }
@@ -331,9 +255,9 @@
       {
         "id": "ev-villaggio-solferino",
         "t": "Villaggio di Natale in piazza Solferino",
-        "s": "Mercatini, villaggio e pista di pattinaggio in centro. Il 31 dicembre apre solo 12-18; il 25 era chiuso.",
+        "s": "Mercatini, villaggio e pista di pattinaggio in centro; orari di apertura di ogni giorno sul sito ufficiale.",
         "d": "2026-12-31",
-        "quando": "fino al 6 gen; lun, mer-ven 12-21, mar e dom 10-21, sab 10-23; 31 dic 12-18",
+        "quando": "fino al 6 gen; orari di ogni giorno sul sito (di norma 10-21, sab 10-23)",
         "dove": "piazza Solferino, Torino",
         "costo": "non indicato (pista a pagamento: prezzi sul sito)",
         "fonti": [
@@ -359,36 +283,6 @@
           {
             "n": "Turismo Torino",
             "url": "https://turismotorino.org/it/visita/eventi/palavela-on-ice-2026-27"
-          }
-        ]
-      },
-      {
-        "id": "ev-prima-notte-27",
-        "t": "La prima notte del '27 – Capodanno all'Inalpi Arena",
-        "s": "Concerto di Capodanno con Ditonellapiaga ed Emma, poi countdown e dj set di Ema Stokholma; conduce Serena Bongiovanni.",
-        "d": "2026-12-31",
-        "quando": "gio 31 dic, fino a dopo mezzanotte",
-        "dove": "Inalpi Arena, corso Sebastopoli 123, Torino",
-        "costo": "gratis con prenotazione (cauzione rimborsabile 5 €)",
-        "fonti": [
-          {
-            "n": "Città di Torino",
-            "url": "https://www.comune.torino.it/vivere-comune/eventi/prima-notte-27-capodanno-2027"
-          }
-        ]
-      },
-      {
-        "id": "ev-capodanno-palasport",
-        "t": "Grande Capodanno 2027 al Palasport",
-        "s": "Festa con musica e balli dagli anni Sessanta a oggi, dj set, danza, videomapping, brindisi con panettone a mezzanotte.",
-        "d": "2026-12-31",
-        "quando": "gio 31 dic, 22-2.30",
-        "dove": "Pala Gianni Asti, viale Bistolfi 10, Torino",
-        "costo": "gratis, senza prenotazione fino a esaurimento posti",
-        "fonti": [
-          {
-            "n": "Turismo Torino",
-            "url": "https://turismotorino.org/it/visita/eventi/grande-capodanno-2027-al-palasport"
           }
         ]
       },
@@ -435,7 +329,7 @@
         "t": "Still Image. Fotografie di Jessica Lange",
         "s": "Mostra di fotografie di Jessica Lange alle Sale Chiablese dei Musei Reali. Chiusa il 30 dicembre.",
         "d": "2026-12-31",
-        "quando": "fino al 7 feb 2027; dom 3 gen 10-19, ven 1 gen 12-19",
+        "quando": "fino al 7 feb 2027; ven 1 gen 12-19, dom 3 gen 10-19",
         "dove": "Sale Chiablese, Musei Reali, Torino",
         "costo": "tariffe ordinarie (gratis dom 3 gen)",
         "fonti": [
@@ -520,7 +414,7 @@
         "t": "Dune - Parte Tre",
         "s": "Diciassette anni dopo, Paul Atreides è minacciato da una cospirazione per rovesciarlo. Regia di Denis Villeneuve, con Timothée Chalamet e Zendaya.",
         "d": "2026-12-31",
-        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 18:30; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 18:30; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -543,7 +437,7 @@
         "t": "Avengers - Doomsday",
         "s": "Eroi di più universi Marvel si alleano contro Doctor Doom mentre il multiverso rischia il collasso. Regia di Anthony e Joe Russo.",
         "d": "2026-12-31",
-        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 15:30, 18:30; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 15:30, 18:30; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -566,7 +460,7 @@
         "t": "Jumanji - Open World (per tutti)",
         "s": "Il gioco esce dalla console e scatena il caos nel mondo reale: i protagonisti devono rientrarvi per completarlo. Regia di Jake Kasdan. Adatto ai ragazzi, per tutti.",
         "d": "2026-12-31",
-        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 15:40, 19:15; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 15:40, 19:15; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -589,7 +483,7 @@
         "t": "Salute!",
         "s": "Commedia su un celebre chirurgo plastico che, dopo un incidente stradale, finisce in un piccolo ospedale pubblico del Molise. Regia di Riccardo Milani.",
         "d": "2026-12-31",
-        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 15:10, 17:00, 19:40; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 15:10, 17:00, 19:40; The Space Cinema: orari sul sito della sala",
         "dove": "The Space Cinema Torino e Cinema Ideal",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -627,34 +521,11 @@
         ]
       },
       {
-        "id": "spe-cin-gioia-dolore",
-        "t": "Nella gioia e nel dolore",
-        "s": "Dramma su un'attrice di cinquant'anni che scopre di avere un Alzheimer precoce, con gli amici che le restano accanto. Regia di Ferzan Ozpetek.",
-        "d": "2026-12-31",
-        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 17:10; The Space Cinema: orari sul sito della sala",
-        "dove": "The Space Cinema Torino e Cinema Ideal",
-        "costo": "9 € al Cinema Ideal",
-        "fonti": [
-          {
-            "n": "MYmovies – The Space Torino",
-            "url": "https://www.mymovies.it/cinema/torino/5884/#spe-cin-gioia-dolore"
-          },
-          {
-            "n": "MYmovies – Cinema Ideal",
-            "url": "https://www.mymovies.it/cinema/torino/5071/#spe-cin-gioia-dolore"
-          },
-          {
-            "n": "ComingSoon – Cinema Ideal",
-            "url": "https://www.comingsoon.it/cinema/torino/ideal/1072/#spe-cin-gioia-dolore"
-          }
-        ]
-      },
-      {
         "id": "spe-cin-rocky",
         "t": "Rocky sono io",
         "s": "Film biografico e drammatico diretto da Peter Farrelly.",
         "d": "2026-12-31",
-        "quando": "in sala; oggi gio 31 dic al Cinema Ideal: 15:00, 19:00; The Space Cinema: orari sul sito della sala",
+        "quando": "in sala; orari dei giorni sul sito delle sale; al Cinema Ideal ieri: 15:00, 19:00; The Space Cinema: orari sul sito della sala",
         "dove": "Cinema Ideal e The Space Cinema Torino",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -673,7 +544,7 @@
         "t": "Angry Birds 3 - Terremoto in famiglia (per tutti)",
         "s": "Film d'animazione diretto da John Rice, adatto anche ai più piccoli. Al Cinema Ideal è in programmazione già oggi, alla The Space Cinema Torino dal 1° gennaio.",
         "d": "2026-12-31",
-        "quando": "gio 31 dic al Cinema Ideal: 15:00, 17:25; dal 1° gen anche alla The Space Cinema (orari sul sito)",
+        "quando": "dal 1° gen al Cinema Ideal (orari 15:00 e 17:25 nell'ultimo programma letto) e alla The Space Cinema: orari sul sito delle sale",
         "dove": "Cinema Ideal e The Space Cinema Torino",
         "costo": "9 € al Cinema Ideal",
         "fonti": [
@@ -688,11 +559,26 @@
         ]
       },
       {
+        "id": "spe-cin-werwulf",
+        "t": "Werwulf",
+        "s": "Nella Gran Bretagna medievale una creatura misteriosa minaccia un villaggio avvolto dalla nebbia. Horror vietato ai minori di 14 anni, regia di Robert Eggers.",
+        "d": "2027-01-01",
+        "quando": "dal 1° gen; orari sul sito del Cinema Ideal",
+        "dove": "Cinema Ideal",
+        "costo": "9 € al Cinema Ideal",
+        "fonti": [
+          {
+            "n": "MYmovies – Cinema Ideal",
+            "url": "https://www.mymovies.it/cinema/torino/5071/#spe-cin-werwulf"
+          }
+        ]
+      },
+      {
         "id": "spe-tea-medico-pazzi",
         "t": "Il medico dei pazzi",
         "s": "Commedia di Eduardo Scarpetta con Gianfelice Imparato (Don Felice Sciosciammocca), regia di Leo Muscato. Dura 1h40 senza intervallo.",
         "d": "2026-12-31",
-        "quando": "gio 31 dic 20.30; ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16 (repliche fino al 6 gen)",
+        "quando": "ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16 (repliche fino al 6 gen)",
         "dove": "Teatro Carignano (Teatro Stabile), Torino",
         "costo": "",
         "fonti": [
@@ -707,7 +593,7 @@
         "t": "Nel blu",
         "s": "Mario Perrotta (testo e voce) con Vanni Crociani, Massimo Marches e Giuseppe Franchellucci in uno spettacolo sulle musiche di Domenico Modugno. Dura 1h30 senza intervallo; il 31 dic è prevista una sorpresa di Capodanno.",
         "d": "2026-12-31",
-        "quando": "gio 31 dic 20.30; ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16",
+        "quando": "ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16",
         "dove": "Teatro Gobetti (Teatro Stabile), Torino",
         "costo": "",
         "fonti": [
@@ -734,21 +620,6 @@
       }
     ],
     "concerti": [
-      {
-        "id": "co-prima-notte-27",
-        "t": "La prima notte del '27 – Capodanno in Arena",
-        "s": "Festa di Capodanno promossa dalla Città di Torino con Ditonellapiaga, Emma e, dopo il countdown, il dj set di Ema Stokholma; conduce Serena Bongiovanni.",
-        "d": "2026-12-30",
-        "quando": "gio 31 dic 2026, porte 19:30, inizio 21:30",
-        "dove": "Inalpi Arena, Torino",
-        "costo": "gratuito con cauzione di 5 € (restituita a chi partecipa)",
-        "fonti": [
-          {
-            "n": "Inalpi Arena (prevendita su Vivaticket)",
-            "url": "https://www.inalpiarena.it/eventi/la-prima-notte-del-2027-tickets-ae1731411"
-          }
-        ]
-      },
       {
         "id": "co-concato",
         "t": "Fabio Concato in concerto",
@@ -1184,38 +1055,26 @@
     "scienza": [],
     "tecnologia": [
       {
-        "id": "te-snapchat-accordo",
-        "t": "Snap pagherà almeno 350 milioni di dollari per chiudere la causa sulla dipendenza da app",
-        "s": "Trentanove procuratori americani accusavano Snapchat di averla progettata per creare dipendenza e di proteggere poco i minori. La somma può salire a 500 milioni se altri stati aderiscono. L'accordo prevede limiti al tempo d'uso e filtri per i contenuti per adulti.",
+        "id": "te-a2a-hacker",
+        "t": "A2A, attacco hacker: copiati dati dei clienti, sito e app offline",
+        "s": "Tra il 23 e il 24 dicembre sono stati copiati nomi, email, telefoni e credenziali di accesso all'area clienti; per alcuni eredi anche IBAN e date di nascita. L'azienda avverte di possibili truffe e non dice quante persone siano coinvolte.",
         "d": "2026-12-31",
         "fonti": [
           {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2026/12/31/snapchat-accordo-500-milioni-di-dollari-dipendenza/"
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/innovazione/tecnologia/attacco-hacker-ad-a2a-rubati-nomi-mail-telefoni-e-dati-di-accesso-allarea-clienti-e-app/"
           }
         ]
       },
       {
-        "id": "te-anthropic-attacco",
-        "t": "Anthropic dice di aver bloccato un attacco hacker nella settimana della violazione di Google",
-        "s": "Secondo quanto riporta ANSA citando Reuters, Dario Amodei ha scritto su X che l'azienda ha evitato la compromissione e rafforzerà la sicurezza interna. Il 29 dicembre era emerso il furto del codice di due modelli Gemini 4 a Google.",
+        "id": "te-battelli-cyber",
+        "t": "Cybersicurezza: per Deloitte la risposta agli attacchi non può essere solo difensiva",
+        "s": "Fabio Battelli indica tre fattori: IA avanzata, avvicinarsi del quantum e minacce ibride. Per lui il rischio tocca tutte le infrastrutture critiche e serve correggere presto le vulnerabilità e passare alla crittografia post-quantum.",
         "d": "2026-12-31",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/lallarme-da-anthropic-abbiamo-impedito-un-attacco-hacker_29e0d73e-e7c4-49af-8eea-7bb4ecb988a9.html"
-          }
-        ]
-      },
-      {
-        "id": "te-cyber-italia",
-        "t": "Attacchi informatici in Italia: 1.422 incidenti da ottobre, contro 137 un anno fa",
-        "s": "Dal 23 al 28 dicembre le violazioni sono state 101 (6 un anno prima). Il Garante privacy segnala 2.500 violazioni di dati tra novembre e dicembre. Palazzo Chigi chiede il massimo livello di allerta; le attribuzioni agli autori restano ipotesi.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/tecnologia/2026/12/31/attacchi-informatici-banche-italia"
+            "url": "https://www.ansa.it/lombardia/notizie/2026/12/31/battelli-risposta-agli-attacchi-cyber-non-puo-essere-solo-difensiva_f7e72056-d91d-43bd-bbc9-727a485dd0b3.html"
           }
         ]
       }
@@ -1224,10 +1083,10 @@
   },
   "controlli": [
     {
-      "at": "2026-12-31T13:05+01:00",
-      "edizione": "pomeriggio",
-      "notizie": 78,
-      "note": "Fonti lette con data e ora sulla pagina: ANSA, AGI, Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. Non raggiungibili: Rai News (ricerca rifiutata), Wired (ricerca rifiutata), una pagina AGI e TorinoToday weekend (lettura in errore); Reuters, BBC e Guardian non restituiti dalla ricerca; scartato Euronews (contrassegnato premium) e CBS (articolo non recente). Eventi, spettacoli e concerti: lista del mattino, già verificata oggi, ancora valida; oggi non è lunedì."
+      "at": "2027-01-01T05:16+01:00",
+      "edizione": "mattina",
+      "notizie": 69,
+      "note": "Fonti lette con data e ora sulla pagina: ANSA, AGI, Il Post, Sky TG24, Fanpage, Torino Oggi, Quotidiano Piemontese, Al Jazeera. Non raggiungibili o non utilizzabili: Rai News e Wired (ricerca rifiutata), TorinoToday (lettura in errore), Euronews (articoli troppo vecchi), Reuters, BBC, Guardian non restituiti; scartati per lettura non confermata una pagina ANSA (Francia, falò), una ANSA (Meloni, accesso a consenso) e pagine Fanpage non recenti. Eventi, spettacoli e concerti: liste del 31 dicembre già verificate, tolti gli appuntamenti passati; cinema: The Space e Cinema Ideal, orari dei giorni sui siti delle sale. Oggi non è lunedì."
     }
   ]
 }
