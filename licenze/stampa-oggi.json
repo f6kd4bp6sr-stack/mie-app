@@ -1,43 +1,59 @@
 {
   "app": "stampa-oggi",
-  "edizione": "mattina",
-  "updated": "2027-01-02T05:09+01:00",
-  "nota": "Edizione del pomeriggio di venerdì 1 gennaio 2027.",
+  "edizione": "pomeriggio",
+  "updated": "2027-01-02T13:05+01:00",
+  "nota": "Edizione del pomeriggio di sabato 2 gennaio 2027.",
   "sezioni": {
     "italia": [
       {
-        "id": "it-botti-napoli",
-        "t": "Capodanno a Napoli: 56 feriti da petardi e fuochi, tra loro 11 minorenni",
-        "s": "Nel Napoletano 21 feriti in città e 35 in provincia. Una ragazza di 18 anni ha ustioni di terzo grado, una bambina di 12 anni è stata colpita da un proiettile vagante e non è in pericolo di vita.",
-        "d": "2027-01-01",
+        "id": "it-meloni-vertice",
+        "t": "Iran: Meloni rientra a Roma e chiede un vertice straordinario dei leader Ue",
+        "s": "La premier interrompe la vacanza a Istanbul e propone al presidente del Consiglio europeo Costa una videoconferenza su Iran e Cuba. È prevista anche una riunione del gruppo 4+4 sull'Iran, con il tema di Hormuz e del rischio di rincari del petrolio.",
+        "d": "2027-01-02",
         "fonti": [
           {
-            "n": "AGI",
-            "url": "https://www.agi.it/cronaca/news/2027-01-01/capodanno-botti-bilancio-feriti-40763318/"
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/politica/2027/01/02/iran-meloni-vertice-leader-ue"
           }
         ]
       },
       {
-        "id": "it-quota64",
-        "t": "Pensioni: dal 2027 si va a 67 anni e un mese, parte la finestra Quota 64",
-        "s": "L'età di vecchiaia sale di un mese per la speranza di vita. Quota 64 è sperimentale: 64 anni di età e 38-39 di contributi maturati entro il 2026, domande entro il 30 aprile, uscita dal 1° maggio.",
-        "d": "2027-01-01",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/economia/news/2027-01-01/pensioni-requisiti-2027-40735809/"
-          }
-        ]
-      },
-      {
-        "id": "it-saldi",
-        "t": "Saldi invernali: in Valle d'Aosta dal 2 gennaio, nelle altre regioni dal 5",
-        "s": "Confesercenti stima un giro d'affari di circa 6 miliardi di euro. Secondo un sondaggio Ipsos il 94% dei consumatori è interessato, ma oltre sei su dieci comprano solo se trovano l'affare.",
-        "d": "2026-12-31",
+        "id": "it-tajani-parlamento",
+        "t": "Tajani pronto a riferire in Parlamento sull'attacco all'Iran già oggi pomeriggio",
+        "s": "Il ministro degli Esteri ha scritto ai presidenti di Camera e Senato offrendo la propria disponibilità a parlare in Aula, se il Parlamento lo riterrà opportuno. Lo ha detto in un'intervista al Tg4.",
+        "d": "2027-01-02",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/saldi-al-via-il-2-gennaio-giro-daffari-di-6-miliardi_27310ae5-efc3-46d6-b1ee-6ca0bb4a8f65.html"
+            "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/tajani-pronto-a-riferire-in-parlamento-sulliran-gia-da-oggi-pomeriggio_4c5253cd-9fba-4685-bbcf-daf4a67fbad4.html"
+          }
+        ]
+      },
+      {
+        "id": "it-ita-voli",
+        "t": "Ita Airways sospende i voli per Tel Aviv fino al 4 gennaio",
+        "s": "Fermi anche i voli in partenza da Tel Aviv il 5 gennaio; Riad è sospesa fino al 1° febbraio e Dubai fino al 27 marzo compreso. I passeggeri possono chiedere un volo alternativo o il rimborso.",
+        "d": "2027-01-02",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/ita-airways-sospende-voli-per-israele-fino-al-4-gennaio_1490ad84-b24b-4214-bd1b-a28eb95a9365.html"
+          }
+        ]
+      },
+      {
+        "id": "it-maltempo",
+        "t": "Maltempo: allerta arancione in cinque regioni, vento oltre 100 km/h e neve sulle Alpi",
+        "s": "La Protezione civile segnala allerta arancione per il 2 gennaio in Abruzzo, Emilia-Romagna, Lazio, Molise e Toscana. A Roma chiusi parchi e cimiteri; sospesi aliscafi nel Golfo di Napoli e traghetti Sardegna-Corsica.",
+        "d": "2027-01-02",
+        "fonti": [
+          {
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/maltempo-alberi-caduti-nel-fiorentino-statale-chiusa-a-ventimiglia_c6bd0f27-1392-4454-8dd1-0bab9e321a85.html"
+          },
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/attualita/maltempo-allerta-meteo-arancione-gialla-2-gennaio-2027-temporali-protezione-civile-regioni-colpite/"
           }
         ]
       }
@@ -45,80 +61,105 @@
     "mondo": [
       {
         "id": "mo-iran-attacco",
-        "t": "Stati Uniti e Israele attaccano di nuovo l'Iran; Teheran risponde con missili",
-        "s": "Esplosioni a Teheran, Mashhad e in altre città. Trump rivendica l'operazione, l'esercito israeliano parla di azione congiunta. Tajani invita a evitare l'escalation.",
+        "t": "Stati Uniti e Israele riprendono i bombardamenti sull'Iran; Teheran risponde con missili",
+        "s": "Esplosioni in varie città iraniane. Trump parla di 50-50 o 70-30 come probabilità che la Guida Suprema Mojtaba Khamenei sia stato ucciso: non ci sono conferme. Le Guardie della Rivoluzione dicono di aver colpito Israele e Paesi del Golfo.",
         "d": "2027-01-02",
         "fonti": [
           {
             "n": "ANSA",
-            "url": "https://ansa.it/sito/notizie/mondo/2027/01/01/axios-usa-e-israele-hanno-lanciato-un-attacco-alliran_2b47a11f-84c8-426a-a446-0a3c81645f10.html"
+            "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei._2b47a11f-84c8-426a-a446-0a3c81645f10.html"
           },
           {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/attualita/usa-e-israele-lanciano-attacco-alliran-trump-i-miei-predecessori-avrebbero-dovuto-farlo-prima/"
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+            "l": "en"
+          }
+        ],
+        "link": [
+          {
+            "n": "Il Post: dove eravamo rimasti con la guerra",
+            "url": "https://www.ilpost.it/2027/01/02/riassunto-guerra-medio-oriente"
           }
         ]
       },
       {
-        "id": "mo-uk-diplomatici",
-        "t": "Regno Unito ritira temporaneamente il personale diplomatico dall'Iran",
-        "s": "La sede resta operativa da remoto. Domenica a Teheran sono attesi i ministri degli Esteri di Qatar, Arabia Saudita, Turchia, Egitto e Pakistan per rilanciare i negoziati con Washington.",
+        "id": "mo-voli-spazio-aereo",
+        "t": "Guerra in Medio Oriente: spazi aerei chiusi e almeno 16 compagnie cancellano voli",
+        "s": "Israele, Iran e Iraq hanno chiuso lo spazio aereo ai voli civili; Emirati e Siria in parte. Saudia sospende i collegamenti con Kuwait, Emirati, Qatar e Bahrein, alcuni voli per gli Emirati sono deviati in Oman.",
+        "d": "2027-01-02",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2027/01/02/disagi-traffico-aereo-ripresa-guerra-medio-oriente"
+          }
+        ]
+      },
+      {
+        "id": "mo-gaza-attacchi",
+        "t": "Gaza: venti palestinesi uccisi in attacchi israeliani, tra i più letali dal cessate il fuoco",
+        "s": "Israele dice di aver colpito membri di Hamas. Tra i morti del 1° gennaio, secondo la notizia, anche due minorenni e due donne della stessa famiglia, in una casa vicino alla «linea gialla».",
+        "d": "2027-01-02",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2027/01/02/attacchi-israele-gaza-persone-uccise/"
+          }
+        ]
+      },
+      {
+        "id": "mo-francia-tempesta",
+        "t": "Francia: la tempesta Éric lascia senza corrente oltre 550mila case",
+        "s": "Neve, pioggia e vento oltre i 100 km/h soprattutto all'ovest. Météo-France ha diramato allerte su due terzi del Paese; sospesi treni regionali nel nord e ritardi sull'alta velocità. Tre feriti.",
         "d": "2027-01-01",
         "fonti": [
           {
             "n": "Il Post",
-            "url": "https://ilpost.it/2027/01/01/regno-unito-ritira-diplomatici-iran-timore-attacchi"
-          }
-        ]
-      },
-      {
-        "id": "mo-congo-tregua",
-        "t": "Congo: tregua di un mese tra governo e ribelli di Kabila nell'est",
-        "s": "Sospese le ostilità su tutti i fronti per far arrivare aiuti e permettere gli spostamenti dei civili; può essere prorogata. Per l'ONU da novembre oltre 665mila persone hanno lasciato le case.",
-        "d": "2027-01-01",
-        "fonti": [
-          {
-            "n": "Il Post",
-            "url": "https://www.ilpost.it/2027/01/01/repubblica-democratica-del-congo-ribelli-frn-kabila-tregua"
-          }
-        ]
-      },
-      {
-        "id": "mo-cuba-raid",
-        "t": "Cuba: secondo il Wall Street Journal Washington prepara mezzi per un possibile secondo raid",
-        "s": "Il primo attacco, lunedì, ha colpito una struttura per droni. Secondo alcuni funzionari Trump non ha ancora deciso e preferisce la diplomazia.",
-        "d": "2027-01-01",
-        "fonti": [
-          {
-            "n": "AGI",
-            "url": "https://www.agi.it/estero/news/2027-01-01/usa-iran-donald-trump-40776893/"
+            "url": "https://ilpost.it/2027/01/01/tempesta-francia-case-senza-corrente-2"
           }
         ]
       }
     ],
     "estero": [
       {
-        "id": "es-iran-aljazeera",
-        "t": "Al Jazeera: l'Iran lancia missili dopo il nuovo attacco congiunto Usa-Israele",
-        "s": "La tv di Stato iraniana parla di lanci verso Israele. Trump scrive che «l'attesa è finita» e minaccia l'energia iraniana se Teheran colpirà le infrastrutture della regione. Spazi aerei chiusi in Iran, Siria e Iraq.",
+        "id": "es-iran-pezeshkian",
+        "t": "Il presidente iraniano promette una risposta «schiacciante» ai nuovi attacchi",
+        "s": "Secondo Al Jazeera, Pezeshkian sostiene che l'aggressione non farà arrendere l'Iran. Un accordo di giugno per chiudere la guerra è scaduto e il blocco navale americano dei porti iraniani continua.",
         "d": "2027-01-02",
         "fonti": [
           {
             "n": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+            "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian",
             "l": "en"
           }
         ]
       },
       {
-        "id": "es-iran-cbs",
-        "t": "Cbs: colpita la guida suprema iraniana, il Congresso americano si divide",
-        "s": "Secondo la rete, gli attacchi hanno preso di mira Mojtaba Khamenei e i comandi dei Pasdaran; il suo destino non è chiaro. I democratici criticano i raid, alcuni repubblicani li sostengono. Sabato conferenza stampa di Trump.",
+        "id": "es-golfo-missili",
+        "t": "Iran colpisce obiettivi nel Golfo: allerte e intercettazioni in Giordania, Arabia e Emirati",
+        "s": "Giordania dice di aver abbattuto sette missili balistici, l'Arabia Saudita cinque. A Dubai i detriti di un'intercettazione hanno ucciso una persona e ne hanno ferite 12. Gli Usa alzano a livello 4 l'avviso di viaggio per gli Emirati.",
         "d": "2027-01-02",
         "fonti": [
           {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+            "l": "en"
+          },
+          {
             "n": "CBS News",
             "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+            "l": "en"
+          }
+        ]
+      },
+      {
+        "id": "es-cuba-dialogo",
+        "t": "Cuba si dice pronta a un «dialogo serio» con Washington dopo l'attacco a L'Avana",
+        "s": "Il viceministro degli Esteri chiede il rispetto della sovranità cubana. L'Avana ha rotto i restanti rapporti diplomatici e espulso i diplomatici americani; Cuba chiede la fine del blocco petrolifero.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
             "l": "en"
           }
         ]
@@ -126,164 +167,118 @@
     ],
     "economia": [
       {
-        "id": "ec-pensioni-rivalutazione",
-        "t": "Pensioni: da gennaio rivalutazione provvisoria del 3,2%, minima a 631,43 euro",
-        "s": "La percentuale piena vale fino a 2.447,40 euro lordi al mese, poi scende a fasce. Poste paga dal 4 gennaio, conti correnti dal 5.",
-        "d": "2027-01-01",
+        "id": "ec-petrolio",
+        "t": "Petrolio in forte rialzo dopo gli attacchi all'Iran: Brent a 97 dollari",
+        "s": "Sui future perpetui della piattaforma Hyperliquid il WTI sale del 9,2% a 88,27 dollari e il Brent del 7,5% a 97,13. QatarEnergy sospende le operazioni nei porti del Golfo Persico; il Bitcoin scende del 2,9%.",
+        "d": "2027-01-02",
         "fonti": [
           {
-            "n": "Sky TG24",
-            "url": "https://tg24.sky.it/economia/2027/01/01/pensioni-rivalutazione-aumenti-gennaio-2027"
+            "n": "ANSA",
+            "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/impennata-dei-futures-del-petrolio-sulla-piattaforma-crypto-hyperliquid_a30d491a-03bb-41b4-a7da-e42bc8a1f17c.html"
           }
         ]
       },
       {
-        "id": "ec-gnl-russo",
-        "t": "Unione europea: da oggi vietate le importazioni di gas liquefatto russo",
-        "s": "Il gas via gasdotto può arrivare fino a fine 2027. Il Gnl russo pesava circa il 12% delle importazioni europee di Gnl nel 2026; restano deroghe per Slovacchia e Ungheria sul petrolio.",
-        "d": "2027-01-01",
+        "id": "ec-rincari-2027",
+        "t": "Rincari di inizio 2027: pedaggi +2,1%, sigarette, telefonia e Tobin tax",
+        "s": "L'accisa fissa sulle sigarette sale da 32 a 35,50 euro ogni mille pezzi (38,50 da luglio); la Tobin tax raddoppia. Tariffe dei trafori alpini in media +2,8%, ritocchi per alcune offerte WindTre e Tim. Luce in tutela: -7,6% nel primo trimestre.",
+        "d": "2027-01-02",
         "fonti": [
           {
-            "n": "AGI",
-            "url": "https://www.agi.it/economia/news/2027-01-01/ue-stop-importazioni-gnl-russo-2027-40770320/"
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/economia/2027/01/02/aumenti-prezzi-2027-rincari"
+          },
+          {
+            "n": "Fanpage",
+            "url": "https://www.fanpage.it/politica/dalle-autostrade-alle-sigarette-nel-2027-salgono-i-prezzi-tutti-i-rincari-per-gli-italiani/"
+          }
+        ]
+      },
+      {
+        "id": "ec-sardegna-metano",
+        "t": "La Sardegna entra nel sistema nazionale del gas: costi di trasporto ripartiti in tutta Italia",
+        "s": "Dal 1° gennaio i costi di trasporto, prima a carico dei soli sardi, pesano su tutti, con pochi centesimi in più in bolletta. Il gas arriva con navi metaniere a Oristano; restano esclusi molti comuni, tra cui Cagliari.",
+        "d": "2027-01-02",
+        "fonti": [
+          {
+            "n": "Il Post",
+            "url": "https://www.ilpost.it/2027/01/02/sardegna-entra-sistema-nazionale-metano"
           }
         ]
       }
     ],
     "torino": [
       {
-        "id": "to-inalpi-prima-notte",
-        "t": "«La Prima Notte del '27»: in 11mila all'Inalpi Arena per il concerto gratuito del Comune",
-        "s": "Serata condotta da Serena Bongiovanni con Ditonellapiaga, Emma ed Ema Stokholma, che ha chiuso con un dj set. Alla mezzanotte, sul palco, il sindaco Stefano Lo Russo e l'assessore Domenico Carretta per il conto alla rovescia.",
-        "d": "2027-01-01",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/eventi-11/articolo/in-11mila-allinalpi-arena-per-la-prima-notte-del-27-con-ditonellapiaga-emma-ema-stokholma.html"
-          }
-        ]
-      },
-      {
-        "id": "to-botti-aurora",
-        "t": "Aurora, botti per ore a Capodanno: Fratelli d'Italia chiede dati su multe e sequestri",
-        "s": "Tra Giardini Alimonda, Largo Brescia e corso Giulio Cesare i fuochi sono andati avanti per ore. La capogruppo di Fratelli d'Italia in Circoscrizione 7, Patrizia Alessi, presenterà un'interpellanza sui controlli; il regolamento comunale vieta i petardi in città.",
-        "d": "2027-01-01",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/cronaca-11/articolo/botti-di-capodanno-in-aurora-e-il-far-west-fratelli-ditalia-chiede-dati-su-multe-e-sequestri.html"
-          }
-        ]
-      },
-      {
-        "id": "to-pettigiani-mirafiori",
-        "t": "Fiom Torino: «Mirafiori non ha futuro con una linea sola», chiesto un tavolo al Governo",
-        "s": "Il segretario Luca Pettigiani ricorda la fine dei contratti di 330 interinali e il ritorno della cassa integrazione, e segnala crisi nell'indotto, tra cui Baomarc a Chivasso e Cpa a Beinasco.",
-        "d": "2027-01-01",
-        "fonti": [
-          {
-            "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/copertina/articolo/luca-pettigiani.html"
-          }
-        ]
-      },
-      {
-        "id": "to-mirafiori-presidio",
-        "t": "Mirafiori, brindisi di Capodanno ai cancelli: il presidio Fiom per i 330 interinali continua",
-        "s": "Il presidio, attivo dal 9 dicembre, ha organizzato cenone e brindisi davanti alla Porta 2 per i 330 interinali Stellantis non riconfermati. Lo stabilimento passa a un solo turno; è attiva una petizione rivolta a John Elkann e alla premier Giorgia Meloni.",
-        "d": "2027-01-01",
+        "id": "to-botti-sequestro",
+        "t": "Torino: sequestrati 895 kg di materiale pirotecnico, due arresti e sette denunce",
+        "s": "Tra gli esplosivi, 50 kg non classificati. Un quindicenne è stato fermato il 30 dicembre a Mirafiori con cinque ordigni artigianali ed è stato denunciato a piede libero. Controllati dieci negozi autorizzati, senza irregolarità.",
+        "d": "2027-01-02",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/31/capodanno-mirafiori-presidio-fiom/"
-          }
-        ],
-        "link": [
-          {
-            "n": "Il segretario Fiom di Torino sul 2027 dell'auto",
-            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/copertina/articolo/luca-pettigiani.html"
+            "url": "https://www.quotidianopiemontese.it/2027/01/02/botti-illegali-sequestrati-torino"
           }
         ]
       },
       {
-        "id": "to-prima-nata",
-        "t": "Oriana è la prima nata del 2027 a Torino, all'ospedale Maria Vittoria",
-        "s": "È nata alle 00.00 di venerdì 1° gennaio e pesa 2,650 chili.",
-        "d": "2027-01-01",
+        "id": "to-pedaggi",
+        "t": "Autostrade dal 1° gennaio: +2,10% su A4, A6, A32 e A33; A5 e A21 invariate",
+        "s": "Per i tratti che partono da Torino il rincaro vale in genere qualche decina di centesimi a viaggio. Il Fréjus ha una tariffa distinta. Per il Codacons è una brutta notizia dopo i rincari dei carburanti.",
+        "d": "2027-01-02",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/attualita-31/articolo/oriana-e-la-prima-nata-del-2027-a-torino-primo-fiocco-rosa-allo-scoccare-della-mezzanotte.html"
+            "url": "https://www.torinoggi.it/2027/01/02/leggi-notizia/argomenti/viabilita-1/articolo/aumenti-al-casello-il-conto-per-chi-parte-da-torino-arrivano-i-rincari-ma-non-dappertutto.html"
           }
         ]
       },
       {
-        "id": "to-tar-santa-giulia",
-        "t": "Santa Giulia: il Tar sospende fino al 26 gennaio quattro chiusure di locali",
-        "s": "Il Tribunale amministrativo ha sospeso, in via provvisoria, le chiusure di 30 giorni decise dal Comune per quattro dei cinque locali; restano in vigore le regole esistenti. Il Comune difenderà le ordinanze, i gestori parlano di misura sproporzionata.",
-        "d": "2026-12-31",
+        "id": "to-aria-2026",
+        "t": "Aria a Torino: nel 2026 cinque centraline oltre il limite dei giorni di PM10",
+        "s": "Secondo i dati preliminari Arpa, Settimo Torinese Vivaldi, Rebaudengo, Lingotto, Vinovo e Rubino superano i 35 giorni sopra 50 µg/m³. Il biossido di azoto rispetta il limite annuale. Il 2026 è l'anno più caldo dal 1958 in regione.",
+        "d": "2027-01-02",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/31/torino-tar-sospensione-locali-santa-giulia"
+            "url": "https://www.quotidianopiemontese.it/2027/01/02/qualita-aria-piemonte-2026-dati-arpa"
           }
         ]
       }
     ],
     "piemonte": [
       {
-        "id": "pi-neve-ora",
-        "t": "Neve in Piemonte: 30 centimetri a Bardonecchia, fiocchi fino a 414 metri",
-        "s": "Nevica fitto a Sestriere, Cesana, Claviere e sul Canavese. Il meteorologo Andrea Vuolo prevede neve fino a sabato 2 gennaio e poi una fase molto fredda a inizio settimana.",
-        "d": "2027-01-01",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2027/01/01/neve-in-piemonte-30-cm-a-bardonecchia-tormenta-di-neve-a-sestriere-primi-fiocchi-anche-a-cuorgne-video"
-          }
-        ]
-      },
-      {
-        "id": "pi-cantoira",
-        "t": "Cantoira, incendio in un cascinale nella notte di Capodanno: tre vigili del fuoco feriti",
-        "s": "Il crollo di una trave ha ferito tre pompieri in modo non grave; sei persone dell'abitazione sono rimaste intossicate dal monossido di carbonio. Intervenuti 118 ed elisoccorso; i feriti sono stati portati a Ciriè e al CTO di Torino.",
-        "d": "2027-01-01",
-        "fonti": [
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2027/01/01/incendio-cantoira-tre-vigili-del-fuoco-feriti/"
-          },
-          {
-            "n": "ANSA",
-            "url": "https://www.ansa.it/piemonte/notizie/2027/01/01/incendio-in-un-cascinale-nel-torinese-feriti-tre-vigili-del-fuoco_90cb070c-fc48-4c46-b20a-0872ffd24271.html"
-          }
-        ]
-      },
-      {
-        "id": "pi-pragelato-scialpinisti",
-        "t": "Val Troncea, cercati scialpinisti francesi dispersi in una traversata",
-        "s": "L'allarme è arrivato alle 10 dalla gendarmeria di montagna francese (PGHM). Le ricerche a Pragelato sono in corso con il Soccorso alpino; la notizia è in aggiornamento.",
-        "d": "2027-01-01",
+        "id": "pi-monginevro-neve",
+        "t": "Neve in Alta Val Susa: chiusa la statale del Monginevro a Cesana Torinese",
+        "s": "La SS24 è chiusa in entrambe le direzioni tra il km 89,400 e il km 96,460. Dal km 55,200 al confine di Stato sono obbligatori pneumatici invernali o catene a bordo.",
+        "d": "2027-01-02",
         "fonti": [
           {
             "n": "Torino Oggi",
-            "url": "https://www.torinoggi.it/2027/01/01/leggi-notizia/argomenti/cronaca-11/articolo/scialpinisti-francesi-dispersi-in-val-troncea-ricerche-in-corso-a-pragelato.html"
-          },
-          {
-            "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2027/01/01/scialpinisti-francesi-dispersi-val-troncea"
+            "url": "https://www.torinoggi.it/2027/01/02/leggi-notizia/argomenti/viabilita-1/articolo/strada-del-monginevro-chiuso-il-tratto-a-cesana-torinese-causa-neve.html"
           }
         ]
       },
       {
-        "id": "pi-valanghe",
-        "t": "Piemonte, rischio valanghe «marcato» (grado 3) sui settori di confine occidentali",
-        "s": "Arpa Piemonte segnala pericolo dal pomeriggio di venerdì, destinato ad aumentare con le nevicate del 1 e 2 gennaio. Il vento forte aggrava la situazione: la neve fresca aderisce poco ai vecchi strati, soprattutto su canaloni e versanti in ombra.",
-        "d": "2026-12-31",
+        "id": "pi-val-pellice-disperso",
+        "t": "Bobbio Pellice: escursionista disperso, ricerche rallentate da neve e rischio valanghe",
+        "s": "È partito con le racchette da neve verso il Colle della Croce e il Colle dell'Urina e non è rientrato. Le ricerche notturne sono state sospese; una squadra a terra va al Rifugio Jervis, dove sarà il campo base.",
+        "d": "2027-01-02",
         "fonti": [
           {
             "n": "Quotidiano Piemontese",
-            "url": "https://www.quotidianopiemontese.it/2026/12/31/maltempo-piemonte-neve-vento-forte-rischio-valanghe-3-marcato-ulteriore-aumento"
+            "url": "https://www.quotidianopiemontese.it/2027/01/02/escursionista-disperso-val-pellice-bobbio/"
+          }
+        ]
+      },
+      {
+        "id": "pi-data-center",
+        "t": "Piemonte: 13 data center attivi e 64 richieste di connessione per 13 GW",
+        "s": "Terna ha ricevuto in regione 64 richieste per data center, contro le 316 della Lombardia. Secondo IDA solo l'1-2% dei progetti diventa un cantiere; a Trino Vercellese è previsto un impianto su quasi un milione di metri quadrati.",
+        "d": "2027-01-02",
+        "fonti": [
+          {
+            "n": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2027/01/02/dove-nuovi-data-center-piemonte"
           }
         ]
       }
@@ -422,6 +417,21 @@
           {
             "n": "Città di Torino",
             "url": "https://eventi.comune.torino.it/mostre-in-corso/#ev-museo-frutta"
+          }
+        ]
+      },
+      {
+        "id": "ev-festa-popoli",
+        "t": "Festa dei popoli all'Epifania con la Messa del cardinale Repole",
+        "s": "Messa alle 11 e, nel pomeriggio, danze, musiche e canti. La partecipazione è aperta a tutti.",
+        "d": "2027-01-02",
+        "quando": "mer 6 gen, Messa alle 11, poi pomeriggio",
+        "dove": "chiesa del Santo Volto, Torino",
+        "costo": "non indicato",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2027/01/02/leggi-notizia/argomenti/eventi-11/articolo/festa-dei-popoli-2027-il-giorno-dellepifania-la-messa-presieduta-dal-cardinale-repole.html"
           }
         ]
       }
@@ -596,7 +606,7 @@
         "t": "Il medico dei pazzi",
         "s": "Commedia di Eduardo Scarpetta con Gianfelice Imparato (Don Felice Sciosciammocca), regia di Leo Muscato. Dura 1h40 senza intervallo.",
         "d": "2026-12-31",
-        "quando": "ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16 (repliche fino al 6 gen)",
+        "quando": "sab 2 gen 19.30; dom 3 gen 16 (repliche fino al 6 gen)",
         "dove": "Teatro Carignano (Teatro Stabile), Torino",
         "costo": "",
         "fonti": [
@@ -611,13 +621,28 @@
         "t": "Nel blu",
         "s": "Mario Perrotta (testo e voce) con Vanni Crociani, Massimo Marches e Giuseppe Franchellucci in uno spettacolo sulle musiche di Domenico Modugno. Dura 1h30 senza intervallo; il 31 dic è prevista una sorpresa di Capodanno.",
         "d": "2026-12-31",
-        "quando": "ven 1 gen 20.45; sab 2 gen 19.30; dom 3 gen 16",
+        "quando": "sab 2 gen 19.30; dom 3 gen 16",
         "dove": "Teatro Gobetti (Teatro Stabile), Torino",
         "costo": "",
         "fonti": [
           {
             "n": "Teatro Stabile Torino",
             "url": "https://www.teatrostabiletorino.it/en/cartellone/nel-blu-26-dic-2026-3-gen-2027/"
+          }
+        ]
+      },
+      {
+        "id": "spe-tea-brachetti",
+        "t": "One Men Show",
+        "s": "Spettacolo di illusionismo e trasformismo di Arturo Brachetti.",
+        "d": "2027-01-02",
+        "quando": "sab 2 gen 20.45; dom 3 gen 15.30",
+        "dove": "Teatro Alfieri, Torino",
+        "costo": "",
+        "fonti": [
+          {
+            "n": "Torino Oggi",
+            "url": "https://www.torinoggi.it/2027/01/02/leggi-notizia/argomenti/eventi-11/articolo/cosa-fare-fino-a-domenica-3-gennaio.html"
           }
         ]
       }
@@ -1058,38 +1083,26 @@
     "scienza": [],
     "tecnologia": [
       {
-        "id": "te-banche-home-banking",
-        "t": "Banche: stop all'home banking per circa 200 istituti fino al 4 gennaio, per prevenzione",
-        "s": "Il consorzio CSE ha sospeso app e siti di accesso ai conti dalle 18 del 31 dicembre alle 7 del 4 gennaio per il rischio di attacchi hacker; bonifici e carte dovrebbero funzionare. In tre mesi in Italia oltre 1.400 attacchi, contro 137 nello stesso periodo del 2025.",
+        "id": "te-agenti-ia",
+        "t": "Agenti di intelligenza artificiale: il 2027 sarà l'anno della prova",
+        "s": "Secondo l'esperto Vincenzo Cosenza gli agenti sono utili ma non abbastanza affidabili per una delega totale: meglio cominciare da compiti a basso rischio. Restano aperti sicurezza, lavoro, minori e conflitto di interessi.",
         "d": "2027-01-01",
         "fonti": [
           {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/innovazione/tecnologia/le-app-di-molte-banche-non-funzionano-piu-sara-cosi-fino-al-4-gennaio/"
-          }
-        ]
-      },
-      {
-        "id": "te-a2a-hacker",
-        "t": "A2A, attacco hacker: copiati dati dei clienti, sito e app offline",
-        "s": "Tra il 23 e il 24 dicembre sono stati copiati nomi, email, telefoni e credenziali di accesso all'area clienti; per alcuni eredi anche IBAN e date di nascita. L'azienda avverte di possibili truffe e non dice quante persone siano coinvolte.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
-            "n": "Fanpage",
-            "url": "https://www.fanpage.it/innovazione/tecnologia/attacco-hacker-ad-a2a-rubati-nomi-mail-telefoni-e-dati-di-accesso-allarea-clienti-e-app/"
-          }
-        ]
-      },
-      {
-        "id": "te-battelli-cyber",
-        "t": "Cybersicurezza: per Deloitte la risposta agli attacchi non può essere solo difensiva",
-        "s": "Fabio Battelli indica tre fattori: IA avanzata, avvicinarsi del quantum e minacce ibride. Per lui il rischio tocca tutte le infrastrutture critiche e serve correggere presto le vulnerabilità e passare alla crittografia post-quantum.",
-        "d": "2026-12-31",
-        "fonti": [
-          {
             "n": "ANSA",
-            "url": "https://www.ansa.it/lombardia/notizie/2026/12/31/battelli-risposta-agli-attacchi-cyber-non-puo-essere-solo-difensiva_f7e72056-d91d-43bd-bbc9-727a485dd0b3.html"
+            "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2027/01/01/agenti-ia-il-2027-banco-di-prova-tra-temi-aperti-il-conflitto-di-interessi_7c7ed165-d35d-4a5d-a896-e2ce75efdd85.html"
+          }
+        ]
+      },
+      {
+        "id": "te-alpitour-hacker",
+        "t": "Alpitour: accesso non autorizzato ai dati delle prenotazioni, messaggi WhatsApp truffa",
+        "s": "Alcuni clienti hanno ricevuto messaggi da numeri simili a quelli degli hotel, con dettagli reali del viaggio, che chiedevano i dati della carta. L'azienda ha bloccato gli accessi e informato Garante privacy, Agenzia per la cybersicurezza e Polizia postale.",
+        "d": "2027-01-01",
+        "fonti": [
+          {
+            "n": "Sky TG24",
+            "url": "https://tg24.sky.it/cronaca/2027/01/01/attacco-hacker-alpitour-messaggi-whatsapp"
           }
         ]
       }
@@ -1098,10 +1111,10 @@
   },
   "controlli": [
     {
-      "at": "2027-01-02T05:09+01:00",
-      "edizione": "mattina",
+      "at": "2027-01-02T13:05+01:00",
+      "edizione": "pomeriggio",
       "notizie": 70,
-      "note": "Fonti lette con data sulla pagina: ANSA, AGI, Il Post, Fanpage, Sky TG24, Quotidiano Piemontese, Torino Oggi, Al Jazeera, CBS News. Non restituiti o in errore: Reuters, BBC, Guardian (ricerca rifiutata), Rai News, Wired, TorinoToday (ricerca rifiutata o lettura in errore); scartati per lettura non libera: Sky TG24 sulla tecnologia 2027 (abbonati), Euronews sul Gnl (flag premium). Tecnologia, eventi, teatro e concerti ripresi dall'edizione precedente con le voci scadute tolte; cinema: orari Ideal aggiornati. Oggi non è lunedì."
+      "note": "Fonti lette con data sulla pagina: ANSA, Sky TG24, Il Post, Fanpage, Quotidiano Piemontese, Torino Oggi, Al Jazeera, CBS News. Non restituiti o in errore: Reuters, BBC, Guardian (ricerca rifiutata), Rai News e Wired (ricerca rifiutata), AGI e TorinoToday (lettura in errore); scartati per lettura non libera: Euronews sulla posizione Ue (flag premium), Sky TG24 sulla tecnologia 2027 (abbonati). Eventi, cinema, teatro e concerti ripresi dall'edizione del mattino con le date passate tolte. Oggi non è lunedì."
     }
   ]
 }
